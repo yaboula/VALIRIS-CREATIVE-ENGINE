@@ -20,11 +20,11 @@ Salida: visión creativa de la aplicación. La realización técnica pertenece a
 Estos son resultados, no módulos, agentes ni fases obligatorias de ejecución.
 
 ## Pieza 01 — Concepto creativo
-Estado inicial (2026-11-30): fundamentos y plan definidos; mecanismo, implementación y resultados experimentales pendientes.
+Estado actual (2026-11-30): **no validada**. H1 cerrada tras dos pruebas; investigación de skills públicas cerrada tras cinco pilotos. No hay motor implementado; piezas 02–07 bloqueadas. Siguiente línea: investigar una biblioteca especializada de conocimiento creativo, sin aprobar todavía su arquitectura.
 
 La pieza produce una idea generadora de producto, una interpretación de la necesidad, una diferencia sustancial y el valor potencial para el usuario. No exige HTML, diseño visual, funcionalidades detalladas ni código de producción.
 
-### Plan
+### Plan inicial (registro histórico)
 - Definir contrato de salida y criterios de calidad conceptual; seleccionar un encargo de aplicación sin solución sugerida.
 - Investigar mecanismos de generación de ideas y sus límites, aprovechar selectivamente recursos existentes. Prioridad inicial: reinterpretación y cambio de representación de una necesidad. Es una hipótesis, no una solución establecida.
 - Construir una intervención mínima y reversible para probar la hipótesis. No fijar arquitectura interna ni stack prematuramente.
@@ -35,4 +35,10 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
 
-No se ha implementado ni validado todavía la primera pieza.
+## Estado de investigación y decisiones
+
+- [Cierre de H1](research/piece-01/05-vce-02-result.md): dos formas ensayadas, sin ventaja convincente.
+- [Cierre de la investigación de skills públicas y decisión estratégica](research/strategic-pause/18-closure-and-strategic-decision.md): inventario consolidado, exclusiones y siguiente línea de investigación.
+- [Propuesta de biblioteca de conocimiento especializado](research/strategic-pause/09-future-app-knowledge-library.md): hipótesis pendiente de estudio, no arquitectura aprobada.
+
+No se ha implementado ni validado todavía la primera pieza. Los siete resultados previstos se mantienen.
