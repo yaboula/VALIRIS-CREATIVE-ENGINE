@@ -20,7 +20,7 @@ Salida: visión creativa de la aplicación. La realización técnica pertenece a
 Estos son resultados, no módulos, agentes ni fases obligatorias de ejecución.
 
 ## Pieza 01 — Concepto creativo
-Estado actual (2026-11-30): **no validada**. H1 cerrada tras dos pruebas; investigación de skills públicas cerrada tras cinco pilotos. No hay motor implementado; piezas 02–07 bloqueadas. Siguiente línea: investigar una biblioteca especializada de conocimiento creativo, sin aprobar todavía su arquitectura.
+Estado actual (2026-11-30): **no validada**. H1 cerrada tras dos pruebas; investigación de skills públicas cerrada tras cinco pilotos. No hay motor implementado; piezas 02–07 bloqueadas. La biblioteca propia queda en pausa. Reactivación en decisión 06: prototipo colaborativo ligero v0.1 de concepción y dirección creativa, pendiente de evaluación en trabajo real. No se levanta la puerta de validación de las piezas autónomas.
 
 La pieza produce una idea generadora de producto, una interpretación de la necesidad, una diferencia sustancial y el valor potencial para el usuario. No exige HTML, diseño visual, funcionalidades detalladas ni código de producción.
 
@@ -32,6 +32,10 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 - Evaluar originalidad sustancial, pertinencia, valor plausible para el usuario y diversidad conceptual; no premiar longitud ni persuasión del texto.
 - Si la ventaja es convincente, comprobarla en otra aplicación antes de avanzar a la pieza 02. Si no, revisar una vez con hipótesis concreta y reconsiderar la viabilidad del proyecto. No presentar un pequeño piloto como demostración científica general.
 
+## Uso del prototipo v0.1
+
+Lee [creative-engine/SKILL.md](creative-engine/SKILL.md) como instrucciones de trabajo de tu agente. Desarrolla con el responsable una visión creativa y consérvala en un documento vivo `CREATIVE-DIRECTION.md` por proyecto. No se requiere infraestructura ni instalar las skills evaluadas. La detección automática depende del entorno y no se ha probado. El agente de realización utiliza la visión para tomar decisiones locales; su sistema queda fuera de esta entrega.
+
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
 
@@ -39,6 +43,7 @@ Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente
 
 - [Cierre de H1](research/piece-01/05-vce-02-result.md): dos formas ensayadas, sin ventaja convincente.
 - [Cierre de la investigación de skills públicas y decisión estratégica](research/strategic-pause/18-closure-and-strategic-decision.md): inventario consolidado, exclusiones y siguiente línea de investigación.
-- [Propuesta de biblioteca de conocimiento especializado](research/strategic-pause/09-future-app-knowledge-library.md): hipótesis pendiente de estudio, no arquitectura aprobada.
+- [Propuesta de biblioteca de conocimiento especializado](research/strategic-pause/09-future-app-knowledge-library.md): en pausa, no arquitectura aprobada.
+- [Decisión 06: reactivación y alcance mínimo](research/20-decision-06-efficient-creative-engine.md): nuevo objetivo práctico, sin afirmar mejora cognitiva.
 
-No se ha implementado ni validado todavía la primera pieza. Los siete resultados previstos se mantienen.
+Existe un prototipo de instrucciones de colaboración v0.1, sin instalación ni validación de eficacia. La pieza 01 autónoma sigue sin validar; los siete resultados se mantienen como dimensiones de la visión.
