@@ -20,7 +20,7 @@ Salida: visión creativa de la aplicación. La realización técnica pertenece a
 Estos son resultados, no módulos, agentes ni fases obligatorias de ejecución.
 
 ## Pieza 01 — Concepto creativo
-Estado actual (2026-12-01): **0/7 piezas completadas; P01-v0.1 evaluado; candidato P01-v0.2 con CB preparado, pieza 01 no validada**. H1 y cribado de skills cerrados; piezas 02–07 bloqueadas. Biblioteca propia en pausa. Corrección de decisión 06: eficiencia sin abandonar construcción y validación pieza por pieza. La v0.1 global queda suspendida como antecedente histórico, no como motor vigente.
+Estado actual (2026-12-01): **0/7 piezas completadas; P01-v0.1 y candidato P01-v0.2 evaluados; pieza 01 no validada**. H1 y cribado de skills cerrados; piezas 02–07 bloqueadas. Biblioteca propia en pausa. Corrección de decisión 06: eficiencia sin abandonar construcción y validación pieza por pieza. La v0.1 global queda suspendida como antecedente histórico, no como motor vigente.
 
 La pieza produce una idea generadora de producto, una interpretación de la necesidad, una diferencia sustancial y el valor potencial para el usuario. No exige HTML, diseño visual, funcionalidades detalladas ni código de producción.
 
@@ -38,7 +38,7 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 ## Hipótesis transversal independiente
 
-[Creative Behavior CB-v0.1](research/21-creative-behavior-proposal.md): propuesta para modular prioridad, exploración, persistencia y cierre del trabajo creativo. Intervención portable documentada, [Comparación CB-01 en tres condiciones](research/22-cb-01-three-condition-comparison.md) acordada: reutilizar A/B y ejecutar C con CB-v0.1 exclusivamente. C ejecutado y evaluado: [resultado A/B/C](research/23-cb-01-three-condition-result.md). Señal favorable cualitativa limitada en C, sin cambio conductual ni ventaja general demostrados; tiempo y esfuerzo efectivo desconocidos. CB no validado ni integrado. Se prioriza CB como candidato para el cierre focalizado de pieza 01; no se ha demostrado eficiencia en tiempo/tokens. No es una octava pieza ni altera P01-v0.1 o P01-01. La validación individual y la integración final se mantienen.
+[Creative Behavior CB-v0.1](research/21-creative-behavior-proposal.md): propuesta para modular prioridad, exploración, persistencia y cierre del trabajo creativo. Intervención portable documentada, [Comparación CB-01 en tres condiciones](research/22-cb-01-three-condition-comparison.md) acordada: reutilizar A/B y ejecutar C con CB-v0.1 exclusivamente. C ejecutado y evaluado: [resultado A/B/C](research/23-cb-01-three-condition-result.md). Señal favorable cualitativa limitada en C, sin cambio conductual ni ventaja general demostrados; tiempo y esfuerzo efectivo desconocidos. CB no validado ni integrado. CB fue priorizado y comprobado en otro encargo (P01-02), sin mejora conceptual convincente. No se ha demostrado eficiencia en tiempo/tokens. No es una octava pieza ni altera P01-v0.1 o P01-01. La validación individual y la integración final se mantienen.
 
 [Observación adicional — modelo X nativo](research/24-model-x-native-observation.md): D recibió el prompt de A y también cubrió las dos familias conceptuales. Comparación exploratoria entre modelos, no cuarta condición controlada; sin identidad, esfuerzo ni tiempos verificados. No modifica la puerta de validación de P01 o CB.
 
@@ -48,7 +48,7 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 ## Siguiente acción — cierre focalizado de pieza 01
 
-[Propuesta P01-v0.2 y comprobación P01-02](research/piece-01/09-p01-v02-focused-candidate.md): conservar contrato conceptual, priorizar CB-v0.1 intacto como intervención y mantener R01–R03 documentados sin prescribirlos. Dos sesiones en un nuevo encargo, con prompts completos preparados. Pendiente de ejecución y decisión de cierre del propietario. No más variantes ni investigación de técnicas por defecto; piezas 02–07 bloqueadas hasta cierre de 01.
+[Propuesta P01-v0.2 y comprobación P01-02](research/piece-01/09-p01-v02-focused-candidate.md): conservar contrato conceptual, priorizar CB-v0.1 intacto como intervención y mantener R01–R03 documentados sin prescribirlos. [Resultado P01-02](research/piece-01/10-p01-02-result.md): F y G entregan conceptos esencialmente equivalentes; G declara más tiempo y uso de guía local APE. No hay mejora convincente ni comparación causal limpia. Pendiente de decisión del propietario sobre el cierre pragmático frente a la puerta original. No más variantes ni investigación de técnicas por defecto; piezas 02–07 bloqueadas hasta cierre de 01.
 
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
