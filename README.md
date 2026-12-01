@@ -64,7 +64,7 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 ## Trabajo vigente — pieza 06
 
-[Apertura y alcance preliminar P06](research/piece-06/01-scope-and-contract.md): concebir la lógica de interfaz que hace perceptible, comprensible y operable el producto a partir de P01–P05 confirmadas, sin confundirla con dirección artística ni realización técnica. Investigación profunda solicitada; deliberación tras informe. 5/7 piezas completadas operativamente, P07 pendiente.
+[Apertura y alcance preliminar P06](research/piece-06/01-scope-and-contract.md): concebir la lógica de interfaz que hace perceptible, comprensible y operable el producto a partir de P01–P05 confirmadas, sin confundirla con dirección artística ni realización técnica. Investigación profunda finalmente recibida y estudiada: [deliberación y diseño P06-v0.1](research/piece-06/02-research-deliberation-and-design.md), representación perceptible de una realidad relevante y composición que permite comprenderla y actuar; conocimiento documental, sin framework ni recurso nuevo prescrito. [Comprobación práctica P06-01](research/piece-06/03-p06-01-pilot.md) preparada: historia de un objeto familiar, P01–P05 confirmadas sin representación ni layout prefijados; A encargo común vs B mismo encargo + contrato literal. Pendiente aprobación y ejecución. 5/7 piezas completadas operativamente, P07 pendiente.
 
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
