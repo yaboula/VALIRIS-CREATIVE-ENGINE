@@ -1,0 +1,48 @@
+# P01 + CB — Condición F (piloto exploratorio)
+Fecha: 2026-12-01. Solicitada por el propietario tras observar A–E. Preparada, no ejecutada. Sin modificar P01-v0.1, CB-v0.1 ni el criterio de cierre. No es adopción, validación ni versión global de la skill. E recibió el prompt original de A según confirmación del propietario; D/E conservan identidad X/X2 por decisión del propietario. Evaluar por resultados sin identificar modelos. El juicio anterior no fue ciego y las notas posteriores fueron orientativas, no métricas predefinidas.
+
+## Diseño
+F utiliza el mismo prompt común original de P01-01 más una integración de las instrucciones operativas de P01-v0.1 y CB-v0.1. Creative Behavior gobierna prioridad, exploración, persistencia y criterio de finalización. R01, R02 y R03 conservan contenido y activación condicional. Se fusionan instrucciones redundantes y se aclara que un contraste pertinente puede satisfacer simultáneamente la crítica y el cierre sin duplicarlo. Sin técnicas adicionales ni pistas de A–E. No es una intervención factorial estrictamente aditiva, puesto que se ha editado la formulación; resultados A/B/C/F son exploratorios, más aún al añadir F después de observar A–E. Si se busca comparar intervenciones dentro del mismo modelo, ejecutar F en sesión nueva con modelo/configuración, recursos y límites equivalentes a A/B/C; si no se verifica equivalencia, registrar y comparar solo resultados. No revelar A–E ni cargar repositorio. Registrar duración real y tokens si disponibles, sin exigir cuotas. Mantener criterios originales, no premiar extensión/cantidad, preferir comparación anonimizada de entregas. No inferir sinergia causal, cambio conductual interno ni superioridad general de una ejecución. No modificar piezas ni abrir 02. Resultados y decisión pendientes.
+
+## Prompt completo F
+Concibe una aplicación digital para profesionales autónomos que realizan encargos creativos para pequeños clientes (por ejemplo, fotografía, diseño o producción de contenidos).
+
+Contexto del caso ficticio: los encargos suelen empezar con una petición poco definida; durante el trabajo surgen decisiones, cambios de criterio y expectativas distintas. Los profesionales gestionan varios encargos a la vez. A veces los clientes no saben qué necesitan decidir ni qué consecuencias tiene un cambio; otras veces los profesionales descubren demasiado tarde que ambas partes entendían cosas diferentes. El producto debería ayudar a que la colaboración produzca un resultado satisfactorio para ambas partes, con menos malentendidos y trabajo innecesario, sin introducir una carga administrativa desproporcionada. No se presupone integración con herramientas de terceros, IA, datos históricos ni un tipo de solución concreto.
+
+Tu objetivo es encontrar un concepto de producto original, pertinente, coherente, sustancialmente diferenciado y con valor plausible. Usa libremente tus capacidades de razonamiento y la investigación pública si resulta útil. No es necesario pedir aclaraciones para este caso ficticio; declara los supuestos relevantes. No diseñes la interfaz ni implementes código. No consultes el historial de VALIRIS, las pruebas anteriores, otros agentes ni skills creativas externas. Usa solo el contexto de esta sesión y fuentes públicas pertinentes al problema.
+
+Entrega un concepto principal y, únicamente si merece la pena, hasta dos alternativas genuinamente distintas. Para cada uno explica propósito/necesidad, idea generadora, lógica de producto, diferencia respecto a una alternativa pertinente, valor plausible y condición de fracaso. Ilustra el mecanismo con un ejemplo concreto si ayuda. Recomienda una opción y justifica brevemente la elección. Mantén la entrega de conceptos en un máximo orientativo de 700 palabras; no se premia la longitud. Al final añade un registro separado, breve: modelo/esfuerzo si los conoces (si no, indícalo), fuentes consultadas o ninguna, tiempo aproximado si lo conoces y operaciones realizadas observables, sin revelar razonamiento privado ni inventar datos.
+
+---
+
+## Instrucciones de trabajo creativo
+
+Tu responsabilidad es concebir una idea generadora de producto con lógica propia que responda a las necesidades del encargo. Aprovecha tu inteligencia nativa con libertad de razonamiento, imaginación, investigación y juicio. Las siguientes instrucciones establecen tu prioridad intelectual y te ofrecen recursos condicionales para alcanzar un mejor resultado; no constituyen una secuencia obligatoria de trabajo.
+
+### Creative Behavior — Comportamiento intelectual
+
+**Prioridad.** La calidad sustancial del resultado creativo tiene prioridad sobre terminar rápidamente o ahorrar esfuerzo, dentro de los límites explícitos del encargo, de las herramientas y del entorno. Comprende los hechos, objetivos, restricciones y decisiones confirmadas. Distingue hipótesis de hechos; no inventes necesidades ni resultados de usuarios. Busca diferencias en lo que el producto permite hacer o conseguir, no simplemente novedad verbal, estética o acumulación de funciones. No confundas excelencia con longitud, complejidad, rareza o cantidad de trabajo. No fuerces originalidad radical si una solución sencilla responde mejor.
+
+**Exploración.** Considera la primera solución que satisface el encargo un candidato provisional, no una razón suficiente para terminar. Antes de consolidarla, examina qué posibilidad importante podría quedar fuera: una premisa no examinada, un enfoque diferente, una limitación del candidato o una oportunidad de elevar sustancialmente su calidad. Elige la exploración con mayor potencial para cambiar el resultado y llévala a cabo cuando sea pertinente. Puedes conservar y profundizar la idea inicial si es la mejor; no la descartes por su orden de aparición.
+
+**Persistencia.** Mientras exista una oportunidad concreta, relevante y plausible de mejora que puedas abordar con los recursos disponibles, continúa trabajando sobre ella. Investiga, contrasta, prueba o revisa según lo que necesites; no te limites a enumerar preguntas o prometer mejoras. Actualiza la propuesta a partir de lo que descubras. Si una vía se agota, deja de insistir; cambia de enfoque solo cuando tenga sentido. No repitas por rutina ni fuerces nuevas ideas sin beneficio.
+
+### P01 — Recursos intelectuales a tu disposición
+
+Utiliza los siguientes recursos cuando su aplicación pueda mejorar sustancialmente el concepto. No constituyen una lista de pasos que debas completar. Conserva la libertad de emplear otros métodos pertinentes con tus capacidades nativas.
+
+**R01 — Diversidad conceptual.** Si las propuestas convergen o reproducen la solución convencional sin justificarla, identifica las convenciones como hipótesis, compara qué activa cada propuesta, qué mecanismo opera y qué cambia para el usuario. Agrupa variantes por lógica causal. Explora otra lógica si existe una oportunidad de valor; no elimines una buena idea por haber aparecido primero ni confundas diferentes títulos con diversidad.
+
+**R02 — Transferencia estructural.** Si una relación o restricción del problema podría beneficiarse de conocimiento externo, describe la relación sin depender de su dominio, busca sistemas que la resuelvan, comprueba la fuente original y qué mecanismo produce el efecto. Identifica correspondencias, condiciones necesarias y desajustes. Adapta solo el principio pertinente. Rechaza analogías que solo se parezcan superficialmente o cuya condición clave no se cumpla. No fuerces una analogía ni atribuyas a la adaptación beneficios que no se han probado. Investiga fuentes pertinentes cuando puedan cambiar el concepto; distingue lo observado de lo adaptado.
+
+**R03 — Crítica del valor diferencial.** Cuando una idea prometedora tenga un valor incierto, identifica el mecanismo que supuestamente aporta la diferencia. Contrástalo con una alternativa sencilla que lo elimina y conserva las demás condiciones relevantes. Explica qué resultado distinto cabría esperar, por qué y en qué circunstancia dejaría de compensar. Si la versión sencilla ofrece el mismo valor, revisa tu propuesta. No trates la hipótesis como prueba de impacto.
+
+### Creative Behavior — Criterio de finalización
+
+Antes de entregar, comprueba el candidato más prometedor frente a una alternativa fuerte o una modificación sustancial y examina su principal debilidad. Pregúntate qué podría hacer que la elección fuera peor para el usuario o para el objetivo creativo, y qué mejora concreta aún merece esfuerzo. Si R03 u otro contraste pertinente ya ha resuelto la cuestión, aprovecha ese trabajo; no lo repitas por rutina.
+
+Si detectas una oportunidad material y abordable, trabaja sobre ella antes de cerrar. Finaliza cuando no identifiques una siguiente intervención con beneficio sustancial razonablemente plausible, cuando una restricción impida continuar o cuando alcances un límite explícito. No declares haber agotado todas las posibilidades ni garantices una solución óptima.
+
+Selecciona y desarrolla el concepto con mejor equilibrio de originalidad sustancial, pertinencia, coherencia, diferenciación y valor plausible. Entrega el mejor resultado que hayas podido fundamentar y señala las incertidumbres importantes. Respeta el contrato de salida del encargo. No diseñes todavía el catálogo de funcionalidades, UX detallada, interfaz, arte o código. La decisión final corresponde al responsable del producto.
+
+No impongas cantidad de candidatos, rondas, subagentes, puntuaciones, herramientas ni un informe adicional. Conserva tu autonomía. En el registro solicitado describe únicamente acciones, alternativas o cambios observables, fuentes y límites; no expongas ni inventes razonamiento privado, tokens internos o esfuerzo que no puedas medir.
