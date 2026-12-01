@@ -42,6 +42,8 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 [Observación adicional — modelo X nativo](research/24-model-x-native-observation.md): D recibió el prompt de A y también cubrió las dos familias conceptuales. Comparación exploratoria entre modelos, no cuarta condición controlada; sin identidad, esfuerzo ni tiempos verificados. No modifica la puerta de validación de P01 o CB.
 
+[Observación adicional — modelo X2](research/25-model-x2-observation.md): E propone Paralaje y Fichas de cambio. Cinco agentes, ocho conceptos en dos familias amplias, con submecanismos distintos. E es una observación no controlada, sin equivalencia de condiciones confirmada; no cambia el estado de validación.
+
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
 
