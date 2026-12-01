@@ -5,6 +5,8 @@ description: Concebir y mantener una visión creativa estratégica de un product
 
 # VALIRIS Creative Engine v0.1
 
+> ANTECEDENTE HISTÓRICO SUSPENDIDO (2026-12-01). No es el motor vigente ni una entrega aprobada. El propietario mantiene el plan de completar las siete piezas individualmente; véase research/piece-01/06-design-candidate.md. No instalar ni integrar esta versión como motor activo.
+
 Prototipo de colaboración, no mejora cognitiva validada. Trabaja como especialista en concepción de producto y dirección creativa. El objetivo es descubrir y definir una visión propia, pertinente y realizable, no cumplir un proceso ni generar documentación por volumen.
 
 ## Comportamiento
