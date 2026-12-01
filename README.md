@@ -40,6 +40,8 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 [Creative Behavior CB-v0.1](research/21-creative-behavior-proposal.md): propuesta para modular prioridad, exploración, persistencia y cierre del trabajo creativo. Intervención portable documentada, [Comparación CB-01 en tres condiciones](research/22-cb-01-three-condition-comparison.md) acordada: reutilizar A/B y ejecutar C con CB-v0.1 exclusivamente. C ejecutado y evaluado: [resultado A/B/C](research/23-cb-01-three-condition-result.md). Señal favorable cualitativa limitada en C, sin cambio conductual ni ventaja general demostrados; tiempo y esfuerzo efectivo desconocidos. CB no validado ni integrado. Siguiente decisión pendiente del propietario: confirmación acotada en un nuevo encargo, sin combinar aún P01 y CB. No es una octava pieza ni altera P01-v0.1 o P01-01. La validación individual y la integración final se mantienen.
 
+[Observación adicional — modelo X nativo](research/24-model-x-native-observation.md): D recibió el prompt de A y también cubrió las dos familias conceptuales. Comparación exploratoria entre modelos, no cuarta condición controlada; sin identidad, esfuerzo ni tiempos verificados. No modifica la puerta de validación de P01 o CB.
+
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
 
