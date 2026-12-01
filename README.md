@@ -20,7 +20,7 @@ Salida: visión creativa de la aplicación. La realización técnica pertenece a
 Estos son resultados, no módulos, agentes ni fases obligatorias de ejecución.
 
 ## Pieza 01 — Concepto creativo
-Estado actual (2026-12-01): **0/7 piezas completadas; pieza 01 en diseño candidato, no validada**. H1 y cribado de skills cerrados; piezas 02–07 bloqueadas. Biblioteca propia en pausa. Corrección de decisión 06: eficiencia sin abandonar construcción y validación pieza por pieza. La v0.1 global queda suspendida como antecedente histórico, no como motor vigente.
+Estado actual (2026-12-01): **0/7 piezas completadas; prototipo independiente P01-v0.1 construido, pieza 01 no validada**. H1 y cribado de skills cerrados; piezas 02–07 bloqueadas. Biblioteca propia en pausa. Corrección de decisión 06: eficiencia sin abandonar construcción y validación pieza por pieza. La v0.1 global queda suspendida como antecedente histórico, no como motor vigente.
 
 La pieza produce una idea generadora de producto, una interpretación de la necesidad, una diferencia sustancial y el valor potencial para el usuario. No exige HTML, diseño visual, funcionalidades detalladas ni código de producción.
 
@@ -34,7 +34,7 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 ## Trabajo vigente
 
-[Diseño candidato de la pieza 01](research/piece-01/06-design-candidate.md): sintetiza investigación, contrato de salida, recursos condicionales y criterio de cierre. Próximo paso: prototipo independiente y prueba comparativa. No instalar ni utilizar como motor vigente la skill global v0.1 archivada; integrar las siete piezas solo después de completarlas.
+[Diseño candidato de la pieza 01](research/piece-01/06-design-candidate.md): sintetiza investigación, contrato de salida, recursos condicionales y criterio de cierre. [Prototipo independiente P01-v0.1](research/piece-01/07-p01-prototype.md) construido. [Piloto P01-01](research/piece-01/08-p01-01-pilot.md) preparado, pendiente de ejecutar por el propietario con dos sesiones Codex. No instalar ni utilizar como motor vigente la skill global v0.1 archivada; integrar las siete piezas solo después de completarlas.
 
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
