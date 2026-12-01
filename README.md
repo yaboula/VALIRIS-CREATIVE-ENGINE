@@ -36,6 +36,10 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 [Diseño candidato de la pieza 01](research/piece-01/06-design-candidate.md): sintetiza investigación, contrato de salida, recursos condicionales y criterio de cierre. [Prototipo independiente P01-v0.1](research/piece-01/07-p01-prototype.md) construido. [Piloto P01-01](research/piece-01/08-p01-01-pilot.md) preparado, pendiente de ejecutar por el propietario con dos sesiones Codex. No instalar ni utilizar como motor vigente la skill global v0.1 archivada; integrar las siete piezas solo después de completarlas.
 
+## Hipótesis transversal independiente
+
+[Creative Behavior CB-v0.1](research/21-creative-behavior-proposal.md): propuesta para modular prioridad, exploración, persistencia y cierre del trabajo creativo. Intervención portable documentada, pendiente de acordar el experimento propuesto por el propietario; no validada ni integrada. No es una octava pieza ni altera P01-v0.1 o P01-01. La validación individual y la integración final se mantienen.
+
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
 
