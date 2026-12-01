@@ -52,7 +52,7 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 ## Trabajo vigente — pieza 03
 
-[Apertura y contrato preliminar P03](research/piece-03/01-scope-and-contract.md): concebir la organización global de la experiencia a partir de concepto y dirección funcional confirmados. Próximo paso: investigación profunda específica, seguida de deliberación y diseño proporcionado. Alcance preliminar, investigación no iniciada.
+[Apertura y contrato preliminar P03](research/piece-03/01-scope-and-contract.md): concebir la organización global de la experiencia a partir de concepto y dirección funcional confirmados. Investigación profunda recibida y analizada: [deliberación y diseño P03-v0.1](research/piece-03/02-research-deliberation-and-design.md), organización experiencial alrededor del valor y realidad de uso, modelo conceptual, relaciones, continuidad y perspectivas según pertinencia. Sin framework ni recurso nuevo prescrito. [Comprobación práctica P03-01](research/piece-03/03-p03-01-pilot.md) preparada: mismo concepto y mecanismos confirmados, A encargo común vs B encargo común + contrato P03-v0.1. Diseño y prueba pendientes de aprobación y ejecución; no se presupone superioridad cognitiva.
 
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
