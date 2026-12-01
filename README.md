@@ -44,7 +44,7 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 [Observación adicional — modelo X2](research/25-model-x2-observation.md): E propone Paralaje y Fichas de cambio. Cinco agentes, ocho conceptos en dos familias amplias, con submecanismos distintos. E es una observación no controlada, mismo prompt original de A confirmado por el propietario; sin equivalencia de condiciones confirmada; no cambia el estado de validación.
 
-[Condición F — P01 + Creative Behavior](research/26-p01-cb-combined-pilot.md): intervención combinada solicitada por el propietario, preparada y pendiente de ejecutar. Sin identidad de X/X2 revelada, sin adopción ni cambios en los prototipos originales.
+[Condición F — P01 + Creative Behavior](research/26-p01-cb-combined-pilot.md): intervención combinada solicitada por el propietario, preparada; [resultados Y1/Y2](research/27-y1-y2-comparison.md) recibidos y evaluados, condición exacta de ambas ejecuciones pendiente de confirmar. Sin ventaja clara sobre C; sin identidad de modelos revelada, sin adopción ni cambios en los prototipos originales.
 
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
