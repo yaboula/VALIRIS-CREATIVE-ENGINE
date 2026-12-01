@@ -60,7 +60,7 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 ## Trabajo vigente — pieza 05
 
-[Apertura y contrato preliminar P05](research/piece-05/01-scope-and-contract.md): concebir formas significativas de relación dinámica persona-producto a partir de P01–P04 confirmadas. Próximo paso: investigación profunda específica; después deliberación y diseño proporcionado. Alcance preliminar, investigación no iniciada.
+[Apertura y contrato preliminar P05](research/piece-05/01-scope-and-contract.md): concebir formas significativas de relación dinámica persona-producto a partir de P01–P04 confirmadas. Investigación profunda recibida y estudiada: [deliberación y diseño P05-v0.1](research/piece-05/02-research-deliberation-and-design.md). Unidad de concepción: relación dinámica intención–acción–efecto, coherencia del conjunto, control real y accesibilidad; sin framework ni recurso nuevo prescrito. [Comprobación práctica P05-01](research/piece-05/03-p05-01-pilot.md) preparada: relato fotográfico con P01–P04 confirmadas, A encargo común vs B mismo encargo + contrato P05-v0.1. Pendiente aprobación y ejecución; 4/7 piezas completadas operativamente, P06–P07 pendientes.
 
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
