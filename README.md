@@ -3,7 +3,7 @@
 Proyecto independiente de investigación y construcción de inteligencia creativa especializada en aplicaciones web e interfaces digitales.
 
 ## Propósito
-Aumentar la capacidad de un agente para concebir aplicaciones originales, pertinentes y valiosas. La creatividad conceptual no se confunde con el acabado gráfico ni con la implementación técnica.
+Especializar el trabajo de concepción creativa de aplicaciones originales, pertinentes y valiosas aprovechando las capacidades nativas del agente. No se presupone aumento cognitivo demostrado. La creatividad conceptual no se confunde con el acabado gráfico ni con la implementación técnica.
 
 Entrada: idea de aplicación, necesidades, contexto y objetivos.
 Salida: visión creativa de la aplicación. La realización técnica pertenece a una responsabilidad diferenciada.
@@ -20,7 +20,7 @@ Salida: visión creativa de la aplicación. La realización técnica pertenece a
 Estos son resultados, no módulos, agentes ni fases obligatorias de ejecución.
 
 ## Pieza 01 — Concepto creativo
-Estado actual (2026-12-01): **0/7 piezas completadas; P01-v0.1 y candidato P01-v0.2 evaluados; pieza 01 no validada**. H1 y cribado de skills cerrados; piezas 02–07 bloqueadas. Biblioteca propia en pausa. Corrección de decisión 06: eficiencia sin abandonar construcción y validación pieza por pieza. La v0.1 global queda suspendida como antecedente histórico, no como motor vigente.
+Estado actual (2026-12-01): **1/7 piezas completadas operativamente; P01-v1.0 cerrada, sin superioridad creativa demostrada; pieza 02 abierta**. H1 y cribado de skills cerrados; piezas 03–07 pendientes. Biblioteca propia en pausa. Decisión del propietario del 2026-12-01: cierre operativo de 01 y Creative Behavior independiente en pausa; continuar pieza por pieza. La v0.1 global queda suspendida como antecedente histórico, no como motor vigente.
 
 La pieza produce una idea generadora de producto, una interpretación de la necesidad, una diferencia sustancial y el valor potencial para el usuario. No exige HTML, diseño visual, funcionalidades detalladas ni código de producción.
 
@@ -32,13 +32,13 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 - Evaluar originalidad sustancial, pertinencia, valor plausible para el usuario y diversidad conceptual; no premiar longitud ni persuasión del texto.
 - Si la ventaja es convincente, comprobarla en otra aplicación antes de avanzar a la pieza 02. Si no, revisar una vez con hipótesis concreta y reconsiderar la viabilidad del proyecto. No presentar un pequeño piloto como demostración científica general.
 
-## Trabajo vigente
+## Antecedentes de la pieza 01
 
 [Diseño candidato de la pieza 01](research/piece-01/06-design-candidate.md): sintetiza investigación, contrato de salida, recursos condicionales y criterio de cierre. [Prototipo independiente P01-v0.1](research/piece-01/07-p01-prototype.md) construido. [Piloto P01-01](research/piece-01/08-p01-01-pilot.md) ejecutado y evaluado: B no demuestra ventaja convincente sobre A. No instalar ni utilizar como motor vigente la skill global v0.1 archivada; integrar las siete piezas solo después de completarlas.
 
-## Hipótesis transversal independiente
+## Creative Behavior — investigación independiente en pausa
 
-[Creative Behavior CB-v0.1](research/21-creative-behavior-proposal.md): propuesta para modular prioridad, exploración, persistencia y cierre del trabajo creativo. Intervención portable documentada, [Comparación CB-01 en tres condiciones](research/22-cb-01-three-condition-comparison.md) acordada: reutilizar A/B y ejecutar C con CB-v0.1 exclusivamente. C ejecutado y evaluado: [resultado A/B/C](research/23-cb-01-three-condition-result.md). Señal favorable cualitativa limitada en C, sin cambio conductual ni ventaja general demostrados; tiempo y esfuerzo efectivo desconocidos. CB no validado ni integrado. CB fue priorizado y comprobado en otro encargo (P01-02), sin mejora conceptual convincente. No se ha demostrado eficiencia en tiempo/tokens. No es una octava pieza ni altera P01-v0.1 o P01-01. La validación individual y la integración final se mantienen.
+[Creative Behavior CB-v0.1](research/21-creative-behavior-proposal.md): propuesta para modular prioridad, exploración, persistencia y cierre del trabajo creativo. Intervención portable documentada, [Comparación CB-01 en tres condiciones](research/22-cb-01-three-condition-comparison.md) acordada: reutilizar A/B y ejecutar C con CB-v0.1 exclusivamente. C ejecutado y evaluado: [resultado A/B/C](research/23-cb-01-three-condition-result.md). Señal favorable cualitativa limitada en C, sin cambio conductual ni ventaja general demostrados; tiempo y esfuerzo efectivo desconocidos. CB no validado ni integrado; en pausa por decisión del propietario. CB fue priorizado y comprobado en otro encargo (P01-02), sin mejora conceptual convincente. No se ha demostrado eficiencia en tiempo/tokens. No es una octava pieza ni altera P01-v0.1 o P01-01. La decisión de cierre operativo de 01 se registra por separado; la integración final se mantiene aplazada.
 
 [Observación adicional — modelo X nativo](research/24-model-x-native-observation.md): D recibió el prompt de A y también cubrió las dos familias conceptuales. Comparación exploratoria entre modelos, no cuarta condición controlada; sin identidad, esfuerzo ni tiempos verificados. No modifica la puerta de validación de P01 o CB.
 
@@ -46,9 +46,9 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 [Condición F — P01 + Creative Behavior](research/26-p01-cb-combined-pilot.md): intervención combinada solicitada por el propietario, preparada; [resultados Y1/Y2](research/27-y1-y2-comparison.md) recibidos y evaluados, mismo prompt combinado confirmado por el propietario; modelo/configuración y condiciones exactas no verificados. Sin ventaja clara sobre C; sin identidad de modelos revelada, sin adopción ni cambios en los prototipos originales.
 
-## Siguiente acción — cierre focalizado de pieza 01
+## Trabajo vigente — pieza 02
 
-[Propuesta P01-v0.2 y comprobación P01-02](research/piece-01/09-p01-v02-focused-candidate.md): conservar contrato conceptual, priorizar CB-v0.1 intacto como intervención y mantener R01–R03 documentados sin prescribirlos. [Resultado P01-02](research/piece-01/10-p01-02-result.md): F y G entregan conceptos esencialmente equivalentes; G declara más tiempo y uso de guía local APE. No hay mejora convincente ni comparación causal limpia. Pendiente de decisión del propietario sobre el cierre pragmático frente a la puerta original. No más variantes ni investigación de técnicas por defecto; piezas 02–07 bloqueadas hasta cierre de 01.
+[Cierre operativo P01-v1.0](research/piece-01/11-p01-operational-closure.md): decisión del propietario, instrucciones portables y límites de evidencia. [Resultado P01-02](research/piece-01/10-p01-02-result.md) queda como antecedente sin ventaja convincente. [Apertura y contrato candidato de pieza 02](research/piece-02/01-scope-and-contract.md): concebir soluciones funcionales fundamentales a partir del concepto creativo confirmado. Próximo paso: revisar alcance, diseñar la pieza y preparar comprobación práctica acotada. R04 es conocimiento candidato; no se presupone su adopción. Creative Behavior independiente en pausa; no más variantes de P01. Piezas 03–07 pendientes.
 
 ## Continuidad
 Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente acción en este repositorio. Usar documentación y mapas visuales para seguimiento, evitando infraestructura innecesaria. Reutilizar conocimientos y herramientas cuando su utilidad sea pertinente, sin heredar arquitecturas por defecto.
@@ -60,4 +60,4 @@ Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente
 - [Propuesta de biblioteca de conocimiento especializado](research/strategic-pause/09-future-app-knowledge-library.md): en pausa, no arquitectura aprobada.
 - [Decisión 06: reactivación y alcance mínimo](research/20-decision-06-efficient-creative-engine.md): antecedente histórico, corregido por el [diseño candidato de pieza 01](research/piece-01/06-design-candidate.md).
 
-La skill global v0.1 se conserva únicamente como antecedente suspendido. Ninguna pieza está completada o validada.
+La skill global v0.1 se conserva únicamente como antecedente suspendido. P01 completada operativamente por decisión del propietario; no se ha demostrado una mejora creativa consistente frente al modelo nativo. P02 abierta; P03–P07 pendientes.
