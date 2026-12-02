@@ -1,0 +1,177 @@
+{
+  "stage": "checkpoints_previos",
+  "source_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "checkpoints": [
+    {
+      "commit": "3bce8aefda3eeb198ef8eb1d426015080783cd94",
+      "verification": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/00-owner-mandate.md",
+            "equal": true,
+            "sha": "4c36ee3f1986d7d3cbe4f19bfb332a10aa46a6e3"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/README.md",
+            "equal": true,
+            "sha": "07ed90e137a294b828f374d03024b34e84dabc19"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/evidence/source-acquisition.json",
+            "equal": true,
+            "sha": "baf71bbb0c2cf3714b2d863e31b813c7a6a29b9e"
+          }
+        }
+      ]
+    },
+    {
+      "commit": "c910b874f330aa60a2d8bfff93f87ec96e0b7fa7",
+      "verification": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/README.md",
+            "equal": true,
+            "sha": "f7373ae7ed65e0dec0e6f3a5268bdeec83039fad"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/05-coordination-context-and-realization.md",
+            "equal": true,
+            "sha": "5a0e344e6d58372c1c44fca1935a62c8ea18073e"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/11-continuity-and-verification.md",
+            "equal": true,
+            "sha": "52c0b8375df8e68f8a3cc2d8b51201f076bfcc2b"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/01-source-study.md",
+            "equal": true,
+            "sha": "48351bbdb6e7600548f7dcdd79036d737189e294"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/03-recommendation-and-specializations.md",
+            "equal": true,
+            "sha": "7a3655553c2fe4788120ba5df1788938d52172b7"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/09-technical-feasibility-and-validation.md",
+            "equal": true,
+            "sha": "3bb26e5b89c2c2dcfc2c16074ad0456de7b1761e"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/02-alternatives.md",
+            "equal": true,
+            "sha": "f3a9f1c83b3ab775af7897975e31ca8ac43df827"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/04-knowledge-architecture.md",
+            "equal": true,
+            "sha": "98262f2778d4bfad148474941ec82885c4391a2b"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/08-decisions-risks-and-open-questions.md",
+            "equal": true,
+            "sha": "6afab513e3e7c2651500ea6c959902828fa4c39e"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/00-owner-mandate.md",
+            "equal": true,
+            "sha": "aecc1ed47e19551fa4373ab7bef83055c59af2c6"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/06-conceptual-simulations.md",
+            "equal": true,
+            "sha": "b211b980a82d1b31c75a1b11ae8cf8864e790fda"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/07-integral-correspondence.md",
+            "equal": true,
+            "sha": "07b4e08090ed18eb823e4f50830ec42a5bfc00dd"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/evidence/knowledge-correspondence.json",
+            "equal": true,
+            "sha": "db8006ab6924e36040e1e6872b6ccebfbe6ddc02"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/evidence/reading-register.json",
+            "equal": true,
+            "sha": "b6d4bfc02d6d993feaa7a4796546d40e1d020de7"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/evidence/consolidation-implications.md",
+            "equal": true,
+            "sha": "40b93d71cb6646d1bb27a17f1b84aaee2efbf750"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/evidence/consolidation-structural-evidence.json",
+            "equal": true,
+            "sha": "681e9b9b51a19ed626ad76d2663c487933115df0"
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "path": "architecture/collection/evidence/source-acquisition.json",
+            "equal": true,
+            "sha": "4bb034afd3058d9dba0ff865801c17538e1fc5e5"
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Recuperación de archivos desde cada commit fijo y comparación exacta con el contenido enviado."
+}

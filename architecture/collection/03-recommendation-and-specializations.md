@@ -159,3 +159,13 @@ Los contratos originales permanecen intactos. La arquitectura puede operar con l
 Cambiaría hacia cuatro campos si la diferenciación no produce decisiones distinguibles y sí pérdidas repetidas en P03/P04 o P05/P06. Cambiaría hacia dominios si la arquitectura por responsabilidades omite mecanismos fértiles que la consulta disciplinar descubre de forma consistente, sin introducir capacidades innecesarias. Reduciría coordinación si aumenta la explicación administrativa y no mejora relaciones del producto. Replantearía las entradas al conocimiento si la matriz está completa pero las unidades sólo aparecen citadas al final.
 
 La recomendación tiene, por tanto, un compromiso concreto —siete especializaciones y patrimonio transversal desde el origen— y condiciones explícitas bajo las cuales dejaría de ser preferible. Su aprobación pertenece al propietario.
+
+## 8. Forma de utilización de la colección
+
+El usuario debería poder pedir trabajo en lenguaje corriente: concebir una aplicación, reconsiderar su interacción, desarrollar otra representación o profundizar su dirección artística. No necesita aprender los IDs del patrimonio ni repartir tareas entre siete especialistas.
+
+En un encargo amplio, el agente identifica qué concepción necesita trabajo y qué decisiones constituyen entradas válidas. Cuando todavía no existe un concepto confirmado, P01 es una entrada natural. En un producto ya concebido, un encargo parcial puede activar P05, P06 o P07 con el contexto pertinente. La continuación respeta las confirmaciones efectivas; no se presupone que todo lo existente está aprobado ni se vuelve a tramitar todo por rutina.
+
+Una guía breve de la colección puede explicar responsabilidades, estado de decisiones y acceso al patrimonio. Sería un recurso de orientación, no otra skill que monopoliza la concepción. Las descripciones de las especializaciones y el mecanismo de descubrimiento del entorno deberán hacerlas encontrables; un archivo de orientación aislado no garantiza activación.
+
+El agente puede conservar el mismo contexto al cambiar de foco y consultar los recursos que necesita. La colección no requiere que una skill invoque técnicamente a otra por sí misma. Un host que permita delegación podrá utilizarla cuando aporte valor; el funcionamiento básico se mantiene comprensible sin esa extensión.

@@ -1,0 +1,2230 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "vision",
+      "title": "01 / Una visión, siete especializaciones",
+      "shapes": [
+        {
+          "id": "vision-title",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 40,
+            "w": 1840,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:23pt;color:#19383E\">01 / Una visión, siete especializaciones</p>"
+        },
+        {
+          "id": "vision-status",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 220,
+            "w": 1840,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>PROPUESTA NO APROBADA</b></span><br><br>Arquitectura A recomendada para deliberación. Relaciones conceptuales, sin orden fijo de intervención.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "p01",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 390,
+            "w": 480,
+            "h": 210
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>P01 · CONCEPTO CREATIVO</b></span><br><br>Idea generadora e identidad.<br>Qué producto merece existir.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "note": "Responsabilidad preservada; esta propuesta no modifica su contrato operativo.",
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "p02",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 690,
+            "w": 480,
+            "h": 210
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>P02 · SOLUCIONES FUNCIONALES</b></span><br><br>Qué permite hacer.<br>Invención funcional y valor.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "note": "Responsabilidad preservada; esta propuesta no modifica su contrato operativo.",
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "p03",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 990,
+            "w": 480,
+            "h": 210
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>P03 · ARQUITECTURA</b></span><br><br>Cómo se organiza la experiencia.<br>Estructura, ámbitos y relaciones.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "note": "Responsabilidad preservada; esta propuesta no modifica su contrato operativo.",
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "p04",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1440,
+            "y": 390,
+            "w": 480,
+            "h": 210
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>P04 · EXPERIENCIA DEL USUARIO</b></span><br><br>Qué vive y comprende la persona.<br>Sentido, continuidad y confianza.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "note": "Responsabilidad preservada; esta propuesta no modifica su contrato operativo.",
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "p05",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1440,
+            "y": 690,
+            "w": 480,
+            "h": 210
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>P05 · INTERACCIÓN</b></span><br><br>Cómo se actúa y qué sucede.<br>Operaciones y consecuencias.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "note": "Responsabilidad preservada; esta propuesta no modifica su contrato operativo.",
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "p06",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1440,
+            "y": 990,
+            "w": 480,
+            "h": 210
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>P06 · INTERFAZ</b></span><br><br>Cómo permite percibir, comparar y actuar.<br>Relaciones, orientación e inferencia.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "note": "Responsabilidad preservada; esta propuesta no modifica su contrato operativo.",
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "p07",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 760,
+            "y": 1220,
+            "w": 480,
+            "h": 210
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>P07 · DIRECCIÓN ARTÍSTICA</b></span><br><br>Carácter, sensibilidad y expresión.<br>Concepción artística del producto.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3EDF7"
+            },
+            "stroke": {
+              "color": "#6B4E82",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "note": "Responsabilidad preservada; esta propuesta no modifica su contrato operativo.",
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "vision-comun",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 700,
+            "y": 680,
+            "w": 600,
+            "h": 330
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>VISIÓN CREATIVA GLOBAL</b></span><br><br>Intención, identidad y relaciones del producto.<br>Decisiones confirmadas, alternativas y preguntas vivas.<br><br>Contexto compartido, no una octava skill.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#19383E"
+            },
+            "stroke": {
+              "color": "#19383E",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "patrimonio",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1310,
+            "w": 540,
+            "h": 230
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>PATRIMONIO COMÚN</b></span><br><br>13 capítulos · 53 unidades CE<br>8 enriquecimientos · atlas de casos<br>Acceso desde toda especialización.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "continuidad",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1380,
+            "y": 1310,
+            "w": 540,
+            "h": 230
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>CONTINUIDAD</b></span><br><br>La ejerce el agente activo.<br>Colaboración según relaciones del producto.<br>Subagentes opcionales.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "vision-nota",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 1610,
+            "w": 1840,
+            "h": 80
+          },
+          "text": "<p style=\"font-size:12pt;color:#19383E\">La especialización concentra profundidad; las fronteras no prohíben descubrimientos desde otras responsabilidades.</p>"
+        },
+        {
+          "id": "vision-github",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1760,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>DOCUMENTACIÓN ARQUITECTÓNICA</b></span><br><br>GitHub · estudio y deliberación</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/architecture/collection",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "vision-general",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 720,
+            "y": 1760,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>MAPA GENERAL DE CREATIVE ENGINE</b></span><br><br>Lucid · contexto del proyecto</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "vision-atlas",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1360,
+            "y": 1760,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>ATLAS INTELECTUAL P08</b></span><br><br>Lucid · patrimonio preservado</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "v1",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "p01",
+            "position": {
+              "x": 1,
+              "y": 0.7
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "vision-comun",
+            "position": {
+              "x": 0,
+              "y": 0.15
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "v2",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "p02",
+            "position": {
+              "x": 1,
+              "y": 0.5
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "vision-comun",
+            "position": {
+              "x": 0,
+              "y": 0.5
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "v3",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "p03",
+            "position": {
+              "x": 1,
+              "y": 0.3
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "vision-comun",
+            "position": {
+              "x": 0,
+              "y": 0.85
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "v4",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "p04",
+            "position": {
+              "x": 0,
+              "y": 0.7
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "vision-comun",
+            "position": {
+              "x": 1,
+              "y": 0.15
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "v5",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "p05",
+            "position": {
+              "x": 0,
+              "y": 0.5
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "vision-comun",
+            "position": {
+              "x": 1,
+              "y": 0.5
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "v6",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "p06",
+            "position": {
+              "x": 0,
+              "y": 0.3
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "vision-comun",
+            "position": {
+              "x": 1,
+              "y": 0.85
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "v7",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "p07",
+            "position": {
+              "x": 0.5,
+              "y": 0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "vision-comun",
+            "position": {
+              "x": 0.5,
+              "y": 1
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conocimiento",
+      "title": "02 / Conocimiento que abre posibilidades",
+      "shapes": [
+        {
+          "id": "conocimiento-title",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 40,
+            "w": 1840,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:23pt;color:#19383E\">02 / Conocimiento que abre posibilidades</p>"
+        },
+        {
+          "id": "conocimiento-status",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 220,
+            "w": 1840,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>PROPUESTA NO APROBADA</b></span><br><br>Rutas posibles de acceso y profundidad. La pertinencia se juzga; no hay una secuencia universal.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "k-fundamental",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 410,
+            "w": 540,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>EN LA ESPECIALIZACIÓN</b></span><br><br>Responsabilidad y distinciones fundamentales.<br>Señales para reconocer oportunidades y límites.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "k-recurso",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 740,
+            "y": 410,
+            "w": 540,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>RECURSO SITUADO</b></span><br><br>Mecanismo, condiciones, ejemplos, contraejemplos y procedencia.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "k-profundo",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1400,
+            "y": 410,
+            "w": 540,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>PROFUNDIDAD DISPONIBLE</b></span><br><br>Unidad, capítulo, atlas y expediente.<br>La pregunta determina cuánto profundizar.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "k-pregunta",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 810,
+            "w": 540,
+            "h": 260
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>ENTRAR POR EL PROBLEMA</b></span><br><br>¿Qué cambia y qué debe persistir?<br>¿Quién puede comprometer qué?<br>¿Qué hace difícil comprender?</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "k-puentes",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 740,
+            "y": 810,
+            "w": 540,
+            "h": 260
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>DESCUBRIR RELACIONES</b></span><br><br>Ritmo y espera.<br>Recontextualización y representación.<br>Negociación y compromiso.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3EDF7"
+            },
+            "stroke": {
+              "color": "#6B4E82",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "k-transferir",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1400,
+            "y": 810,
+            "w": 540,
+            "h": 260
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>JUZGAR LA TRANSFERENCIA</b></span><br><br>Por qué este mecanismo sirve aquí.<br>Cuándo deja de servir.<br>Qué posibilidad creativa abre.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "k-temprano",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1220,
+            "w": 880,
+            "h": 230
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>LLEGAR DURANTE LA CONCEPCIÓN</b></span><br><br>Una idea de ritmo artístico puede transformar la espera, la acción y la forma antes de decidir una pantalla.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#19383E"
+            },
+            "stroke": {
+              "color": "#19383E",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "k-libertad",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1060,
+            "y": 1220,
+            "w": 880,
+            "h": 230
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>PROFUNDIDAD SIN SOBRECARGA</b></span><br><br>Una edición canónica, múltiples accesos.<br>No cargar todas las unidades.<br>Los recursos enriquecen el juicio; no son obligaciones universales.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "k-nota",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 1520,
+            "w": 1840,
+            "h": 90
+          },
+          "text": "<p style=\"font-size:12pt;color:#19383E\">La afinidad temática localiza candidatos. La relación fértil exige explicar el mecanismo, sus condiciones y su efecto en esta concepción.</p>"
+        },
+        {
+          "id": "conocimiento-github",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1690,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>DOCUMENTACIÓN ARQUITECTÓNICA</b></span><br><br>GitHub · estudio y deliberación</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/architecture/collection",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "conocimiento-general",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 720,
+            "y": 1690,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>MAPA GENERAL DE CREATIVE ENGINE</b></span><br><br>Lucid · contexto del proyecto</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "conocimiento-atlas",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1360,
+            "y": 1690,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>ATLAS INTELECTUAL P08</b></span><br><br>Lucid · patrimonio preservado</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "k1",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "k-fundamental",
+            "position": {
+              "x": 1,
+              "y": 0.5
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "k-recurso",
+            "position": {
+              "x": 0,
+              "y": 0.5
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "k2",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "k-recurso",
+            "position": {
+              "x": 1,
+              "y": 0.5
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "k-profundo",
+            "position": {
+              "x": 0,
+              "y": 0.5
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "k3",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "k-pregunta",
+            "position": {
+              "x": 1,
+              "y": 0.5
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "k-puentes",
+            "position": {
+              "x": 0,
+              "y": 0.5
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "k4",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "k-puentes",
+            "position": {
+              "x": 1,
+              "y": 0.5
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "k-transferir",
+            "position": {
+              "x": 0,
+              "y": 0.5
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "k5",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "k-recurso",
+            "position": {
+              "x": 0.5,
+              "y": 1
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "k-puentes",
+            "position": {
+              "x": 0.5,
+              "y": 0
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "dashed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "decisiones",
+      "title": "03 / Descubrimiento, propuesta y decisión",
+      "shapes": [
+        {
+          "id": "decisiones-title",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 40,
+            "w": 1840,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:23pt;color:#19383E\">03 / Descubrimiento, propuesta y decisión</p>"
+        },
+        {
+          "id": "decisiones-status",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 220,
+            "w": 1840,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>PROPUESTA NO APROBADA</b></span><br><br>Este esquema muestra autoridad y continuidad cuando cambia una idea; no prescribe un proceso creativo.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "d-descubrimiento",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 410,
+            "w": 780,
+            "h": 240
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>DESCUBRIMIENTO TRANSVERSAL</b></span><br><br>Una posibilidad puede nacer en cualquier especialización y abrir otra relación funcional, experiencial o artística.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3EDF7"
+            },
+            "stroke": {
+              "color": "#6B4E82",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "d-consecuencias",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1100,
+            "y": 410,
+            "w": 820,
+            "h": 240
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>CONSECUENCIAS PARA EL PRODUCTO</b></span><br><br>Quienes participan examinan qué cambia y qué se conserva en las responsabilidades afectadas.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "d-pregunta",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 730,
+            "y": 810,
+            "w": 540,
+            "h": 200
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>LÍMITE DE AUTORIDAD</b></span><br><br>¿Modifica una decisión confirmada?</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#19383E"
+            },
+            "stroke": {
+              "color": "#19383E",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "d-autonomia",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1180,
+            "w": 780,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>NO · EXPLORACIÓN AUTÓNOMA</b></span><br><br>Desarrollar la posibilidad dentro del alcance abierto.<br>Atender sus consecuencias pertinentes.<br>No exigir todas las especializaciones.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "d-propuesta",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1100,
+            "y": 1180,
+            "w": 820,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>SÍ · PROPUESTA Y DELIBERACIÓN</b></span><br><br>Explicar qué cambiaría, por qué y con qué consecuencias.<br>El propietario delibera.<br>Hasta entonces, la decisión anterior sigue vigente.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "d-contexto",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 460,
+            "y": 1600,
+            "w": 1080,
+            "h": 230
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>CONTEXTO GLOBAL VIVO</b></span><br><br>Conservar la decisión vigente, las alternativas y las razones relevantes de su evolución.<br>Los cierres respetan los contratos y decisiones vigentes.<br>La continuidad la ejerce el agente activo; no es una skill coordinadora obligatoria.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#19383E"
+            },
+            "stroke": {
+              "color": "#19383E",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "decisiones-github",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1960,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>DOCUMENTACIÓN ARQUITECTÓNICA</b></span><br><br>GitHub · estudio y deliberación</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/architecture/collection",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "decisiones-general",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 720,
+            "y": 1960,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>MAPA GENERAL DE CREATIVE ENGINE</b></span><br><br>Lucid · contexto del proyecto</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "decisiones-atlas",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1360,
+            "y": 1960,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>ATLAS INTELECTUAL P08</b></span><br><br>Lucid · patrimonio preservado</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "d-descubrimiento",
+            "position": {
+              "x": 1,
+              "y": 0.5
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "d-consecuencias",
+            "position": {
+              "x": 0,
+              "y": 0.5
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "d2",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "d-consecuencias",
+            "position": {
+              "x": 0.3,
+              "y": 1
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "d-pregunta",
+            "position": {
+              "x": 1,
+              "y": 0.1
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "d3",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "d-pregunta",
+            "position": {
+              "x": 0,
+              "y": 0.75
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "d-autonomia",
+            "position": {
+              "x": 0.7,
+              "y": 0
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "d4",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "d-pregunta",
+            "position": {
+              "x": 1,
+              "y": 0.75
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "d-propuesta",
+            "position": {
+              "x": 0.3,
+              "y": 0
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "d5",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "d-autonomia",
+            "position": {
+              "x": 0.6,
+              "y": 1
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "d-contexto",
+            "position": {
+              "x": 0.2,
+              "y": 0
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "d6",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "d-propuesta",
+            "position": {
+              "x": 0.4,
+              "y": 1
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "d-contexto",
+            "position": {
+              "x": 0.8,
+              "y": 0
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alternativas",
+      "title": "04 / Alternativas que merecen comparación",
+      "shapes": [
+        {
+          "id": "alternativas-title",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 40,
+            "w": 1840,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:23pt;color:#19383E\">04 / Alternativas que merecen comparación</p>"
+        },
+        {
+          "id": "alternativas-status",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 220,
+            "w": 1840,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>PROPUESTA NO APROBADA</b></span><br><br>A es la recomendación razonada. B y C son alternativas legítimas. Ninguna tiene superioridad creativa demostrada.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "a-config",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 410,
+            "w": 540,
+            "h": 470
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>A · SIETE RESPONSABILIDADES</b></span><br><br>RECOMENDADA · NO APROBADA<br><br>Concepto creativo<br>Soluciones funcionales<br>Arquitectura de experiencia<br>Experiencia del usuario<br>Interacción<br>Interfaz<br>Dirección artística</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "b-config",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 740,
+            "y": 410,
+            "w": 540,
+            "h": 470
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>B · CUATRO INTEGRADAS</b></span><br><br>ALTERNATIVA<br><br>Concepto + soluciones<br>Arquitectura + experiencia<br>Interacción + interfaz<br>Dirección artística</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#56666B",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "c-config",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1400,
+            "y": 410,
+            "w": 540,
+            "h": 470
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>C · CUATRO DOMINIOS</b></span><br><br>ALTERNATIVA<br><br>Computación<br>Representación y conocimiento<br>Actividad compartida<br>Arte<br><br>Concepción global explícita</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#56666B",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "a-tradeoff",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1000,
+            "w": 540,
+            "h": 320
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>VALOR ESPERADO Y RIESGO</b></span><br><br>Responsabilidades y juicios precisos; acceso intelectual transversal.<br><br>Riesgo: convertir fronteras en silos.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "b-tradeoff",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 740,
+            "y": 1000,
+            "w": 540,
+            "h": 320
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>VALOR ESPERADO Y RIESGO</b></span><br><br>Menos activaciones y continuidad entre responsabilidades cercanas.<br><br>Riesgo: perder distinciones dentro de cada integración.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3F5F5"
+            },
+            "stroke": {
+              "color": "#56666B",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "c-tradeoff",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1400,
+            "y": 1000,
+            "w": 540,
+            "h": 320
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>VALOR ESPERADO Y RIESGO</b></span><br><br>Profundidad por dominio y descubrimiento entre responsabilidades.<br><br>Riesgo: diluir quién responde por el conjunto.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3F5F5"
+            },
+            "stroke": {
+              "color": "#56666B",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "alt-test",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1460,
+            "w": 1840,
+            "h": 200
+          },
+          "text": "<p style=\"font-size:11pt;text-align:left\"><span style=\"font-size:12pt\"><b>HIPÓTESIS QUE DEBEN COMPROBARSE</b></span><br><br>Comparar con el mismo patrimonio y encargos equivalentes, primero con un solo agente.<br>Observar calidad, coherencia, libertad, recuperación y coste. Los ejemplos del estudio son simulaciones conceptuales.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "alternativas-github",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1800,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>DOCUMENTACIÓN ARQUITECTÓNICA</b></span><br><br>GitHub · estudio y deliberación</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/architecture/collection",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "alternativas-general",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 720,
+            "y": 1800,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>MAPA GENERAL DE CREATIVE ENGINE</b></span><br><br>Lucid · contexto del proyecto</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "alternativas-atlas",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1360,
+            "y": 1800,
+            "w": 560,
+            "h": 130
+          },
+          "text": "<p style=\"font-size:10pt;text-align:left\"><span style=\"font-size:12pt\"><b>ATLAS INTELECTUAL P08</b></span><br><br>Lucid · patrimonio preservado</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+              "newWindow": true
+            }
+          ],
+          "customData": [
+            {
+              "key": "proposal_status",
+              "value": "propuesta_no_aprobada"
+            },
+            {
+              "key": "architecture_version",
+              "value": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "lines": []
+    }
+  ]
+}
