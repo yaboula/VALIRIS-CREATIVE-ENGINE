@@ -88,3 +88,7 @@ Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente
 - [Decisión 06: reactivación y alcance mínimo](research/20-decision-06-efficient-creative-engine.md): antecedente histórico, corregido por el [diseño candidato de pieza 01](research/piece-01/06-design-candidate.md).
 
 La skill global v0.1 se conserva únicamente como antecedente suspendido. P01 completada operativamente por decisión del propietario; no se ha demostrado una mejora creativa consistente frente al modelo nativo. P02–P07 completadas operativamente por decisión del propietario. P08: función transversal aprobada, arquitectura y selección pendientes, diez expedientes documentados (nueve completos y uno con ejemplos parcialmente examinados), corpus definitivo y estudio restante pendientes. Creative Engine será una colección de skills; diseño de la colección pendiente. Continuidad en research/piece-08/10-study-checkpoint.md.
+
+## Transferencia de contexto — Creative Engine
+
+[Documento maestro de transferencia](research/29-creative-engine-master-transfer.md) y [anexo de las 64 formulaciones originales de P08](research/piece-08/12-transfer-knowledge-annex.md), edición 2026-12-02. Material de incorporación a un nuevo espacio de trabajo; siete contratos literales, estado de investigación y referencias canónicas. No constituye una skill activa, no modifica decisiones ni autoriza implementación. Consultar el estado vigente y los expedientes originales al continuar.
