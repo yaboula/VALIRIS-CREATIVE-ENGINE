@@ -1,12 +1,12 @@
 # P08 · Etapa 05 — Base documental y alcance de la consolidación
 
-Fecha: 2026-12-02. El [mandato íntegro del propietario](32-stage05-consolidation-mandate.md) acepta la culminación de etapa 04 y autoriza la consolidación integral. Este documento registra su base y las distinciones que preserva. La etapa 05 está en curso en esta primera persistencia; la entrega completa y sus comprobaciones se documentarán al terminar. No constituye el dictamen independiente de etapa 06.
+Fecha: 2026-12-02. El [mandato íntegro del propietario](32-stage05-consolidation-mandate.md) acepta la culminación de etapa 04 y autoriza la consolidación integral. Este documento registra su base y las distinciones que preserva. El corpus documental, las matrices y los informes de etapa 05 están desarrollados. La actualización del mapa general de Lucid continúa pendiente por errores del conector; la entrega completa no se declara terminada mientras quede ese punto. El [checkpoint39](39-stage06-checkpoint.md) delimita lo publicado y lo pendiente. No constituye el dictamen independiente de etapa 06.
 
 ## 1. La unidad que se conserva es conocimiento desarrollado
 
 El punto de partida contiene 31 expedientes de skills, ocho complementarios y 129 formulaciones candidatas —114 S-K y 15 C-K—. El patrimonio incluye también los desarrollos que dan sentido a esas formulaciones: ejemplos, excepciones, relaciones, errores de las fuentes, evidencias artísticas, límites de observación y conocimiento sin identificador. Un vínculo entre dos títulos no basta para consolidarlos; deben conservarse las diferencias y condiciones que permitirían concebir o juzgar algo concreto.
 
-La consolidación distinguirá una misma idea expresada de varios modos, una especialización de un principio, mecanismos diferentes con una finalidad común y conocimientos complementarios. El número resultante será una consecuencia documental. No es una medida de capacidades, de calidad artística o de eficacia del agente. Una unidad puede tener más de un destino y una misma fuente puede contribuir a Creative y Realization con aplicaciones diferentes.
+La consolidación distingue una misma idea expresada de varios modos, una especialización de un principio, mecanismos diferentes con una finalidad común y conocimientos complementarios. El número resultante es una consecuencia documental. No es una medida de capacidades, de calidad artística o de eficacia del agente. Una unidad puede tener más de un destino y una misma fuente puede contribuir a Creative y Realization con aplicaciones diferentes.
 
 ## 2. Instantánea recuperada y control de identidades
 
@@ -22,7 +22,7 @@ La lectura de etapa 05 recupera los textos documentados en VALIRIS. No supone ha
 
 La recuperación comprende los tres dossiers de Realization —[18](18-realization-knowledge-dossier.md), [24](24-realization-generative-increment.md) y [30](30-stage04-realization-increment.md)— y los detalles pertinentes de los expedientes, aunque nunca llegaran a esos resúmenes. Comprende también los descubrimientos que no justificaron nueva formulación y los límites sustantivos registrados en cobertura y continuidad. No reabre el descubrimiento general.
 
-La cobertura de lectura y la de preservación son controles distintos. Leer un expediente no demuestra haber preservado cada aportación. Por ello, la matriz final incorporará tanto los destinos de las 129 K como unidades semánticas del contenido no numerado, con localización, significado, destino y razón de tratamiento. No se usará una fila genérica por expediente como sustituto de esa revisión.
+La cobertura de lectura y la de preservación son controles distintos. Leer un expediente no demuestra haber preservado cada aportación. Por ello, la matriz final incorpora tanto los destinos de las 129 K como unidades semánticas del contenido no numerado, con localización, significado, destino y razón de tratamiento. No se usará una fila genérica por expediente como sustituto de esa revisión.
 
 ## 4. Cuatro distinciones que atraviesan la consolidación
 
@@ -32,7 +32,7 @@ La cobertura de lectura y la de preservación son controles distintos. Leer un e
 
 **Concepción y realización.** Creative concibe qué debe poder ocurrir y qué experiencia o cualidad sensible merece buscarse. Realization preserva el conocimiento para materializar y examinar esa intención. La plausibilidad causal, la autoridad para actuar o un límite material pueden condicionar ya la concepción; no se trasladan automáticamente a una comprobación futura. El oficio artístico sigue siendo valioso en ambos patrimonios.
 
-**Fuente y elaboración propia.** Los testimonios autorales, observaciones documentadas, interpretaciones de VALIRIS, estudios empíricos y ejemplos hipotéticos mantienen estatutos diferentes. Las síntesis nuevas de etapa 05 se identificarán como elaboraciones propias. No se presentarán como resultados demostrados por las fuentes que las hacen pensables.
+**Fuente y elaboración propia.** Los testimonios autorales, observaciones documentadas, interpretaciones de VALIRIS, estudios empíricos y ejemplos hipotéticos mantienen estatutos diferentes. Las síntesis nuevas de etapa 05 se identifican como elaboraciones propias. No se presentarán como resultados demostrados por las fuentes que las hacen pensables.
 
 ## 5. Antecedentes que no se cuentan otra vez
 
@@ -42,6 +42,6 @@ La colección de skills está decidida, pero sus fronteras, número, coordinaci�
 
 ## 6. Condiciones de una entrega completa
 
-La entrega debe reunir patrimonio Creative, patrimonio Realization, mapa intelectual y Lucid, trazabilidad integral, enriquecimientos propios, decisiones y contradicciones, informe para el propietario y continuidad de etapa 06. Se comprobarán referencias, correspondencias, preservación de originales, publicación efectiva y límites declarados. Estas son comprobaciones del propio trabajo de consolidación; no sustituyen la auditoría posterior de integridad, profundidad, coherencia y suficiencia ni el cierre de P08.
+La entrega debe reunir patrimonio Creative, patrimonio Realization, mapa intelectual y Lucid, trazabilidad integral, enriquecimientos propios, decisiones y contradicciones, informe para el propietario y continuidad de etapa 06. Las comprobaciones de referencias, correspondencias, preservación de originales, publicación efectiva y límites declarados se registran en la continuidad39. Estas son comprobaciones del propio trabajo de consolidación; no sustituyen la auditoría posterior de integridad, profundidad, coherencia y suficiencia ni el cierre de P08.
 
 La aceptación de etapa 04 no autoriza a declarar eficacia creativa de esta integración. Su resultado será un patrimonio organizado y desarrollado cuya utilidad práctica deberá evaluarse en el trabajo posterior que se autorice.
