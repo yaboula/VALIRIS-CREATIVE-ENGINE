@@ -24,3 +24,4 @@ El encargo actual comunica el dictamen final «FAVORABLE CON RESERVA OPERATIVA N
 ## Pendiente antes de una entrega de concepción completa
 
 Terminar el estudio intelectual; desarrollar alternativas, recomendación, especializaciones, acceso al conocimiento, coordinación y continuidad; realizar simulaciones conceptuales; documentar riesgos y validación futura sin ejecutarla; revisar cobertura y publicar con comprobación remota. Ninguna arquitectura está aprobada. Este checkpoint no es cierre de la concepción.
+

@@ -1,0 +1,472 @@
+{
+  "status": "Registro de lectura y adquisición; no prueba de superioridad creativa",
+  "source_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "required_coverage": {
+    "contracts": 7,
+    "creative_chapters": 13,
+    "creative_units": 53,
+    "material_atlas": 1,
+    "enrichments": 8,
+    "complete_by_team": true
+  },
+  "method": "Lectura integral repartida por frentes y síntesis/revisión común; no se afirma lectura íntegra duplicada por cada agente.",
+  "files": [
+    {
+      "path": "research/28-creative-engine-collection-decision.md",
+      "sha": "a3457963ff9fbb8b600b37bcb2d5839215c7ec6e",
+      "match": true,
+      "chars": 3019,
+      "scope": "Lectura íntegra",
+      "reader": "raíz y contratos"
+    },
+    {
+      "path": "research/29-creative-engine-master-transfer.md",
+      "sha": "fad1c8431179ca5938041225ec7623aa3b9f8914",
+      "match": true,
+      "chars": 86195,
+      "scope": "Anexo A íntegro; filosofía, decisiones, historia y R01–R04 íntegros; consulta del resto como antecedentes históricos",
+      "reader": "raíz, contratos y conocimiento"
+    },
+    {
+      "path": "research/piece-01/11-p01-operational-closure.md",
+      "sha": "43e4c530d579fd3f9c1d0abbcc9a16eeecbba365",
+      "match": true,
+      "chars": 5184,
+      "scope": "Lectura íntegra, incluido contrato y evidencia/cierre",
+      "reader": "revisión de contratos"
+    },
+    {
+      "path": "research/piece-02/06-p02-operational-closure.md",
+      "sha": "1f972d6a3ea5cde35759fafb6408560a5ef10786",
+      "match": true,
+      "chars": 5097,
+      "scope": "Lectura íntegra, incluido contrato y evidencia/cierre",
+      "reader": "revisión de contratos"
+    },
+    {
+      "path": "research/piece-03/06-p03-operational-closure.md",
+      "sha": "0f4c426992c3d232fd94a002cefc37b52ca7a578",
+      "match": true,
+      "chars": 5087,
+      "scope": "Lectura íntegra, incluido contrato y evidencia/cierre",
+      "reader": "revisión de contratos"
+    },
+    {
+      "path": "research/piece-04/06-p04-operational-closure.md",
+      "sha": "8ab4e44abae415ac7e209e0c3e3e51af5e0f6e1d",
+      "match": true,
+      "chars": 5271,
+      "scope": "Lectura íntegra, incluido contrato y evidencia/cierre",
+      "reader": "revisión de contratos"
+    },
+    {
+      "path": "research/piece-05/06-p05-operational-closure.md",
+      "sha": "36c5565648e7b15286d3a4a333cd753dae711866",
+      "match": true,
+      "chars": 5393,
+      "scope": "Lectura íntegra, incluido contrato y evidencia/cierre",
+      "reader": "revisión de contratos"
+    },
+    {
+      "path": "research/piece-06/06-p06-operational-closure.md",
+      "sha": "b3fc93e235664d1f69a793f49d690a3c248f1bd8",
+      "match": true,
+      "chars": 5864,
+      "scope": "Lectura íntegra, incluido contrato y evidencia/cierre",
+      "reader": "revisión de contratos"
+    },
+    {
+      "path": "research/piece-07/06-p07-operational-closure.md",
+      "sha": "6f69cd413e40baa85cead80a213c7855697d8a67",
+      "match": true,
+      "chars": 6197,
+      "scope": "Lectura íntegra, incluido contrato y evidencia/cierre",
+      "reader": "revisión de contratos"
+    },
+    {
+      "path": "research/piece-08/33-consolidation-basis-and-scope.md",
+      "sha": "cd3734a1d58a59a91cce386d2cb3a6c7d6ee01a2",
+      "match": true,
+      "chars": 7999,
+      "scope": "Lectura íntegra",
+      "reader": "revisión de consolidación"
+    },
+    {
+      "path": "research/piece-08/34-intellectual-atlas.md",
+      "sha": "3ae84ce8bf267b738fdad18b2753442fdb1d2dd5",
+      "match": true,
+      "chars": 17809,
+      "scope": "Lectura íntegra",
+      "reader": "revisión de consolidación"
+    },
+    {
+      "path": "research/piece-08/35-intellectual-enrichments.md",
+      "sha": "b984e08164c8ef73a4322bbe28a88fa527bce19f",
+      "match": true,
+      "chars": 31951,
+      "scope": "Lectura íntegra EN01–EN08",
+      "reader": "raíz, conocimiento y contratos"
+    },
+    {
+      "path": "research/piece-08/36-consolidation-decisions.md",
+      "sha": "f702216ff8a7f0777414d414de21c96112312902",
+      "match": true,
+      "chars": 28704,
+      "scope": "Lectura íntegra",
+      "reader": "revisión de consolidación"
+    },
+    {
+      "path": "research/piece-08/37-integral-traceability.md",
+      "sha": "93251a8da074edb80ea5dcbd533fedd0b05dde62",
+      "match": true,
+      "chars": 19168,
+      "scope": "Lectura íntegra",
+      "reader": "revisión de consolidación"
+    },
+    {
+      "path": "research/piece-08/40-stage06-resolution-mandate.md",
+      "sha": "d61f55d885f03c5c01adf3c8e9de6b94280b1e86",
+      "match": true,
+      "chars": 13486,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/41-stage06-recovery.md",
+      "sha": "f6bf872456cdbf0eab4fbe7a182c65bb2994129f",
+      "match": true,
+      "chars": 7460,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/42-stage06-findings-resolution.md",
+      "sha": "d07f159a15471d3c719f1d46ec85b3b6a1379cd6",
+      "match": true,
+      "chars": 23544,
+      "scope": "Lectura íntegra",
+      "reader": "revisión de viabilidad; raíz 43 íntegro"
+    },
+    {
+      "path": "research/piece-08/43-stage06-owner-report-and-checkpoint.md",
+      "sha": "673bc5e000b4b3d1c7634a4d8b0b2c81bfcb4db2",
+      "match": true,
+      "chars": 19363,
+      "scope": "Lectura íntegra",
+      "reader": "revisión de viabilidad; raíz 43 íntegro"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "sha": "9cc3b6a23f47e6da97504be4035df2d693973ce7",
+      "match": true,
+      "chars": 21934,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/atlas-materiales.md",
+      "sha": "9d9df41f5406254b16b5bb36329d628d261e621e",
+      "match": true,
+      "chars": 26678,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+      "sha": "984bab7a11bc6ed41f6f469185afe282a76fb169",
+      "match": true,
+      "chars": 18358,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/expresion-significado.md",
+      "sha": "f8b0675f3af114b1a5cf7b32515892755f164836",
+      "match": true,
+      "chars": 11137,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+      "sha": "693e1f796eecd5ab329e9671f678f42d39e3bc8c",
+      "match": true,
+      "chars": 18396,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+      "sha": "3d4c77b461beef4c414347cbb5ff03d3847dc79b",
+      "match": true,
+      "chars": 21776,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+      "sha": "28dcfc860c7f7c4b89b906406ec0152775a5dfdd",
+      "match": true,
+      "chars": 25109,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "sha": "a8fdcd8cecd186389e84717567adc691025629bc",
+      "match": true,
+      "chars": 30851,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+      "sha": "657abac577b75022beed2953267f37649511d7a6",
+      "match": true,
+      "chars": 16404,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+      "sha": "7e424bf8168540b7fae41f4fa96e2b8d45dd7e75",
+      "match": true,
+      "chars": 20845,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+      "sha": "6818b1df92ff1e1d990d84e65ccd49fce3436e88",
+      "match": true,
+      "chars": 16835,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "sha": "a0251464dec1796415d6427268f4baece36fb9c5",
+      "match": true,
+      "chars": 17228,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/tiempo-memoria.md",
+      "sha": "be126c7b821e7158601157b351a29f97c98fbec9",
+      "match": true,
+      "chars": 7955,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/transformacion-funcional.md",
+      "sha": "ca4300b981f033838f38353d714f5ab859465eb0",
+      "match": true,
+      "chars": 16618,
+      "scope": "Lectura íntegra de todas las unidades, variantes, ejemplos, contraejemplos y límites",
+      "reader": "revisión de conocimiento; contraste focal por raíz y contratos"
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/00-index.md",
+      "sha": "ff1b0097756473faa0523ff06d28f8c473a1b592",
+      "match": true,
+      "chars": 8427,
+      "scope": "Lectura íntegra de índice, frontera e inventario; no nuevo diseño Realization",
+      "reader": "conocimiento"
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6",
+      "match": true,
+      "chars": 26776,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+      "sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed",
+      "match": true,
+      "chars": 19695,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687",
+      "match": true,
+      "chars": 30928,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e",
+      "match": true,
+      "chars": 28883,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+      "sha": "2dc0dfdaab6efac2f6593daa29e6533107a8118f",
+      "match": true,
+      "chars": 16148,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+      "sha": "e777c1e2c60a33c88ca1fe5f30a668a5833a63b6",
+      "match": true,
+      "chars": 25432,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/evidence/37-unit-manifest.json",
+      "sha": "96e7d6992ba84b4750ebb75ba7b511ee250877f0",
+      "match": true,
+      "chars": 52900,
+      "scope": "Inspección estructural para identidad de53CE/42RE y20 localizadores; contraste de títulos y anclas",
+      "reader": "raíz y conocimiento"
+    },
+    {
+      "path": "research/piece-08/11-transversal-knowledge-recap.md",
+      "sha": "c0a5b3ad153e99d732233631f5fb3d4e5b098a8e",
+      "match": true,
+      "chars": 16847,
+      "scope": "Consulta dirigida del papel transversal y su aprobación",
+      "reader": "raíz"
+    },
+    {
+      "path": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+      "sha": "1e971dc3dee3c3f517a8eb9049e3d4b8baa092ce",
+      "match": true,
+      "chars": 23219,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/analyses/S015-impeccable.md",
+      "sha": "6a35262e256be2bb5f34ca0f6e4ff12ac4cb5f44",
+      "match": true,
+      "chars": 35138,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/analyses/S023-scene-distillation-zine.md",
+      "sha": "7e14dfcbb79e35cd04aaac0d4f21ae3ee69b7489",
+      "match": true,
+      "chars": 24214,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/analyses/S025-music-composition.md",
+      "sha": "87c8d703024edff3a47fc0f28c4311eef31fdade",
+      "match": true,
+      "chars": 37704,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/analyses/S030-live-programming-holes.md",
+      "sha": "7aedd32651002116f37040be9790447e7d8543ef",
+      "match": true,
+      "chars": 18449,
+      "scope": "Consulta selectiva directa §§3–4; contraste primario y K01",
+      "reader": "conocimiento"
+    },
+    {
+      "path": "research/piece-08/complementary/C001-instrumental-interaction.md",
+      "sha": "eb86adbab3565e64a2bd5323c4a14f5a10c08c53",
+      "match": true,
+      "chars": 25772,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/complementary/C005-shared-agency.md",
+      "sha": "f2a6f99dd4a2810c3fae05d241360491ba957627",
+      "match": true,
+      "chars": 28604,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/complementary/C006-computational-possibilities.md",
+      "sha": "3e70c2dfd8e00c9113a99e626dd19aa94cbeaa0f",
+      "match": true,
+      "chars": 27411,
+      "scope": "Consulta selectiva directa §§3–5; formulaciones K01/K02 y límites",
+      "reader": "conocimiento"
+    },
+    {
+      "path": "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+      "sha": "61a65bd2050f0aa9381ca2fd4d03fec0aba02f9c",
+      "match": true,
+      "chars": 38181,
+      "scope": "Consulta selectiva directa §§2–4: Kentridge, Matisse, LeWitt; sin nueva observación material",
+      "reader": "conocimiento"
+    },
+    {
+      "path": "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md",
+      "sha": "64962ffea9f985d48ec66a128c98db2f4b239724",
+      "match": true,
+      "chars": 22787,
+      "scope": "Adquirido; no se afirma lectura íntegra",
+      "reader": "adquisición canónica"
+    },
+    {
+      "path": "research/piece-08/consolidated/historical-context.md",
+      "sha": "9e54975508033096ee8f6a5e9db0f43ffdbd858d",
+      "match": true,
+      "chars": 13517,
+      "scope": "Lectura íntegra",
+      "reader": "revisión de consolidación"
+    },
+    {
+      "path": "research/piece-08/consolidated/research-context.md",
+      "sha": "28842da6dc4563cbf7b696d21afcb4ef66687d29",
+      "match": true,
+      "chars": 14600,
+      "scope": "Lectura íntegra",
+      "reader": "revisión de consolidación"
+    },
+    {
+      "path": "research/piece-08/evidence/36-conception-integration-decisions.md",
+      "sha": "f663bc928a7e1a03fc358e4e6e227ad07393312c",
+      "match": true,
+      "chars": 16499,
+      "scope": "Lectura íntegra",
+      "reader": "revisión de consolidación"
+    }
+  ],
+  "additional_reading": [
+    {
+      "source": "research/piece-08/evidence/37-origin-traceability.json y37-non-k-coverage.json, y CSV correspondientes",
+      "scope": "Recuperación y comprobación estructural;129 filas/436destinos y509filas/1049destinos; consulta semántica selectiva, no reauditoría638filas",
+      "reader": "consolidación",
+      "evidence": "consolidation-structural-evidence.json"
+    },
+    {
+      "source": "Original adjunto VALIRIS_P08_Evidencias_Auditoria.json",
+      "scope": "Consulta selectiva de estructura, catálogo y dictámenes EN; no lectura integral de PDF",
+      "reader": "raíz"
+    },
+    {
+      "source": "Documentación técnica primaria vigente",
+      "scope": "Especificación Agent Skills, implementación de clientes, OpenAI skills/subagents, Anthropic skills; siete URLs en09",
+      "reader": "viabilidad; páginas abiertas también por raíz"
+    }
+  ],
+  "limitations": [
+    "No nueva inspección visual o escucha del patrimonio artístico.",
+    "No ejecución de sistemas/skills del corpus externo.",
+    "No nueva lectura íntegra de las39fuentes originales ni de todas sus fuentes externas.",
+    "No nueva auditoría semántica de638filas.",
+    "No comparación experimental de arquitecturas."
+  ]
+}

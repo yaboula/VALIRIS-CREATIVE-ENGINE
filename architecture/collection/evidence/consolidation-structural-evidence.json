@@ -1,0 +1,445 @@
+{
+  "base_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "method": "Structural count of destinations arrays in both complete JSON matrices; selected semantic row inspection, not re-audit.",
+  "files": [
+    {
+      "path": "research/piece-08/evidence/37-origin-traceability.json",
+      "sha": "b667c2ec4b8ac35f9c54de5461b3b597ee4b49ba",
+      "rows": 129,
+      "destination_relations": 436
+    },
+    {
+      "path": "research/piece-08/evidence/37-non-k-coverage.json",
+      "sha": "4150b5f0f618dc72e2d238782973eeed82f7faf0",
+      "rows": 509,
+      "destination_relations": 1049
+    }
+  ],
+  "selected_rows": [
+    {
+      "control_id": "ARTNC-S007-03",
+      "source_dossier": "S007",
+      "source_path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "semantic_locator": "Scanner; regex y CSS",
+      "concrete_content": "Regex no resuelve DOM/cascada; variables hasta 6 niveles, fondos asumidos y CSS-in-JS limitan alcance.",
+      "treatment": "conservar oficio específico",
+      "destinations": [
+        {
+          "id": "RE-E05",
+          "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+          "anchor": "re-e05",
+          "role": "evidencia y oficio; integración por responsable RE"
+        }
+      ],
+      "nuance_preserved": "Declarar fuente o foco no demuestra carga o foco visible.",
+      "integration_status": "La crítica o corrección se conserva de forma abreviada; la prescripción, receta o caso concreto sigue recuperable en su origen",
+      "coverage_perspective": "art",
+      "semantic_conservation": {
+        "forms": [
+          "conservacion_critica_abreviada"
+        ],
+        "audit_basis": {
+          "front": "artistic",
+          "category": "conservacion_critica_abreviada",
+          "artifact_id": "audit/artistic/artistic_row_coverage.json",
+          "record_pointer": "/records/non_k/28/audit_reviews/0/record",
+          "note": "RE-E05 conserva regex, variables limitadas y ausencia de DOM/cascada. El límite preciso de seis niveles, fondos asumidos y CSS-in-JS quedan abreviados."
+        },
+        "scope": "La nota distingue lo conservado en el conjunto y, cuando procede, en destinos específicos. No atribuye desarrollo íntegro a cada enlace temáticamente relacionado."
+      }
+    },
+    {
+      "control_id": "ARTNC-S007-06",
+      "source_dossier": "S007",
+      "source_path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "semantic_locator": "Reglas CP8 / I3 / F2",
+      "concrete_content": "CP8 busca frases y no verifica hechos; I3 puede contar imports no usados; F2 puede detectar comentario irrelevante.",
+      "treatment": "conservar falsos positivos y alcance",
+      "destinations": [
+        {
+          "id": "RE-E05",
+          "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+          "anchor": "re-e05",
+          "role": "evidencia y oficio; integración por responsable RE"
+        },
+        {
+          "id": "RE-M06",
+          "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+          "anchor": "re-m06",
+          "role": "oficio; integración por responsable RE"
+        }
+      ],
+      "nuance_preserved": "Una coincidencia textual exige contexto y evidencia de uso.",
+      "integration_status": "La crítica o corrección se conserva de forma abreviada; la prescripción, receta o caso concreto sigue recuperable en su origen",
+      "coverage_perspective": "art",
+      "semantic_conservation": {
+        "forms": [
+          "conservacion_critica_abreviada"
+        ],
+        "audit_basis": {
+          "front": "artistic",
+          "category": "conservacion_critica_abreviada",
+          "artifact_id": "audit/artistic/artistic_row_coverage.json",
+          "record_pointer": "/records/non_k/31/audit_reviews/0/record",
+          "note": "RE-E05 conserva límites de importaciones y contexto textual; RE-M06 conserva verdad factual. CP8/I3/F2 y el comentario irrelevante no se desarrollan por separado."
+        },
+        "scope": "La nota distingue lo conservado en el conjunto y, cuando procede, en destinos específicos. No atribuye desarrollo íntegro a cada enlace temáticamente relacionado."
+      }
+    },
+    {
+      "control_id": "ARTNC-S014-08",
+      "source_dossier": "S014",
+      "source_path": "research/piece-08/analyses/S014-taste-skill.md",
+      "source_blob_sha": "fad072ee110712b853bfc4af4f36ee38fc48da2a",
+      "semantic_locator": "3.3 start.mjs; sorteo ponderado",
+      "concrete_content": "Sorteo combina recencia y afinidad del oficio; una razón de pesos 3:1 se convierte en 27:1 al elevarlos al cubo; usa Math.random e historia local opcional.",
+      "treatment": "conservar mecanismo sin ejecutarlo",
+      "destinations": [
+        {
+          "id": "RE-E05",
+          "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+          "anchor": "re-e05",
+          "role": "evidencia y oficio; integración por responsable RE"
+        },
+        {
+          "id": "CE-A10",
+          "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+          "anchor": "ce-a10",
+          "role": "desarrollo conceptual"
+        }
+      ],
+      "nuance_preserved": "No determinismo garantizado ni diversidad conceptual demostrada; bibliotecas no leídas.",
+      "integration_status": "La crítica o corrección se conserva de forma abreviada; la prescripción, receta o caso concreto sigue recuperable en su origen; El detalle se recupera mediante la fila, el expediente, otro registro o una remisión local; una relación temática con una unidad no equivale a reproducir ese detalle allí",
+      "coverage_perspective": "art",
+      "semantic_conservation": {
+        "forms": [
+          "conservacion_critica_abreviada",
+          "remision_documental"
+        ],
+        "audit_basis": {
+          "front": "artistic",
+          "category": "conservacion_critica_abreviada",
+          "artifact_id": "audit/artistic/artistic_row_coverage.json",
+          "record_pointer": "/records/non_k/77/audit_reviews/0/record",
+          "note": "CE-A10 reconoce azar entre repertorios como insuficiente para pertinencia. RE-E05 no desarrolla 27:1, Math.random ni historia opcional; detalle técnico conservado sólo en traza/origen."
+        },
+        "scope": "La nota distingue lo conservado en el conjunto y, cuando procede, en destinos específicos. No atribuye desarrollo íntegro a cada enlace temáticamente relacionado."
+      }
+    },
+    {
+      "control_id": "ARTNC-C007-22",
+      "source_dossier": "C007",
+      "source_path": "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+      "source_blob_sha": "61a65bd2050f0aa9381ca2fd4d03fec0aba02f9c",
+      "semantic_locator": "Libertad artística y transferencia",
+      "concrete_content": "Persiana/sombra, retratos y poemas visuales son ejemplos propios no realizados; no cada trazo tiene que explicar política, memoria o eficiencia.",
+      "treatment": "conservar ejemplos y valor propio",
+      "destinations": [
+        {
+          "id": "CE-A01",
+          "path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+          "anchor": "ce-a01",
+          "role": "desarrollo conceptual"
+        },
+        {
+          "id": "CE-A02",
+          "path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+          "anchor": "ce-a02",
+          "role": "desarrollo conceptual"
+        },
+        {
+          "id": "CE-A06",
+          "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+          "anchor": "ce-a06",
+          "role": "desarrollo conceptual"
+        },
+        {
+          "id": "CE-A07",
+          "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+          "anchor": "ce-a07",
+          "role": "desarrollo conceptual"
+        },
+        {
+          "id": "CE-A09",
+          "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+          "anchor": "ce-a09",
+          "role": "desarrollo conceptual"
+        }
+      ],
+      "nuance_preserved": "No copiar motivos, imponer relato o universalizar técnica.",
+      "integration_status": "La crítica o corrección se conserva de forma abreviada; la prescripción, receta o caso concreto sigue recuperable en su origen; El mecanismo o límite se desarrolla; cifras, variantes, procedimientos o ejemplos complementarios conservan mayor detalle en el expediente original, otra unidad o la traza",
+      "coverage_perspective": "art",
+      "semantic_conservation": {
+        "forms": [
+          "conservacion_critica_abreviada",
+          "mecanismo_con_detalle_en_origen"
+        ],
+        "audit_basis": {
+          "front": "artistic",
+          "category": "conservacion_critica_abreviada",
+          "artifact_id": "audit/artistic/artistic_row_coverage.json",
+          "record_pointer": "/records/non_k/164/audit_reviews/0/record",
+          "note": "CE-A01/A02/A06/A07/A09 conservan mecanismos con otros ejemplos y atlas retiene retratos/poemas. Persiana/sombra no reaparece desarrollado: omisión de un ejemplo, no pérdida del principio operación/escala."
+        },
+        "scope": "La nota distingue lo conservado en el conjunto y, cuando procede, en destinos específicos. No atribuye desarrollo íntegro a cada enlace temáticamente relacionado."
+      }
+    },
+    {
+      "source_dossier": "S015",
+      "source_path": "research/piece-08/analyses/S015-impeccable.md",
+      "source_blob_sha": "6a35262e256be2bb5f34ca0f6e4ff12ac4cb5f44",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "treatment": "conservar_criticamente",
+      "realization_ids": [
+        "RE-E03",
+        "RE-E07",
+        "RE-C01"
+      ],
+      "destination_interpretation": "RE-C01 desarrolla la crítica de la extrapolación a cuatro opciones y sus consecuencias materiales, con CE-F19 como fundamento conceptual. RE-E03/E07 conservan juicio y alcance; no se los presenta como localizadores de esa precisión cognitiva.",
+      "nuance_preserved": "La lectura parcial de referencias y runtime sigue abierta; no se describe el sistema entero como evaluado.",
+      "source_metadata_policy": "Versión, licencia, linaje y cobertura externa conservan la autoridad del expediente citado; esta lectura completa del expediente no amplía su corpus externo.",
+      "new_k": false,
+      "coverage_perspective": "realization",
+      "control_id": "RE-N-S015-04",
+      "semantic_locator": "Memoria y repertorio fijo",
+      "concrete_content": "Números de memoria o máximos de focos se conservan como orientaciones del autor; no establecen una capacidad humana universal ni una escala de calidad.",
+      "destinations": [
+        {
+          "id": "RE-E03",
+          "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+          "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+          "anchor": "re-e03",
+          "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+        },
+        {
+          "id": "RE-E07",
+          "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+          "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+          "anchor": "re-e07",
+          "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+        },
+        {
+          "id": "RE-C01",
+          "title": "Una representación distribuye trabajo entre persona y medio",
+          "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+          "anchor": "re-c01",
+          "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+          "stage06_finding": "H02"
+        },
+        {
+          "id": "CE-F19",
+          "title": "Operación intelectual y distribución del trabajo entre persona y medio",
+          "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+          "anchor": "ce-f19",
+          "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+          "stage06_finding": "H02"
+        }
+      ],
+      "semantic_conservation": {
+        "forms": [
+          "desarrollo_explicito",
+          "conservacion_critica_abreviada"
+        ],
+        "audit_basis": {
+          "front": "artistic",
+          "category": "parcial_distincion_no_desarrollada",
+          "artifact_id": "audit/artistic/artistic_row_coverage.json",
+          "record_pointer": "/records/non_k/416/audit_reviews/0/record",
+          "note": "RE-E03/E07 no desarrollan crítica memoria de trabajo/cuatro opciones: preservan proporción de revisión y límites de cobertura. Ese conocimiento específico sólo está en fila/origen; añadir localizador o breve elaboración."
+        },
+        "scope": "La nota distingue lo conservado en el conjunto y, cuando procede, en destinos específicos. No atribuye desarrollo íntegro a cada enlace temáticamente relacionado.",
+        "current_resolution": {
+          "finding": "H02",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "RE-C01 desarrolla la crítica de la extrapolación a cuatro opciones y sus consecuencias materiales, con CE-F19 como fundamento conceptual. RE-E03/E07 conservan juicio y alcance; no se los presenta como localizadores de esa precisión cognitiva.",
+          "checked_destinations": [
+            "RE-C01",
+            "CE-F19"
+          ]
+        }
+      },
+      "integration_status": "El problema, mecanismo, distinción o condición tiene desarrollo específico en uno o varios destinos identificados; no acredita el mismo desarrollo en todos los enlaces secundarios; La crítica o corrección se conserva de forma abreviada; la prescripción, receta o caso concreto sigue recuperable en su origen"
+    },
+    {
+      "source_dossier": "S024",
+      "source_path": "research/piece-08/analyses/S024-idea-to-visual.md",
+      "source_blob_sha": "5d940a704915391f16c252cffca9b32f9da622c7",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "treatment": "conservar_criticamente",
+      "realization_ids": [
+        "RE-C01",
+        "RE-M04",
+        "RE-E03"
+      ],
+      "destination_interpretation": "RE-C01/M04/E03 conservan correspondencia y crítica de representación, pero el recipiente de aprendizaje no se desarrolla en RE; sí completo en CE-F22 y origen. Registrar compresión del ejemplo.",
+      "nuance_preserved": "No se cuentan metáforas existentes como K nuevas; una estructura de explicación no acredita verdad del dominio.",
+      "source_metadata_policy": "Versión, licencia, linaje y cobertura externa conservan la autoridad del expediente citado; esta lectura completa del expediente no amplía su corpus externo.",
+      "new_k": false,
+      "coverage_perspective": "realization",
+      "control_id": "RE-N-S024-01",
+      "semantic_locator": "Metáfora explicativa y modelo oculto",
+      "concrete_content": "Una imagen de aprendizaje como recipiente puede ayudar a explicar y también ocultar relaciones; texto explicativo y manifestación visual requieren juicio separado.",
+      "destinations": [
+        {
+          "id": "RE-C01",
+          "title": "Una representación distribuye trabajo entre persona y medio",
+          "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+          "anchor": "re-c01",
+          "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+        },
+        {
+          "id": "RE-M04",
+          "title": "Una imagen debe conservar su condición, y una familia necesita algo más que un estilo repetido",
+          "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+          "anchor": "re-m04",
+          "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+        },
+        {
+          "id": "RE-E03",
+          "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+          "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+          "anchor": "re-e03",
+          "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+        }
+      ],
+      "semantic_conservation": {
+        "forms": [
+          "conservacion_critica_abreviada"
+        ],
+        "audit_basis": {
+          "front": "artistic",
+          "category": "conservacion_critica_abreviada",
+          "artifact_id": "audit/artistic/artistic_row_coverage.json",
+          "record_pointer": "/records/non_k/447/audit_reviews/0/record",
+          "note": "RE-C01/M04/E03 conservan correspondencia y crítica de representación, pero el recipiente de aprendizaje no se desarrolla en RE; sí completo en CE-F22 y origen. Registrar compresión del ejemplo."
+        },
+        "scope": "La nota distingue lo conservado en el conjunto y, cuando procede, en destinos específicos. No atribuye desarrollo íntegro a cada enlace temáticamente relacionado."
+      },
+      "integration_status": "La crítica o corrección se conserva de forma abreviada; la prescripción, receta o caso concreto sigue recuperable en su origen"
+    },
+    {
+      "source_dossier": "C001",
+      "source_path": "research/piece-08/complementary/C001-instrumental-interaction.md",
+      "source_blob_sha": "eb86adbab3565e64a2bd5323c4a14f5a10c08c53",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "treatment": "desarrollar_oficio",
+      "realization_ids": [
+        "RE-O06",
+        "RE-O05"
+      ],
+      "destination_interpretation": "RE-O05 desarrolla semánticas distintas bajo el mismo verbo; RE-O06 conserva fijaciones y relaciones mantenidas. CE-F25 permite recuperar la distinción respecto de currying; el detalle terminológico permanece en C001.",
+      "nuance_preserved": "El uso laxo de currying de una fuente no sustituye delimitar la operación; una fórmula puede conservarse y cambiar resultado en otro contexto.",
+      "source_metadata_policy": "Versión, licencia, linaje y cobertura externa conservan la autoridad del expediente citado; esta lectura completa del expediente no amplía su corpus externo.",
+      "new_k": false,
+      "coverage_perspective": "realization",
+      "control_id": "RE-N-C001-02",
+      "semantic_locator": "Polimorfismo y fijaciones",
+      "concrete_content": "Compartir el nombre de una acción entre objetos no asegura igual semántica; fijar parámetros y acoplamientos requiere conservar qué relación cambia y cuál permanece.",
+      "destinations": [
+        {
+          "id": "RE-O06",
+          "title": "Las relaciones mantenidas y los controles continuos necesitan fijaciones explícitas",
+          "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+          "anchor": "re-o06",
+          "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation.",
+          "semantic_role": "Desarrollo explícito de fijaciones; la semántica distinta de un mismo verbo está en RE-O05."
+        },
+        {
+          "id": "RE-O05",
+          "title": "Una operación persistente conserva la deliberación local mientras cambia el criterio general",
+          "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+          "anchor": "re-o05",
+          "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+          "stage06_finding": "H03"
+        },
+        {
+          "id": "CE-F25",
+          "title": "Fijaciones y libertades que abren un espacio de acción",
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "anchor": "ce-f25",
+          "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+          "stage06_finding": "H03"
+        }
+      ],
+      "semantic_conservation": {
+        "forms": [
+          "desarrollo_explicito",
+          "mecanismo_con_detalle_en_origen"
+        ],
+        "audit_basis": {
+          "front": "realization",
+          "category": "desarrollo_parcial_con_destino_fuera",
+          "artifact_id": "audit/realization/root_realization_non_k_review.json",
+          "record_pointer": "/records/non_k/475/audit_reviews/0/record",
+          "note": "RE-O06 desarrolla fijaciones; la diferencia de semántica del mismo verbo entre objetos aparece en RE-O05, línea 83, no enlazado. La corrección terminológica de currying sigue en fila/origen y CE-F25."
+        },
+        "scope": "La nota distingue lo conservado en el conjunto y, cuando procede, en destinos específicos. No atribuye desarrollo íntegro a cada enlace temáticamente relacionado.",
+        "current_resolution": {
+          "finding": "H03",
+          "kind": "precisión de destinos ya desarrollados",
+          "note": "RE-O05 desarrolla semánticas distintas bajo el mismo verbo; RE-O06 conserva fijaciones y relaciones mantenidas. CE-F25 permite recuperar la distinción respecto de currying; el detalle terminológico permanece en C001.",
+          "checked_destinations": [
+            "RE-O05",
+            "CE-F25"
+          ]
+        }
+      },
+      "integration_status": "El problema, mecanismo, distinción o condición tiene desarrollo específico en uno o varios destinos identificados; no acredita el mismo desarrollo en todos los enlaces secundarios; El mecanismo o límite se desarrolla; cifras, variantes, procedimientos o ejemplos complementarios conservan mayor detalle en el expediente original, otra unidad o la traza"
+    }
+  ],
+  "selected_origin": {
+    "origin_id": "S006-K05",
+    "source_dossier": "S006",
+    "source_path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+    "source_blob_sha": "8e9c3052da1e9a2c4d8167cd35550d77940a86b8",
+    "origin_line": 68,
+    "origin_title": "Inventario técnico como detector de pistas, no juez",
+    "source_kind": "skill",
+    "treatments": [
+      "retención técnica con límites propios"
+    ],
+    "destinations": [
+      {
+        "id": "RE-E05",
+        "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "anchor": "re-e05",
+        "role": "principal",
+        "perspective": "creative_consolidation"
+      },
+      {
+        "id": "CE-A03",
+        "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+        "anchor": "ce-a03",
+        "role": "relación o especialización secundaria",
+        "perspective": "creative_consolidation"
+      }
+    ],
+    "distinction_preserved": "Hashes, fragmentos, exclusiones y búsquedas históricas son indicios según alcance del instrumento.",
+    "integration_reason": "No se fusiona en un juicio genérico: conserva mecanismos concretos de falsos positivos, omisiones y cobertura.",
+    "limits_preserved": "No hubo ejecución; no examina imágenes, movimiento, DOM o audio.",
+    "realization_application": {
+      "treatment": "desarrollo_de_oficio",
+      "realization_application": "Interpretar hashes, fragmentos, lecturas limitadas y señales técnicas según su mecanismo real.",
+      "creative_realization_distinction": "Creative no delega originalidad al score; Realization usa indicios para localizar material.",
+      "specific_limits": "2 MB, UTF-8, ocho tokens, raíces y Git local limitan cobertura; no se midió eficacia del detector."
+    },
+    "source_read_scope": "Expediente original leído íntegro en la consolidación. La cobertura de fuentes externas sigue siendo la del expediente y sus registros; no se amplía.",
+    "reading_register": "research/piece-08/evidence/37-reading-register.json",
+    "semantic_conservation": {
+      "forms": [
+        "desarrollo_explicito",
+        "mecanismo_con_detalle_en_origen"
+      ],
+      "audit_basis": {
+        "front": "root",
+        "category": "incorporación sustantiva conservada",
+        "artifact_id": "audit/root/semantic_review.json",
+        "record_pointer": "/records/origins/35/audit_reviews/0/record",
+        "note": "RE-E05 contiene pérdidas concretas del lector, normalizador, muestreo e historia Git; no convierte indicios en probabilidad de copia."
+      },
+      "scope": "La nota distingue lo conservado en el conjunto y, cuando procede, en destinos específicos. No atribuye desarrollo íntegro a cada enlace temáticamente relacionado."
+    }
+  }
+}
