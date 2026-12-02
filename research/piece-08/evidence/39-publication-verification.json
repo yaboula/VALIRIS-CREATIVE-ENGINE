@@ -1,15 +1,15 @@
 {
   "date": "2026-12-02",
-  "status": "VERIFIED_CONTENT_PUBLICATION",
+  "status": "VERIFIED_STAGE05_COMPLETE_PUBLICATION",
   "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
   "branch": "main",
-  "content_commit": "3c1252abba9dcaefa10d8d1bbc1acd6311b7cdb6",
-  "content_tree": "d7c1b2fef5b04b5b8983116bf34f52aca6b5354a",
-  "parent_commit": "32a71bb2c7b735f2f5dd779e325265b825694d07",
+  "content_commit": "08a4c31987eeac7c246a2eda0ed6581c22d66a23",
+  "content_tree": "19cae93e009e46888fa13a37b29ed11b2022d983",
+  "parent_commit": "a21512a70f2744e4e356964c83ff3789feab6d75",
   "baseline_commit": "2508e34f1c57832353228f1057a9908710d1698e",
   "baseline_tree": "c1a30d4f2213c9079078859673167024e7ac96dd",
-  "remote_head_at_verification": "3c1252abba9dcaefa10d8d1bbc1acd6311b7cdb6",
-  "total_remote_blobs": 219,
+  "remote_head_at_verification": "08a4c31987eeac7c246a2eda0ed6581c22d66a23",
+  "total_remote_blobs": 220,
   "tree_truncated": false,
   "preservation": {
     "original_blobs": 171,
@@ -19,11 +19,12 @@
     "reason": "Navegación y estado vigentes. Todos los expedientes, contratos, maestro, anexo y registros históricos de investigación permanecen con su blob original.",
     "historical_readme_available_in_baseline": true
   },
+  "stage05_owned_files_including_this_record": 50,
   "files": [
     {
       "path": "README.md",
-      "expected_blob_sha": "861d8ea986b857e8a7a3086f4a0c34e6c74427c0",
-      "remote_blob_sha": "861d8ea986b857e8a7a3086f4a0c34e6c74427c0",
+      "expected_blob_sha": "694b5c597775882140e81a42ac393874e77fda2f",
+      "remote_blob_sha": "694b5c597775882140e81a42ac393874e77fda2f",
       "match": true
     },
     {
@@ -34,14 +35,14 @@
     },
     {
       "path": "research/piece-08/33-consolidation-basis-and-scope.md",
-      "expected_blob_sha": "f93295a9e009c451014233c0a2a7c7a36c07123d",
-      "remote_blob_sha": "f93295a9e009c451014233c0a2a7c7a36c07123d",
+      "expected_blob_sha": "cd3734a1d58a59a91cce386d2cb3a6c7d6ee01a2",
+      "remote_blob_sha": "cd3734a1d58a59a91cce386d2cb3a6c7d6ee01a2",
       "match": true
     },
     {
       "path": "research/piece-08/34-intellectual-atlas.md",
-      "expected_blob_sha": "60dd55ea29e60153f775bbf0022b6f5575954c6f",
-      "remote_blob_sha": "60dd55ea29e60153f775bbf0022b6f5575954c6f",
+      "expected_blob_sha": "3ae84ce8bf267b738fdad18b2753442fdb1d2dd5",
+      "remote_blob_sha": "3ae84ce8bf267b738fdad18b2753442fdb1d2dd5",
       "match": true
     },
     {
@@ -64,14 +65,14 @@
     },
     {
       "path": "research/piece-08/38-owner-report.md",
-      "expected_blob_sha": "4680f30500c9d3d32b75fd2ea701b2fa11afd488",
-      "remote_blob_sha": "4680f30500c9d3d32b75fd2ea701b2fa11afd488",
+      "expected_blob_sha": "b6a0b7dffe0b42214126d99ea84e0d2a178cbbe6",
+      "remote_blob_sha": "b6a0b7dffe0b42214126d99ea84e0d2a178cbbe6",
       "match": true
     },
     {
       "path": "research/piece-08/39-stage06-checkpoint.md",
-      "expected_blob_sha": "d21c6d56a8fb479a5783499ee5fed6d0364c740b",
-      "remote_blob_sha": "d21c6d56a8fb479a5783499ee5fed6d0364c740b",
+      "expected_blob_sha": "2b9c1afa49f5f44a29651230190185c007297ec3",
+      "remote_blob_sha": "2b9c1afa49f5f44a29651230190185c007297ec3",
       "match": true
     },
     {
@@ -292,8 +293,14 @@
     },
     {
       "path": "research/piece-08/evidence/39-documentary-check.json",
-      "expected_blob_sha": "c191fe01e7783dc1ebaf416b45ea309697ce3ba3",
-      "remote_blob_sha": "c191fe01e7783dc1ebaf416b45ea309697ce3ba3",
+      "expected_blob_sha": "a81a15454e13feaf697acf7c59c07f6f9b5f1dbb",
+      "remote_blob_sha": "a81a15454e13feaf697acf7c59c07f6f9b5f1dbb",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/39-lucid-browser-verification.json",
+      "expected_blob_sha": "3aee53856e2a86cff3ac8ddc8ab10fd5628a1e57",
+      "remote_blob_sha": "3aee53856e2a86cff3ac8ddc8ab10fd5628a1e57",
       "match": true
     },
     {
@@ -304,36 +311,73 @@
     },
     {
       "path": "research/piece-08/evidence/39-lucid-update.json",
-      "expected_blob_sha": "a2f5b843df170720772cb2f2e4213339882e230a",
-      "remote_blob_sha": "a2f5b843df170720772cb2f2e4213339882e230a",
+      "expected_blob_sha": "6db5df9f7bf0ee1c2bc373edd5b966b3d211680c",
+      "remote_blob_sha": "6db5df9f7bf0ee1c2bc373edd5b966b3d211680c",
       "match": true
     }
   ],
   "full_text_readback": [
     {
       "path": "README.md",
-      "sha": "861d8ea986b857e8a7a3086f4a0c34e6c74427c0",
-      "contentMatches": true
+      "sha": "694b5c597775882140e81a42ac393874e77fda2f",
+      "contentMatches": true,
+      "shaMatches": true
     },
     {
       "path": "research/piece-08/38-owner-report.md",
-      "sha": "4680f30500c9d3d32b75fd2ea701b2fa11afd488",
-      "contentMatches": true
+      "sha": "b6a0b7dffe0b42214126d99ea84e0d2a178cbbe6",
+      "contentMatches": true,
+      "shaMatches": true
     },
     {
       "path": "research/piece-08/39-stage06-checkpoint.md",
-      "sha": "d21c6d56a8fb479a5783499ee5fed6d0364c740b",
-      "contentMatches": true
+      "sha": "2b9c1afa49f5f44a29651230190185c007297ec3",
+      "contentMatches": true,
+      "shaMatches": true
     },
     {
-      "path": "research/piece-08/consolidated/realization/00-index.md",
-      "sha": "ff1b0097756473faa0523ff06d28f8c473a1b592",
-      "contentMatches": true
+      "path": "research/piece-08/evidence/39-lucid-browser-verification.json",
+      "sha": "3aee53856e2a86cff3ac8ddc8ab10fd5628a1e57",
+      "contentMatches": true,
+      "shaMatches": true
     }
   ],
+  "lucid": {
+    "status": "PASS",
+    "general_map": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+    "independent_atlas": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+    "verification_record": "research/piece-08/evidence/39-lucid-browser-verification.json",
+    "verification_blob_sha": "3aee53856e2a86cff3ac8ddc8ab10fd5628a1e57",
+    "general_original_nodes_preserved": 314,
+    "general_final_nodes": 315,
+    "atlas_nodes_fully_read": 151,
+    "reciprocal_navigation_verified": true,
+    "reload_persistence_verified": true,
+    "outstanding_blockers": []
+  },
+  "documentary_check": {
+    "path": "research/piece-08/evidence/39-documentary-check.json",
+    "blob_sha": "a81a15454e13feaf697acf7c59c07f6f9b5f1dbb",
+    "scope": "Comprobaciones propias de cobertura, destinos, enlaces, lectura, preservación y publicación. No auditoría independiente de etapa 06."
+  },
+  "prior_publication_evidence": {
+    "commit": "a21512a70f2744e4e356964c83ff3789feab6d75",
+    "path": "research/piece-08/evidence/39-publication-verification.json",
+    "blob_sha": "4bfaef7ee854fdcd643ee4b3e8045a874bb8196c",
+    "content_commit": "3c1252abba9dcaefa10d8d1bbc1acd6311b7cdb6",
+    "content_tree": "d7c1b2fef5b04b5b8983116bf34f52aca6b5354a",
+    "note": "El registro anterior documentaba la primera publicación integral con Lucid todavía pendiente. Se conserva en Git; el presente registro acredita la resolución de ese pendiente y sustituye su estado de entrega."
+  },
   "errors": [],
   "publishing_method": "Git Data API, árboles basados en árbol remoto completo; commit con parent actual y actualización main con expected_sha y force=false. Sin sustituir por historia local.",
-  "verification_scope": "Identidad de archivos, preservación y persistencia remota. No demuestra suficiencia intelectual ni eficacia. El registro de comprobación local conserva sus propios límites.",
-  "proof_record_note": "Este registro se publica en un commit posterior al content_commit. El snapshot de contenido incluía un marcador pendiente en esta ruta; la lista de archivos excluye ese marcador y no pretende contener el hash de este mismo registro.",
-  "remaining_work": "Actualización y verificación del mapa general de Lucid; atlas independiente creado y visualmente examinado, lectura estructurada parcial. No se declara completa la entrega de etapa05 ni cerrado P08."
+  "verification_scope": "Identidad de archivos, preservación histórica, persistencia remota y comprobación de mapas. No demuestra suficiencia intelectual ni eficacia creativa. Los registros de comprobación conservan sus propios límites.",
+  "proof_record_note": "Este registro se publica en un commit posterior al content_commit. El snapshot de contenido incluye la versión anterior de este registro; la lista de archivos excluye esta ruta para evitar atribuir al registro su propio hash. Los 49 archivos enumerados y sus hashes permanecen iguales en el commit que publica esta evidencia.",
+  "remaining_stage05_work": [],
+  "next_stage": {
+    "stage": "06",
+    "purpose": "Auditoría independiente de integridad, profundidad, coherencia, trazabilidad y suficiencia; deliberación y aprobación posterior del propietario.",
+    "started": false,
+    "p08_closed": false
+  },
+  "remaining_work": "No queda trabajo de entrega pendiente de etapa 05. P08 permanece abierta; la auditoría definitiva de etapa 06 y la aprobación del propietario siguen pendientes."
 }
