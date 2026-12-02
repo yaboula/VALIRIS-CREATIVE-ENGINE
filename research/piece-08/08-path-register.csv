@@ -1,8 +1,8 @@
 registro,repositorio,ruta,ref,blob_sha,bytes,estudio,estado
 0001,anthropics/skills,skills/frontend-design/SKILL.md,main,a5333457c414d20d625f307df945842c0952ecc3,9390,S001,analisis_documental_completo
 0002,anthropics/skills,skills/webapp-testing/SKILL.md,main,4726215301db64a0cc4d41fc3219c61f37a30f4a,3913,,ruta_verificada_pendiente_pertinencia_linaje
-0003,pbakaus/impeccable,plugin/skills/impeccable/SKILL.md,main,4fd3180d32ecab8d2e222e1a58177993143c8217,12704,,lectura_parcial
-0004,Leonxlnx/taste-skill,skills/taste-skill/SKILL.md,main,7dc7a9fed097364515581a28ec45ef955620eede,30970,,lectura_parcial
+0003,pbakaus/impeccable,plugin/skills/impeccable/SKILL.md,main,4fd3180d32ecab8d2e222e1a58177993143c8217,12704,S015,lectura_parcial
+0004,Leonxlnx/taste-skill,skills/taste-skill/SKILL.md,main,7dc7a9fed097364515581a28ec45ef955620eede,30970,S014,lectura_parcial
 0005,nextlevelbuilder/ui-ux-pro-max-skill,.claude/skills/banner-design/SKILL.md,main,79fa5ee1884ce1b9f76627a1bea073d3dd67ee7b,7071,,ruta_verificada_pendiente_pertinencia_linaje
 0006,nextlevelbuilder/ui-ux-pro-max-skill,.claude/skills/brand/SKILL.md,main,3eddf309084e6c4493fa19a6b31e755703ba5e86,3926,,ruta_verificada_pendiente_pertinencia_linaje
 0007,nextlevelbuilder/ui-ux-pro-max-skill,.claude/skills/design-system/SKILL.md,main,804e553325fedc49dd7e75c30c6cffeebaa6650b,7458,,ruta_verificada_pendiente_pertinencia_linaje
@@ -73,8 +73,8 @@ registro,repositorio,ruta,ref,blob_sha,bytes,estudio,estado
 0072,shreyas-makes/agent-skills,frontend-remotion/SKILL.md,main,101ab6a4f3bc72607aa647a1c9860cf2019f5a36,4381,,ruta_verificada_pendiente_pertinencia_linaje
 0073,shreyas-makes/agent-skills,ian-xiaohei-illustrations/SKILL.md,main,901926630f81bf049a8c38c1d551df60e310920b,4205,,ruta_verificada_pendiente_pertinencia_linaje
 0074,shreyas-makes/agent-skills,meta-design-setup/SKILL.md,main,a0909417d6a1adf8780eb5d8320d04a1b786cfad,2840,S013/S017,dependencia_textual_leida_sin_estudio_independiente
-0075,shreyas-makes/agent-skills,product-breadboard-review/SKILL.md,main,99ab24c038879e71725567f5b9659a8f8ba663cf,14211,,ruta_verificada_pendiente_pertinencia_linaje
-0076,shreyas-makes/agent-skills,product-breadboarding/SKILL.md,main,f6a0d648de30aad84680437c0072f7f28e3cb39d,61024,,ruta_verificada_pendiente_pertinencia_linaje
+0075,shreyas-makes/agent-skills,product-breadboard-review/SKILL.md,main,99ab24c038879e71725567f5b9659a8f8ba663cf,14211,S018,lectura_contextual_integra_sin_estudio_independiente
+0076,shreyas-makes/agent-skills,product-breadboarding/SKILL.md,main,f6a0d648de30aad84680437c0072f7f28e3cb39d,61024,S018,analisis_documental_completo
 0077,shreyas-makes/agent-skills,product-framing/SKILL.md,main,0390928b3add8b6f3d4e91be604f854a8c5e7177,7388,,ruta_verificada_pendiente_pertinencia_linaje
 0078,shreyas-makes/agent-skills,product-kickoff/SKILL.md,main,1e4b785273ac607f11f7fa4bdb3cd6bf67c5b0f3,4850,,ruta_verificada_pendiente_pertinencia_linaje
 0079,shreyas-makes/agent-skills,product-naming/SKILL.md,main,d3e5d3ea9e36558f6790aa49de579df93922d28f,2198,,ruta_verificada_pendiente_pertinencia_linaje
@@ -634,7 +634,7 @@ registro,repositorio,ruta,ref,blob_sha,bytes,estudio,estado
 0633,openai/plugins,plugins/build-web-data-visualization/skills/threejs-data-visualization/SKILL.md,main,c3dcf7f190beb323c6b13bed2b28de29c4f25a56,12416,,ruta_verificada_pendiente_pertinencia_linaje
 0634,openai/plugins,plugins/build-web-data-visualization/skills/typescript-data-visualization-engineering/SKILL.md,main,6eab264f8506e58f157d5457812914de159ad23e,10273,,ruta_verificada_pendiente_pertinencia_linaje
 0635,openai/plugins,plugins/build-web-data-visualization/skills/uml-and-software-architecture-visualization/SKILL.md,main,cd9afdc6cf81cc9989dec65955e1b5c344ffca86,12309,,ruta_verificada_pendiente_pertinencia_linaje
-0636,openai/plugins,plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/SKILL.md,main,7ac5e20f09457bd6089b16512a895cd452815774,20465,,ruta_verificada_pendiente_pertinencia_linaje
+0636,openai/plugins,plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/SKILL.md,main,7ac5e20f09457bd6089b16512a895cd452815774,20465,,inspeccion_preliminar_contenido_dependencias_pendientes
 0637,openai/plugins,plugins/creative-production/skills/intake/SKILL.md,main,dd0a7ecc8540f898bc649978bef84530aa1f4a5f,1367,,ruta_verificada_pendiente_pertinencia_linaje
 0638,openai/plugins,plugins/creative-production/skills/produce/SKILL.md,main,f1ed6c059deff3e4bb99fc1dc29409b7639831f5,5026,,ruta_verificada_pendiente_pertinencia_linaje
 0639,openai/plugins,plugins/product-design/skills/audit/SKILL.md,main,16f32b81979d4db19980a26e6efe86a70906b207,8514,,ruta_verificada_pendiente_pertinencia_linaje
@@ -732,7 +732,7 @@ registro,repositorio,ruta,ref,blob_sha,bytes,estudio,estado
 0731,noumanzindani/mobile-app-uiux-pro-max-skill,SKILL.md,main,3c3199e686d039251071d41a82171c3cd13c86f8,7949,,ruta_verificada_pendiente_pertinencia_linaje
 0732,SvaraNova/skills,claude-design/motion-video/SKILL.md,main,40768bb5d8d260db7ceb5bc792f4bedb6b4e91e7,9140,,ruta_verificada_pendiente_pertinencia_linaje
 0733,SvaraNova/skills,docs/github-readme/SKILL.md,main,56eacaf191ff44ba5bfb76c50ba4834009db15b9,10693,,ruta_verificada_pendiente_pertinencia_linaje
-0734,SvaraNova/skills,frontend/data-visualization/SKILL.md,main,4e8c8021f0d3b8eeb8aa5e7deac1af4da598f75b,15501,,ruta_verificada_pendiente_pertinencia_linaje
+0734,SvaraNova/skills,frontend/data-visualization/SKILL.md,main,4e8c8021f0d3b8eeb8aa5e7deac1af4da598f75b,15501,,inspeccion_preliminar_contenido_dependencias_pendientes
 0735,SvaraNova/skills,frontend/frontend-ui/SKILL.md,main,a0143e6b8bbf238fc935e9ee5cd1a664fe4addd7,17214,,ruta_verificada_pendiente_pertinencia_linaje
 0736,SvaraNova/skills,frontend/web-motion/SKILL.md,main,d1c3b2a06a8711843996874627604cfa8b949378,14466,,ruta_verificada_pendiente_pertinencia_linaje
 0737,jpoindexter/design-and-ai-skills,ai-engineering-skills/adaptation-strategies/SKILL.md,main,c885fb78ff46047515491defa88c6496c28e5ba8,21985,,ruta_verificada_pendiente_pertinencia_linaje

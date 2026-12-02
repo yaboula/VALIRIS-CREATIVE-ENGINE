@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-02",
+  "snapshots": [
+    {
+      "repository": "shreyas-makes/agent-skills",
+      "commit": "3864a12cc72e5b74d77ab898a2102bad9a433ac1",
+      "commit_date": "2026-07-16T21:19:13Z",
+      "tree": "65424a61925498e7843de79df3759674eaf7d713",
+      "tree_truncated": false,
+      "github_fork": false,
+      "metadata_license": null
+    },
+    {
+      "repository": "rjs/shaping-skills",
+      "commit": "23e32c1ee2293595906d0d55f44424427afa7bac",
+      "commit_date": "2026-09-21T16:54:01Z",
+      "tree": "ab3dfb4af9ca1b7e7a2e028a867c1ffa3d801281",
+      "tree_truncated": false,
+      "github_fork": false,
+      "metadata_license": null
+    },
+    {
+      "repository": "s1dd4rth/ooux",
+      "commit": "317b318df270397cb00bdd506cc130d2029e067f",
+      "commit_date": "2026-06-20T15:08:18Z",
+      "tree": "bcd05db31a60fd8521560001a5597d66a52db5d3",
+      "tree_truncated": false,
+      "github_fork": false,
+      "metadata_license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      }
+    },
+    {
+      "repository": "NTCoding/claude-skillz",
+      "commit": "21c61010e6081ced1eac8e45e3f788b2c4358bcf",
+      "commit_date": "2026-03-24T16:19:25Z",
+      "tree": "bb207368d3a9f2a51f12ca4556e1c50b9ae9ac09",
+      "tree_truncated": false,
+      "github_fork": false,
+      "metadata_license": null
+    },
+    {
+      "repository": "openai/plugins",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "commit_date": "2026-11-18T19:14:24Z",
+      "tree": "a7f3146f796196ee21d7477fe8cdcd096c1aadf5",
+      "tree_truncated": false,
+      "github_fork": false,
+      "metadata_license": null
+    },
+    {
+      "repository": "SvaraNova/skills",
+      "commit": "11500cb05b44fc01eac8537ad656006727146abb",
+      "commit_date": "2026-09-30T09:16:20Z",
+      "tree": "7417dd3761df209a2e6f4608b3c802db393fed20",
+      "tree_truncated": false,
+      "github_fork": false,
+      "metadata_license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      }
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "commit_date": "2026-10-13T06:28:13Z",
+      "tree": "2a21c02f5b09441f5600b2e4effd832fbce5dd62",
+      "tree_truncated": false,
+      "github_fork": false,
+      "metadata_license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      }
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "commit_date": "2026-12-01T00:21:23Z",
+      "tree": "e522eaa7e22a40f6787fda7aea84444057412d36",
+      "tree_truncated": false,
+      "github_fork": false,
+      "metadata_license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      }
+    }
+  ],
+  "selected": [
+    {
+      "study": "S018",
+      "historical_row": "0076",
+      "repository": "shreyas-makes/agent-skills",
+      "path": "product-breadboarding/SKILL.md",
+      "commit": "3864a12cc72e5b74d77ab898a2102bad9a433ac1",
+      "blob": "f6a0d648de30aad84680437c0072f7f28e3cb39d",
+      "license": "No global license identified; literal reuse unresolved",
+      "state": "analizado_documental_completo",
+      "report": "research/piece-08/analyses/S018-product-breadboarding.md",
+      "knowledge_count": 5,
+      "source_text_files_covered": 8,
+      "notes": "Family with rjs verified identical body; row0075 read for contrast only."
+    },
+    {
+      "study": "S019",
+      "historical_row": null,
+      "repository": "s1dd4rth/ooux",
+      "path": "SKILL.md",
+      "commit": "317b318df270397cb00bdd506cc130d2029e067f",
+      "blob": "9525b398854081387105b508fd7e469ca1e1d289",
+      "license": "MIT; LICENSE read",
+      "state": "analizado_documental_completo",
+      "report": "research/piece-08/analyses/S019-ooux-facilitator.md",
+      "knowledge_count": 5,
+      "source_text_files_covered": 5,
+      "containers_inspected": 1,
+      "notes": "Alias ooux-skill redirects; package main only lacks license frontmatter, references equivalent."
+    },
+    {
+      "study": "S020",
+      "historical_row": null,
+      "repository": "NTCoding/claude-skillz",
+      "path": "data-visualization/SKILL.md",
+      "commit": "21c61010e6081ced1eac8e45e3f788b2c4358bcf",
+      "blob": "750aa1355af9946c8bff0cab6c7968c4e7c9e49e",
+      "license": "No license declaration/file found; literal reuse unresolved",
+      "state": "analizado_documental_completo",
+      "report": "research/piece-08/analyses/S020-data-visualization.md",
+      "knowledge_count": 4,
+      "source_text_files_covered": 2,
+      "notes": "Different from SvaraNova row0734; no genealogy inferred from same name."
+    }
+  ],
+  "route_updates": [
+    {
+      "historical_row": "0075",
+      "repository": "shreyas-makes/agent-skills",
+      "path": "product-breadboard-review/SKILL.md",
+      "commit": "3864a12cc72e5b74d77ab898a2102bad9a433ac1",
+      "blob": "99ab24c038879e71725567f5b9659a8f8ba663cf",
+      "state": "lectura_contextual_integra_sin_estudio_independiente",
+      "reason": "Contrasts causal explanation, seams, static config and contexts with S018; no independent S assigned.",
+      "pending": "Delimit independent research question before assigning study; not automatically a second completed skill."
+    },
+    {
+      "historical_row": "0636",
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/SKILL.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "7ac5e20f09457bd6089b16512a895cd452815774",
+      "state": "inspeccion_preliminar_contenido_dependencias_pendientes",
+      "files_read": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/chart-selection-patterns.md",
+        "references/critique-lenses.md",
+        "references/decision-framing.md",
+        "references/tufte-munzner-cairo-synthesis.md",
+        "../../../../README.md (repo root)"
+      ],
+      "reason": "Useful question/form/operational workspace mechanisms; required shared and sibling dependencies not read.",
+      "pending_shared_foundations": [
+        "editorial-infographic-system.md",
+        "art-directed-interactive-visual-stories.md",
+        "meaning-preserving-visual-design-workflow.md",
+        "embedded-visualization-self-use.md",
+        "fictional-data-story-simulation.md",
+        "sensitive-geopolitical-and-humanitarian-stories.md",
+        "theory-and-principles.md",
+        "task-abstraction-and-chart-selection.md",
+        "mobile-first-responsive-visualization.md",
+        "operational-visualization-workspaces.md",
+        "domain-contextual-surfaces.md",
+        "storytelling-annotation-and-critique.md",
+        "layout-hierarchy-and-self-explanatory-ux.md",
+        "interaction-models-and-progressive-disclosure.md",
+        "implementation-design-and-tradeoffs.md"
+      ],
+      "pending_contract": "plugins/build-web-data-visualization/assets/templates/advanced-interactive-visualization-contract.md",
+      "pending_siblings": [
+        "gantt-chart-visualization",
+        "uml-and-software-architecture-visualization",
+        "scrollytelling-and-parallax-data-visualization"
+      ],
+      "other_adjacent_not_read": [
+        "geospatial-and-cartographic-visualization",
+        "accessibility-and-inclusive-visualization",
+        "data-visualization",
+        "reports-pdfs-and-slide-automation"
+      ],
+      "next_file": "plugins/build-web-data-visualization/references/foundations/task-abstraction-and-chart-selection.md",
+      "license": "No global license identified; plugin/file-specific review incomplete."
+    },
+    {
+      "historical_row": "0734",
+      "repository": "SvaraNova/skills",
+      "path": "frontend/data-visualization/SKILL.md",
+      "commit": "11500cb05b44fc01eac8537ad656006727146abb",
+      "blob": "4e8c8021f0d3b8eeb8aa5e7deac1af4da598f75b",
+      "state": "inspeccion_preliminar_contenido_dependencias_pendientes",
+      "files_read": [
+        "frontend/data-visualization/SKILL.md"
+      ],
+      "pending": [
+        "frontend/data-visualization/references/chart-selection.md",
+        "frontend/data-visualization/references/color-and-accessibility.md",
+        "frontend/data-visualization/references/dashboard-layout.md",
+        "frontend/data-visualization/references/library-recipes.md",
+        "LICENSE",
+        "README.md"
+      ],
+      "license": "MIT in frontmatter and GitHub metadata; actual LICENSE not yet read.",
+      "reason": "Distinct implementation-heavy skill with exact formatting/edge cases; not a duplicate of S020.",
+      "next_file": "frontend/data-visualization/references/chart-selection.md"
+    },
+    {
+      "historical_row": null,
+      "repository": "first-fluke/oh-my-agent",
+      "path": ".agents/skills/oma-brainstorm/SKILL.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "b4657d85c0cd7b71a685aca88fdbd0dde2874055",
+      "state": "candidato_cualificado_preliminar",
+      "files_read": [
+        ".agents/skills/oma-brainstorm/SKILL.md",
+        ".agents/skills/oma-brainstorm/resources/triz-lite.md"
+      ],
+      "reference_blob": "75a34f05169270dd34c1196cf0ddc55eb15612b4",
+      "reason": "Conditional contradiction-focused seeds may specialize functional invention; needs delta over R04/S004 and orchestration/approval separation.",
+      "pending": [
+        ".agents/skills/_shared/core/context-loading.md",
+        ".agents/skills/_shared/core/clarification-protocol.md",
+        ".agents/skills/_shared/core/quality-principles.md",
+        ".agents/skills/_shared/core/skill-routing.md",
+        ".agents/workflows/brainstorm.md",
+        "LICENSE",
+        "README.md",
+        "scope and lineage comparison to skills/oma-brainstorm and plugin variants"
+      ],
+      "next_file": ".agents/workflows/brainstorm.md",
+      "license": "MIT in GitHub metadata/search index, LICENSE not yet read.",
+      "lineage": "TRIZ-lite resource same Git blob across .agents, skills and plugin copies. Main files differ: no equivalence claim until diff. Benchmark snapshot also differs and is not efficacy evidence inspected."
+    },
+    {
+      "historical_row": null,
+      "repository": "joeseesun/qiaomu-design",
+      "path": "SKILL.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "6831d2aaee31ca6aec1da03500a7b539c1814430",
+      "state": "candidato_cualificado_preliminar_multilingue",
+      "files_read": [
+        "SKILL.md"
+      ],
+      "declared_version": "3.10.0 frontmatter, 3.9 heading",
+      "reason": "Chinese design coordinator with explicit functional contract, alternatives and realization; declares sources Anthropic, taste, impeccable, Carbon, Apple. Need examine delta rather than count as independent expertise.",
+      "pending": [
+        "references/user-preferences.md",
+        "references/style-preview.md",
+        "references/divergence-playbook.md",
+        "references/creative-prompting.md",
+        "references/chinese-typography.md",
+        "references/evolution-protocol.md",
+        "references/preflight.md",
+        "references/design-systems-catalog.md",
+        "remaining router branches, claimed donor library, preview script and dependencies",
+        "LICENSE",
+        "README.md"
+      ],
+      "next_file": "references/user-preferences.md",
+      "license": "MIT in GitHub metadata; LICENSE not yet read.",
+      "note": "Main was read in Chinese; no translation-only search inference. Four-variant/dials/bans were observed, not adopted."
+    }
+  ],
+  "complementary": [
+    {
+      "url": "https://arxiv.org/html/2610.02369v1",
+      "title": "Automating the Application of HCI Principles",
+      "authors": [
+        "Nathan Conklin",
+        "Miranda Capra",
+        "Chris North"
+      ],
+      "date": "2026-10-01",
+      "read": "Full retrieved HTML text, references and appendices; figures not separately inspected visually.",
+      "type": "Position/framework and research agenda",
+      "license": "CC BY 4.0 indicated on retrieved page",
+      "finding": "Proposes agent skills and shared task models; future library promised, no library source or comparative effectiveness study verified. Illustrative skill names are not discovered SKILL files."
+    },
+    {
+      "url": "https://ooux.com/offerings/xrayux",
+      "read": "Opened page text",
+      "type": "Official method source",
+      "finding": "Official current page describes 16 steps. Independent source says15; do not identify it with complete current ORCA. No book/course read."
+    },
+    {
+      "url": "https://d3js.org/d3-force",
+      "read": "Official module explanation read; example dataset noise skipped, visual example untested.",
+      "type": "Official documentation",
+      "finding": "Velocity Verlet and configurable forces; no empirical quality comparison."
+    },
+    {
+      "url": "https://doi.org/10.1080/01621459.1984.10478080",
+      "read": "Abstract and introductory primary extract only; not full paper.",
+      "type": "Primary research publication",
+      "finding": "Quantitative extraction accuracy is a bounded aspect of graphical perception, not general chart superiority."
+    }
+  ],
+  "equivalents": [
+    {
+      "family": "breadboarding",
+      "canonical": "rjs/shaping-skills/breadboarding/skill.md",
+      "variant": "shreyas-makes/agent-skills/product-breadboarding/SKILL.md",
+      "evidence": "Full static diff: only name and description in frontmatter differ; complete body equal.",
+      "effect": "One intellectual family; source variant outside790 does not add completed skill."
+    },
+    {
+      "family": "breadboard-reflection",
+      "canonical": "rjs/shaping-skills/breadboard-reflection/skill.md",
+      "variant": "shreyas-makes/agent-skills/product-breadboard-review/SKILL.md",
+      "evidence": "Full static diff: added frontmatter and invocation rename; remaining body equivalent.",
+      "effect": "Row0075 contextual full read, no independent completion."
+    },
+    {
+      "family": "ooux",
+      "canonical": "s1dd4rth/ooux",
+      "variant": "s1dd4rth/ooux-skill",
+      "evidence": "GitHub API301 redirect and canonical metadata.",
+      "effect": "Alias only."
+    },
+    {
+      "family": "ooux package",
+      "canonical": "source tree3 texts",
+      "variant": "ooux.skill ZIP3 entries",
+      "evidence": "Static byte/content comparison; refs equal, main differs only missing license:MIT line (final newline normalization excluded).",
+      "effect": "Distribution variant, no additional skill."
+    },
+    {
+      "family": "visualization",
+      "canonical": "NTCoding/claude-skillz/data-visualization",
+      "variant": "SvaraNova/skills/frontend/data-visualization",
+      "evidence": "Both main files read; differing workflow, code and local dependencies.",
+      "effect": "Not deduplicated; no genealogy proven."
+    }
+  ],
+  "limits": [
+    "Full790-row inventory parsed. Reproducible lexical screen in discovery_inventory_screen.json matches151 routes across a stated regex: this is not151 qualified skills or full content coverage. Earlier exploratory keyword screens were also used without treating their counts as corpus size.",
+    "No install, external execution, deployment, efficacy test, collection architecture or intellectual adoption.",
+    "No project names or private file contents sent in external research queries.",
+    "Broader discovery remains open, especially concrete functional invention and complex manipulation."
+  ],
+  "new_discovery_ids": {
+    "s1dd4rth/ooux": "D042",
+    "NTCoding/claude-skillz": "D043",
+    "first-fluke/oh-my-agent": "D044",
+    "joeseesun/qiaomu-design": "D045"
+  }
+}

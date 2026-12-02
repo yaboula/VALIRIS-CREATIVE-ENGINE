@@ -1,0 +1,1522 @@
+{
+  "date": "2026-12-02",
+  "source": "research/piece-08/08-path-register.csv",
+  "rows_parsed": 790,
+  "repositories": 36,
+  "field": "ruta",
+  "regex": "(invent|ideat|brainstorm|concept|product|architect|interaction|state-machine|visuali[sz]|information|sensemaking|art-direction|aesthetic|composition|typograph|motion|creative)",
+  "matched_routes": 151,
+  "qualification": "Lexical route screen only. Not content qualification, relevance exclusion, unique skills or final corpus.",
+  "matches": [
+    {
+      "registro": "0015",
+      "repositorio": "mblode/agent-skills",
+      "ruta": "skills/product-design/SKILL.md",
+      "ref": "main",
+      "blob_sha": "25c6c7bd03805e2d89d30be0339206353084ac4a",
+      "bytes": "11093",
+      "estudio": "S003",
+      "estado": "analisis_documental_completo"
+    },
+    {
+      "registro": "0016",
+      "repositorio": "mblode/agent-skills",
+      "ruta": "skills/typography-audit/SKILL.md",
+      "ref": "main",
+      "blob_sha": "7f58bae454f7c6fbc3a85205fdcabf8771c3cf0e",
+      "bytes": "6383",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0024",
+      "repositorio": "jakubkrehel/skills",
+      "ruta": "skills/better-motion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "dff8e63fd5a90909e356454ecdd08a247bf994e2",
+      "bytes": "14621",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0025",
+      "repositorio": "jakubkrehel/skills",
+      "ruta": "skills/better-typography/SKILL.md",
+      "ref": "main",
+      "blob_sha": "0939acbcb1bac9b3e2b6fedb708a848758b5aeaa",
+      "bytes": "11508",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0031",
+      "repositorio": "jakubkrehel/skills",
+      "ruta": "skills/state-machine/SKILL.md",
+      "ref": "main",
+      "blob_sha": "22ebdfd7168be129464b99d4e4dfba88211fdfba",
+      "bytes": "5370",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0035",
+      "repositorio": "anthropics/knowledge-work-plugins",
+      "ruta": "data/skills/data-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "409cce60f59b463a8386c83cde03dc7e70be93f3",
+      "bytes": "11051",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0044",
+      "repositorio": "anthropics/knowledge-work-plugins",
+      "ruta": "product-management/skills/competitive-brief/SKILL.md",
+      "ref": "main",
+      "blob_sha": "05ca7ec4314ec1a73a882562a364726870944cff",
+      "bytes": "14774",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0045",
+      "repositorio": "anthropics/knowledge-work-plugins",
+      "ruta": "product-management/skills/product-brainstorming/SKILL.md",
+      "ref": "main",
+      "blob_sha": "d37e2c2433179bb6b65c169b1a5261bc8ce1c955",
+      "bytes": "15944",
+      "estudio": "S004",
+      "estado": "analisis_documental_completo"
+    },
+    {
+      "registro": "0046",
+      "repositorio": "anthropics/knowledge-work-plugins",
+      "ruta": "product-management/skills/synthesize-research/SKILL.md",
+      "ref": "main",
+      "blob_sha": "37920edef38ed91481547e426dbd1505bbd0a105",
+      "bytes": "16135",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0047",
+      "repositorio": "anthropics/knowledge-work-plugins",
+      "ruta": "product-management/skills/write-spec/SKILL.md",
+      "ref": "main",
+      "blob_sha": "183cf053df391e761c21431bc0dfb791b6d52b80",
+      "bytes": "12326",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0059",
+      "repositorio": "shreyas-makes/agent-skills",
+      "ruta": "design-motion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "1fef6f12929f8e37387ba7e40489666dbd8359b2",
+      "bytes": "7665",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0072",
+      "repositorio": "shreyas-makes/agent-skills",
+      "ruta": "frontend-remotion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "101ab6a4f3bc72607aa647a1c9860cf2019f5a36",
+      "bytes": "4381",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0075",
+      "repositorio": "shreyas-makes/agent-skills",
+      "ruta": "product-breadboard-review/SKILL.md",
+      "ref": "main",
+      "blob_sha": "99ab24c038879e71725567f5b9659a8f8ba663cf",
+      "bytes": "14211",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0076",
+      "repositorio": "shreyas-makes/agent-skills",
+      "ruta": "product-breadboarding/SKILL.md",
+      "ref": "main",
+      "blob_sha": "f6a0d648de30aad84680437c0072f7f28e3cb39d",
+      "bytes": "61024",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0077",
+      "repositorio": "shreyas-makes/agent-skills",
+      "ruta": "product-framing/SKILL.md",
+      "ref": "main",
+      "blob_sha": "0390928b3add8b6f3d4e91be604f854a8c5e7177",
+      "bytes": "7388",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0078",
+      "repositorio": "shreyas-makes/agent-skills",
+      "ruta": "product-kickoff/SKILL.md",
+      "ref": "main",
+      "blob_sha": "1e4b785273ac607f11f7fa4bdb3cd6bf67c5b0f3",
+      "bytes": "4850",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0079",
+      "repositorio": "shreyas-makes/agent-skills",
+      "ruta": "product-naming/SKILL.md",
+      "ref": "main",
+      "blob_sha": "d3e5d3ea9e36558f6790aa49de579df93922d28f",
+      "bytes": "2198",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0080",
+      "repositorio": "shreyas-makes/agent-skills",
+      "ruta": "product-shaping/SKILL.md",
+      "ref": "main",
+      "blob_sha": "6455f5f5bfe3d997e9ff2335052e3f19e8f5c7d8",
+      "bytes": "23393",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0081",
+      "repositorio": "shreyas-makes/agent-skills",
+      "ruta": "product-vision/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a6443edb2bf108e583ddb339a9163dc6de05b9da",
+      "bytes": "2518",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0082",
+      "repositorio": "shreyas-makes/agent-skills",
+      "ruta": "remotion-best-practices/SKILL.md",
+      "ref": "main",
+      "blob_sha": "07bf690800fd928d8a7db695162c320bcbdffe0a",
+      "bytes": "3731",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0094",
+      "repositorio": "garrytan/gstack",
+      "ruta": "design-motion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "323a2c71f59369cf4095809b55a65f96d2afd1d4",
+      "bytes": "18392",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0100",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "agent-production-operations/SKILL.md",
+      "ref": "main",
+      "blob_sha": "54291e57a9cc1b3e69d7b8a0e58374c886839219",
+      "bytes": "18807",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0108",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-adoption/SKILL.md",
+      "ref": "main",
+      "blob_sha": "e6cedd45ecc01a125d4127270196a0f531993c5a",
+      "bytes": "6641",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0109",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-analytics-and-measurement/SKILL.md",
+      "ref": "main",
+      "blob_sha": "410fa020adf7d92f108fd25b2043d35a7997d45d",
+      "bytes": "11311",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0110",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-design-and-ux/SKILL.md",
+      "ref": "main",
+      "blob_sha": "f4a730e95e5a0cf32cc949bbc28db16e7dde9c65",
+      "bytes": "9275",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0111",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-discovery/SKILL.md",
+      "ref": "main",
+      "blob_sha": "d44d8a76367a3804c492306a6b1e3aea8966e7cf",
+      "bytes": "10621",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0112",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-experimentation/SKILL.md",
+      "ref": "main",
+      "blob_sha": "fb5b4d91693dc7a9699c2f0af7944a0a9cb2339d",
+      "bytes": "10313",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0113",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-lifecycle-learning/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a6127b29a8534ca1c36857aa5e485348fc3ed9b0",
+      "bytes": "18773",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0114",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-lifecycle/SKILL.md",
+      "ref": "main",
+      "blob_sha": "c603f77cd4b313cf6206e239a932ac208586af26",
+      "bytes": "12417",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0115",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-methodology/SKILL.md",
+      "ref": "main",
+      "blob_sha": "650d7f535854ddd9b5ec4f5f08193994489e85e8",
+      "bytes": "6177",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0116",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-operations-and-governance/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a0926b0f062cfbbc8b8e854b0603502838c746ae",
+      "bytes": "16548",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0117",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-roadmapping-and-portfolio/SKILL.md",
+      "ref": "main",
+      "blob_sha": "9e85983976891e6e3e5c8bd2168b9dea6b84bb8d",
+      "bytes": "7806",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0118",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-shaping/SKILL.md",
+      "ref": "main",
+      "blob_sha": "1fb0b1f939d02992c4adf2a73dd9cbc6178073d4",
+      "bytes": "7439",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0119",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "product-strategy/SKILL.md",
+      "ref": "main",
+      "blob_sha": "fc481d529901fb18b90361a6547c04d00776abac",
+      "bytes": "3147",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0120",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "production-excellence/SKILL.md",
+      "ref": "main",
+      "blob_sha": "b235ba66a9e2b0af85494b53f60584340f84a91e",
+      "bytes": "10645",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0121",
+      "repositorio": "magnus919/agent-skills",
+      "ruta": "production-readiness/SKILL.md",
+      "ref": "main",
+      "blob_sha": "fd8c7a3dc73ac363d86c572199065633ccb1f53c",
+      "bytes": "12960",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0127",
+      "repositorio": "hueyexe/frontend-agent-skills",
+      "ruta": "design-systems-frontend-architecture/SKILL.md",
+      "ref": "main",
+      "blob_sha": "393e5e0335e8e1c055f10a4078a2afa767003f0b",
+      "bytes": "21865",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0128",
+      "repositorio": "hueyexe/frontend-agent-skills",
+      "ruta": "interaction-patterns-components/SKILL.md",
+      "ref": "main",
+      "blob_sha": "104bbfde8aad33d80333eb78e3dd217d4152e5f7",
+      "bytes": "26703",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0129",
+      "repositorio": "hueyexe/frontend-agent-skills",
+      "ruta": "ui-visual-composition/SKILL.md",
+      "ref": "main",
+      "blob_sha": "b6b3a137ae3d76d5db19aa64061263a301f5aeb3",
+      "bytes": "25792",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0134",
+      "repositorio": "mthines/agent-skills",
+      "ruta": "skills/analysis/ideate/SKILL.md",
+      "ref": "main",
+      "blob_sha": "8bf4c527f623b289b1d4a9982381bcc04635fd28",
+      "bytes": "13445",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0144",
+      "repositorio": "Quegenx/agent-skills",
+      "ruta": "skills/architecture/system-design/SKILL.md",
+      "ref": "main",
+      "blob_sha": "9ccd9f688045240a6436c5fcd4e994bf2aea01c9",
+      "bytes": "13432",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0147",
+      "repositorio": "Quegenx/agent-skills",
+      "ruta": "skills/marketing/ad-creative/SKILL.md",
+      "ref": "main",
+      "blob_sha": "58ee7bf7d84dbf9fba1b7acae6c9f16f620d6da9",
+      "bytes": "18131",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0152",
+      "repositorio": "Quegenx/agent-skills",
+      "ruta": "skills/marketing/product-launch/SKILL.md",
+      "ref": "main",
+      "blob_sha": "94271ee0a8e01c58e138b4cb9278a0af5896511c",
+      "bytes": "5304",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0167",
+      "repositorio": "tristanmanchester/agent-skills",
+      "ruta": "nextjs-framer-motion-animations/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a7edb5d502bd518628c896c2a0ae1ab74219a2b6",
+      "bytes": "6512",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0173",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/assimovt-productskills/SKILL.md",
+      "ref": "main",
+      "blob_sha": "fbb43db96cf6a9cb8d3c43a0279f5501d0eb0254",
+      "bytes": "5739",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0180",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/creative-director/SKILL.md",
+      "ref": "main",
+      "blob_sha": "88fc081af5222f803ed39b5ffe312d4aba5a68e4",
+      "bytes": "2737",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0192",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/design-motion-principles/SKILL.md",
+      "ref": "main",
+      "blob_sha": "15a77464d33f4d2be0109c366436185228feacd2",
+      "bytes": "3847",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0204",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/fixing-motion-performance/SKILL.md",
+      "ref": "main",
+      "blob_sha": "ec4f3b73ccadf3b526efe601797606187e72b5db",
+      "bytes": "2491",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0205",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/framer-motion-skills/SKILL.md",
+      "ref": "main",
+      "blob_sha": "e39087eaa9a40a142a5d583bcc0ccf954d2cbec1",
+      "bytes": "3701",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0208",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/huashu-art-motion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "e1f064cbc382668b866d006f534134597ed349df",
+      "bytes": "3421",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0210",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/interaction-design/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a92a83575cd0a81f5c5789129a3367a960dd0cd2",
+      "bytes": "3654",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0218",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/motion-catalogue/SKILL.md",
+      "ref": "main",
+      "blob_sha": "caed3323affd3f94fbe5f4a32c4e2968b85cdf0d",
+      "bytes": "4797",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0219",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/motion-design-skill/SKILL.md",
+      "ref": "main",
+      "blob_sha": "b63e93b6c599c6a00ad550db4e06003577618240",
+      "bytes": "2979",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0220",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/motion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "093c4eeaf8ad02a88927d46f3a583783abf923d9",
+      "bytes": "3848",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0221",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/oil-motion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "be210fcaad3db8c4c92c4b111000d13d65ac8584",
+      "bytes": "3534",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0225",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/product-position/SKILL.md",
+      "ref": "main",
+      "blob_sha": "2d044f775c9833899a1b5e5e3e23ec4821c57390",
+      "bytes": "2869",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0226",
+      "repositorio": "podo/design-agent-skills",
+      "ruta": "skills/remotion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "b2016cc9354baff5cc45ded92b55fd6122d8399c",
+      "bytes": "4380",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0247",
+      "repositorio": "prangishviliAbe/agent-skills",
+      "ruta": "premium-web-motion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "eaf1f87cec6c620fe55c524d60d138a56a619397",
+      "bytes": "9802",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0258",
+      "repositorio": "github/awesome-copilot",
+      "ruta": "skills/azure-resource-visualizer/SKILL.md",
+      "ref": "main",
+      "blob_sha": "2574dd4d73d39d1b0309c738431eb4ca29850672",
+      "bytes": "9772",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0298",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "design-systems/skills/motion-system/SKILL.md",
+      "ref": "main",
+      "blob_sha": "93b767da3bf1735c18605a623601d08cefd611a6",
+      "bytes": "4515",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0309",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/animation-principles/SKILL.md",
+      "ref": "main",
+      "blob_sha": "19f40e313464c9d1452ed997cd6c20d97765a078",
+      "bytes": "1969",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0310",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/conversational-ux/SKILL.md",
+      "ref": "main",
+      "blob_sha": "17b91a3bccc6b3ff4447e7345c0915fb7f94c2a9",
+      "bytes": "7144",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0311",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/doherty-threshold/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a498ffb32a9958b2592e88af60d124fa0fd5669f",
+      "bytes": "3792",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0312",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/error-handling-ux/SKILL.md",
+      "ref": "main",
+      "blob_sha": "ed88017380523be994ab5aaed6030a2ec38bf4e6",
+      "bytes": "1950",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0313",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/feedback-patterns/SKILL.md",
+      "ref": "main",
+      "blob_sha": "0ac4222be349607f9743b663bf220a784008abce",
+      "bytes": "2118",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0314",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/fitts-law/SKILL.md",
+      "ref": "main",
+      "blob_sha": "d0131d0a4f24b8214842247d216f437f25bed545",
+      "bytes": "3535",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0315",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/form-design/SKILL.md",
+      "ref": "main",
+      "blob_sha": "7deb2a528f01ae9737408beac167e5b253a7e32b",
+      "bytes": "3992",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0316",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/gesture-patterns/SKILL.md",
+      "ref": "main",
+      "blob_sha": "67ca5cea7a2c1acb72aa3099bf643649f60d0ef9",
+      "bytes": "2003",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0317",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/hicks-law/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a1ee8c09617ce25ce79a5412d3e795bc78ed801b",
+      "bytes": "2672",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0318",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/interfaces-that-feel/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a473983a20861329b0cdcba628694c86ca6c1620",
+      "bytes": "3945",
+      "estudio": "S002",
+      "estado": "analisis_documental_completo"
+    },
+    {
+      "registro": "0319",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/jakobs-law/SKILL.md",
+      "ref": "main",
+      "blob_sha": "760c5242f64c81a6bfe18c1d61a52fe0a12fa041",
+      "bytes": "4016",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0320",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/loading-states/SKILL.md",
+      "ref": "main",
+      "blob_sha": "7a48dfaed1d2ac9489145eee15f6d2e23bb5986d",
+      "bytes": "1918",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0321",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/micro-interaction-spec/SKILL.md",
+      "ref": "main",
+      "blob_sha": "bb6b347d458abe49b110307875cf8c31d09d1c11",
+      "bytes": "1867",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0322",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/millers-law/SKILL.md",
+      "ref": "main",
+      "blob_sha": "df02ec87c54e0b1b930e18591e29a945c79936d5",
+      "bytes": "2721",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0323",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/navigation-patterns/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a6d5b53a8e945ab2e3fe052ddea09d88a34722b3",
+      "bytes": "4165",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0324",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/onboarding-design/SKILL.md",
+      "ref": "main",
+      "blob_sha": "34d12687091d0255ff040c3a005be7c4b871fbe5",
+      "bytes": "4482",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0325",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/peak-end-rule/SKILL.md",
+      "ref": "main",
+      "blob_sha": "28505b9870ed59a11d2489d6b16ca41666e81853",
+      "bytes": "4017",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0326",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/search-ux/SKILL.md",
+      "ref": "main",
+      "blob_sha": "d154ee63e407063c74fd8e8a6a386c70ee305ddb",
+      "bytes": "4341",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0327",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/serial-position-effect/SKILL.md",
+      "ref": "main",
+      "blob_sha": "d6e60411ce98099e614acf7c29ddbd222ac42b6b",
+      "bytes": "3970",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0328",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/state-machine/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a7a8c81533c8a0b66300d86682009978ea12b95b",
+      "bytes": "1952",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0329",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/teslers-law/SKILL.md",
+      "ref": "main",
+      "blob_sha": "41b246b9a33a603675241f27f1c1ba9457fe83b2",
+      "bytes": "3965",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0330",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "interaction-design/skills/zeigarnik-effect/SKILL.md",
+      "ref": "main",
+      "blob_sha": "24bb720e8e5ad5fe72305a340243ccdc90550e74",
+      "bytes": "3598",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0334",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "prototyping-testing/skills/concept-selection/SKILL.md",
+      "ref": "main",
+      "blob_sha": "26935947d5300f5497a8da3ad53d3120dfb5e4dc",
+      "bytes": "3434",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0336",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "prototyping-testing/skills/parallel-concepts/SKILL.md",
+      "ref": "main",
+      "blob_sha": "fb90ef0afec2ab12fe3bda32f8fc3d00ae04ff9f",
+      "bytes": "3714",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0341",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "ui-design/skills/aesthetic-usability/SKILL.md",
+      "ref": "main",
+      "blob_sha": "53acec80b156e0ad2d7b0c96314ef5cd1a424b2e",
+      "bytes": "2729",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0344",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "ui-design/skills/data-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "4cb7248222900ae94896bccfc9186060d8f73722",
+      "bytes": "2055",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0357",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "ui-design/skills/typography-scale/SKILL.md",
+      "ref": "main",
+      "blob_sha": "5f65c64b2b565ecad589f6fc7e56a25957e0a9d6",
+      "bytes": "1542",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0366",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "ux-strategy/skills/information-architecture/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a2900fbdaabd61f28548911a129f15f26b8a82fd",
+      "bytes": "3373",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0375",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "visual-critique/skills/critique-composition/SKILL.md",
+      "ref": "main",
+      "blob_sha": "897db579a8f7fd2ff70dbbdf4fd19bad52cadaf7",
+      "bytes": "3107",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0376",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "visual-critique/skills/critique-information-density/SKILL.md",
+      "ref": "main",
+      "blob_sha": "d9f3129974a011ec6f09fa898173f2ef9da1feca",
+      "bytes": "3412",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0377",
+      "repositorio": "Owl-Listener/designer-skills",
+      "ruta": "visual-critique/skills/critique-typography/SKILL.md",
+      "ref": "main",
+      "blob_sha": "5b59f2c1b0fe5c281c72cc52fcd7084a15045acb",
+      "bytes": "3335",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0423",
+      "repositorio": "MengTo/Skills",
+      "ruta": "agent-skills/codex/html-to-interaction-prompts/SKILL.md",
+      "ref": "main",
+      "blob_sha": "6689ce7abb55ea25597e5e3b2396a6287c65b0cc",
+      "bytes": "15114",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0447",
+      "repositorio": "MengTo/Skills",
+      "ruta": "agent-skills/game-development/build-game-inventory/SKILL.md",
+      "ref": "main",
+      "blob_sha": "f37702249f566e84486aef54ffb5a36a81624a9f",
+      "bytes": "1669",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0495",
+      "repositorio": "MengTo/Skills",
+      "ruta": "agent-skills/media/url-to-motion-design/SKILL.md",
+      "ref": "main",
+      "blob_sha": "e89f34e63abd21af539aa176530c89f741799473",
+      "bytes": "6887",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0529",
+      "repositorio": "MengTo/Skills",
+      "ruta": "agent-skills/web-design/cinematic-gsap-lenis-motion-system/SKILL.md",
+      "ref": "main",
+      "blob_sha": "1aa69da8460ce0db325765de5ff14c1d6b92960f",
+      "bytes": "17600",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0580",
+      "repositorio": "MengTo/Skills",
+      "ruta": "agent-skills/web-design/painted-product-showcase/SKILL.md",
+      "ref": "main",
+      "blob_sha": "6146f31cd697470bd28c9e71efb0d9cc7a7c1911",
+      "bytes": "2331",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0585",
+      "repositorio": "MengTo/Skills",
+      "ruta": "agent-skills/web-design/product-proof-saas/SKILL.md",
+      "ref": "main",
+      "blob_sha": "6c7381c167ddf682d6715fe5cbb1cf0960fd15d5",
+      "bytes": "4357",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0619",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/accessibility-and-inclusive-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "6cef595762177aa3aa1364037a9d417da824ae6d",
+      "bytes": "6445",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0620",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/canvas2d-data-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "349a15611f2b87336249004d41def5096a6e9667",
+      "bytes": "9187",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0621",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/d3-data-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "71d3f9ee2fe5954a5c7aaa985ac31f5847214d13",
+      "bytes": "9222",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0622",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/dashboards-and-real-time-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "6e2999c20b1503f35b46cdfb2d67d42c78baa7d6",
+      "bytes": "7702",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0623",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/data-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "c7fcf094f16ad8052825d370f3c6891f60c98a4e",
+      "bytes": "11132",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0624",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/gantt-chart-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "c6152f7fbec0d6575ff3f735f136874dc6352232",
+      "bytes": "9414",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0625",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/geospatial-and-cartographic-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "51b926ba198cf89b4776a483de5534f596a4521e",
+      "bytes": "11203",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0626",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/grammar-of-graphics-and-declarative-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "cdb6fdb6aabde83e5efa5548480c2cf7bec3ab40",
+      "bytes": "3312",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0627",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/node-link-and-diagram-layout/SKILL.md",
+      "ref": "main",
+      "blob_sha": "d608506627659ad71286b992937aff39623775db",
+      "bytes": "11360",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0628",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/react-and-nextjs-data-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "9fb78c4f7e17e82259e8ac3e234778b11f3aa14f",
+      "bytes": "12274",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0629",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/reports-pdfs-and-slide-automation/SKILL.md",
+      "ref": "main",
+      "blob_sha": "cb3d3753fa0f5afd2ddf019232b49a36fbd63b50",
+      "bytes": "8180",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0630",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/scrollytelling-and-parallax-data-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "3d861c961dd48ef0ca8ff3334b72b1f19ae855e9",
+      "bytes": "9606",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0631",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/statistical-and-uncertainty-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "4370b0a0be83ea92be56f260c23888065155f686",
+      "bytes": "2074",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0632",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/testing-data-visualizations/SKILL.md",
+      "ref": "main",
+      "blob_sha": "6804377cb3951d990730fe1858db869743fec582",
+      "bytes": "13811",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0633",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/threejs-data-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "c3dcf7f190beb323c6b13bed2b28de29c4f25a56",
+      "bytes": "12416",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0634",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/typescript-data-visualization-engineering/SKILL.md",
+      "ref": "main",
+      "blob_sha": "6eab264f8506e58f157d5457812914de159ad23e",
+      "bytes": "10273",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0635",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/uml-and-software-architecture-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "cd9afdc6cf81cc9989dec65955e1b5c344ffca86",
+      "bytes": "12309",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0636",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/SKILL.md",
+      "ref": "main",
+      "blob_sha": "7ac5e20f09457bd6089b16512a895cd452815774",
+      "bytes": "20465",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0637",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/creative-production/skills/intake/SKILL.md",
+      "ref": "main",
+      "blob_sha": "dd0a7ecc8540f898bc649978bef84530aa1f4a5f",
+      "bytes": "1367",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0638",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/creative-production/skills/produce/SKILL.md",
+      "ref": "main",
+      "blob_sha": "f1ed6c059deff3e4bb99fc1dc29409b7639831f5",
+      "bytes": "5026",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0639",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/product-design/skills/audit/SKILL.md",
+      "ref": "main",
+      "blob_sha": "16f32b81979d4db19980a26e6efe86a70906b207",
+      "bytes": "8514",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0640",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/product-design/skills/design-qa/SKILL.md",
+      "ref": "main",
+      "blob_sha": "9b904098f7ca9a4bed798afbc1b5ccea66fc7506",
+      "bytes": "12379",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0641",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/product-design/skills/get-context/SKILL.md",
+      "ref": "main",
+      "blob_sha": "be27d4a61721693ad1de3c15ae7a80e1ba523e3c",
+      "bytes": "3015",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0642",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/product-design/skills/ideate/SKILL.md",
+      "ref": "main",
+      "blob_sha": "e16f57cf4dcbdbc610a266d14a4b69270f6938c7",
+      "bytes": "12810",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0643",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/product-design/skills/image-to-code/SKILL.md",
+      "ref": "main",
+      "blob_sha": "84dd7069d8e03469a8172a487d663abf1c7b1af1",
+      "bytes": "9852",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0644",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/product-design/skills/index/SKILL.md",
+      "ref": "main",
+      "blob_sha": "32b04b0d9cc476144a391e89e6ad7e88284ecfe2",
+      "bytes": "9967",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0645",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/product-design/skills/research/SKILL.md",
+      "ref": "main",
+      "blob_sha": "a904833cea9775c2a40d2f76a4fe0316520713e7",
+      "bytes": "3394",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0646",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/product-design/skills/share/SKILL.md",
+      "ref": "main",
+      "blob_sha": "66d0eb37877c02500e22c658c6e4b8577d401668",
+      "bytes": "2253",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0647",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/product-design/skills/url-to-code/SKILL.md",
+      "ref": "main",
+      "blob_sha": "b0fade2f245aec5582b29eeb6ed5dc9cadc2592c",
+      "bytes": "7537",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0648",
+      "repositorio": "openai/plugins",
+      "ruta": "plugins/product-design/skills/user-context/SKILL.md",
+      "ref": "main",
+      "blob_sha": "0faf6430432696d80de1d54c490de954d3fff6eb",
+      "bytes": "6088",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0651",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/agent-meta/architecture-designer/SKILL.md",
+      "ref": "main",
+      "blob_sha": "c3014c38d71393a886a2c3b84fe8c347e33abe45",
+      "bytes": "4750",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0667",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/animation-webgl/microinteractions/SKILL.md",
+      "ref": "main",
+      "blob_sha": "38ea3e5ae315d464bd8b21b6c27b5354a2ad6c16",
+      "bytes": "15227",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0668",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/animation-webgl/motion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "9a24664ab017435bcedc2d76f87da2f0210f4eb0",
+      "bytes": "6169",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0672",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/animation-webgl/pixijs-2d/pixijs-core-concepts/SKILL.md",
+      "ref": "main",
+      "blob_sha": "869f1db86c8da321d78512afe1a9a9189f191e49",
+      "bytes": "6642",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0687",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/creative-web-design/creative-interactions/SKILL.md",
+      "ref": "main",
+      "blob_sha": "220f1a3c51681a724f8203adaae8a0b33b1e269b",
+      "bytes": "8454",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0688",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/creative-web-design/creative-library-selector/SKILL.md",
+      "ref": "main",
+      "blob_sha": "2cbb2ef1b69852bb7d837c2032baa7357316a2c3",
+      "bytes": "14391",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0689",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/creative-web-design/creative-motion-scroll/SKILL.md",
+      "ref": "main",
+      "blob_sha": "20ec86d2aa9a8bce7ddde96254d29d7010f21f78",
+      "bytes": "13073",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0690",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/creative-web-design/creative-web-orchestrator/SKILL.md",
+      "ref": "main",
+      "blob_sha": "bd1f026b07421af75b645f3e088f65a027514072",
+      "bytes": "14965",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0691",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/creative-web-design/creative-web-performance/SKILL.md",
+      "ref": "main",
+      "blob_sha": "4cc48e529b4c5ddcb544c12a4ec19120956c4c95",
+      "bytes": "10458",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0692",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/creative-web-design/creative-webgl-shaders/SKILL.md",
+      "ref": "main",
+      "blob_sha": "5281fd641f7c3bffd41b42b651b60a3fa2c116d1",
+      "bytes": "13123",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0696",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/design-ux/product-architecture/SKILL.md",
+      "ref": "main",
+      "blob_sha": "339a1d7e77f6dd18a0eabce8750e6559223c4864",
+      "bytes": "16437",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0701",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/design-ux/web-typography/SKILL.md",
+      "ref": "main",
+      "blob_sha": "275761a8e1ca0714140a3562c16cb9f16dd9b670",
+      "bytes": "18110",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0702",
+      "repositorio": "Emmraan/agent-skills",
+      "ruta": "skills/devops-cloud/saas-production-engineering/SKILL.md",
+      "ref": "main",
+      "blob_sha": "fed4dc8971cfebbdcf129d939dc38d00b1a3a772",
+      "bytes": "16122",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0732",
+      "repositorio": "SvaraNova/skills",
+      "ruta": "claude-design/motion-video/SKILL.md",
+      "ref": "main",
+      "blob_sha": "40768bb5d8d260db7ceb5bc792f4bedb6b4e91e7",
+      "bytes": "9140",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0734",
+      "repositorio": "SvaraNova/skills",
+      "ruta": "frontend/data-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "4e8c8021f0d3b8eeb8aa5e7deac1af4da598f75b",
+      "bytes": "15501",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0736",
+      "repositorio": "SvaraNova/skills",
+      "ruta": "frontend/web-motion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "d1c3b2a06a8711843996874627604cfa8b949378",
+      "bytes": "14466",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0746",
+      "repositorio": "jpoindexter/design-and-ai-skills",
+      "ruta": "ai-engineering-skills/production-failure-modes-and-tradeoffs/SKILL.md",
+      "ref": "main",
+      "blob_sha": "aa1378b7fb3786e947985311ce07b3038b76d466",
+      "bytes": "25964",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0748",
+      "repositorio": "jpoindexter/design-and-ai-skills",
+      "ruta": "ai-engineering-skills/rag-architecture/SKILL.md",
+      "ref": "main",
+      "blob_sha": "20eeb3dae9c0fb588649fcebbc25e8e8ad457a01",
+      "bytes": "25181",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0755",
+      "repositorio": "jpoindexter/design-and-ai-skills",
+      "ruta": "design-system-skills/data-visualization/SKILL.md",
+      "ref": "main",
+      "blob_sha": "c17d731b8798f75258fcc88f9f8450ca751ed7dc",
+      "bytes": "21011",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0766",
+      "repositorio": "jpoindexter/design-and-ai-skills",
+      "ruta": "design-system-skills/information-architecture-and-navigation/SKILL.md",
+      "ref": "main",
+      "blob_sha": "1601628bc8bb1a0ee834084bcee911c8c7330098",
+      "bytes": "23795",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0767",
+      "repositorio": "jpoindexter/design-and-ai-skills",
+      "ruta": "design-system-skills/interaction-and-motion/SKILL.md",
+      "ref": "main",
+      "blob_sha": "b3f166a331e72b76f7e98285eb61307b2a5cbdd7",
+      "bytes": "15312",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0775",
+      "repositorio": "jpoindexter/design-and-ai-skills",
+      "ruta": "design-system-skills/ios-typography/SKILL.md",
+      "ref": "main",
+      "blob_sha": "6a967f49c5ba51b1ad1860ada37ae3256ec1b576",
+      "bytes": "6162",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0779",
+      "repositorio": "jpoindexter/design-and-ai-skills",
+      "ruta": "design-system-skills/layout-and-composition/SKILL.md",
+      "ref": "main",
+      "blob_sha": "0db76d67d46ed1fff8aa6377bae9ff4988e194ad",
+      "bytes": "22438",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    },
+    {
+      "registro": "0786",
+      "repositorio": "jpoindexter/design-and-ai-skills",
+      "ruta": "design-system-skills/typography-system/SKILL.md",
+      "ref": "main",
+      "blob_sha": "dba2efcf29844114112baea8a0cac1fb71c2f850",
+      "bytes": "19585",
+      "estudio": "",
+      "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+    }
+  ]
+}

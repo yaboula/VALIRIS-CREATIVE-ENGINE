@@ -1,4 +1,7 @@
 # P08 — Registro de candidatos reconciliado, no corpus cerrado
+
+**Nota de continuidad, 2026-12-02:** el contenido siguiente se conserva como registro histórico de preparación. El estado vigente, las adiciones D042–D045 y las versiones estudiadas se consultan en [reconciliación 03](14-candidate-reconciliation.md) y [checkpoint 03](17-study-checkpoint.md). D032–D041 ya figuran en la verificación C histórica; no se renumeran.
+
 Fecha: 2026-12-01. [Sondeo original](02-discovery-seeds.md), [auditoría y protocolo](03-study-preparation.md). Fuente adicional: informe de investigación avanzada «Habilidades de diseño e interfaces descubiertas» (14 entradas nominales en conversación). 22 semillas + 14 entradas - 5 coincidencias nominales = 31 registros de descubrimiento; NO son 31 skills independientes. Colecciones, agregadores, variantes y subskills pueden solaparse. Las URLs de entradas nuevas son rutas/repositories indicados por el informe; no verificados independientemente en esta preparación. Ninguna entrada está adoptada, analizada, ni se ha confirmado licencia, versión o ruta para esta fase. Mantener todos los candidatos hasta exclusión justificada.
  
 | ID de descubrimiento | Fuente/pista | Interés a comprobar | Procedencia | Estado |
@@ -43,3 +46,4 @@ Cada fila: ID canónico, IDs D de origen, repo, ruta, commit/versión, licencia/
  
 ## Cursor de continuidad
 Investigación iniciada por autorización del propietario; ver [verificación A](05-tree-verification-a.md), [B](06-tree-verification-b.md), [C](07-tree-verification-c.md), incluyendo nuevas pistas D032–D041. La selección definitiva y la revisión de linaje siguen pendientes. Continuar desde el [punto de continuidad 02](10-study-checkpoint.md). Guardar siguiente unidad/archivo y último commit en cada checkpoint. No microaprobaciones, no trabajo en segundo plano, no síntesis ni diseño P08 antes de reconciliar el corpus.
+

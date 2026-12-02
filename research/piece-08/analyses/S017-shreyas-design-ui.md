@@ -89,7 +89,7 @@ La precisión de estos contrastes importa más que reemplazar una lista de núme
 
 **Escenario y mecanismo:** una dirección puede depender de una diferencia de jerarquía, una alineación numérica o una relación texto–control. Examinar qué cambia mientras carga una fuente, cuando se usa un respaldo, con cifras distintas, aumento de texto o medidas estrechas. Separar lo semánticamente estable de lo expresivamente variable; ajustar familia, métricas, espacio y composición sin fingir identidad de apariencia.
 
-**Contribución potencial:** profundiza una condición material de S010-K03/K08 y S001-K06: no basta declarar una familia o token; su sustitución puede alterar la relación que la concepción necesita comunicar. Es oficio de realización, no algoritmo de belleza ni obligación de una escala modular.
+**Contribución potencial:** profundiza una condición material de S010-K02/K08 y S001-K06: no basta declarar una familia o token; su sustitución puede alterar la relación que la concepción necesita comunicar. Es oficio de realización, no algoritmo de belleza ni obligación de una escala modular.
 
 **Ejemplo original:** un comparador de grabaciones muestra tiempos y marcas de procedencia en dos columnas. Cifras tabulares y una fuente de respaldo compatible pueden mantener comparable el tiempo cuando cambia de 09:59 a 10:00, sin que el control de escucha salte o se confunda la correspondencia; títulos extensos pueden reordenar espacio conservando la identidad de cada grabación.
 
