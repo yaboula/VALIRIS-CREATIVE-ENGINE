@@ -1,0 +1,15 @@
+# Decisión — Creative Engine como colección de skills
+Fecha: 2026-12-02. El propietario establece explícitamente que Creative Engine será una colección, no una sola skill, para preservar la profundidad y los detalles del conocimiento especializado. Solicita además cerrar P07 y hablar de P08.
+
+## Decisión vigente
+- La implementación de VALIRIS Creative Engine será una colección de skills especializadas y coordinadas. La forma de colección está decidida; el número de skills, las fronteras entre ellas, los recursos de conocimiento, las dependencias, la selección y coordinación, el contexto compartido y la forma de uso quedan por deliberar.
+- Las ocho responsabilidades de concepción son dimensiones del trabajo creativo, no un número de módulos obligatorio. No se impone automáticamente una skill por responsabilidad, una secuencia rígida, un orquestador, agentes independientes ni carga simultánea de todos los archivos. Preservar profundidad sin perder coherencia global, decisiones de producto ni autonomía local. La arquitectura concreta deberá poder justificarse y comprobarse.
+- [P07-v1.0](piece-07/06-p07-operational-closure.md) cerrada operativamente por decisión del propietario, con contrato candidato íntegro. P01–P07 cerradas, no superioridad creativa demostrada.
+- La v0.1 global monolítica permanece como antecedente suspendido. No reactivarla ni convertir concatenación de contratos en arquitectura final.
+- Creative Behavior continúa independiente en pausa. Realization Engine continúa responsabilidad distinta; conservar su patrimonio de conocimiento sin introducir realización gráfica/técnica en la concepción.
+- P08 se abre a deliberación con el propietario antes de continuar estudios: [programa](piece-08/01-research-program.md), [punto de continuidad 02](piece-08/10-study-checkpoint.md). 790 rutas candidatas, no corpus definitivo; 10 expedientes documentados, 9 completos y 1 con ejemplos parcialmente examinados; 64 formulaciones candidatas, ninguna adoptada. No se altera registro ni se cierra investigación. Las cifras no son evidencia de capacidades nuevas.
+- Cuestión a deliberar: distinguir investigación de fuentes externas, patrimonio intelectual resultante y responsabilidad operativa P08. Con la forma de colección aprobada, P08 podría servir como especialización transversal que alimenta otras skills o como una responsabilidad propia; no decidirlo anticipadamente. Conservar el propósito de investigación exhaustiva del corpus pertinente, sin equiparar rutas a unidades independientes. No reducir profundidad ni ampliar corpus sin razón.
+- Interpretación registrada: «s07» y «s08» designan las responsabilidades P07 y P08, no los expedientes externos S007 y S008.
+
+## Estado
+Decisiones de arquitectura de alto nivel y cierre P07 aprobadas. P08 pendiente de conversación, investigación conservada en su último checkpoint. Ninguna nueva implementación, adopción o validación. La integración de ocho responsabilidades sigue aplazada hasta concluir deliberación y construcción P08.
