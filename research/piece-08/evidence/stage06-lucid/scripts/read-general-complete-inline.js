@@ -1,0 +1,15 @@
+const generator='yukRLQ~pNoIE';
+const before=skills.mindmaps.read(generator);
+const beforeRows=skills.data.getCollection('gm0jKcIShujyF8haV++on0r+U30=_b');
+const collapsed=[];function scan(n){if(n.collapsed)collapsed.push(n.id);n.children.forEach(scan)}scan(before.root);
+skills.mindmaps.expandAll(generator);
+const read=JSON.parse(JSON.stringify(await skills.basecanvasediting.read({blockProperties:['Link','BoundingBox','Note']})));
+const map=read.pages.find(p=>p.id==='page1').data.mindMaps.find(m=>m.generatorId===generator);
+const nodes=[map.rootNode,...map.nodes].map(n=>{const style=JSON.parse(JSON.stringify(skills.text.getItemTextStyle(n.id)));const inline_links=style.textAreaStyleDetails.flatMap(a=>(a.linkRanges||[]).map(l=>({text_area:a.key,...l})));return {canvasId:n.id,rowId:JSON.parse(n.collectionPrimaryKey),childrenIds:n.childrenIds||[],text:n.label,link:n.properties?.Link||null,inline_links,note:n.properties?.Note||null,bounds:n.properties?.BoundingBox||null};});
+for(const id of collapsed)skills.mindmaps.collapse(generator,id);
+const after=skills.mindmaps.read(generator);
+const afterRows=skills.data.getCollection('gm0jKcIShujyF8haV++on0r+U30=_b');
+const sameTree=JSON.stringify(before)===JSON.stringify(after),sameRows=JSON.stringify(beforeRows)===JSON.stringify(afterRows);
+if(!sameTree||!sameRows)throw Error('Restoration did not preserve tree and rows');
+const validation=await skills.basecanvasediting.validateCanvas({itemIds:[generator],validators:['textOverflow','textContrast']});
+return {nodes,expandedNodeCount:nodes.length,collapsedIdsRestored:collapsed,treeExactlyRestored:sameTree,rowsExactlyRestored:sameRows,validation};

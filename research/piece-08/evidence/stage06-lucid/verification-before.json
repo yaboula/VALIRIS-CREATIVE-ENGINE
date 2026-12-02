@@ -1,6 +1,8 @@
 {
   "finding": "H05",
   "phase": "before",
+  "scope": "Documentary and structural reproducibility checks; visual inspection and functional navigation are assessed separately.",
+  "finding_closure_not_decided_by_this_script": true,
   "passed": true,
   "checks": [
     {
@@ -21,6 +23,15 @@
       ],
       "missing_parents": [],
       "cycle_entries": []
+    },
+    {
+      "check": "general/before: complete inline-link readback",
+      "passed": true
+    },
+    {
+      "check": "general/before: inline scope agrees with complete node readback",
+      "passed": true,
+      "difference_ids": []
     },
     {
       "check": "general/before: full canvas/row identity crosswalk",
@@ -61,6 +72,15 @@
     {
       "check": "atlas/before: one map in semantic page",
       "passed": true
+    },
+    {
+      "check": "atlas/before: complete inline-link readback",
+      "passed": true
+    },
+    {
+      "check": "atlas/before: inline scope agrees with complete node readback",
+      "passed": true,
+      "difference_ids": []
     },
     {
       "check": "atlas/before: full canvas/row identity crosswalk",
@@ -115,18 +135,37 @@
     "Offline evidence comparison; no claim that live Lucid remains unchanged after these snapshots.",
     "Counts, hashes and graph checks do not establish intellectual sufficiency or visual legibility.",
     "Actual visual inspection and functional navigation are recorded separately.",
-    "Baseline links cover block Link properties. Final readbacks additionally preserve inline hyperlink inventories."
+    "Baseline and final link inventories include both block Link properties and text hyperlinks, with source scope recorded."
   ],
   "input_sha256": {
-    "raw/atlas-before-authoritative-tree.json": "03f877ffed616bb0322e7147734e5566c515dea6ea5049e3aae7dd77dc454598",
+    "../../consolidated/creative/accion-continuidad.md": "392f0f51875561790839d8b1a19716fdbce24a11718b6e19f3791d3b90f5b686",
+    "../../consolidated/creative/creacion-compartida.md": "96213afdcd8de07a0f32e3bb3e7e5d185d864edf412de7e5f7edd9c24e9da680",
+    "../../consolidated/creative/expresion-significado.md": "44fc64a6cb0f23dee8be65cb0471399a1a1ab7dc798d36e9d1a6f6bcd7267dc1",
+    "../../consolidated/creative/incertidumbre-decisiones.md": "5ba930212c9fd036cff041b769237e5f5ca35b2c3f50af02b45d14a754cfe2d8",
+    "../../consolidated/creative/juicio-evidencia.md": "b3fd2aadd3030635a88cd9d92eb8faf558de6b25cfadf04a39c106faa8492841",
+    "../../consolidated/creative/juicio-referencias.md": "6039c2764237a9f0bdc331b5e4d69440c0ff915cb9a5fa1e7ef12648f819e673",
+    "../../consolidated/creative/lenguaje-composicion.md": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8",
+    "../../consolidated/creative/observacion-transformacion.md": "66d46a7956c50a906b1e38f706518442ef6a48f43cb665f4779d57d846771483",
+    "../../consolidated/creative/operaciones-construcciones.md": "418d5bacb146f14ecdac908e31435bd15b0124e5ded568a48e910cb40a61bfbd",
+    "../../consolidated/creative/realidades-relaciones.md": "a217bdd53c197c0cfd9e3091f5f56e96f037daa064ce755b2c3f5ecbe1954be1",
+    "../../consolidated/creative/representaciones-razonamiento.md": "80656b16355636caf4dde48f473d163ba029f6b48de39fb4ddeedf44a52519cf",
+    "../../consolidated/creative/tiempo-memoria.md": "b061a1ac1891a98f59b3d1fb12363d38e53f8abd544df9821989bcf1de4b36f7",
+    "../../consolidated/creative/transformacion-funcional.md": "9b207f6fb9da9efec0dbf3b7b6f01a3c8052acbd10ca59cc8b34234ddc8ea573",
+    "../../consolidated/realization/01-material-form-and-identity.md": "af4ee59e36512b33fa24cf507cc72893805775f499ceebe39492331fdd683d81",
+    "../../consolidated/realization/02-time-sound-and-expressive-development.md": "2f936d75e24fc8d1536f213ffb04042d74d43a4baf9e6236e4ad9181aa0a5039",
+    "../../consolidated/realization/03-operations-state-and-continuity.md": "fab90a63697cb0165f636e395f1c372a11e86500baeab054ff26d2b21cba1ccc",
+    "../../consolidated/realization/04-representations-and-computation.md": "db8dac2442ffabee3919ea478d2d7194701823f91fb7c6a400f53567266962f2",
+    "../../consolidated/realization/05-shared-agency.md": "93a952765f258a1f99d516ca192e7f3457b4167949d3b19c8cd73cfed9cff897",
+    "../../consolidated/realization/06-material-evidence-and-craft-judgment.md": "db078a9292b38d6c8c8e738e9c4ec950db73ce8df7092ada3408a0ed23fc188a",
+    "../34-intellectual-map-specification.json": "f54461e6ed727144613eafdc514a9492c2a40980cfcf393663d65fca8707a8b1",
+    "../37-unit-manifest.json": "30b051cf65c00e6f043cc72ea48590f99ea2860a12b4a7d08f653263f0aa9085",
     "raw/atlas-before-fetch-fragments.json": "3900ffd918d1f008736231aa7db8c6428a2f45c2ba9078d14957241b4ba33789",
-    "raw/atlas-before-metadata.json": "3a560d8ed690125cbba56d05cfef2682e1a2f0ae671a9630aa243dce5dafeefa",
+    "raw/atlas-before-inline-readback.json": "34ec60e1e51c00e1f6cb56e0691600baaa65b36dafb0868509433a912689b5e6",
     "raw/atlas-before-row-data.json": "fd0c1d926c2cc71d2ad8e9db0c5816b3bd2c50d331ad1b48a2d6631eda07f5ae",
     "raw/atlas-before-semantic.json": "cc865f70e5db1516faf7277bebd96b81b557170f9b55689585c1530ca03d766f",
-    "raw/general-after-restoration-metadata.json": "68528dc3fc82ceafc9af1114ab5c93a33a26961b3de674e5a8f8fd356ec4d630",
-    "raw/general-before-authoritative-tree.json": "1607db2e3fca7b1610fabe409d4ec7977f307029c3bd368bf4d7e3c235bc508e",
     "raw/general-before-full-readback.json": "1bec7161327606f0bf2249f61a7ded47b501a0cc49ad44c11361ba8f12dc88bf",
-    "raw/general-before-metadata.json": "0b2c90447d926e780b8326be59fc55829f55d8b7e9914a8833887c9bca91730c",
-    "raw/general-before-row-data.json": "fc869a4c00e91eb4e8108ff0d994d6d85195453fb8a77c9745cccf0f843ef6aa"
+    "raw/general-before-inline-readback.json": "17eeb1739c4bfd60139ffc42fa53096d8ac6755883a7029055de6fecbf478f1f",
+    "raw/general-before-row-data.json": "fc869a4c00e91eb4e8108ff0d994d6d85195453fb8a77c9745cccf0f843ef6aa",
+    "verify_lucid_readback.py": "f7989be5a89e0dc461c96800864fffa50f4c9f18b20e960c17d4b65d5f20b893"
   }
 }

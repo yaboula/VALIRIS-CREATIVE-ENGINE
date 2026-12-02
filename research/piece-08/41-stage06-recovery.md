@@ -8,6 +8,8 @@ Fecha: 2026-12-02, Europe/Madrid. Este registro se inicia al recuperar una conve
 
 GitHub, el listado de referencias Git y la copia obtenida por `git clone` coincidieron: la única rama visible era `main`, en `2e79471417775433cb6a2e09d4653fe6c0dfa5e7`, árbol `a8f4e5bb85d15de35cc6642307f6e667f835f91b`. No había commits posteriores alcanzables desde las referencias publicadas ni solicitudes de integración. El árbol contenía 220 archivos. No se interpreta esta observación como prueba de inexistencia de objetos remotos inalcanzables o de trabajo fuera de los espacios accesibles.
 
+Las respuestas iniciales de ramas, commits recientes y árbol se conservan en [initial-remote-state.json](evidence/stage06-recovery/initial-remote-state.json), con las consultas de origen y los límites de esa captura. Ese archivo conserva evidencia recibida al comenzar; no sustituye la observación inicial por una consulta posterior a nuestras publicaciones.
+
 La [continuidad 39](39-stage06-checkpoint.md) conservaba la entrega de etapa 05 y situaba la auditoría en el futuro. Ese documento permanece como registro histórico de su momento; el encargo 40 y esta continuidad describen la etapa posterior. La auditoría independiente ya se había efectuado y su dictamen era favorable condicionado.
 
 ## 2. Trabajo local anterior efectivamente recuperado

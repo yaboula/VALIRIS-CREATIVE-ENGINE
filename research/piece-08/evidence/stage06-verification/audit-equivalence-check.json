@@ -1,7 +1,7 @@
 {
   "schema": "valiris-stage06-audit-equivalence-check-v1",
   "audited_commit": "2e79471417775433cb6a2e09d4653fe6c0dfa5e7",
-  "executed_at_utc": "2026-12-02T18:20:44.750809+00:00",
+  "executed_at_utc": "2026-12-02T18:36:28.729624+00:00",
   "script": {
     "path": "research/piece-08/evidence/stage06-verification/verify_audit_equivalence.py",
     "sha256": "2c4c1f966abcde1bf154750bd0ac8e84d7dd8df22840c8729bc5ac0c8ed6dc67"
@@ -55,7 +55,7 @@
     "Equality of stored data does not re-audit the independent judgments or convert them into a new verdict.",
     "No rendering, user interaction, remote retrieval or source beyond the two preserved original files is examined."
   ],
-  "worktree_head_at_execution": "5bf86f782705a3f7e39b7a09687cf49b06e4f1e7",
+  "worktree_head_at_execution": "628e246116ed437b4b101376a3d3df0e0fb947bf",
   "comparison": {
     "embedded_json_source_bytes": 4311760,
     "embedded_json_source_sha256": "77937722727b12025e164c874cec769cbeb7c50f0a163c7a0c097941b39e1e3c",

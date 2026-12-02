@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -18,9 +19,11 @@ HERE = Path(__file__).resolve().parent
 EVIDENCE = HERE.parent
 REPO = HERE.parents[3]
 CHECKS: list[dict] = []
+INPUT_PATHS: set[Path] = {Path(__file__).resolve()}
 
 
 def load(path: Path):
+    INPUT_PATHS.add(path.resolve())
     return json.loads(path.read_text(encoding="utf-8"))
 
 
@@ -72,6 +75,21 @@ def semantic_atlas_baseline():
 def readback(doc: str, phase: str, row_data: dict):
     path = HERE / "raw" / f"{doc}-{phase}-full-readback.json"
     nodes = (load(path)["nodes"] if path.exists() else semantic_atlas_baseline())
+    inline_path = HERE / "raw" / f"{doc}-{phase}-inline-readback.json"
+    if inline_path.exists():
+        inline_nodes = load(inline_path)["nodes"]
+        inline_by_id = {n["rowId"]: n for n in inline_nodes}
+        check(f"{doc}/{phase}: complete inline-link readback", len(inline_by_id) == len(row_data)
+              and set(inline_by_id) == set(row_data))
+        inline_mismatches = []
+        for n in nodes:
+            other = inline_by_id[n["rowId"]]
+            if not (n["text"] == other["text"] and n.get("link") == other.get("link")
+                    and n["childrenIds"] == other["childrenIds"]):
+                inline_mismatches.append(n["rowId"])
+            n["inline_links"] = other["inline_links"]
+        check(f"{doc}/{phase}: inline scope agrees with complete node readback",
+              not inline_mismatches, difference_ids=inline_mismatches)
     cross = {n["canvasId"]: n["rowId"] for n in nodes}
     by_row = {n["rowId"]: n for n in nodes}
     parents, unknown, repeated_parents = {}, [], []
@@ -97,6 +115,7 @@ def readback(doc: str, phase: str, row_data: dict):
           and not unknown and not repeated_parents, differences=mismatches,
           unknown_children=unknown, repeated_parent_assignments=repeated_parents)
     return {key: {**row_data[key], "canvasId": n["canvasId"],
+                  "childrenIds": n["childrenIds"],
                   "link": n.get("link"), "inline_links": n.get("inline_links")}
             for key, n in by_row.items() if key in row_data}
 
@@ -122,6 +141,8 @@ def atlas_spec_check(actual: dict, expected_changes=None):
     missing_locators = []
     for unit in units:
         file = REPO / unit["path"]
+        if file.exists():
+            INPUT_PATHS.add(file.resolve())
         if not file.exists() or ('id="' + unit["anchor"] + '"') not in file.read_text(encoding="utf-8"):
             missing_locators.append(unit["id"])
     check("atlas: 53 CE, 42 RE, 8 EN and 151 total", (len(ce), len(re_ids), len(en), len(actual)) == (53, 42, 8, 151),
@@ -148,6 +169,13 @@ def tree_nodes(doc: str, phase: str):
 
 def compare_trees(doc: str, phase: str, expected_changes: dict):
     original, actual = tree_nodes(doc, "before"), tree_nodes(doc, phase)
+    raw_before = load(HERE / "raw" / f"{doc}-before-authoritative-tree.json")
+    raw_after = load(HERE / "raw" / f"{doc}-{phase}-authoritative-tree.json")
+    settings_before = raw_before.get("map", raw_before)
+    settings_after = raw_after.get("map", raw_after)
+    check(f"{doc}/{phase}: generator orientation and position preserved",
+          all(settings_before.get(k) == settings_after.get(k)
+              for k in ("generatorId", "orientation", "position")))
     permitted = {n["canvas_id"]: n for n in expected_changes.get(doc, [])}
     mismatches = []
     for key in sorted(set(original) | set(actual)):
@@ -157,9 +185,11 @@ def compare_trees(doc: str, phase: str, expected_changes: dict):
             continue
         if a.get("parentId") != b.get("parentId") or a.get("collapsed") != b.get("collapsed"):
             mismatches.append(key)
+        if a.get("side") != b.get("side") or a.get("color") != b.get("color"):
+            mismatches.append(key)
         if b.get("text") != permitted.get(key, {}).get("after_text", a.get("text")):
             mismatches.append(key)
-    check(f"{doc}/{phase}: all node identities, parents, collapse and allowed texts preserved",
+    check(f"{doc}/{phase}: all node identities, parents, collapse, side, color and allowed texts preserved",
           not mismatches, mismatch_ids=sorted(set(mismatches)),
           collapsed_before=sum(n.get("collapsed", False) for n in original.values()),
           collapsed_after=sum(n.get("collapsed", False) for n in actual.values()))
@@ -210,7 +240,7 @@ def main():
                     item["text"] = change["after_text"]
                 if "after_link" in change:
                     item["link"] = change["after_link"]
-            keys = ("id", "text", "parentId", "canvasId", "link")
+            keys = ("id", "text", "parentId", "canvasId", "childrenIds", "link", "inline_links")
             difference = [k for k in sorted(set(actual) | set(expected))
                           if {f: actual.get(k, {}).get(f) for f in keys}
                           != {f: expected.get(k, {}).get(f) for f in keys}]
@@ -222,18 +252,54 @@ def main():
             if phase == "reload":
                 previous = readback(doc, "after", rows(doc, "after"))
                 check(f"{doc}: second readback matches published content and links", actual == previous)
+                final_meta = load(HERE / "raw" / f"{doc}-after-metadata.json")
+                start_meta = load(HERE / "raw" / f"{doc}-reload-start-metadata.json")
+                end_meta = load(HERE / "raw" / f"{doc}-reload-metadata.json")
+                check(f"{doc}: identical persisted revision across reload acquisition",
+                      all(final_meta.get(k) == start_meta.get(k) == end_meta.get(k)
+                          for k in ("documentId", "title", "pageCount", "version")),
+                      final_version=final_meta["version"], start_version=start_meta["version"],
+                      end_version=end_meta["version"])
+                if doc == "general":
+                    combined = load(HERE / "raw" / "general-reload-full-readback.json")
+                    visible = load(HERE / "raw" / "general-reload-visible-readback.json")["nodes"]
+                    visible_by_id = {n["rowId"]: n for n in visible}
+                    prior = {n["rowId"]: n for n in load(HERE / "raw" / "general-after-full-readback.json")["nodes"]}
+                    reference_errors = []
+                    fresh_count = reused_count = 0
+                    for n in combined["nodes"]:
+                        if n["rowId"] in visible_by_id:
+                            fresh_count += 1
+                            source = visible_by_id[n["rowId"]]
+                            mode = "fresh_materialized"
+                        else:
+                            reused_count += 1
+                            source = prior[n["rowId"]]
+                            mode = "prior_complete_read_same_revision"
+                        if (n.get("link_read_mode") != mode or n.get("link") != source.get("link")
+                                or n.get("inline_links") != source.get("inline_links")):
+                            reference_errors.append(n["rowId"])
+                    check("general: hidden-link references explicit and valid at identical revision",
+                          not reference_errors and fresh_count == len(visible_by_id)
+                          and fresh_count + reused_count == len(actual)
+                          and combined["version"] == final_meta["version"] == end_meta["version"],
+                          fresh_materialized=fresh_count, prior_full_same_revision=reused_count,
+                          invalid_reference_ids=reference_errors)
             baseline_links = {k: v["link"] for k, v in baselines[doc].items() if v["link"]}
             observed_links = {k: v["link"] for k, v in actual.items() if v["link"]}
             check(f"{doc}/{phase}: reciprocal map link preserved",
                   observed_links.get("ElMRqXrZBZCi" if doc == "general" else "general-map")
                   == baseline_links.get("ElMRqXrZBZCi" if doc == "general" else "general-map"))
-    result = {"finding": "H05", "phase": phase, "passed": all(c["passed"] for c in CHECKS),
+    result = {"finding": "H05", "phase": phase,
+              "scope": "Documentary and structural reproducibility checks; visual inspection and functional navigation are assessed separately.",
+              "finding_closure_not_decided_by_this_script": True,
+              "passed": all(c["passed"] for c in CHECKS),
               "checks": CHECKS,
               "limits": ["Offline evidence comparison; no claim that live Lucid remains unchanged after these snapshots.",
                          "Counts, hashes and graph checks do not establish intellectual sufficiency or visual legibility.",
                          "Actual visual inspection and functional navigation are recorded separately.",
-                         "Baseline links cover block Link properties. Final readbacks additionally preserve inline hyperlink inventories."],
-              "input_sha256": {str(p.relative_to(HERE)): digest(p) for p in sorted((HERE / "raw").glob("*.json"))}}
+                         "Baseline and final link inventories include both block Link properties and text hyperlinks, with source scope recorded."],
+              "input_sha256": {os.path.relpath(p, HERE): digest(p) for p in sorted(INPUT_PATHS)}}
     output = json.dumps(result, ensure_ascii=False, indent=2) + "\n"
     if args.output:
         args.output.write_text(output, encoding="utf-8")
