@@ -2,6 +2,8 @@
 
 Fecha: 2026-12-02, Europe/Madrid. Este registro se inicia al recuperar una conversación interrumpida por su límite de longitud. Continúa el [mandato original de resolución](40-stage06-resolution-mandate.md), recuperado íntegramente; no inicia otra investigación, consolidación o auditoría integral. **P08 permanece abierta.**
 
+**Continuación de este checkpoint:** el [registro 42](42-stage06-findings-resolution.md) desarrolla la resolución por hallazgo y el [informe 43](43-stage06-owner-report-and-checkpoint.md) reúne el estado posterior. El texto siguiente conserva el punto inicial de recuperación; sus pendientes describen ese momento. La primera publicación confirmada es [5bf86f7](https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/commit/5bf86f782705a3f7e39b7a09687cf49b06e4f1e7), con [comprobación de las 34 rutas publicadas](evidence/stage06-recovery/first-publication.json).
+
 ## 1. Estado remoto comprobado antes de editar
 
 GitHub, el listado de referencias Git y la copia obtenida por `git clone` coincidieron: la única rama visible era `main`, en `2e79471417775433cb6a2e09d4653fe6c0dfa5e7`, árbol `a8f4e5bb85d15de35cc6642307f6e667f835f91b`. No había commits posteriores alcanzables desde las referencias publicadas ni solicitudes de integración. El árbol contenía 220 archivos. No se interpreta esta observación como prueba de inexistencia de objetos remotos inalcanzables o de trabajo fuera de los espacios accesibles.

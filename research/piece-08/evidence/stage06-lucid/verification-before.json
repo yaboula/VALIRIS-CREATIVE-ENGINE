@@ -1,0 +1,132 @@
+{
+  "finding": "H05",
+  "phase": "before",
+  "passed": true,
+  "checks": [
+    {
+      "check": "general/before: complete collection",
+      "passed": true,
+      "reported": 315,
+      "recovered": 315
+    },
+    {
+      "check": "general/before: unique row IDs",
+      "passed": true
+    },
+    {
+      "check": "general/before: one complete tree",
+      "passed": true,
+      "roots": [
+        "root"
+      ],
+      "missing_parents": [],
+      "cycle_entries": []
+    },
+    {
+      "check": "general/before: full canvas/row identity crosswalk",
+      "passed": true,
+      "canvas_nodes": 315,
+      "row_nodes": 315
+    },
+    {
+      "check": "general/before: literal text and parent equality",
+      "passed": true,
+      "differences": [],
+      "unknown_children": [],
+      "repeated_parent_assignments": []
+    },
+    {
+      "check": "general/before: 315 rows",
+      "passed": true
+    },
+    {
+      "check": "atlas/before: complete collection",
+      "passed": true,
+      "reported": 151,
+      "recovered": 151
+    },
+    {
+      "check": "atlas/before: unique row IDs",
+      "passed": true
+    },
+    {
+      "check": "atlas/before: one complete tree",
+      "passed": true,
+      "roots": [
+        "root"
+      ],
+      "missing_parents": [],
+      "cycle_entries": []
+    },
+    {
+      "check": "atlas/before: one map in semantic page",
+      "passed": true
+    },
+    {
+      "check": "atlas/before: full canvas/row identity crosswalk",
+      "passed": true,
+      "canvas_nodes": 151,
+      "row_nodes": 151
+    },
+    {
+      "check": "atlas/before: literal text and parent equality",
+      "passed": true,
+      "differences": [],
+      "unknown_children": [],
+      "repeated_parent_assignments": []
+    },
+    {
+      "check": "atlas: exact specification IDs, labels and parents",
+      "passed": true,
+      "changed_or_missing_ids": []
+    },
+    {
+      "check": "atlas: 53 CE, 42 RE, 8 EN and 151 total",
+      "passed": true,
+      "creative": 53,
+      "realization": 42,
+      "enrichments": 8,
+      "total": 151
+    },
+    {
+      "check": "atlas: all 95 unit labels match corpus manifest",
+      "passed": true,
+      "mismatched_unit_labels": []
+    },
+    {
+      "check": "atlas: all 95 unit paths and anchors exist",
+      "passed": true,
+      "missing_unit_locators": []
+    },
+    {
+      "check": "atlas/before: paginated fetch complete and coherent",
+      "passed": true,
+      "fragments": 6,
+      "characters": 102743,
+      "snapshot": 399
+    },
+    {
+      "check": "general/before: temporary expansion fully restored",
+      "passed": true,
+      "restored_collapses": 9
+    }
+  ],
+  "limits": [
+    "Offline evidence comparison; no claim that live Lucid remains unchanged after these snapshots.",
+    "Counts, hashes and graph checks do not establish intellectual sufficiency or visual legibility.",
+    "Actual visual inspection and functional navigation are recorded separately.",
+    "Baseline links cover block Link properties. Final readbacks additionally preserve inline hyperlink inventories."
+  ],
+  "input_sha256": {
+    "raw/atlas-before-authoritative-tree.json": "03f877ffed616bb0322e7147734e5566c515dea6ea5049e3aae7dd77dc454598",
+    "raw/atlas-before-fetch-fragments.json": "3900ffd918d1f008736231aa7db8c6428a2f45c2ba9078d14957241b4ba33789",
+    "raw/atlas-before-metadata.json": "3a560d8ed690125cbba56d05cfef2682e1a2f0ae671a9630aa243dce5dafeefa",
+    "raw/atlas-before-row-data.json": "fd0c1d926c2cc71d2ad8e9db0c5816b3bd2c50d331ad1b48a2d6631eda07f5ae",
+    "raw/atlas-before-semantic.json": "cc865f70e5db1516faf7277bebd96b81b557170f9b55689585c1530ca03d766f",
+    "raw/general-after-restoration-metadata.json": "68528dc3fc82ceafc9af1114ab5c93a33a26961b3de674e5a8f8fd356ec4d630",
+    "raw/general-before-authoritative-tree.json": "1607db2e3fca7b1610fabe409d4ec7977f307029c3bd368bf4d7e3c235bc508e",
+    "raw/general-before-full-readback.json": "1bec7161327606f0bf2249f61a7ded47b501a0cc49ad44c11361ba8f12dc88bf",
+    "raw/general-before-metadata.json": "0b2c90447d926e780b8326be59fc55829f55d8b7e9914a8833887c9bca91730c",
+    "raw/general-before-row-data.json": "fc869a4c00e91eb4e8108ff0d994d6d85195453fb8a77c9745cccf0f843ef6aa"
+  }
+}

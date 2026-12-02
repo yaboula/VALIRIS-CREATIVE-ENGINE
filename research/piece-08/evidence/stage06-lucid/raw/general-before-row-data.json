@@ -1,0 +1,1611 @@
+{
+  "items": [
+    {
+      "Id": "53",
+      "Text": "Valor: consecuencias concretas y plausibles para el usuario",
+      "ParentId": "p5"
+    },
+    {
+      "Id": "p0",
+      "Text": "00 · ACORDADO — Propósito y límites",
+      "ParentId": "root"
+    },
+    {
+      "Id": "s3",
+      "Text": "8 responsabilidades previstas; integración aplazada; CB independiente en pausa",
+      "ParentId": "status"
+    },
+    {
+      "Id": "31",
+      "Text": "Primera hipótesis: reformular la necesidad antes de concebir",
+      "ParentId": "p3"
+    },
+    {
+      "Id": "21",
+      "Text": "Cómo surgen ideas: reinterpretación y cambios de representación",
+      "ParentId": "p2"
+    },
+    {
+      "Id": "status",
+      "Text": "P01–P07 cerradas operativamente · P08 abierta · etapa 05 consolidada; auditoría 06 pendiente",
+      "ParentId": "root"
+    },
+    {
+      "Id": "62",
+      "Text": "Sin ventaja → revisar una vez con hipótesis concreta",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "52",
+      "Text": "Pertinencia: responde a necesidad y restricciones",
+      "ParentId": "p5"
+    },
+    {
+      "Id": "p1",
+      "Text": "01 · DEFINIDO — Contrato y encargo candidato",
+      "ParentId": "root"
+    },
+    {
+      "Id": "23",
+      "Text": "Consultar PRISMA: reutilizar solo lo que aporte valor",
+      "ParentId": "p2"
+    },
+    {
+      "Id": "64",
+      "Text": "Solo con señal favorable → pieza 02",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "bound",
+      "Text": "Sin interfaz, HTML, funcionalidades detalladas ni realización",
+      "ParentId": "p0"
+    },
+    {
+      "Id": "p2",
+      "Text": "02 · REVISIÓN INICIAL HECHA — H1 seleccionada",
+      "ParentId": "root"
+    },
+    {
+      "Id": "s2",
+      "Text": "Sin ventaja demostrada en las dos formas de H1",
+      "ParentId": "status"
+    },
+    {
+      "Id": "33",
+      "Text": "Derivar ideas distintas y descartar diferencias cosméticas",
+      "ParentId": "p3"
+    },
+    {
+      "Id": "42",
+      "Text": "B: mismo modelo + intervención mínima",
+      "ParentId": "p4"
+    },
+    {
+      "Id": "32",
+      "Text": "Explorar interpretaciones alternativas sin perder objetivo",
+      "ParentId": "p3"
+    },
+    {
+      "Id": "p6",
+      "Text": "06 · ANTECEDENTE — v0.1 global suspendida",
+      "ParentId": "root"
+    },
+    {
+      "Id": "24",
+      "Text": "Resultado: seleccionar una hipótesis y un mecanismo comprobable",
+      "ParentId": "p2"
+    },
+    {
+      "Id": "63",
+      "Text": "Sin valor convincente tras revisión → reconsiderar o detener",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "root",
+      "Text": "VALIRIS CREATIVE ENGINE\nPieza 01 · Concepto creativo",
+      "ParentId": ""
+    },
+    {
+      "Id": "in",
+      "Text": "Entrada: idea, necesidades, contexto, objetivos",
+      "ParentId": "p0"
+    },
+    {
+      "Id": "11",
+      "Text": "Distinguir concepto original de variación superficial",
+      "ParentId": "p1"
+    },
+    {
+      "Id": "out",
+      "Text": "Salida: idea generadora diferencial + valor + razón de ser",
+      "ParentId": "p0"
+    },
+    {
+      "Id": "54",
+      "Text": "Comparar conceptos, no longitud ni persuasión del texto",
+      "ParentId": "p5"
+    },
+    {
+      "Id": "p3",
+      "Text": "03 · PREPARADO — Intervención H1",
+      "ParentId": "root"
+    },
+    {
+      "Id": "34",
+      "Text": "Una instrucción operativa reversible; sin skill ni runtime",
+      "ParentId": "p3"
+    },
+    {
+      "Id": "41",
+      "Text": "A: mismo modelo sin motor experimental",
+      "ParentId": "p4"
+    },
+    {
+      "Id": "12",
+      "Text": "Fijar contrato breve de salida y criterios de éxito",
+      "ParentId": "p1"
+    },
+    {
+      "Id": "p5",
+      "Text": "05 · VCE-01 EVALUADO — Sin ventaja H1",
+      "ParentId": "root"
+    },
+    {
+      "Id": "44",
+      "Text": "Entregables textuales equivalentes, sin feedback previo a comparación",
+      "ParentId": "p4"
+    },
+    {
+      "Id": "51",
+      "Text": "Originalidad: idea no obvia y sustancialmente distinta",
+      "ParentId": "p5"
+    },
+    {
+      "Id": "22",
+      "Text": "Contrastar técnicas existentes y evidencia de sus límites",
+      "ParentId": "p2"
+    },
+    {
+      "Id": "43",
+      "Text": "Dos sesiones independientes; mismo brief y recursos comparables",
+      "ParentId": "p4"
+    },
+    {
+      "Id": "61",
+      "Text": "Ventaja convincente → confirmar en otra aplicación",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "s1",
+      "Text": "VCE-01 y VCE-02 registrados en GitHub",
+      "ParentId": "status"
+    },
+    {
+      "Id": "13",
+      "Text": "Elegir un encargo de aplicación sin solución sugerida",
+      "ParentId": "p1"
+    },
+    {
+      "Id": "p4",
+      "Text": "04 · COMPLETADO — Piloto VCE-01",
+      "ParentId": "root"
+    },
+    {
+      "Id": "oroRWbfSbiqI",
+      "Text": "0 skills completas adoptadas; 0 ventajas creativas generales demostradas",
+      "ParentId": "oroRl7ETaW0b"
+    },
+    {
+      "Id": "mrpRQ6o7DzF.",
+      "Text": "Creative Engine: colaboración humano-IA, visión estratégica",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "cN1R8CgL1jSO",
+      "Text": "Etapa 04 suficiente para consolidar; suficiencia integral de P08 todavía pendiente",
+      "ParentId": "ElMRqXrZBZCi"
+    },
+    {
+      "Id": "EamRSCija45q",
+      "Text": "Apoyo transversal: procedencia y límites de la transferencia",
+      "ParentId": "KXlRJLk8gP0c"
+    },
+    {
+      "Id": "tpERCYzYvsYa",
+      "Text": "07 · CERRADA — Pieza 02, P02-v1.0 operativa",
+      "ParentId": "root"
+    },
+    {
+      "Id": "xJDRqwmGwRoS",
+      "Text": "Sin modelo identificado, tiempos ni esfuerzo comparables; no cambia validación",
+      "ParentId": "xJDRLtKTUjrj"
+    },
+    {
+      "Id": "1uDR_3DLKn-0",
+      "Text": "Sin tiempos, tokens ni esfuerzo exacto; cambio conductual no demostrado",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "8.ER5uo.6BnQ",
+      "Text": "Agente 2: mayor precisión de relaciones, estados y comparación; misma arquitectura",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "EmLR8r11Kx.D",
+      "Text": "Entrada: concepto, soluciones, arquitectura, experiencia, interacción e interfaz confirmados",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "gUERaXsEmjnA",
+      "Text": "P03-01 evaluada: espacio como referencia y visita como contexto, ambos agentes",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "-40RdRhXqzjF",
+      "Text": "Incremento generador: transformar posibilidades con condiciones y límites",
+      "ParentId": "w9LRrk4Bnvxo"
+    },
+    {
+      "Id": "AMCRvcP4RSlH",
+      "Text": "R04 reservado a 02; piezas 02–07 bloqueadas",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "s7JR-Jig2rvu",
+      "Text": "Representación, jerarquía, composición, orientación, estados e inclusión según pertinencia",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "gUERZEeDxr1t",
+      "Text": "P03 estructura global; P04 experiencia situada; sin pantallas ni código",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "TmHRQ4sjNZeM",
+      "Text": "B: comparación explícita, escucha prioritaria, inclusión y evidencia pertinente; misma dirección",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "piDR1XKg.gnE",
+      "Text": "CB-01 · A/B/C evaluados; CB no validado",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "z8nRu.G.EV0X",
+      "Text": "Prueba completada: 3 sistemas imaginarios, 2 finalistas, 1 descarte",
+      "ParentId": "z8nRJFcMCBBI"
+    },
+    {
+      "Id": "BImRsk4JI8qo",
+      "Text": "Excluir biblioteca, índices y workflow del motor",
+      "ParentId": "HqmRmfqfyn3n"
+    },
+    {
+      "Id": "0bnRsoBZ6kHA",
+      "Text": "A completado: 3 conceptos + 2 reservas; consulta APE registrada",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "AMCRSYmwCk0A",
+      "Text": "P01-01 evaluado: B sin ventaja convincente sobre A",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "HqmRmfqfyn3n",
+      "Text": "SP-03 CERRADO — Creative Director excluido",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "O5JRwSY-91iP",
+      "Text": "A: valor narrativo y alternancia de órdenes; B: alternativas, extremos e incertidumbres",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "oroR9O6R7KWn",
+      "Text": "01/02 · Transferencia estructural de conocimiento verificado",
+      "ParentId": "oroRl7ETaW0b"
+    },
+    {
+      "Id": "falR7GMU6h7s",
+      "Text": "CMU y otras candidatas no ensayadas: archivadas sin veredicto",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "xJDR665z1Q8f",
+      "Text": "Coste de reversión y predicción de respuesta ajena; sin ensayo activo de uso",
+      "ParentId": "xJDRLtKTUjrj"
+    },
+    {
+      "Id": "BImRwhtWbk1n",
+      "Text": "EN PAUSA — biblioteca propia y adquisición exhaustiva",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "2tFRAZblI~.2",
+      "Text": "Sin framework ni nuevo recurso prescrito",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "gUERYYcnGBwW",
+      "Text": "P04–P07 pendientes; integración global aplazada",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "tpER_0MPgCpU",
+      "Text": "R04 conservado como conocimiento documental; no prescrito",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "-40RWBJH0qx~",
+      "Text": "114 K de skills + 15 complementarias = 129 candidatas · eficacia sin comprobar",
+      "ParentId": "ElMRzfatl8Sb"
+    },
+    {
+      "Id": "ElMRtTdcTypG",
+      "Text": "Continuidad 06 · Documentos 32–39 · Etapa 05 consolidada; auditoría independiente de etapa 06 pendiente",
+      "ParentId": "w9LRhr1RX2Z1"
+    },
+    {
+      "Id": "z5kRkpjmJPLj",
+      "Text": "Nueva decisión: concepción estratégica y traspaso creativo; no mejora cognitiva validada",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "ucFR5jDbMFlM",
+      "Text": "P04 calidad y progresión de experiencia; P05 acciones/respuestas; sin interfaz",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "AMCRfdOZdezt",
+      "Text": "06b · CERRADA — Pieza 01, P01-v1.0 operativa",
+      "ParentId": "root"
+    },
+    {
+      "Id": "rDHRAypdxp..",
+      "Text": "Conocimiento HCI documental; evidencia LLM indirecta; sin framework ni R05 prescrito",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "rDHRxJ2Ma4oD",
+      "Text": "Anticipación, respuesta temporal, control real, recuperación, aprendizaje e inclusión",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "0bnRBx7lcq6.",
+      "Text": "Sin superioridad creativa global; A ~4 min, B ~25 min declarados",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "tpER6gCwwkX6",
+      "Text": "No catálogo de pantallas, UX detallada ni código",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "YDERFw7~u6Zz",
+      "Text": "Núcleo, apoyo y protección según necesidad; no cuotas",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "dDLRcwez.ooG",
+      "Text": "Excelencia artística y sensibilidad con valor propio; pertinencia sin utilitarismo",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "mrpRcSuXgtGE",
+      "Text": "Referencias externas y cuatro recursos solo cuando aporten valor",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "Q4ER-IW0y5i4",
+      "Text": "Investigación profunda estudiada; evidencia LLM indirecta",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "OlER7OL8xItQ",
+      "Text": "G declara APE local; no atribuir tiempo ni resultado a CB exclusivamente",
+      "ParentId": "WaERaARBWpFj"
+    },
+    {
+      "Id": "ElMRqXrZBZCi",
+      "Text": "Etapa 05 · patrimonio especializado consolidado\n53 unidades Creative · 42 Realization · 8 enriquecimientos · 30 decisiones\n129 orígenes trazados · Atlas intelectual independiente {{:arrow_upper_right:}}",
+      "ParentId": "w9LRhr1RX2Z1"
+    },
+    {
+      "Id": "d6WR-6ktwlKC",
+      "Text": "14 · ACORDADO — Creative Engine será una colección de skills; arquitectura concreta pendiente",
+      "ParentId": "root"
+    },
+    {
+      "Id": "piDRJgSgXDay",
+      "Text": "CB · EN PAUSA — Creative Behavior independiente",
+      "ParentId": "root"
+    },
+    {
+      "Id": "Q4ERke7KvLb.",
+      "Text": "Qué permanece unido y qué cambia de perspectiva; sin unidad obligatoria",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "EmLR4~IbZive",
+      "Text": "Integración global aplazada; Creative Behavior independiente en pausa",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "s7JR2D4kxZeS",
+      "Text": "11 · CERRADA — Pieza 06, P06-v1.0 operativa",
+      "ParentId": "root"
+    },
+    {
+      "Id": "dDLR6.AuoJmA",
+      "Text": "Unidad creativa: relación expresiva generadora, no método obligatorio",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "Y8KRUMAeQPsG",
+      "Text": "A: agrupación perceptiva de evidencias y vínculo preseleccionado; B: alternativas y casos límite",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "6LkR3hdwgaA7",
+      "Text": "Cambiar relación obstáculo → resultado, no solo las palabras",
+      "ParentId": "p3"
+    },
+    {
+      "Id": "Z-DRe~ON~cLG",
+      "Text": "Y1 · Ventanas: 8,6; revisiones autoinformadas, síntesis temporal",
+      "ParentId": "11DRv4TTGe8E"
+    },
+    {
+      "Id": "w9LRKs2yhlj4",
+      "Text": "790 rutas históricas · D042–D061 aparte · 0193/0303 cualificadas",
+      "ParentId": "w9LRhr1RX2Z1"
+    },
+    {
+      "Id": "spERQqQFrSXA",
+      "Text": "P01-v1.0: inteligencia nativa + contrato especializado; sin CB prescrito",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "z5kRy9q9aOrV",
+      "Text": "No realizar tercera variación de H1",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "rDHRQ4fXAP6z",
+      "Text": "P05-01: relato fotográfico; A encargo común vs B + contrato P05-v0.1",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "crHRpSUnWpO1",
+      "Text": "Intención, acción, respuesta, control, temporalidad y recuperación según pertinencia",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "z8nRjr50kLj7",
+      "Text": "Anti-Slop: descartar primeras ideas y exigir rareza, reglas arbitrarias",
+      "ParentId": "z8nRJFcMCBBI"
+    },
+    {
+      "Id": "Z-DRQIQxL~Hr",
+      "Text": "Y2 · Margen: 8,1; converge con A, sin mejora sustancial",
+      "ParentId": "11DRv4TTGe8E"
+    },
+    {
+      "Id": "YDER.C2x4Um1",
+      "Text": "Calidad: cobertura, causalidad, coherencia, proporcionalidad y riesgos",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "falRTO_ZN.qe",
+      "Text": "Prioridad: jwynia / analogy-finder / ideate / creative-director",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "GVnRyjXzOwIy",
+      "Text": "Conservar agrupación de familias como diagnóstico de cobertura",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "6LkR67ginXi_",
+      "Text": "A: petición creativa fuerte; B: misma petición + H1",
+      "ParentId": "p4"
+    },
+    {
+      "Id": "aN1RhRbOyw31",
+      "Text": "Arte: Kentridge, Matisse, LeWitt · observado/documentado/interpretado · cero K nuevas",
+      "ParentId": "~M1RgvT_ROok"
+    },
+    {
+      "Id": "EamRfcPY9X7p",
+      "Text": "Piezas 01/02: filtro de analogías + prueba de transferencia",
+      "ParentId": "KXlRJLk8gP0c"
+    },
+    {
+      "Id": "VRlRnfP7SNXx",
+      "Text": "Excluir generador aleatorio y workflow completo; Seed Expansion no evaluado",
+      "ParentId": "XKlRHjnilpCO"
+    },
+    {
+      "Id": "z8nRpwjEot6d",
+      "Text": "Solapamiento con métodos previos; no importar catálogo/router",
+      "ParentId": "z8nRJFcMCBBI"
+    },
+    {
+      "Id": "Y8KR9I.tR-c0",
+      "Text": "Cierre operativo aprobado: contrato íntegro, sin nueva técnica ni repetición",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "dDLRMQ8O..yi",
+      "Text": "P07-01: memoria sonora de lugares cotidianos; misma interfaz, dirección artística abierta",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "6LkRNDKzOmRM",
+      "Text": "3 conceptos por agente · máximo 120 palabras cada uno",
+      "ParentId": "p4"
+    },
+    {
+      "Id": "YDERzv0a-_IR",
+      "Text": "Prueba: mismo concepto/contrato; A base vs B + R04 reducido",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "6WkRgXJm0HWb",
+      "Text": "Propuesta VCE-02: representaciones intermedias explícitas",
+      "ParentId": "6WkRZK0kekvN"
+    },
+    {
+      "Id": "piDRZQeF2PVY",
+      "Text": "Exploración: primera solución viable provisional; contraste relevante",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "z5kRy~KQPz6X",
+      "Text": "Piezas 02–07 bloqueadas; pieza 01 no validada",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "falRk3My0zxy",
+      "Text": "PAUSA ESTRATÉGICA · Skills públicas — CERRADA",
+      "ParentId": "root"
+    },
+    {
+      "Id": "nVCRnf3r35xQ",
+      "Text": "Piloto: profesionales autónomos y clientes; mismo encargo y recursos",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "oroRPYVqiBaQ",
+      "Text": "01/02 · Crítica comparativa del valor diferencial",
+      "ParentId": "oroRl7ETaW0b"
+    },
+    {
+      "Id": "crHRDf22Hydc",
+      "Text": "P05-01 evaluada: misma interacción relativa entre fotos; sin ventaja creativa sustancial",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "-40RXiwmHUvz",
+      "Text": "Concebir oportunidades, información parcial y operaciones editables",
+      "ParentId": "-40RdRhXqzjF"
+    },
+    {
+      "Id": "uGkRYxRdj_ND",
+      "Text": "Alternativas: antifijación, perspectivas, analogías",
+      "ParentId": "p2"
+    },
+    {
+      "Id": "3PKRyEIC~dXg",
+      "Text": "Convenciones si son pertinentes; alternativas representacionales sin novedad forzada",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "UmDRtRTgt9pi",
+      "Text": "A: Codex nativo; B: Codex + P01; respuestas disponibles según propietario",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "GVnRDAP~URc9",
+      "Text": "Conservar crítica comparativa y probe textual de hipótesis",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "piDRYxEsD0B~",
+      "Text": "Transversal potencial a 01–07; no es octava pieza; P01-01 intacto",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "LXlRqRGmKmfP",
+      "Text": "Prueba ejecutada: A y B investigaron fuentes externas",
+      "ParentId": "KXlRJLk8gP0c"
+    },
+    {
+      "Id": "11DRv4TTGe8E",
+      "Text": "F · P01 + Creative Behavior — combinación experimental",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "6WkRgd5gFynl",
+      "Text": "Evaluación no ciega; tiempos y configuración no verificados",
+      "ParentId": "p5"
+    },
+    {
+      "Id": "s7JRsUSw7ieN",
+      "Text": "Entrada: concepto, soluciones, arquitectura, experiencia e interacción confirmados",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "mrpRusHaQ1Xu",
+      "Text": "Un SKILL.md portable; CREATIVE-DIRECTION.md por producto",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "F0kRptMja7hj",
+      "Text": "Turno 1: A análisis factual / B representaciones causales",
+      "ParentId": "6WkRZK0kekvN"
+    },
+    {
+      "Id": "hWDRCXvOofuc",
+      "Text": "Paralaje próximo a Doble lectura; contraste independiente y acuerdos recurrentes",
+      "ParentId": "hWDRxN3T0GNS"
+    },
+    {
+      "Id": "ucFR_c.S2~nR",
+      "Text": "P04-01 evaluada: ambos convergen en descubrir algo que apetezca volver a oír",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "cN1RFop60dog",
+      "Text": "Etapa 06 posterior: auditoría, suficiencia y cierre · sin arquitectura ni skills aún",
+      "ParentId": "ElMRqXrZBZCi"
+    },
+    {
+      "Id": "z8nRnrzOcC9b",
+      "Text": "Hipótesis diferencial: patafísica, ficción coherente → principio viable",
+      "ParentId": "z8nRJFcMCBBI"
+    },
+    {
+      "Id": "ucFRFBQthgHl",
+      "Text": "Dirección experiencial coherente, concretada en situaciones significativas",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "VRlRm45C6J8q",
+      "Text": "Pieza 01: defaults + auditoría de ortogonalidad (opcionales)",
+      "ParentId": "XKlRHjnilpCO"
+    },
+    {
+      "Id": "uGkRdZfAbYBh",
+      "Text": "H1 provisional: cambio de representación de la necesidad",
+      "ParentId": "p2"
+    },
+    {
+      "Id": "IqmR6vAg0zaF",
+      "Text": "14 fichas digitales inspeccionadas; 3 discrepancias verificadas",
+      "ParentId": "HqmRmfqfyn3n"
+    },
+    {
+      "Id": "uGkRcvxFHC7J",
+      "Text": "Evidencia: LLM tiende a converger; diversidad ≠ valor",
+      "ParentId": "p2"
+    },
+    {
+      "Id": "xJDRLtKTUjrj",
+      "Text": "D · Modelo X nativo: Cierres + Doble lectura; observación no controlada",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "oroRl7ETaW0b",
+      "Text": "CIERRE — inventario consolidado y decisión estratégica",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "11DRpN27srsO",
+      "Text": "Mismo encargo; sin resultados previos ni identificación de X/X2",
+      "ParentId": "11DRv4TTGe8E"
+    },
+    {
+      "Id": "z8nRMjPBQPRo",
+      "Text": "22 métodos declarados; selector ligero sin toolsets adicionales",
+      "ParentId": "z8nRJFcMCBBI"
+    },
+    {
+      "Id": "dN1ROEaxYmxz",
+      "Text": "Etapa 04 · propuestas, cálculo pendiente, procedencia, modelos y material sensible · documento 30",
+      "ParentId": "w9LRN02npRYq"
+    },
+    {
+      "Id": "3PKRQC49FBwG",
+      "Text": "Conocimiento documental; evidencia LLM emergente; sin nuevo recurso ni framework",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "falRZyBfHVVQ",
+      "Text": "Retomar decisión 06 solo tras concluir la investigación",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "GVnRfaQS0.C2",
+      "Text": "Excluir Deep íntegro, evolución obligatoria, panel y rúbricas numéricas",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "mrpRYYkCE0-5",
+      "Text": "Realización autónoma local: fuera de esta entrega",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "spERw1mbEikg",
+      "Text": "Cierre operativo aprobado; sin mejora cognitiva demostrada",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "LXlR5Q1DDGAH",
+      "Text": "Valor potencial: búsqueda estructural + transferencia verificable",
+      "ParentId": "KXlRJLk8gP0c"
+    },
+    {
+      "Id": "UjoRWi3YgsaD",
+      "Text": "A: 3 finalistas / ~4 min; B: 2 / ~5 min (autoinforme)",
+      "ParentId": "z8nRJFcMCBBI"
+    },
+    {
+      "Id": "OlER5vqYsEnc",
+      "Text": "Puerta original no superada; conservar contrato y decidir cierre pragmático con propietario",
+      "ParentId": "WaERaARBWpFj"
+    },
+    {
+      "Id": "piDRC_NMTqtE",
+      "Text": "Autonomía: sin fases, cuotas, nuevos agentes ni dependencias",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "hWDRxN3T0GNS",
+      "Text": "E · Modelo X2: Paralaje + Fichas de cambio; observación no controlada",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "EmLRKZ0BlOSe",
+      "Text": "Salida: dirección artística, lenguaje sensible y manifestaciones coherentes",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "KXlRJLk8gP0c",
+      "Text": "SP-02 CERRADO — aprovechamiento parcial de Analogy Finder",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "tpERQqpIcKgF",
+      "Text": "Salida: mecanismos funcionales fundamentales y valor para el usuario",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "vLLRJDimTRM9",
+      "Text": "Recomendación: cierre P07-v1.0 íntegro, sin nueva técnica ni repetición; decisión pendiente",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "F0kR1EOhzuah",
+      "Text": "Nuevo encargo: aprendizaje técnico autónomo",
+      "ParentId": "6WkRZK0kekvN"
+    },
+    {
+      "Id": "z5kR3ScpN1Y_",
+      "Text": "B1: cambio observable de preparación causal",
+      "ParentId": "6WkRZK0kekvN"
+    },
+    {
+      "Id": "XKlRHjnilpCO",
+      "Text": "SP-01 CERRADO — aprovechamiento parcial documental",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "z5kRDznYzsbK",
+      "Text": "H1 cerrado: sin mejora creativa demostrada",
+      "ParentId": "6WkRZK0kekvN"
+    },
+    {
+      "Id": "6LkRcniD~1iY",
+      "Text": "Encargo: talleres de reparación de dispositivos",
+      "ParentId": "p4"
+    },
+    {
+      "Id": "UmDRxD_gvO1k",
+      "Text": "Comparar A/B/C: calidad, acciones observables y esfuerzo; extensión exploratoria",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "6LkRen8k03WF",
+      "Text": "H1 es una apuesta comprobable, no una capacidad probada",
+      "ParentId": "p2"
+    },
+    {
+      "Id": "0bnR6KZIsrZG",
+      "Text": "B completo: 69 candidatos, 55 mecanismos según agrupación propia, 8 finalistas",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "tpERVf8zVi0y",
+      "Text": "P02-01 evaluada: 4 mecanismos equivalentes; 2 más preciso",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "0OmRZhRASckf",
+      "Text": "Sin integración; punto de retorno 06 intacto",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "6WkR1bhpCKEW",
+      "Text": "Dos agentes, dos turnos comparables, nuevo encargo",
+      "ParentId": "6WkRZK0kekvN"
+    },
+    {
+      "Id": "oroR9_efnyy5",
+      "Text": "02 · Reserva: descomposición y variación funcional",
+      "ParentId": "oroRl7ETaW0b"
+    },
+    {
+      "Id": "BImRLW049Pfr",
+      "Text": "A: 6 consultas / ~2 min; B: 8 consultas / ~3 min (autoinforme)",
+      "ParentId": "HqmRmfqfyn3n"
+    },
+    {
+      "Id": "0OmRI9D81pUp",
+      "Text": "Evidencia favorable a diversidad; no superioridad de calidad",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "IqmRLAZvxJk5",
+      "Text": "Prueba ejecutada: 2 equivalencias fuertes, 1 relación parcial; sin ventaja",
+      "ParentId": "HqmRmfqfyn3n"
+    },
+    {
+      "Id": "GVnR76REaVSg",
+      "Text": "Evolución: máximo interno 8,30 → 8,30; un finalista por revoto",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "O5JRSivdBLZT",
+      "Text": "Cierre operativo: contrato íntegro; sin nueva técnica ni repetición",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "WaER7gbdhDZ9",
+      "Text": "P01-02 ejecutado: F 2m08s; G ~5m; tiempos declarados",
+      "ParentId": "WaERaARBWpFj"
+    },
+    {
+      "Id": "BImRExxondiR",
+      "Text": "Formato de fichas: referencia documental, no capacidad aprobada",
+      "ParentId": "HqmRmfqfyn3n"
+    },
+    {
+      "Id": "w9LRJ4eGhoYL",
+      "Text": "Anti-genericidad, sensibilidad, criterio, crítica, interacción, calidad y escenarios emergentes",
+      "ParentId": "w9LRhr1RX2Z1"
+    },
+    {
+      "Id": "2tFR3LNQe1pL",
+      "Text": "Cualidad propia: significado, expectativas, ritmo y participación",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "F0kR0rwLWdq1",
+      "Text": "Comprobar contraste de preparación antes de evaluar ideas",
+      "ParentId": "6WkRZK0kekvN"
+    },
+    {
+      "Id": "6WkRMcYX0kdG",
+      "Text": "2 de 3 ideas coinciden en título y lógica",
+      "ParentId": "p5"
+    },
+    {
+      "Id": "0OmRqcA26K1s",
+      "Text": "Riesgo: puntuaciones, confianza no calibrada y sobrecarga",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "EmLRNwQrieAW",
+      "Text": "Estética, percepción, emoción, semiótica, sensibilidad y significado situado",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "Q4ER7DfNgV3s",
+      "Text": "Entradas, orientación, continuidad y estados según pertinencia",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "rDHR3H~crpiR",
+      "Text": "Coherencia del lenguaje interactivo; diferenciación con valor frente a novedad ornamental",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "1uDRmnWxlct8",
+      "Text": "C cubre ambas familias; ensayo de uso aporta diferencia relevante frente a B",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "IqmRxNOc-h3i",
+      "Text": "571 fichas; 14 digitales; 390 audiovisuales",
+      "ParentId": "HqmRmfqfyn3n"
+    },
+    {
+      "Id": "tpERF9IOJFXk",
+      "Text": "P03–P07 pendientes; integración global aplazada",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "hWDR6PFU9Q3r",
+      "Text": "5 agentes / 8 conceptos / 2 familias amplias; sin equivalencia experimental confirmada",
+      "ParentId": "hWDRxN3T0GNS"
+    },
+    {
+      "Id": "AMCRQ0hZYMX0",
+      "Text": "Salida: propósito, necesidad, idea generadora, lógica, diferencia, valor y riesgo",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "EamRK52dRWL9",
+      "Text": "Sin incorporación al runtime; pieza 01 permanece en pausa",
+      "ParentId": "KXlRJLk8gP0c"
+    },
+    {
+      "Id": "Z-DRkTxi3hWG",
+      "Text": "Sin ventaja clara sobre C; configuración y recursos no verificados",
+      "ParentId": "11DRv4TTGe8E"
+    },
+    {
+      "Id": "vLLRxj6sab46",
+      "Text": "Señal favorable cualitativa; no superioridad sustancial ni causalidad demostradas",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "crHRtZGT~F.9",
+      "Text": "Entrada: concepto, soluciones, arquitectura y experiencia confirmados",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "11DRfhj9DaPx",
+      "Text": "CB: prioridad, exploración, persistencia y criterio de cierre",
+      "ParentId": "11DRv4TTGe8E"
+    },
+    {
+      "Id": "2tFR7RnlI1M6",
+      "Text": "Esfuerzo con valor vs carga innecesaria; agencia real e inclusión",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "aN1RHi97.rIF",
+      "Text": "Convergencia: S031, D061, Apparatus · ampliar sólo por una carencia sustancial",
+      "ParentId": "~M1RgvT_ROok"
+    },
+    {
+      "Id": "Z-DRobgzgHb1",
+      "Text": "No hay sinergia demostrada; P01 y CB no validados",
+      "ParentId": "11DRv4TTGe8E"
+    },
+    {
+      "Id": "AMCRb5g1Eu-5",
+      "Text": "Eficiencia sin saltar piezas; integración global suspendida",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "gUER8dSopvS1",
+      "Text": "Organización experiencial: modelo conceptual, ámbitos y relaciones de valor",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "w9LR~Y0UEman",
+      "Text": "P08 alimentará toda la colección; número y arquitectura de skills aún abiertos",
+      "ParentId": "w9LRhr1RX2Z1"
+    },
+    {
+      "Id": "crHRlVqk7Y~q",
+      "Text": "Frontera P05/P06: interacción vs materialización perceptible; no realización técnica",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "UjoRZ7ojhnng",
+      "Text": "Permiso acústico: convergencia con propuesta A; descartado por B",
+      "ParentId": "z8nRJFcMCBBI"
+    },
+    {
+      "Id": "0OmRWi9v.pam",
+      "Text": "Deep: 60 candidatos iniciales / ~17 subagentes típicos",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "EmLR~4vb6XB7",
+      "Text": "Lenguaje artístico: forma, color, tipografía, imagen, ritmo y movimiento según pertinencia",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "w9LRu.Vyf_uX",
+      "Text": "Fase 2: estudio exhaustivo skill por skill, sin aprobaciones por unidad",
+      "ParentId": "w9LRhr1RX2Z1"
+    },
+    {
+      "Id": "6LkRoytR8mfT",
+      "Text": "CHI 2025: reformulación asistida no mejoró los frames",
+      "ParentId": "p2"
+    },
+    {
+      "Id": "XKlRP9bFhjx6",
+      "Text": "SP-01 Jwynia — 2/3 conceptos diferentes; sin superioridad clara",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "-40RSsLOtIp.",
+      "Text": "Representar razonamientos y permitir explorar supuestos",
+      "ParentId": "-40RdRhXqzjF"
+    },
+    {
+      "Id": "0bnRp3s.V3ee",
+      "Text": "Bloqueo inicial superado en segunda sesión; 20 contextos en total",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "IqmRqdldVv-e",
+      "Text": "Potencial: ficha estructurada, recuperación de principios, patrones",
+      "ParentId": "HqmRmfqfyn3n"
+    },
+    {
+      "Id": "BImRiuwEYkti",
+      "Text": "No iniciar implementación; punto de retorno 06 intacto",
+      "ParentId": "BImRwhtWbk1n"
+    },
+    {
+      "Id": "crHRAY3C3tjI",
+      "Text": "P06–P07 pendientes; integración global aplazada",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "aN1RIoldfiL9",
+      "Text": "Agencia compartida: reparar significado, negociar propuestas y consecuencias",
+      "ParentId": "~M1RgvT_ROok"
+    },
+    {
+      "Id": "UjoRqGjvt9eK",
+      "Text": "Excluir capacidad operativa; conservar referencia histórica de investigación",
+      "ParentId": "z8nRJFcMCBBI"
+    },
+    {
+      "Id": "ucFRTqvXlBTX",
+      "Text": "P05–P07 pendientes; integración global aplazada",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "falRdKe1w32s",
+      "Text": "13 skills revisadas; SP-01 Jwynia ejecutado de forma aislada",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "WaERdFaZGrux",
+      "Text": "Puerta de cierre intacta; no más variantes por defecto",
+      "ParentId": "WaERaARBWpFj"
+    },
+    {
+      "Id": "z8nRJFcMCBBI",
+      "Text": "SP-05 · Hermes Pataphysics — cerrado; no incorporar",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "Q4ERyw8t7Zn~",
+      "Text": "Sin framework ni nuevo recurso prescrito",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "BImRw-Lxt~-U",
+      "Text": "Fase de skills cerrada; estudiar hipótesis antes de construir",
+      "ParentId": "BImRwhtWbk1n"
+    },
+    {
+      "Id": "AMCRUKfztwv6",
+      "Text": "R02 · Transferencia: relación estructural, fuente y límites",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "~M1RgvT_ROok",
+      "Text": "Etapa 04 · culminación intelectual · diez K nuevas y desarrollo material",
+      "ParentId": "w9LRrk4Bnvxo"
+    },
+    {
+      "Id": "8.ERQzFulyHO",
+      "Text": "Cierre operativo aprobado; contrato íntegro; sin nuevas técnicas ni experimentos",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "_a3R5.mZ431O",
+      "Text": "Trazabilidad integral · 129 orígenes y 509 controles de contenido sin K · fuentes, versiones y límites",
+      "ParentId": "ElMRqXrZBZCi"
+    },
+    {
+      "Id": "piDRXIPI7F-7",
+      "Text": "Finalización: cuestionar candidato y principal debilidad; continuar si aporta valor",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "w9LRhr1RX2Z1",
+      "Text": "13 · ACTUAL — P08 transversal · etapa 05 consolidada; auditoría y aprobación de etapa 06 pendientes",
+      "ParentId": "root"
+    },
+    {
+      "Id": "gUERM~tow135",
+      "Text": "08 · CERRADA — Pieza 03, P03-v1.0 operativa",
+      "ParentId": "root"
+    },
+    {
+      "Id": "w9LRN02npRYq",
+      "Text": "Dossier Realization Engine: arte, craft, técnica y verificación",
+      "ParentId": "w9LRhr1RX2Z1"
+    },
+    {
+      "Id": "rDHR2A-m7ZaV",
+      "Text": "Unidad creativa: relación intención–acción–efecto, no gesto ni control",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "GVnROmSAMo-T",
+      "Text": "Conservar exclusión por mecanismo en exploración adicional, opcional",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "AMCR_d4PWWAm",
+      "Text": "R01 · Diversidad: comparar mecanismos y convenciones si convergen",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "6WkRXhZJrtK9",
+      "Text": "Protocolo ejecutado; cuatro respuestas recibidas",
+      "ParentId": "6WkRZK0kekvN"
+    },
+    {
+      "Id": "2tFRHvomKD9c",
+      "Text": "P04-01: mismo P01–P03; A encargo común vs B + contrato P04",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "xJDR8.wf~Taj",
+      "Text": "También cubre dos familias; diversidad no atribuible por sí sola a CB",
+      "ParentId": "xJDRLtKTUjrj"
+    },
+    {
+      "Id": "Q4ER6JGjGnbA",
+      "Text": "P03-01: mismo P01/P02; A encargo común vs B + contrato P03",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "vLLR5P8bATiv",
+      "Text": "A: barra de escucha, concreción y contraste; B: gesto ultramar estable, identidad y alternativa",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "UjoRZn-dHgwo",
+      "Text": "Dos transferencias coherentes; sin ventaja creativa convincente",
+      "ParentId": "z8nRJFcMCBBI"
+    },
+    {
+      "Id": "TmHRbll-wKJ3",
+      "Text": "Cierre operativo: contrato íntegro; sin nuevas técnicas ni experimentos",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "s7JR_h5LPqFl",
+      "Text": "Salida: dirección de interfaz y conceptos fundamentales coherentes",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "3PKRurzPoh_t",
+      "Text": "Unidad creativa: representación perceptible de una realidad y composición significativa",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "w9LROZZ1PS16",
+      "Text": "Extraer mecanismos y conocimiento trazable; no acumular skills ni promesas de eficacia",
+      "ParentId": "w9LRhr1RX2Z1"
+    },
+    {
+      "Id": "MQERDE2_-KIe",
+      "Text": "Hueco común: puesta en relación y cobertura completa de cadena de valor",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "0OmR63gXz80P",
+      "Text": "SP-04 · Ideate Deep — aprovechamiento parcial; orquestador excluido",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "dDLR1lz1poQx",
+      "Text": "Identidad reconocible con variación; referencias críticas, no imitación",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "VRlRpAXIGAcn",
+      "Text": "Pieza 02: extracción de funciones + rotación de ejes (recurso futuro)",
+      "ParentId": "XKlRHjnilpCO"
+    },
+    {
+      "Id": "YDER1.0mm.Hd",
+      "Text": "Unidad: mecanismo funcional de valor; preservar concepto confirmado",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "dDLRhM4XRLJV",
+      "Text": "Evidencia indirecta IA; conocimiento documental, sin recurso ni framework nuevos",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "piDRrW3wY~HJ",
+      "Text": "Persistencia: trabajar oportunidades concretas de mejora",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "2tFRPGSm-4Tx",
+      "Text": "Investigación profunda estudiada; evidencia LLM indirecta",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "w9LRrk4Bnvxo",
+      "Text": "Dossier Creative Engine: concepción y criterio especializado",
+      "ParentId": "w9LRhr1RX2Z1"
+    },
+    {
+      "Id": "aN1R6.LmBWxQ",
+      "Text": "Computación: editar generadores, crear operaciones y conservar cálculo incompleto",
+      "ParentId": "~M1RgvT_ROok"
+    },
+    {
+      "Id": "ucFRmNs9tDHI",
+      "Text": "Entrada: concepto, soluciones y arquitectura confirmados",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "EmLRyHMlGYPz",
+      "Text": "P07-01 evaluada: convergencia estética general, diferencia expresiva localizada",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "3PKRJUr3iHZe",
+      "Text": "P06-01: historia de un objeto familiar; A encargo común vs B + contrato; representación abierta",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "oroRyj.vTtcw",
+      "Text": "Recursos documentales, no pipeline ni capacidades validadas",
+      "ParentId": "oroRl7ETaW0b"
+    },
+    {
+      "Id": "-40R.zU9iTER",
+      "Text": "Transformar acoplamientos, condiciones y objetos que soportan restricciones",
+      "ParentId": "-40RdRhXqzjF"
+    },
+    {
+      "Id": "ucFRm5SkZuaq",
+      "Text": "Comprensión, progreso, autonomía, esfuerzo, accesibilidad y recuperación según pertinencia",
+      "ParentId": "ucFRmrx6H557"
+    },
+    {
+      "Id": "6WkRk7arybeS",
+      "Text": "Hipótesis: instrucción redundante con capacidades del modelo",
+      "ParentId": "6WkRZK0kekvN"
+    },
+    {
+      "Id": "ucFRmrx6H557",
+      "Text": "09 · CERRADA — Pieza 04, P04-v1.0 operativa",
+      "ParentId": "root"
+    },
+    {
+      "Id": "0bnRyFO2v~J0",
+      "Text": "Ronda 2: 27 únicos añadidos y 2 finalistas; causalidad no aislada",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "MQERgxeSfWcV",
+      "Text": "Cierre operativo aprobado; cobertura de cadena de valor reforzada; sin nuevas pruebas",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "WaERAOLXnn~U",
+      "Text": "R01–R03 conservados como conocimiento, no prescritos",
+      "ParentId": "WaERaARBWpFj"
+    },
+    {
+      "Id": "aN1R3mZOG7xK",
+      "Text": "Incertidumbre: dependencias conjuntas y decisiones entre modelos",
+      "ParentId": "~M1RgvT_ROok"
+    },
+    {
+      "Id": "uGkRA9tTk9Fz",
+      "Text": "Contrato: 3 conceptos breves · lógica · valor · riesgo",
+      "ParentId": "p1"
+    },
+    {
+      "Id": "BImR1zPJHB~k",
+      "Text": "Investigar referencias de Emergent, sin asumir arquitectura",
+      "ParentId": "BImRwhtWbk1n"
+    },
+    {
+      "Id": "oroRTHGmaJxk",
+      "Text": "01 · Diagnóstico de convenciones y diversidad de mecanismos",
+      "ParentId": "oroRl7ETaW0b"
+    },
+    {
+      "Id": "s7JR3NISZebT",
+      "Text": "P07 abierta; integración global aplazada",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "MQERBb2N-FwW",
+      "Text": "R04: sin valor incremental sustancial observado; asignación por confirmar",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "ElMRzfatl8Sb",
+      "Text": "31 expedientes S · 26 unidades completas · S007: núcleo completo, ejemplos parciales · 4 parciales · 8 C",
+      "ParentId": "w9LRhr1RX2Z1"
+    },
+    {
+      "Id": "F0kRISG_vPDc",
+      "Text": "Turno 2 idéntico: tres conceptos por agente",
+      "ParentId": "6WkRZK0kekvN"
+    },
+    {
+      "Id": "WaERaARBWpFj",
+      "Text": "P01-v0.2 · Candidato: contrato conceptual + CB-v0.1 intacto",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "6WkRkNCfAF5D",
+      "Text": "Tercera idea diferente; sin superioridad clara",
+      "ParentId": "p5"
+    },
+    {
+      "Id": "6LkRvif-PSDL",
+      "Text": "Conservar objetivo, hechos y restricciones; hipótesis explícitas",
+      "ParentId": "p3"
+    },
+    {
+      "Id": "IqmRrkT2sJGb",
+      "Text": "Sin integración; punto de retorno 06 intacto",
+      "ParentId": "HqmRmfqfyn3n"
+    },
+    {
+      "Id": "z5kRIA3EjSDl",
+      "Text": "Posible alternativa: conocimiento externo específico y transferencia verificable",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "brHRKny8ktLe",
+      "Text": "10 · CERRADA — Pieza 05, P05-v1.0 operativa",
+      "ParentId": "root"
+    },
+    {
+      "Id": "w9LRdNuyByur",
+      "Text": "Fase 1: descubrimiento profundo, amplio y deduplicado de skills directas e indirectas",
+      "ParentId": "w9LRhr1RX2Z1"
+    },
+    {
+      "Id": "1uDRRRNuJGsy",
+      "Text": "CB priorizado como candidato; confirmar dentro del cierre de 01",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "uGkR5icRmcY9",
+      "Text": "Encargo candidato: talleres de reparación de dispositivos",
+      "ParentId": "p1"
+    },
+    {
+      "Id": "3PKRNFXvfBgu",
+      "Text": "Cognición externa: relaciones visibles, contexto/detalle, densidad y orientación",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "EmLRpSx6ek2c",
+      "Text": "Frontera P07: concepción artística vs realización gráfica y técnica",
+      "ParentId": "DmLRbuUCGKLw"
+    },
+    {
+      "Id": "1uDR9PbNKe3v",
+      "Text": "Preferencia provisional por C principal; no superioridad general demostrada",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "UmDRek52I38n",
+      "Text": "C: Ensayo de entrega + Margen reservado",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "OlER.tVEl.SA",
+      "Text": "F y G: mismo mecanismo generador; 8,6/10 ambos (orientativo)",
+      "ParentId": "WaERaARBWpFj"
+    },
+    {
+      "Id": "AMCRkp_9Z.bV",
+      "Text": "R03 · Crítica: comparar mecanismo con alternativa simple",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "WaERunlfZcGu",
+      "Text": "P01-02: nuevo caso de transmisión familiar; dos sesiones comparables",
+      "ParentId": "WaERaARBWpFj"
+    },
+    {
+      "Id": "11DRItR2~llG",
+      "Text": "Y1/Y2: mismo prompt combinado confirmado por propietario",
+      "ParentId": "11DRv4TTGe8E"
+    },
+    {
+      "Id": "LXlRSi_y-PvO",
+      "Text": "Evidencia externa mixta; novedad no equivale a calidad",
+      "ParentId": "KXlRJLk8gP0c"
+    },
+    {
+      "Id": "piDR~yPoPGVT",
+      "Text": "Prioridad: excelencia creativa antes que rapidez; respetar límites",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "EamRotdMP9-F",
+      "Text": "Piezas 01/02: abstracción + búsqueda estructural (opcional)",
+      "ParentId": "KXlRJLk8gP0c"
+    },
+    {
+      "Id": "z5kRoDQHxZip",
+      "Text": "A2/B2: 2 de 3 conceptos equivalentes",
+      "ParentId": "6WkRZK0kekvN"
+    },
+    {
+      "Id": "LXlRXuXH.C-d",
+      "Text": "Store inicial: 2 estructuras, 4 conceptos; 3 sin verificar",
+      "ParentId": "KXlRJLk8gP0c"
+    },
+    {
+      "Id": "falRbcKarVML",
+      "Text": "Punto de retorno: 06, H1 cerrado, pieza 01 no validada",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "11DRbZMaiML8",
+      "Text": "P01: R01–R03 condicionales; evitar duplicar crítica y cierre",
+      "ParentId": "11DRv4TTGe8E"
+    },
+    {
+      "Id": "0OmRIpoiK7ZG",
+      "Text": "Prueba ampliada: deep vs método libre; ciudad cotidiana",
+      "ParentId": "0OmR63gXz80P"
+    },
+    {
+      "Id": "s7JRCxTQMgaY",
+      "Text": "Frontera P06/P07: concepción de interfaz vs dirección artística; no realización técnica",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "piDRvLb92wsL",
+      "Text": "Evaluar calidad material y esfuerzo; no confundir más tokens con mejor resultado",
+      "ParentId": "piDRJgSgXDay"
+    },
+    {
+      "Id": "gUERXN-_JQnP",
+      "Text": "Entrada: concepto y soluciones funcionales confirmados",
+      "ParentId": "gUERM~tow135"
+    },
+    {
+      "Id": "mrpRX78g~Fj6",
+      "Text": "Evaluar claridad, coherencia, traspaso y esfuerzo en producto real",
+      "ParentId": "p6"
+    },
+    {
+      "Id": "YDERPD1sSGJG",
+      "Text": "Investigación profunda analizada; evidencia mayormente indirecta",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "crHR0R~zILle",
+      "Text": "Salida candidata: conceptos significativos de interacción persona-producto",
+      "ParentId": "brHRKny8ktLe"
+    },
+    {
+      "Id": "IqmRsSmD9HQV",
+      "Text": "Excluir como candidato: workflow publicitario y puntuación 9+",
+      "ParentId": "HqmRmfqfyn3n"
+    },
+    {
+      "Id": "s7JRIaH2-vF7",
+      "Text": "P06-01 evaluada: misma comparación en tres grupos; sin ventaja creativa sustancial",
+      "ParentId": "s7JR2D4kxZeS"
+    },
+    {
+      "Id": "VRlRyXVqPMzT",
+      "Text": "Sin capacidades nuevas validadas ni integración en motor",
+      "ParentId": "XKlRHjnilpCO"
+    },
+    {
+      "Id": "DmLRbuUCGKLw",
+      "Text": "12 · CERRADA — Pieza 07, P07-v1.0 operativa",
+      "ParentId": "root"
+    },
+    {
+      "Id": "falRYDoQx7jr",
+      "Text": "Auditar recursos, licencias, coste y evidencia incremental",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "tpER1dmUsBAl",
+      "Text": "Entrada: concepto creativo confirmado de P01",
+      "ParentId": "tpERCYzYvsYa"
+    },
+    {
+      "Id": "XKlRydweti_E",
+      "Text": "Deno instalado localmente con autorización del propietario; coste registrado",
+      "ParentId": "falRk3My0zxy"
+    },
+    {
+      "Id": "nVCRXM9CIU1P",
+      "Text": "Prototipo independiente y protocolo registrados en GitHub",
+      "ParentId": "AMCRfdOZdezt"
+    },
+    {
+      "Id": "-40RJ5QfkWA6",
+      "Text": "Desarrollar identidad, apertura interpretativa y carácter entre realizaciones",
+      "ParentId": "-40RdRhXqzjF"
+    },
+    {
+      "Id": "LXlRIfeY8u60",
+      "Text": "B2 destacado; sin superioridad general demostrada",
+      "ParentId": "KXlRJLk8gP0c"
+    },
+    {
+      "Id": "hWDR6l1YwlgB",
+      "Text": "Fichas: mecanismo económico distinto dentro de la familia coste de cambio",
+      "ParentId": "hWDRxN3T0GNS"
+    },
+    {
+      "Id": "6WkRZK0kekvN",
+      "Text": "05b · COMPLETADO — VCE-02 sin ventaja final",
+      "ParentId": "root"
+    },
+    {
+      "Id": "EamRjxJobeR9",
+      "Text": "Excluir store, calibración actual, workflow completo; DEFENSE no evaluado",
+      "ParentId": "KXlRJLk8gP0c"
+    },
+    {
+      "Id": "AMCRATI8o3IU",
+      "Text": "Nativo: autonomía, razonamiento e investigación proporcional",
+      "ParentId": "AMCRfdOZdezt"
+    }
+  ],
+  "id": "gm0jKcIShujyF8haV++on0r+U30=_b",
+  "name": "topics.csv",
+  "dataSourceId": "RSNIpmeIjKzvT",
+  "primaryKeyFields": [
+    "Id"
+  ],
+  "fields": [
+    {
+      "name": "Id",
+      "type": "string"
+    },
+    {
+      "name": "Text",
+      "type": "string"
+    },
+    {
+      "name": "ParentId",
+      "type": "string"
+    }
+  ],
+  "foreignKeys": [
+    {
+      "fields": [
+        "ParentId"
+      ],
+      "referencesCollectionId": "gm0jKcIShujyF8haV++on0r+U30=_b",
+      "type": "primaryKey"
+    }
+  ],
+  "itemCount": 315,
+  "isBranched": true,
+  "upstreamCollectionId": "topics.csv"
+}

@@ -1,0 +1,79 @@
+{
+  "finding": "H05",
+  "recorded_at_utc": "2026-12-02T18:18:46.736Z",
+  "phase": "baseline_recovered",
+  "documents": {
+    "general": {
+      "document_id": "11d7af78-b7c7-47e3-8fd1-05bd0e5cd467",
+      "version_before": 1378,
+      "version_after_temporary_expansion_restoration": 1701,
+      "page_count": 1,
+      "node_count": 315,
+      "collapsed_branches": 9,
+      "block_links": 3,
+      "complete_rows": "raw/general-before-row-data.json",
+      "complete_tree": "raw/general-before-authoritative-tree.json",
+      "complete_canvas_readback": "raw/general-before-full-readback.json"
+    },
+    "atlas": {
+      "document_id": "97430b24-8e7d-4e7e-aaa9-19e90c9e32b2",
+      "version_before": 399,
+      "semantic_fetch_snapshot": 399,
+      "semantic_fetch_fragments": 6,
+      "semantic_fetch_characters": 102743,
+      "page_count": 1,
+      "node_count": 151,
+      "block_links": 2,
+      "complete_rows": "raw/atlas-before-row-data.json",
+      "complete_tree": "raw/atlas-before-authoritative-tree.json",
+      "complete_semantic_readback": "raw/atlas-before-semantic.json",
+      "raw_fragments": "raw/atlas-before-fetch-fragments.json"
+    }
+  },
+  "retrieval_scope": {
+    "corpus_base": "2e79471417775433cb6a2e09d4653fe6c0dfa5e7",
+    "atlas_literal_specification": "../34-intellectual-map-specification.json",
+    "corpus_unit_manifest": "../37-unit-manifest.json",
+    "baseline_result": "verification-before.json",
+    "historic_audit_originals_modified": false,
+    "content_mutations_performed": false,
+    "temporary_view_mutation": "Expanded all general-map branches to materialize 145 collapsed descendants, recovered all 315 nodes and Link properties, restored the exact 9 original collapse states in the same atomic script. Full authoritative tree and row-data object equality checked before returning.",
+    "version_caveat": "Lucid records the temporary expansion/restoration as activity, so version changed even though the recovered tree, text, parents, rows and collapse state were restored exactly.",
+    "historic_limit": "This current readback fills the current reproducibility gap. It cannot retroactively recreate a missing historical raw readback or independently certify the unpreserved 314-row pre-stage05 state."
+  },
+  "observed_tool_limits": [
+    {
+      "operation": "lucid_fetch metadata of general map",
+      "result": "-32603 Internal error",
+      "resolution": "Document metadata plus Script API succeeded."
+    },
+    {
+      "operation": "initial lucid_get_document_metadata of atlas",
+      "result": "-32603 Internal error",
+      "resolution": "Later metadata call succeeded at version 399."
+    },
+    {
+      "operation": "general full semantic read plus history, atlas semantic read plus tree, full unfiltered property inspection",
+      "result": "413 result too large",
+      "resolution": "Returned bounded fields and split independent complete datasets; no coverage claim from oversized response."
+    },
+    {
+      "operation": "inspect collapsed general-map nodes",
+      "result": "145/315 not materialized/readable via inspect",
+      "resolution": "All 315 were materialized by authorized temporary expansion; all 315 Link properties captured before exact restoration."
+    },
+    {
+      "operation": "first expansion/read script",
+      "result": "422 Unknown field Link on root properties",
+      "resolution": "Script error rolled back atomically per API contract; subsequent script converted API result to ordinary JSON and completed with equality checks."
+    }
+  ],
+  "remaining_at_this_checkpoint": [
+    "Authorized status/link text updates not yet applied.",
+    "Visual inspection and functional navigation pending root.",
+    "Final and post-reload complete readbacks pending.",
+    "Final inline text-hyperlink inventory pending."
+  ],
+  "images_scope": "PNGs are actual Lucid exports. Their generation alone is not a visual-inspection result.",
+  "instructions_for_reproduction": "Run python research/piece-08/evidence/stage06-lucid/verify_lucid_readback.py --phase before. To obtain a fresh live readback, load basecanvasediting, mindmaps and data for the target document, then run scripts/read-general-with-hidden-links.js through lucid_run_script. Record metadata before and after. Atlas fetch must follow all continuation cursors under the same snapshot."
+}

@@ -1,0 +1,928 @@
+{
+  "schema": "valiris-stage06-traceability-check-v1",
+  "status": "PASS",
+  "scope": "Comprobación documental reproducible de trazabilidad corregida; no nueva auditoría semántica, prueba de eficacia ni cierre de P08.",
+  "audited_commit": "2e79471417775433cb6a2e09d4653fe6c0dfa5e7",
+  "worktree_head_at_execution": "f00ac5f7eec7c996d107f461072c1fd3b6d80a11",
+  "executed_at_utc": "2026-12-02T18:11:25.498871+00:00",
+  "script": {
+    "path": "research/piece-08/evidence/stage06-verification/verify_traceability.py",
+    "sha256": "f1f0ae8e6f96012cbc67c8568d272e18775969b1b213a9b95b645d51caae2611"
+  },
+  "counts": {
+    "origins": 129,
+    "rows": 638,
+    "audit_crosschecks": 3,
+    "previous_destinations": 1464,
+    "destinations": 1485,
+    "localized_resolutions": 25,
+    "non_k": 509,
+    "data_locators_resolved": 39,
+    "historical_uniform_art_statuses_replaced": 168,
+    "added_destinations": 21,
+    "units": 95,
+    "material_locators": 20,
+    "document_local_links": 25,
+    "external_links_not_retested": 1
+  },
+  "check_totals": {
+    "checked": 32134,
+    "passed": 32134,
+    "failed": 0
+  },
+  "checks": {
+    "audit_commit": {
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    "identity_sets": {
+      "checked": 2,
+      "passed": 2,
+      "failed": 0
+    },
+    "unique_ids": {
+      "checked": 2,
+      "passed": 2,
+      "failed": 0
+    },
+    "audit_identity_counts": {
+      "checked": 2,
+      "passed": 2,
+      "failed": 0
+    },
+    "historical_base": {
+      "checked": 2,
+      "passed": 2,
+      "failed": 0
+    },
+    "legend_audit_identity": {
+      "checked": 2,
+      "passed": 2,
+      "failed": 0
+    },
+    "csv_identity_sets": {
+      "checked": 2,
+      "passed": 2,
+      "failed": 0
+    },
+    "auditor_original_record_deep_equality": {
+      "checked": 638,
+      "passed": 638,
+      "failed": 0
+    },
+    "original_fields_preserved": {
+      "checked": 7030,
+      "passed": 7030,
+      "failed": 0
+    },
+    "one_primary_audit_review": {
+      "checked": 638,
+      "passed": 638,
+      "failed": 0
+    },
+    "audit_record_pointers": {
+      "checked": 638,
+      "passed": 638,
+      "failed": 0
+    },
+    "audit_attribution_exact": {
+      "checked": 638,
+      "passed": 638,
+      "failed": 0
+    },
+    "conservation_forms": {
+      "checked": 638,
+      "passed": 638,
+      "failed": 0
+    },
+    "conservation_scope": {
+      "checked": 638,
+      "passed": 638,
+      "failed": 0
+    },
+    "audit_crosschecks_exact": {
+      "checked": 638,
+      "passed": 638,
+      "failed": 0
+    },
+    "source_paths": {
+      "checked": 638,
+      "passed": 638,
+      "failed": 0
+    },
+    "source_blob_identity": {
+      "checked": 638,
+      "passed": 638,
+      "failed": 0
+    },
+    "previous_destinations_preserved": {
+      "checked": 638,
+      "passed": 638,
+      "failed": 0
+    },
+    "unique_destinations": {
+      "checked": 638,
+      "passed": 638,
+      "failed": 0
+    },
+    "destination_paths": {
+      "checked": 1485,
+      "passed": 1485,
+      "failed": 0
+    },
+    "destination_anchors": {
+      "checked": 1413,
+      "passed": 1413,
+      "failed": 0
+    },
+    "original_csv_fields_preserved": {
+      "checked": 6258,
+      "passed": 6258,
+      "failed": 0
+    },
+    "csv_json_correspondence": {
+      "checked": 7656,
+      "passed": 7656,
+      "failed": 0
+    },
+    "resolution_fields": {
+      "checked": 25,
+      "passed": 25,
+      "failed": 0
+    },
+    "resolution_unit_references": {
+      "checked": 32,
+      "passed": 32,
+      "failed": 0
+    },
+    "data_locator_syntax": {
+      "checked": 39,
+      "passed": 39,
+      "failed": 0
+    },
+    "data_locator_collection": {
+      "checked": 39,
+      "passed": 39,
+      "failed": 0
+    },
+    "data_locator_unique_match": {
+      "checked": 39,
+      "passed": 39,
+      "failed": 0
+    },
+    "original_lists_preserved": {
+      "checked": 185,
+      "passed": 185,
+      "failed": 0
+    },
+    "resolution_source_references": {
+      "checked": 3,
+      "passed": 3,
+      "failed": 0
+    },
+    "additional_source_membership": {
+      "checked": 3,
+      "passed": 3,
+      "failed": 0
+    },
+    "additional_source_paths": {
+      "checked": 3,
+      "passed": 3,
+      "failed": 0
+    },
+    "additional_source_blob_identity": {
+      "checked": 3,
+      "passed": 3,
+      "failed": 0
+    },
+    "additional_source_text_locators": {
+      "checked": 3,
+      "passed": 3,
+      "failed": 0
+    },
+    "uniform_historical_status_replaced": {
+      "checked": 168,
+      "passed": 168,
+      "failed": 0
+    },
+    "consistent_conservation_legend": {
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    "manifest_identity_set": {
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    "material_locators_preserved": {
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    "manifest_original_fields": {
+      "checked": 475,
+      "passed": 475,
+      "failed": 0
+    },
+    "manifest_current_blob_hashes": {
+      "checked": 95,
+      "passed": 95,
+      "failed": 0
+    },
+    "manifest_reverse_origin_ids": {
+      "checked": 95,
+      "passed": 95,
+      "failed": 0
+    },
+    "document_link_scope": {
+      "checked": 25,
+      "passed": 25,
+      "failed": 0
+    },
+    "document_link_paths": {
+      "checked": 25,
+      "passed": 25,
+      "failed": 0
+    },
+    "verification_completed": {
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    }
+  },
+  "added_destinations": [
+    {
+      "row_id": "ARTNC-S009-03",
+      "destination": {
+        "id": "RE-E03",
+        "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+        "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "anchor": "re-e03",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H04"
+      }
+    },
+    {
+      "row_id": "ARTNC-S015-12",
+      "destination": {
+        "id": "CE-F19",
+        "title": "Operación intelectual y distribución del trabajo entre persona y medio",
+        "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+        "anchor": "ce-f19",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H02"
+      }
+    },
+    {
+      "row_id": "ARTNC-S015-12",
+      "destination": {
+        "id": "RE-C01",
+        "title": "Una representación distribuye trabajo entre persona y medio",
+        "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "anchor": "re-c01",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H02"
+      }
+    },
+    {
+      "row_id": "ARTNC-S017-04",
+      "destination": {
+        "id": "CE-F11",
+        "title": "Continuidad del valor entre modalidades y plataformas",
+        "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+        "anchor": "ce-f11",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01c"
+      }
+    },
+    {
+      "row_id": "ARTNC-S017-04",
+      "destination": {
+        "id": "RE-T06",
+        "title": "Dar acceso al tiempo significa preservar la posibilidad pertinente de recorrerlo",
+        "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+        "anchor": "re-t06",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01c"
+      }
+    },
+    {
+      "row_id": "RE-N-C001-02",
+      "destination": {
+        "id": "CE-F25",
+        "title": "Fijaciones y libertades que abren un espacio de acción",
+        "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+        "anchor": "ce-f25",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H03"
+      }
+    },
+    {
+      "row_id": "RE-N-C001-02",
+      "destination": {
+        "id": "RE-O05",
+        "title": "Una operación persistente conserva la deliberación local mientras cambia el criterio general",
+        "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "anchor": "re-o05",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H03"
+      }
+    },
+    {
+      "row_id": "RE-N-C005-04",
+      "destination": {
+        "id": "RE-A04",
+        "title": "Una mediación compartida puede conservar diferencias y cambiar de función",
+        "path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+        "anchor": "re-a04",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H04"
+      }
+    },
+    {
+      "row_id": "RE-N-S004-02",
+      "destination": {
+        "id": "RE-E03",
+        "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+        "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "anchor": "re-e03",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H04"
+      }
+    },
+    {
+      "row_id": "RE-N-S009-02",
+      "destination": {
+        "id": "RE-E03",
+        "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+        "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "anchor": "re-e03",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H03"
+      }
+    },
+    {
+      "row_id": "RE-N-S010-08",
+      "destination": {
+        "id": "CE-F11",
+        "title": "Continuidad del valor entre modalidades y plataformas",
+        "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+        "anchor": "ce-f11",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01c"
+      }
+    },
+    {
+      "row_id": "RE-N-S015-04",
+      "destination": {
+        "id": "CE-F19",
+        "title": "Operación intelectual y distribución del trabajo entre persona y medio",
+        "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+        "anchor": "ce-f19",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H02"
+      }
+    },
+    {
+      "row_id": "RE-N-S015-04",
+      "destination": {
+        "id": "RE-C01",
+        "title": "Una representación distribuye trabajo entre persona y medio",
+        "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "anchor": "re-c01",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H02"
+      }
+    },
+    {
+      "row_id": "RE-N-S016-04",
+      "destination": {
+        "id": "CE-F07",
+        "title": "Contexto de acción, navegación y transformación de información",
+        "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+        "anchor": "ce-f07",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01b"
+      }
+    },
+    {
+      "row_id": "RE-N-S017-05",
+      "destination": {
+        "id": "CE-F11",
+        "title": "Continuidad del valor entre modalidades y plataformas",
+        "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+        "anchor": "ce-f11",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01c"
+      }
+    },
+    {
+      "row_id": "RE-N-S019-02",
+      "destination": {
+        "id": "RE-O02",
+        "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+        "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "anchor": "re-o02",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H03"
+      }
+    },
+    {
+      "row_id": "RE-N-S019-03",
+      "destination": {
+        "id": "RE-A04",
+        "title": "Una mediación compartida puede conservar diferencias y cambiar de función",
+        "path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+        "anchor": "re-a04",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H04"
+      }
+    },
+    {
+      "row_id": "S003-K01",
+      "destination": {
+        "id": "RE-O02",
+        "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+        "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "anchor": "re-o02",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01a"
+      }
+    },
+    {
+      "row_id": "S003-N08",
+      "destination": {
+        "id": "CE-F09",
+        "title": "Reversibilidad real, unidad de recuperación y lugar del efecto",
+        "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+        "anchor": "ce-f09",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H04"
+      }
+    },
+    {
+      "row_id": "S010-K08",
+      "destination": {
+        "id": "RE-M02",
+        "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+        "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+        "anchor": "re-m02",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01c"
+      }
+    },
+    {
+      "row_id": "S016-N06",
+      "destination": {
+        "id": "RE-O02",
+        "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+        "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "anchor": "re-o02",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01b"
+      }
+    }
+  ],
+  "inputs": {
+    "research/28-creative-engine-collection-decision.md": {
+      "bytes": 3080,
+      "sha256": "8a25fbfc75ab81c7c4665f552422cb4bf3f4235b32b4091ef8d789e5214390ad",
+      "git_blob_sha": "a3457963ff9fbb8b600b37bcb2d5839215c7ec6e"
+    },
+    "research/29-creative-engine-master-transfer.md": {
+      "bytes": 87369,
+      "sha256": "90ad111ea96f6ad9dca5cbfdf8053ce2cffd32590bcd34e0a323e010a4ce0f3f",
+      "git_blob_sha": "fad1c8431179ca5938041225ec7623aa3b9f8914"
+    },
+    "research/piece-01/06-design-candidate.md": {
+      "bytes": 5680,
+      "sha256": "954d578d307db71d09aa00018d7e5db5fd1431c817c3f25701517854ef7ef7ed",
+      "git_blob_sha": "adc827c74ab868113c7c9fe425e3b81be8911d71"
+    },
+    "research/piece-01/11-p01-operational-closure.md": {
+      "bytes": 5249,
+      "sha256": "0e095ed5763142a4913fb5c4bda77edf998dd789ce8cc8d686904e67d5aaf855",
+      "git_blob_sha": "43e4c530d579fd3f9c1d0abbcc9a16eeecbba365"
+    },
+    "research/piece-02/02-research-deliberation-and-design.md": {
+      "bytes": 11294,
+      "sha256": "6262a39deb5107d22421b128720298be1ae98e12a9e9fe30ed002ee01e2f475e",
+      "git_blob_sha": "65f539ccaaebe5494b8e368dad9f2463e0cdd62f"
+    },
+    "research/piece-02/06-p02-operational-closure.md": {
+      "bytes": 5181,
+      "sha256": "5d488e3699e89fc18c40993a72a5f00002bb4a9a3c480c5406a755aa37296a10",
+      "git_blob_sha": "1f972d6a3ea5cde35759fafb6408560a5ef10786"
+    },
+    "research/piece-03/06-p03-operational-closure.md": {
+      "bytes": 5181,
+      "sha256": "7e084cdde72ffff34484ce883c9b399676f58b8345dcacfb9956406b03b8eca7",
+      "git_blob_sha": "0f4c426992c3d232fd94a002cefc37b52ca7a578"
+    },
+    "research/piece-04/06-p04-operational-closure.md": {
+      "bytes": 5361,
+      "sha256": "46d7a489f0ccea141f5fc6b2df25fdfd1460d4fd6712a071d316dd1f86ae0334",
+      "git_blob_sha": "8ab4e44abae415ac7e209e0c3e3e51af5e0f6e1d"
+    },
+    "research/piece-05/06-p05-operational-closure.md": {
+      "bytes": 5491,
+      "sha256": "98d456230a72a488152e90c9e59f4c9ad4a1d1aec267d09dde78ae4b1bb1834f",
+      "git_blob_sha": "36c5565648e7b15286d3a4a333cd753dae711866"
+    },
+    "research/piece-06/06-p06-operational-closure.md": {
+      "bytes": 5972,
+      "sha256": "0cd5b2818a5f099c0068edce43b3dce3bc2a0906649096908299415f94208341",
+      "git_blob_sha": "b3fc93e235664d1f69a793f49d690a3c248f1bd8"
+    },
+    "research/piece-07/06-p07-operational-closure.md": {
+      "bytes": 6330,
+      "sha256": "79bbc298e62b94a99bf1f63537eb3de9cd609d7a72db067dfb131dfb911db117",
+      "git_blob_sha": "6f69cd413e40baa85cead80a213c7855697d8a67"
+    },
+    "research/piece-08/14-candidate-reconciliation.md": {
+      "bytes": 13284,
+      "sha256": "d2c4052c6d43b0f1a2c2ca84b568e6b0a10553d1a5d169c525282d0543186d9c",
+      "git_blob_sha": "96b11faad59050a323782bed7ca5ccf7a0160e9f"
+    },
+    "research/piece-08/15-search-coverage.md": {
+      "bytes": 11465,
+      "sha256": "083b322a9117f9febc031e78531c1212c8b1c33727a51049ba977295e44a7d9f",
+      "git_blob_sha": "af2f0ee155c0e351603bb312a8f99c0a45075262"
+    },
+    "research/piece-08/20-generative-discovery-register.md": {
+      "bytes": 18785,
+      "sha256": "09b986c7fa09b7eb06487be06cf5728f1688e056c6e7b61e8460f39a95cf5343",
+      "git_blob_sha": "3a8412c942cbbcdb2e2d482f976b47e97a9108f8"
+    },
+    "research/piece-08/26-stage04-discovery-register.md": {
+      "bytes": 14182,
+      "sha256": "48a8800b8ec9ec0c123a7c71eb2d9930b91a099abace562833a401a30681e890",
+      "git_blob_sha": "ae80151e1d7893a9c24dd8300427c53ede6655ef"
+    },
+    "research/piece-08/28-stage04-coverage.md": {
+      "bytes": 11012,
+      "sha256": "8afc7c0d201a395c5a0cbd1c332283a159747cd9411ef3bbdbc006b6f818b68c",
+      "git_blob_sha": "3473d8074638c0d26ef1c6356862fac726942893"
+    },
+    "research/piece-08/37-integral-traceability.md": {
+      "bytes": 19485,
+      "sha256": "7af61bfe74c3f03a0a9fa3a4ffe643dbe44a2b95f0968135675ca40fabacba9d",
+      "git_blob_sha": "93251a8da074edb80ea5dcbd533fedd0b05dde62"
+    },
+    "research/piece-08/analyses/S001-anthropic-frontend-design.md": {
+      "bytes": 14627,
+      "sha256": "e77ca44c4efaf871b1481552565926ecd78fbb08d3c04267665e8d54f8ae10b9",
+      "git_blob_sha": "f0cb8d6e8148e2a4634d052c90a054963844ebc0"
+    },
+    "research/piece-08/analyses/S002-interfaces-that-feel.md": {
+      "bytes": 11393,
+      "sha256": "34f315548671eecc55320979495fbd50c9461a60eeea92e036a26c73a00ef7a1",
+      "git_blob_sha": "08d50c10be424b96f0491259bc04f5248a415ba0"
+    },
+    "research/piece-08/analyses/S003-mblode-product-design.md": {
+      "bytes": 20939,
+      "sha256": "f9b67a5b09aa800aec8ecc62b7c102ee4aeb4e3534315372e2374f8915a03f58",
+      "git_blob_sha": "32bec2a74b8cde2175a98d85038da85b42ad185e"
+    },
+    "research/piece-08/analyses/S004-product-brainstorming.md": {
+      "bytes": 13300,
+      "sha256": "ddca9be2fee7ce144c643c2aacaa887a506dc57a6ccc39c331caf005ac125127",
+      "git_blob_sha": "0fb42f98e08557c22502c9e0370a6eb7c9788089"
+    },
+    "research/piece-08/analyses/S005-variant.md": {
+      "bytes": 11206,
+      "sha256": "e3f0cb795f056a8c4f20cede97e121422b337cb1044e108f8668d3c8e167b6e1",
+      "git_blob_sha": "80e1adcb604897ec95d07547bd8a907023e1440d"
+    },
+    "research/piece-08/analyses/S006-audit-reference-originality.md": {
+      "bytes": 9171,
+      "sha256": "d47e481db4a2bd52f680debb59c67c4c142669ea686684b29f7335521bbe4d45",
+      "git_blob_sha": "8e9c3052da1e9a2c4d8167cd35550d77940a86b8"
+    },
+    "research/piece-08/analyses/S007-avoid-ai-design.md": {
+      "bytes": 22191,
+      "sha256": "dc16a5ffa8b4d6b9c8427e30f4eb6ab203142e3c7adcac836e9f6fd015c7d2dd",
+      "git_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1"
+    },
+    "research/piece-08/analyses/S008-iterate-until-verified.md": {
+      "bytes": 9707,
+      "sha256": "c43df1d9da661dfc4661a1a0d1fac48fa24c0f3a80303728a643da51f7e10577",
+      "git_blob_sha": "595c8f33ba7bb2e373ba0ea40daf6c9d39ee234c"
+    },
+    "research/piece-08/analyses/S009-anthropic-design-critique.md": {
+      "bytes": 9344,
+      "sha256": "198f9b7ce64ea7a29f2d75459aa5f43bedc0b181c0e2eb24d56dd83036a846da",
+      "git_blob_sha": "1156f27e01d8d56edc0d8f838950252fd62ecf0f"
+    },
+    "research/piece-08/analyses/S010-mobile-design-director.md": {
+      "bytes": 19669,
+      "sha256": "118512f28d55a697437e3cfad8e31fc5734519f24d70684c99a6971838fc9582",
+      "git_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065"
+    },
+    "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md": {
+      "bytes": 23571,
+      "sha256": "227bc6dd162bd13c70ca745a1fef0b47ab497c4d948ad920f2a7cb7c474b9e21",
+      "git_blob_sha": "1e971dc3dee3c3f517a8eb9049e3d4b8baa092ce"
+    },
+    "research/piece-08/analyses/S012-illustration-style.md": {
+      "bytes": 12958,
+      "sha256": "a2320b5551e499e5d5a76e09b2890bd46729f8e3897ab95b89f3e6a848fe4af7",
+      "git_blob_sha": "c131b902be7305341a9a911c4e4077963e7455d3"
+    },
+    "research/piece-08/analyses/S013-shreyas-design-critique.md": {
+      "bytes": 10943,
+      "sha256": "c03b76860fec0e5880ad7dad05a893784a62f6749bce37576820e63ccb1e4fac",
+      "git_blob_sha": "bfabfa2529a3c4ee28d89b1614f13cffe0831d80"
+    },
+    "research/piece-08/analyses/S014-taste-skill.md": {
+      "bytes": 27435,
+      "sha256": "22143aae4a6fa07ed22df270a68f5438ae19db57ae55a853e0bf03d0d9714c10",
+      "git_blob_sha": "fad072ee110712b853bfc4af4f36ee38fc48da2a"
+    },
+    "research/piece-08/analyses/S015-impeccable.md": {
+      "bytes": 35692,
+      "sha256": "cb30e0b97c2b93ec668bc66481e8167782fb5d1b532f2cd032474d41d75bfd86",
+      "git_blob_sha": "6a35262e256be2bb5f34ca0f6e4ff12ac4cb5f44"
+    },
+    "research/piece-08/analyses/S016-apple-design-skill.md": {
+      "bytes": 20220,
+      "sha256": "1bc9d0cefd6bfb3620823a144834856266167062131f65e912c4051d48e9998a",
+      "git_blob_sha": "0076a20e8b27ffd275876b202452ed4d2009e3f1"
+    },
+    "research/piece-08/analyses/S017-shreyas-design-ui.md": {
+      "bytes": 15773,
+      "sha256": "ffa33a99870143024d046f6a77a48936399e1b6c286df57e3eeb75e7f303f5fe",
+      "git_blob_sha": "3be012b6452e7e0dc47b212058c3d1148a7e7b61"
+    },
+    "research/piece-08/analyses/S018-product-breadboarding.md": {
+      "bytes": 20324,
+      "sha256": "9e6ed66fa87e1af68e221c328b6ab0313ce9f34f002b9492c334ab2eb54ef942",
+      "git_blob_sha": "2195805ac4ab9564e15f63e4811901d2c8a3c885"
+    },
+    "research/piece-08/analyses/S019-ooux-facilitator.md": {
+      "bytes": 19130,
+      "sha256": "6d653b76c19e073a53b3af80c66104dadcc494c690c3f79b04794ab51a2165d8",
+      "git_blob_sha": "b270dc47128c78d3c84870cae4faeea6eceb97dc"
+    },
+    "research/piece-08/analyses/S020-data-visualization.md": {
+      "bytes": 18182,
+      "sha256": "c7deb6160915661097880689371c12f21623f4aa078885796b25c728b85df6fe",
+      "git_blob_sha": "1cf459d3f3499050ab98bf38672e2b2e603fe1d2"
+    },
+    "research/piece-08/analyses/S021-oma-brainstorm-triz-lite.md": {
+      "bytes": 15501,
+      "sha256": "2069ac035ebcb5c5f97d46fe0d1a16e714856a7a2ae97ef1279eac92d2ebf602",
+      "git_blob_sha": "48299ba322f054cbf841a3478086e8f0dc97424c"
+    },
+    "research/piece-08/analyses/S022-storylet-system.md": {
+      "bytes": 20318,
+      "sha256": "ce3ff8b6859222eb390b07627a9bcd9c1f08c7e62c077df7026f9a89cdb4d0ac",
+      "git_blob_sha": "5e4944f64e17664feac740c6a6e47306f63a31b9"
+    },
+    "research/piece-08/analyses/S023-scene-distillation-zine.md": {
+      "bytes": 24618,
+      "sha256": "208b540e55e7f0f9e8b24d4c5bb7375ad087fdc7c98186ba2d2fa1efe8448b1f",
+      "git_blob_sha": "7e14dfcbb79e35cd04aaac0d4f21ae3ee69b7489"
+    },
+    "research/piece-08/analyses/S024-idea-to-visual.md": {
+      "bytes": 13881,
+      "sha256": "9b24804275b54d4182bca0b7ac7d6431117071fb6df914d1a809a718100d3068",
+      "git_blob_sha": "5d940a704915391f16c252cffca9b32f9da622c7"
+    },
+    "research/piece-08/analyses/S025-music-composition.md": {
+      "bytes": 38301,
+      "sha256": "e43e41f3fea4d8e15933a51ccac37278b3f20b6b39ab27b0defeb78a4b428bd5",
+      "git_blob_sha": "87c8d703024edff3a47fc0f28c4311eef31fdade"
+    },
+    "research/piece-08/analyses/S026-thinking-triz.md": {
+      "bytes": 15916,
+      "sha256": "f17f79fb3da7de4933ed262ae2c387c86b06cb32eeab9edba6a9d94977d1114c",
+      "git_blob_sha": "7cce7687cd175ac9240242ac7694a3ef961baef3"
+    },
+    "research/piece-08/analyses/S027-generative-thinking.md": {
+      "bytes": 17516,
+      "sha256": "ab96c00ea19deb28f184945c7d3f0e3847341a5f96ff3659fb56dacb29a0f0b8",
+      "git_blob_sha": "eda0e56fd78078b4760f1d3f25250e4d26d3e0f2"
+    },
+    "research/piece-08/analyses/S028-information-state.md": {
+      "bytes": 17736,
+      "sha256": "9dd7b99d205d2208cc79dcc140c21f74a667648737950a983ea322cb7560a4f7",
+      "git_blob_sha": "af01913d75e9277efb0ee8b9f04bde408b9d1503"
+    },
+    "research/piece-08/analyses/S029-negotiation-skill.md": {
+      "bytes": 22720,
+      "sha256": "ac86c5b69ba8857adc9ad16ee3141f4b6ab30bb3df158277963aeed1148ca7cc",
+      "git_blob_sha": "7b4d78b28a8f6cd201c6467c9ad41a3d2c5c6945"
+    },
+    "research/piece-08/analyses/S030-live-programming-holes.md": {
+      "bytes": 18774,
+      "sha256": "69cdb3b44ba6e549a5b4bf2c2825326a145de31e3da160e3367a0227fba4118b",
+      "git_blob_sha": "7aedd32651002116f37040be9790447e7d8543ef"
+    },
+    "research/piece-08/analyses/S031-what-if-oracle.md": {
+      "bytes": 11554,
+      "sha256": "c8e2f240d642ead0af017988a0fee768f41c42f0a7eb1e233a9a4111b5c73f19",
+      "git_blob_sha": "2840c5a991ba43cc297cc1ccb92f944004138aef"
+    },
+    "research/piece-08/audit/stage06-independent/README.md": {
+      "bytes": 2883,
+      "sha256": "913b02841f1ffde2391a6659f395a15c59b44caa3bd49f680ef9ad28c7438f97",
+      "git_blob_sha": "71c99076ad5fc53f4ee7d6c4f4140faca513bef5"
+    },
+    "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Evidencias_Auditoria.json": {
+      "bytes": 5671072,
+      "sha256": "8af22ea8276b2d32fa727ff2621ca6f44e273159876f3e94373eb50042a66c7a",
+      "git_blob_sha": "02b11f72d60ea73ea526e605ea8c2e7e08c3096d"
+    },
+    "research/piece-08/complementary/C001-instrumental-interaction.md": {
+      "bytes": 26255,
+      "sha256": "6421ead6373d55bcab857c95846a916c61a082400bd630e2a4653fa94c4d97d7",
+      "git_blob_sha": "eb86adbab3565e64a2bd5323c4a14f5a10c08c53"
+    },
+    "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md": {
+      "bytes": 16661,
+      "sha256": "468efaf3ec0082124a6d2b7dec50ee321fb9d3aae081972cfada8300277fa66b",
+      "git_blob_sha": "c3219cb75470675f3f2660609bf03ca4e4b3e449"
+    },
+    "research/piece-08/complementary/C003-artistic-perception-and-composition.md": {
+      "bytes": 22019,
+      "sha256": "743bd7a6482e1935d3ed1c3bc319516a097d2bf69512a0c7ca2020b3ce386189",
+      "git_blob_sha": "2e01670bded6d74700088f7fde19a8bf25e69f06"
+    },
+    "research/piece-08/complementary/C004-generative-thinking-evidence.md": {
+      "bytes": 12988,
+      "sha256": "ffa4608e1f771364c27eec59590af2610d36c8a8b2bd89b6cbefa2f9493668da",
+      "git_blob_sha": "ddab5b69ebc8a0f7e6885ca838329b090c8736e5"
+    },
+    "research/piece-08/complementary/C005-shared-agency.md": {
+      "bytes": 29089,
+      "sha256": "de1d2fcbdabe086d6e5aaa540c99e30e7fcd387274e3e33a4ffbde5fe8ec4e61",
+      "git_blob_sha": "f2a6f99dd4a2810c3fae05d241360491ba957627"
+    },
+    "research/piece-08/complementary/C006-computational-possibilities.md": {
+      "bytes": 27907,
+      "sha256": "50765b78fc5ec638117e008962b5f59a57e5a1e2d650eaee41e259455c2eb148",
+      "git_blob_sha": "3e70c2dfd8e00c9113a99e626dd19aa94cbeaa0f"
+    },
+    "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md": {
+      "bytes": 38894,
+      "sha256": "a45d837c73a7fc82e219df64afb5d5de0ccf4a204a03c87bb0a841e841bd014f",
+      "git_blob_sha": "61a65bd2050f0aa9381ca2fd4d03fec0aba02f9c"
+    },
+    "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md": {
+      "bytes": 23195,
+      "sha256": "f11a306278f956005335dd80c99a79377efcfa9eaac73028f8ca0b0c98feedfe",
+      "git_blob_sha": "64962ffea9f985d48ec66a128c98db2f4b239724"
+    },
+    "research/piece-08/consolidated/creative/accion-continuidad.md": {
+      "bytes": 22285,
+      "sha256": "392f0f51875561790839d8b1a19716fdbce24a11718b6e19f3791d3b90f5b686",
+      "git_blob_sha": "9cc3b6a23f47e6da97504be4035df2d693973ce7"
+    },
+    "research/piece-08/consolidated/creative/atlas-materiales.md": {
+      "bytes": 27100,
+      "sha256": "adbbbd2087d7ff9b87ea8a45919424dd61a7c18fd416157e21eec8c615f86c4c",
+      "git_blob_sha": "9d9df41f5406254b16b5bb36329d628d261e621e"
+    },
+    "research/piece-08/consolidated/creative/creacion-compartida.md": {
+      "bytes": 18687,
+      "sha256": "96213afdcd8de07a0f32e3bb3e7e5d185d864edf412de7e5f7edd9c24e9da680",
+      "git_blob_sha": "984bab7a11bc6ed41f6f469185afe282a76fb169"
+    },
+    "research/piece-08/consolidated/creative/expresion-significado.md": {
+      "bytes": 11351,
+      "sha256": "44fc64a6cb0f23dee8be65cb0471399a1a1ab7dc798d36e9d1a6f6bcd7267dc1",
+      "git_blob_sha": "f8b0675f3af114b1a5cf7b32515892755f164836"
+    },
+    "research/piece-08/consolidated/creative/incertidumbre-decisiones.md": {
+      "bytes": 18732,
+      "sha256": "5ba930212c9fd036cff041b769237e5f5ca35b2c3f50af02b45d14a754cfe2d8",
+      "git_blob_sha": "693e1f796eecd5ab329e9671f678f42d39e3bc8c"
+    },
+    "research/piece-08/consolidated/creative/juicio-evidencia.md": {
+      "bytes": 22133,
+      "sha256": "b3fd2aadd3030635a88cd9d92eb8faf558de6b25cfadf04a39c106faa8492841",
+      "git_blob_sha": "3d4c77b461beef4c414347cbb5ff03d3847dc79b"
+    },
+    "research/piece-08/consolidated/creative/juicio-referencias.md": {
+      "bytes": 25568,
+      "sha256": "6039c2764237a9f0bdc331b5e4d69440c0ff915cb9a5fa1e7ef12648f819e673",
+      "git_blob_sha": "28dcfc860c7f7c4b89b906406ec0152775a5dfdd"
+    },
+    "research/piece-08/consolidated/creative/lenguaje-composicion.md": {
+      "bytes": 31382,
+      "sha256": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8",
+      "git_blob_sha": "a8fdcd8cecd186389e84717567adc691025629bc"
+    },
+    "research/piece-08/consolidated/creative/observacion-transformacion.md": {
+      "bytes": 16687,
+      "sha256": "66d46a7956c50a906b1e38f706518442ef6a48f43cb665f4779d57d846771483",
+      "git_blob_sha": "657abac577b75022beed2953267f37649511d7a6"
+    },
+    "research/piece-08/consolidated/creative/operaciones-construcciones.md": {
+      "bytes": 21206,
+      "sha256": "418d5bacb146f14ecdac908e31435bd15b0124e5ded568a48e910cb40a61bfbd",
+      "git_blob_sha": "7e424bf8168540b7fae41f4fa96e2b8d45dd7e75"
+    },
+    "research/piece-08/consolidated/creative/realidades-relaciones.md": {
+      "bytes": 17137,
+      "sha256": "a217bdd53c197c0cfd9e3091f5f56e96f037daa064ce755b2c3f5ecbe1954be1",
+      "git_blob_sha": "6818b1df92ff1e1d990d84e65ccd49fce3436e88"
+    },
+    "research/piece-08/consolidated/creative/representaciones-razonamiento.md": {
+      "bytes": 17517,
+      "sha256": "80656b16355636caf4dde48f473d163ba029f6b48de39fb4ddeedf44a52519cf",
+      "git_blob_sha": "a0251464dec1796415d6427268f4baece36fb9c5"
+    },
+    "research/piece-08/consolidated/creative/tiempo-memoria.md": {
+      "bytes": 8078,
+      "sha256": "b061a1ac1891a98f59b3d1fb12363d38e53f8abd544df9821989bcf1de4b36f7",
+      "git_blob_sha": "be126c7b821e7158601157b351a29f97c98fbec9"
+    },
+    "research/piece-08/consolidated/creative/transformacion-funcional.md": {
+      "bytes": 16924,
+      "sha256": "9b207f6fb9da9efec0dbf3b7b6f01a3c8052acbd10ca59cc8b34234ddc8ea573",
+      "git_blob_sha": "ca4300b981f033838f38353d714f5ab859465eb0"
+    },
+    "research/piece-08/consolidated/historical-context.md": {
+      "bytes": 13784,
+      "sha256": "0ab976101fbf90c199e85d88d53c6dc39f0529833664faa3f62aae91e071d2f4",
+      "git_blob_sha": "9e54975508033096ee8f6a5e9db0f43ffdbd858d"
+    },
+    "research/piece-08/consolidated/realization/01-material-form-and-identity.md": {
+      "bytes": 27291,
+      "sha256": "af4ee59e36512b33fa24cf507cc72893805775f499ceebe39492331fdd683d81",
+      "git_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6"
+    },
+    "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md": {
+      "bytes": 20038,
+      "sha256": "2f936d75e24fc8d1536f213ffb04042d74d43a4baf9e6236e4ad9181aa0a5039",
+      "git_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed"
+    },
+    "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md": {
+      "bytes": 31483,
+      "sha256": "fab90a63697cb0165f636e395f1c372a11e86500baeab054ff26d2b21cba1ccc",
+      "git_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687"
+    },
+    "research/piece-08/consolidated/realization/04-representations-and-computation.md": {
+      "bytes": 29363,
+      "sha256": "db8dac2442ffabee3919ea478d2d7194701823f91fb7c6a400f53567266962f2",
+      "git_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e"
+    },
+    "research/piece-08/consolidated/realization/05-shared-agency.md": {
+      "bytes": 16440,
+      "sha256": "93a952765f258a1f99d516ca192e7f3457b4167949d3b19c8cd73cfed9cff897",
+      "git_blob_sha": "2dc0dfdaab6efac2f6593daa29e6533107a8118f"
+    },
+    "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md": {
+      "bytes": 25852,
+      "sha256": "db078a9292b38d6c8c8e738e9c4ec950db73ce8df7092ada3408a0ed23fc188a",
+      "git_blob_sha": "e777c1e2c60a33c88ca1fe5f30a668a5833a63b6"
+    },
+    "research/piece-08/consolidated/research-context.md": {
+      "bytes": 14811,
+      "sha256": "b730a7231857e7d4cddda8d3be576239f6e6066ddb511724b537ec64815d238e",
+      "git_blob_sha": "28842da6dc4563cbf7b696d21afcb4ef66687d29"
+    },
+    "research/piece-08/evidence/37-non-k-coverage.csv": {
+      "bytes": 647592,
+      "sha256": "c618e41b33c64e8011968bd8211b609674e55ae1a6a6bce2eb439dfdaf856e23",
+      "git_blob_sha": "49624123c3ab2db257717cd6348eebee1c101982"
+    },
+    "research/piece-08/evidence/37-non-k-coverage.json": {
+      "bytes": 1271896,
+      "sha256": "1532eb18ca8c2be5871fb92b6c86fe9ebaa4ced635e8ba9c3e6e1f76f462bb87",
+      "git_blob_sha": "4150b5f0f618dc72e2d238782973eeed82f7faf0"
+    },
+    "research/piece-08/evidence/37-origin-traceability.csv": {
+      "bytes": 247085,
+      "sha256": "f1d1e636dc8bab50d3bfccbc0a79c31de6d2cba5e40ee309c7d5bb5ecb755803",
+      "git_blob_sha": "d3c1179d564f62784c2a521d2b7b4d48430b3825"
+    },
+    "research/piece-08/evidence/37-origin-traceability.json": {
+      "bytes": 461818,
+      "sha256": "6e62e9af8419c6322cdd3bde9050277af9789e36f1208d0e92e137a05270e755",
+      "git_blob_sha": "b667c2ec4b8ac35f9c54de5461b3b597ee4b49ba"
+    },
+    "research/piece-08/evidence/37-reading-register.json": {
+      "bytes": 91806,
+      "sha256": "7a8ab3814c588434860719ce0a4b30161af4c691fd8b9d2e26b25755b6b9c0e2",
+      "git_blob_sha": "4e4907a4cfa9a2fcd801c2d1be1653b1242bb2b2"
+    },
+    "research/piece-08/evidence/37-unit-manifest.json": {
+      "bytes": 53050,
+      "sha256": "30b051cf65c00e6f043cc72ea48590f99ea2860a12b4a7d08f653263f0aa9085",
+      "git_blob_sha": "96e7d6992ba84b4750ebb75ba7b511ee250877f0"
+    }
+  },
+  "errors": [],
+  "limits": [
+    "Las categorías y notas históricas se comprueban por igualdad con el archivo independiente; sus argumentos no se reauditan semánticamente por código.",
+    "La existencia de una ruta, ancla o localizador JSON no demuestra que su contenido tenga igual desarrollo en todos los destinos.",
+    "Los localizadores JSON encontrados se resuelven como colección[campo=valor] y requieren coincidencia única; una sintaxis no soportada falla.",
+    "Se comprueban enlaces locales del documento 37 y del índice del archivo independiente; no se prueba navegación web, autenticación ni estado vivo de Lucid.",
+    "Los recuentos describen identidades y relaciones documentales; no son puntuaciones de calidad ni cantidades de capacidades independientes."
+  ]
+}

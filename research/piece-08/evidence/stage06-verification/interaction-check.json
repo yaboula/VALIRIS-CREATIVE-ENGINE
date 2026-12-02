@@ -1,0 +1,75 @@
+{
+  "scope": "Reverificación focal de H01a/H01b/H01c/H02 sobre cambios recuperados; no auditoría integral",
+  "audited_commit": "2e79471417775433cb6a2e09d4653fe6c0dfa5e7",
+  "files": [
+    {
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "sha256": "392f0f51875561790839d8b1a19716fdbce24a11718b6e19f3791d3b90f5b686",
+      "matches_recovered_report": true,
+      "before_matches_report": true,
+      "original_headings_and_anchors_unchanged": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "sha256": "80656b16355636caf4dde48f473d163ba029f6b48de39fb4ddeedf44a52519cf",
+      "matches_recovered_report": true,
+      "before_matches_report": true,
+      "original_headings_and_anchors_unchanged": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "sha256": "af4ee59e36512b33fa24cf507cc72893805775f499ceebe39492331fdd683d81",
+      "matches_recovered_report": true,
+      "before_matches_report": true,
+      "original_headings_and_anchors_unchanged": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "sha256": "fab90a63697cb0165f636e395f1c372a11e86500baeab054ff26d2b21cba1ccc",
+      "matches_recovered_report": true,
+      "before_matches_report": true,
+      "original_headings_and_anchors_unchanged": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "sha256": "db8dac2442ffabee3919ea478d2d7194701823f91fb7c6a400f53567266962f2",
+      "matches_recovered_report": true,
+      "before_matches_report": true,
+      "original_headings_and_anchors_unchanged": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "unchanged_vs_audited_commit": true,
+      "matches_recovered_report": true
+    },
+    {
+      "path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "unchanged_vs_audited_commit": true,
+      "matches_recovered_report": true
+    },
+    {
+      "path": "research/piece-08/analyses/S015-impeccable.md",
+      "unchanged_vs_audited_commit": true,
+      "matches_recovered_report": true
+    },
+    {
+      "path": "research/piece-08/analyses/S016-apple-design-skill.md",
+      "unchanged_vs_audited_commit": true,
+      "matches_recovered_report": true
+    },
+    {
+      "path": "research/piece-08/analyses/S017-shreyas-design-ui.md",
+      "unchanged_vs_audited_commit": true,
+      "matches_recovered_report": true
+    },
+    {
+      "path": "research/piece-08/18-realization-knowledge-dossier.md",
+      "unchanged_vs_audited_commit": true,
+      "matches_recovered_report": true
+    }
+  ],
+  "local_link_count": 132,
+  "broken_links": []
+}
