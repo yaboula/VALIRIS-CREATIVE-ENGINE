@@ -1,0 +1,225 @@
+{
+  "audit_commit": "2e79471417775433cb6a2e09d4653fe6c0dfa5e7",
+  "scope": "Concordancia de los 25 registros de hallazgos independientes, incluidos fortalezas, límites y recomendaciones. No son 25 defectos ni 25 condiciones de cierre. No altera ningún juicio original.",
+  "findings": [
+    {
+      "independent_finding_id": "root:H01",
+      "original_artifact_id": "audit/root/findings_root.json",
+      "resolution_findings": [
+        "H01a",
+        "H01b",
+        "H01c"
+      ],
+      "kind": "condición intelectual localizada",
+      "preservation_or_action": "Prioridad H01a; H01b/c menores. H01c requiere precisión tanto CE como RE, pues no era ya explícita en CE-F11."
+    },
+    {
+      "independent_finding_id": "root:H02",
+      "original_artifact_id": "audit/root/findings_root.json",
+      "resolution_findings": [
+        "H02"
+      ],
+      "kind": "precisión crítica localizada",
+      "preservation_or_action": "Conservar diferencia entre recordar y reconocer/comparar/actuar sobre elementos disponibles; no nueva cuota universal."
+    },
+    {
+      "independent_finding_id": "root:H03",
+      "original_artifact_id": "audit/root/findings_root.json",
+      "resolution_findings": [
+        "H03"
+      ],
+      "kind": "localizadores documentales",
+      "preservation_or_action": "Tres destinos RE y tres fuentes contextuales. No son seis pérdidas intelectuales."
+    },
+    {
+      "independent_finding_id": "root:H04",
+      "original_artifact_id": "audit/root/findings_root.json",
+      "resolution_findings": [
+        "H04"
+      ],
+      "kind": "tipos de conservación",
+      "preservation_or_action": "No confundir desarrollo con recuperabilidad; 168 filas con estado uniforme, no todas las 509."
+    },
+    {
+      "independent_finding_id": "root:H05",
+      "original_artifact_id": "audit/root/findings_root.json",
+      "resolution_findings": [
+        "H05"
+      ],
+      "kind": "verificación pendiente con ausencia documental confirmada",
+      "preservation_or_action": "Recuperar copia remota íntegra; no hay defecto de mapa demostrado ni falsedad histórica demostrada."
+    },
+    {
+      "independent_finding_id": "root:H06",
+      "original_artifact_id": "audit/root/findings_root.json",
+      "resolution_findings": [
+        "H06"
+      ],
+      "kind": "precisión editorial",
+      "preservation_or_action": "Do natural mantenido, no error armónico. Preservar expediente y auditoría originales."
+    },
+    {
+      "independent_finding_id": "artistic:ART-ST01",
+      "original_artifact_id": "audit/artistic/artistic_findings.json",
+      "resolution_findings": [],
+      "kind": "fortaleza preservada",
+      "preservation_or_action": "Mecanismos generadores y juicio artístico; sin eficacia causal demostrada."
+    },
+    {
+      "independent_finding_id": "artistic:ART-ST02",
+      "original_artifact_id": "audit/artistic/artistic_findings.json",
+      "resolution_findings": [],
+      "kind": "fortaleza con alcance material",
+      "preservation_or_action": "21 imágenes nuevas examinadas en auditoría; sin nueva inspección Matisse, 16 fotogramas Mine ni escucha."
+    },
+    {
+      "independent_finding_id": "artistic:ART-F01",
+      "original_artifact_id": "audit/artistic/artistic_findings.json",
+      "resolution_findings": [
+        "H01c"
+      ],
+      "kind": "misma causa de interacción",
+      "preservation_or_action": "Tres filas no son tres pérdidas independientes; filas compuestas conservan otros contenidos."
+    },
+    {
+      "independent_finding_id": "artistic:ART-F02",
+      "original_artifact_id": "audit/artistic/artistic_findings.json",
+      "resolution_findings": [
+        "H02"
+      ],
+      "kind": "misma precisión crítica",
+      "preservation_or_action": "Memoria de trabajo versus opciones visibles; conservar origen y desarrollar objeción específica."
+    },
+    {
+      "independent_finding_id": "artistic:ART-F03",
+      "original_artifact_id": "audit/artistic/artistic_findings.json",
+      "resolution_findings": [
+        "H04"
+      ],
+      "kind": "tipos de conservación",
+      "preservation_or_action": "Seis niveles, CP8/I3/F2, symlinks, 27:1 y persiana/sombra conservan detalle en origen/traza y mecanismo en destinos; no reconstruir recetas descartadas."
+    },
+    {
+      "independent_finding_id": "artistic:ART-F04",
+      "original_artifact_id": "audit/artistic/artistic_findings.json",
+      "resolution_findings": [
+        "H06"
+      ],
+      "kind": "misma precisión editorial",
+      "preservation_or_action": "C mantenida cambia de fundamental a quinta. No corrección armónica."
+    },
+    {
+      "independent_finding_id": "artistic:ART-L01",
+      "original_artifact_id": "audit/artistic/artistic_findings.json",
+      "resolution_findings": [],
+      "kind": "límite preservado, no condición general",
+      "preservation_or_action": "No hubo escucha; ampliar material cuando una decisión sonora concreta dependa de ello."
+    },
+    {
+      "independent_finding_id": "artistic:ART-R01",
+      "original_artifact_id": "audit/artistic/artistic_findings.json",
+      "resolution_findings": [],
+      "kind": "recomendación posterior",
+      "preservation_or_action": "Diversificar ejemplos cuando sea pertinente; juego/humor/exuberancia no son nueva cuota ni requisito automático de cierre."
+    },
+    {
+      "independent_finding_id": "artistic:ART-L02",
+      "original_artifact_id": "audit/artistic/artistic_findings.json",
+      "resolution_findings": [
+        "H05"
+      ],
+      "kind": "mismo límite de reproducibilidad",
+      "preservation_or_action": "Separar especificación local, declaración histórica y estado remoto observado."
+    },
+    {
+      "independent_finding_id": "realization:RE-F01",
+      "original_artifact_id": "audit/realization/findings.json",
+      "resolution_findings": [
+        "H01a",
+        "H01b",
+        "H01c"
+      ],
+      "kind": "mismas tres precisiones de interacción",
+      "preservation_or_action": "Conservar destinos y especialización de oficio sin nuevos capítulos ni reglas universales."
+    },
+    {
+      "independent_finding_id": "realization:RE-F02",
+      "original_artifact_id": "audit/realization/findings.json",
+      "resolution_findings": [
+        "H03"
+      ],
+      "kind": "mismos tres destinos exactos",
+      "preservation_or_action": "Añadir RE-O02, RE-E03, RE-O05 manteniendo relaciones afines pertinentes."
+    },
+    {
+      "independent_finding_id": "integrity:INT-01",
+      "original_artifact_id": "audit/integrity/integrity_findings.json",
+      "resolution_findings": [],
+      "kind": "fortaleza de preservación",
+      "preservation_or_action": "170 históricos intactos y README de navegación; preservar de nuevo en etapa06."
+    },
+    {
+      "independent_finding_id": "integrity:INT-02",
+      "original_artifact_id": "audit/integrity/integrity_findings.json",
+      "resolution_findings": [],
+      "kind": "fortaleza estructural",
+      "preservation_or_action": "Identidades/recuentos exactos y rutas válidas; no suficiencia semántica deducida por cálculo."
+    },
+    {
+      "independent_finding_id": "integrity:INT-03",
+      "original_artifact_id": "audit/integrity/integrity_findings.json",
+      "resolution_findings": [
+        "H03"
+      ],
+      "kind": "mismas tres fuentes exactas",
+      "preservation_or_action": "Añadir documentos 14/26/20 sin retirar fuentes anteriores pertinentes."
+    },
+    {
+      "independent_finding_id": "integrity:INT-04",
+      "original_artifact_id": "audit/integrity/integrity_findings.json",
+      "resolution_findings": [
+        "H04"
+      ],
+      "kind": "mismo límite del instrumento",
+      "preservation_or_action": "Reading-register no incorpora todas las licencias o detalles; no duplicar metadata ni tratar remisión como pérdida."
+    },
+    {
+      "independent_finding_id": "integrity:INT-05",
+      "original_artifact_id": "audit/integrity/integrity_findings.json",
+      "resolution_findings": [
+        "H03"
+      ],
+      "kind": "fortaleza contextual con localizadores a precisar",
+      "preservation_or_action": "20 controles de descubrimiento y14 históricos; siete contratos por remisión legítima."
+    },
+    {
+      "independent_finding_id": "integrity:INT-06",
+      "original_artifact_id": "audit/integrity/integrity_findings.json",
+      "resolution_findings": [
+        "H01a",
+        "H01b",
+        "H01c"
+      ],
+      "kind": "razón de decisión válida, ejecución parcial",
+      "preservation_or_action": "DC28 necesita aplicación completa en puentes específicos; mantener las treinta razones históricas."
+    },
+    {
+      "independent_finding_id": "integrity:INT-07",
+      "original_artifact_id": "audit/integrity/integrity_findings.json",
+      "resolution_findings": [],
+      "kind": "contraste primario selectivo favorable",
+      "preservation_or_action": "C008 muestras y límites fieles; no auditoría de datos, suplementos, código o matemática completa."
+    },
+    {
+      "independent_finding_id": "integrity:INT-08",
+      "original_artifact_id": "audit/integrity/integrity_findings.json",
+      "resolution_findings": [
+        "H05"
+      ],
+      "kind": "misma ausencia documental",
+      "preservation_or_action": "No se conservan151 filas remotas  crudas; no demuestra corrupción remota ni falsedad de lectura previa."
+    }
+  ],
+  "all25accounted": true,
+  "undocumented_disagreements": []
+}

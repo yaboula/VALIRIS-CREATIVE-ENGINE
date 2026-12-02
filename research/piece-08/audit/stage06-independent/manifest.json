@@ -1,0 +1,35 @@
+{
+  "provenance": "Auditoría independiente de contexto realizada por un agente Pro desde otra cuenta; archivos entregados por el propietario. Atribución según su mandato, sin identificar otra cuenta.",
+  "audit_commit": "2e79471417775433cb6a2e09d4653fe6c0dfa5e7",
+  "original_verdict": "FAVORABLE CONDICIONADO",
+  "reference_date": "2026-12-02",
+  "timezone": "Europe/Madrid",
+  "files": [
+    {
+      "file": "VALIRIS_P08_Auditoria_Independiente_Etapa06.pdf",
+      "repository_path": "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Auditoria_Independiente_Etapa06.pdf",
+      "bytes": 335411,
+      "sha256": "9707fb3e1af3655062af9a052e5709c049b34e29070959f92fa84340ef31ea2b",
+      "git_blob_sha": "28f28557bc246470ee336c04aee22b421160a4b2",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "VALIRIS_P08_Evidencias_Auditoria.json",
+      "repository_path": "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Evidencias_Auditoria.json",
+      "bytes": 5671072,
+      "sha256": "8af22ea8276b2d32fa727ff2621ca6f44e273159876f3e94373eb50042a66c7a",
+      "git_blob_sha": "02b11f72d60ea73ea526e605ea8c2e7e08c3096d",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "VALIRIS_P08_Registro_Completo.html",
+      "repository_path": "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Registro_Completo.html",
+      "bytes": 4335671,
+      "sha256": "02e38f6539f83a5d85cb450c610c685e4d2d5e660bd016649dd70ab2c9fd029e",
+      "git_blob_sha": "53fbc7f11c8a783ace6477fdc280d3c5650e2179",
+      "original_bytes_preserved": true
+    }
+  ],
+  "preservation": "Copias binarias íntegras. Ninguna corrección de esta etapa altera el dictamen ni los registros originales.",
+  "limits": "El informe declara contraste externo selectivo, observación visual parcial y falta de recuperación íntegra de los dos mapas Lucid. La resolución posterior se registra separadamente."
+}

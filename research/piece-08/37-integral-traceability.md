@@ -1,6 +1,6 @@
-# P08 · Etapa 05 — Trazabilidad integral y control de preservación
+# P08 · Etapas 05–06 — Trazabilidad integral y formas de conservación
 
-Fecha: 2026-12-02. Este documento explica cómo volver desde el patrimonio consolidado hasta sus aportaciones y cómo examinar lo que una correspondencia de identificadores no demuestra. Es una comprobación propia de la consolidación, no la auditoría independiente de etapa 06 ni una declaración de cierre de P08.
+Fecha: 2026-12-02. Este documento explica cómo volver desde el patrimonio consolidado hasta sus aportaciones y cómo examinar lo que una correspondencia de identificadores no demuestra. La revisión de etapa 06 incorpora las observaciones individuales de la auditoría independiente del commit `2e79471417775433cb6a2e09d4653fe6c0dfa5e7` y distingue ese dictamen histórico de las correcciones posteriores. El [archivo independiente](audit/stage06-independent/README.md) conserva sus originales. La precisión de estas matrices es trabajo propio de resolución; no reescribe la auditoría ni cierra P08.
 
 ## 1. Qué se puede comprobar
 
@@ -23,6 +23,10 @@ El resultado organiza **53 unidades documentales de Creative y 42 de Realization
 | [Identidades originales](evidence/33-origin-register.json) y [árbol de origen](evidence/33-source-snapshot.json) | Reconstruir el punto de partida sin depender de la organización posterior. |
 
 Las matrices CSV y JSON expresan la misma información de fondo. JSON conserva mejor la pluralidad de relaciones. Las rutas se refieren al repositorio, y los destinos a archivos persistentes; las notas de trabajo intermedias no son requisitos para recuperar el conocimiento.
+
+Cada una de las 129 formulaciones y de los 509 controles dispone ahora de `semantic_conservation`. Sus `forms` describen cómo se conserva el contenido; `audit_basis` mantiene el frente, la categoría y la razón originales del auditor, con un JSON Pointer al registro íntegro del archivo independiente. Los tres contrastes adicionales de entradas mixtas se enlazan desde sus filas, sin convertirse en nuevos controles. `current_resolution`, cuando existe, describe la corrección, precisión o discrepancia posterior y los destinos comprobados. Las expresiones de nueva inspección y las líneas antiguas dentro de `audit_basis` pertenecen al auditor independiente y a la versión que examinó.
+
+El manifiesto mantiene 95 identidades y veinte localizadores materiales. `source_blob_sha_consolidated` corresponde al archivo consolidado vigente: se actualiza cuando cambia su contenido, incluidas las unidades vecinas que comparten ese archivo. Los hashes de fuentes originales y la versión auditada conservan su significado histórico; no se sustituyen por hashes nuevos.
 
 ## 3. Qué significa el tratamiento de una formulación
 
@@ -69,10 +73,48 @@ S007 mantiene núcleo completo y ejemplos parciales. S014, S015, S016 y S025 man
 
 Los originales no se reescriben para hacerlos coincidir con una síntesis. Los hashes permiten detectar esa alteración; las fuentes con licencia o atribución incierta mantienen esa condición. El corpus usa análisis y ejemplos propios, no importa instrucciones, código, imágenes, partituras o películas ajenas. La licencia de un repositorio no se extiende automáticamente a sus referencias.
 
-## 6. Cómo puede revisar el conjunto la etapa 06
+## 6. Formas de conservación y alcance de cada correspondencia
+
+La lectura de las 638 valoraciones individuales permite precisar una diferencia que la declaración uniforme de las 168 filas artísticas no expresaba. Un mecanismo desarrollado, una crítica abreviada y una procedencia recuperable son conservaciones distintas. Las otras 34 filas contextuales usaban otra frase y 307 filas carecían de `integration_status`; no se atribuye el mismo defecto formal a las 509. La versión anterior de todos esos campos permanece en Git y en `original_record` del archivo independiente.
+
+| Forma de conservación | Qué afirma y qué permite recuperar |
+|---|---|
+| Desarrollo explícito | El problema, mecanismo, distinción o condición tiene desarrollo específico en uno o varios destinos identificados. No atribuye el mismo desarrollo a todos los enlaces secundarios. |
+| Mecanismo con detalle en origen | El mecanismo o límite se desarrolla, mientras cifras, variantes, procedimientos o ejemplos complementarios conservan mayor detalle en el expediente, otra unidad o la traza. |
+| Conservación crítica abreviada | Se conserva el fundamento crítico sin reproducir íntegramente la receta, prescripción o ejemplo. Lo criticado sigue localizable y no se adopta como regla. |
+| Caso material conservado | Se conserva una observación o comparación con sus condiciones y estatuto de evidencia. No implica nueva experiencia sensible ni recepción demostrada. |
+| Conservación contextual o de procedencia | Se mantiene historia, versión, licencia, alcance o condición de interpretación; no se contabiliza como una nueva capacidad generadora. |
+| Remisión documental | La fila permite recuperar el detalle en el expediente, otro registro o una remisión local. La afinidad con una unidad no equivale a desarrollar allí ese detalle. |
+| Exclusión razonada | La razón para no adoptar una prescripción permanece recuperable junto a su identidad, crítica y fuente. |
+| Incorporación parcial | Algunas partes están desarrolladas y otras resumidas o remitidas. La nota localiza la diferencia; esta descripción no decide por sí sola si existe una deficiencia sustantiva. |
+
+Estas formas pueden coexistir. No constituyen una escala, un porcentaje de calidad ni una conversión entre las categorías de los cuatro frentes independientes. Los siete contratos, por ejemplo, se condensan legítimamente en el contexto histórico y conservan remisión al original íntegro: la parcialidad de esa síntesis no equivale a una pérdida del contrato. En cambio, la omisión de foco/selección/compromiso en el patrimonio autónomo de Realization sí requería desarrollo de oficio, ahora localizado en RE-O02.
+
+Los detalles de seis niveles de resolución, CP8/I3/F2, enlaces simbólicos o afinidad 27:1 permanecen precisados en sus expedientes y trazas. Los capítulos conservan sus mecanismos o límites con diferente extensión; las filas ya no prometen reproducción completa. El ejemplo de persiana/sombra de C007 sigue en origen, mientras otros casos desarrollan operación y cambio de escala. No es necesario reconstruir cada receta excluida ni copiar toda metadata para que esa conservación sea honesta.
+
+La categoría histórica de una K valora su conservación en el conjunto. Una misma fila puede tener desarrollo Creative y una relación sólo contextual con Realization. Los roles, la nota individual y las precisiones por destino permiten distinguirlos. La corrección de H01/H02 aparece separada del diagnóstico original: no se convierte retroactivamente la insuficiencia auditada en un desarrollo que ya existiera entonces.
+
+### Localizadores precisados
+
+| Control | Localización precisa incorporada | Relaciones preservadas |
+|---|---|---|
+| RE-N-S019-02 | RE-O02: retirar pertenencia no equivale a borrar la entidad. | RE-O03 aporta recuperación y RE-O04 transferencia/copia. |
+| RE-N-S009-02 | RE-E03: tickets y opiniones no representan automáticamente una población. | RE-E01 conserva clases de evidencia; RE-E07, alcance y cierre. |
+| RE-N-C001-02 | RE-O05: mismo verbo y distinta semántica. CE-F25 permite recuperar la precisión sobre fijaciones y currying. | RE-O06 sigue desarrollando relaciones mantenidas y fijaciones; el detalle terminológico permanece en C001. |
+| ROOTNC-LIN02 | [Documento 14](14-candidate-reconciliation.md), apartado OOUX: alias y línea de licencia. | La ruta original al documento 20 y el contexto DOC12 se conservan. |
+| ROOTNC-COV01 | [Documento 26](26-stage04-discovery-register.md): 764 rutas históricas pendientes. | El documento 15 mantiene procedencia de inventario y DOC13 el contexto de cobertura. |
+| ROOTNC-COV02 | [Documento 20](20-generative-discovery-register.md): Hypernatural como pista sin cobertura primaria. | El documento 15 y DOC13 conservan el marco de descubrimiento. |
+
+Las notas individuales justifican otras precisiones del mismo tipo: ARTNC-S009-03 y RE-N-S004-02 enlazan RE-E03; S003-N08 enlaza el caso de nueve tickets en CE-F09; RE-N-S019-03 enlaza la pluralidad de vocabularios en RE-A04; RE-N-C005-04 enlaza allí el caso etnográfico de Lee. Se conservan todos los destinos anteriores pertinentes y se indica qué parte de la proposición sostiene cada relación.
+
+### Discrepancia localizada con una referencia del auditor
+
+Las notas artísticas de ARTNC-S017-11 y RE-N-S017-01 sitúan la corrección de 18/14 puntos en RE-M02. El contraste con la versión auditada la localiza en **RE-E01**, ya enlazada por ambas filas: «18 puntos normales o 14 puntos en negrita». RE-M02 contiene la diferencia general entre unidades y entornos, sin enunciar esos valores. Por ello no se añade RE-M02 como supuesto destino de ese detalle. La valoración independiente permanece íntegra; la precisión posterior y los roles distinguen el pasaje efectivo. La crítica de 16 px y la ampliación al 200 % siguen recuperables en S017. Esta discrepancia de localizador no altera el dictamen ni la necesidad de H01/H02.
+
+## 7. Cómo comprobar el conjunto y sus correcciones
 
 Desde un origen puede comprobarse si su destino conserva el problema, el mecanismo, una aplicación, el contraejemplo y la condición que limitaba su valor. Desde una unidad consolidada puede examinarse si la integración está fundada, si la relación propia se presenta como elaboración y si la formulación general ha borrado diferencias. Desde un caso material puede comprobarse que el juicio no excede el medio realmente observado.
 
 Los casos delicados son especialmente informativos: los seis expedientes sin K, los orígenes con destino principal Realization, las fuentes parciales, los errores corregidos, las tensiones legítimas y los ocho enriquecimientos propios. La revisión puede encontrar una pérdida aunque todos los identificadores tengan destino, o una generalización excesiva aunque todos los enlaces funcionen.
 
-La [comprobación documental de entrega](evidence/39-documentary-check.json) registra identidades, enlaces y preservación local; la evidencia de publicación distingue esos controles de la persistencia remota. Ninguna comprobación mecánica sustituye la evaluación de profundidad, fertilidad o suficiencia. Esa valoración pertenece a la etapa posterior, junto con la deliberación del propietario sobre el cierre de P08.
+La [comprobación documental de etapa 05](evidence/39-documentary-check.json) conserva sus resultados históricos. La auditoría independiente posterior tiene su propio alcance y dictamen favorable condicionado; el registro de resolución identifica las modificaciones efectuadas después. Ninguna comprobación de identidades o enlaces sustituye el juicio de profundidad, fertilidad o suficiencia. La aprobación definitiva de P08 continúa correspondiendo al propietario, a partir de la auditoría y de una comprobación suficiente de sus correcciones.

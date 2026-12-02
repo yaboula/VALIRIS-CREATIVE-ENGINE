@@ -1,0 +1,66 @@
+{
+  "finding": "H06",
+  "independent_finding": "artistic:ART-F04",
+  "audit_commit": "2e79471417775433cb6a2e09d4653fe6c0dfa5e7",
+  "status": "RESUELTO_EN_CORPUS_VIGENTE_CON_ORIGINAL_HISTORICO_PRESERVADO",
+  "problem": "La expresión española C sostenida permite confundir duración de la nota con alteración cromática. El ejemplo describe do natural, fundamental de C–E–G y quinta de F–A–C.",
+  "basis": "Contexto íntegro S025-K02 y desarrollos CE-A06/RE-T03; informe independiente página 24 y hallazgo ART-F04. No se diagnostica error armónico.",
+  "sources_recovered": [
+    {
+      "path": "research/piece-08/analyses/S025-music-composition.md",
+      "unit": "S025-K02",
+      "audited_line": 136,
+      "git_blob_sha": "87c8d703024edff3a47fc0f28c4311eef31fdade",
+      "sha256": "e43e41f3fea4d8e15933a51ccac37278b3f20b6b39ab27b0defeb78a4b428bd5",
+      "unchanged_bytes": true
+    }
+  ],
+  "corrections": [
+    {
+      "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "unit": "CE-A06",
+      "before": "**Una nota, otro papel — S025-K02.** C sostenida es fundamental respecto de C–E–G y quinta respecto de F–A–C. La diferencia relacional puede describirse; no determina tristeza, esperanza o belleza. Faltan duración, registro, timbre, dinámica, contexto y escucha para un juicio musical. Es una precisión conceptual, no una experiencia auditiva registrada.",
+      "after": "**Una nota, otro papel — S025-K02.** Un do natural mantenido (C) es fundamental respecto de C–E–G y quinta respecto de F–A–C. La diferencia relacional puede describirse; no determina tristeza, esperanza o belleza. Faltan duración, registro, timbre, dinámica, contexto y escucha para un juicio musical. Es una precisión conceptual, no una experiencia auditiva registrada.",
+      "before_sha256": "c3758c80c2ca681cc9845ba3049bbaa76db9b655235f54ff96c4568218a2bec9",
+      "after_sha256": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8",
+      "before_git_blob_sha": "b6fe6f4b693eae97e1982e057cb4b0e450ef7e1f",
+      "after_git_blob_sha": "a8fdcd8cecd186389e84717567adc691025629bc",
+      "only_planned_phrase_changed": true,
+      "harmonic_sets_unchanged": true,
+      "no_claimed_listening_or_emotion_change": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+      "unit": "RE-T03",
+      "before": "La recontextualización abre otra vía: conservar el elemento y modificar su entorno. Una nota C sostenida sobre C–E–G y sobre F–A–C ocupa relaciones armónicas diferentes. Esa descripción es precisa, pero no decide su emoción ni calidad sin duración, registro, timbre y contexto. Del mismo modo, una fotografía de una ventana puede pasar de centro a testigo o resto cuando cambian densidades, proximidades y voces cercanas. [S025-K02](../../analyses/S025-music-composition.md) permite trabajar esa invariancia como recurso, sin confundirla con inmovilidad del conjunto.",
+      "after": "La recontextualización abre otra vía: conservar el elemento y modificar su entorno. Un do natural mantenido (C) sobre C–E–G y sobre F–A–C ocupa relaciones armónicas diferentes. Esa descripción es precisa, pero no decide su emoción ni calidad sin duración, registro, timbre y contexto. Del mismo modo, una fotografía de una ventana puede pasar de centro a testigo o resto cuando cambian densidades, proximidades y voces cercanas. [S025-K02](../../analyses/S025-music-composition.md) permite trabajar esa invariancia como recurso, sin confundirla con inmovilidad del conjunto.",
+      "before_sha256": "c7cdfb3b671f71fe9b9923a592fd305cde804032288cbf7f1446895b3351ef90",
+      "after_sha256": "2f936d75e24fc8d1536f213ffb04042d74d43a4baf9e6236e4ad9181aa0a5039",
+      "before_git_blob_sha": "2f19ed3b9840138fffbe1e3f00ba59bcec717626",
+      "after_git_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed",
+      "only_planned_phrase_changed": true,
+      "harmonic_sets_unchanged": true,
+      "no_claimed_listening_or_emotion_change": true
+    }
+  ],
+  "correspondence": "S025-K02 → CE-A06 y RE-T03; se preservan identidad, mecanismo y enlaces existentes.",
+  "historical_clarification": "En S025:136, C sostenida debe leerse como do natural mantenido (C), no como do sostenido. El expediente se conserva íntegro por el mandato de preservación; esta aclaración posterior no modifica retrospectivamente el original ni el informe independiente.",
+  "verification": {
+    "all_current_corpus_occurrences_disambiguated": true,
+    "remaining_phrase_in_preexisting_p08_markdown": [
+      {
+        "path": "research/piece-08/analyses/S025-music-composition.md",
+        "line": 136,
+        "text": "**Ejemplo musical hipotético.** Una nota C sostenida sobre un conjunto C–E–G ocupa el papel de fundamental. Si el entorno pasa a F–A–C, esa misma nota pasa a ser la quinta del conjunto. La relación puede describirse con precisión sin atribuir de antemano tristeza, esperanza o belleza al cambio. Para juzgarlo musicalmente faltan duración, registro, timbre, dinámica, contexto anterior y escucha. La notación por sí sola no prueba el efecto."
+      }
+    ],
+    "only_two_phrase_changes": true,
+    "conceptual_mechanism_and_chords_preserved": true,
+    "original_source_byte_identical": true,
+    "new_units_or_formulations": false
+  },
+  "limits": [
+    "Comprobación editorial y semántica del ejemplo, no ejecución, escucha ni evaluación de recepción.",
+    "Las apariciones en archivos originales o en evidencias históricas preservadas se mantienen como citas de la versión auditada."
+  ]
+}

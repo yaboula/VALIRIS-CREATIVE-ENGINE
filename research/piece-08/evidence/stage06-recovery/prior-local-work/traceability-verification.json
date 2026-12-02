@@ -1,0 +1,258 @@
+{
+  "status": "PASS",
+  "scope": "Comprobación propia de trazabilidad corregida; no auditoría independiente ni prueba de eficacia.",
+  "identity_counts": {
+    "origins": 129,
+    "non_k": 509,
+    "units": 95,
+    "material_locators": 20
+  },
+  "rows_checked": 638,
+  "source_blob_checks": 638,
+  "destinations_checked": 1485,
+  "original_destinations_preserved": 1464,
+  "destinations_added": [
+    {
+      "id": "S003-K01",
+      "destination": {
+        "id": "RE-O02",
+        "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+        "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "anchor": "re-o02",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01a"
+      }
+    },
+    {
+      "id": "S010-K08",
+      "destination": {
+        "id": "RE-M02",
+        "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+        "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+        "anchor": "re-m02",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01c"
+      }
+    },
+    {
+      "id": "ARTNC-S009-03",
+      "destination": {
+        "id": "RE-E03",
+        "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+        "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "anchor": "re-e03",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H04"
+      }
+    },
+    {
+      "id": "ARTNC-S015-12",
+      "destination": {
+        "id": "CE-F19",
+        "title": "Operación intelectual y distribución del trabajo entre persona y medio",
+        "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+        "anchor": "ce-f19",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H02"
+      }
+    },
+    {
+      "id": "ARTNC-S015-12",
+      "destination": {
+        "id": "RE-C01",
+        "title": "Una representación distribuye trabajo entre persona y medio",
+        "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "anchor": "re-c01",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H02"
+      }
+    },
+    {
+      "id": "ARTNC-S017-04",
+      "destination": {
+        "id": "CE-F11",
+        "title": "Continuidad del valor entre modalidades y plataformas",
+        "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+        "anchor": "ce-f11",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01c"
+      }
+    },
+    {
+      "id": "ARTNC-S017-04",
+      "destination": {
+        "id": "RE-T06",
+        "title": "Dar acceso al tiempo significa preservar la posibilidad pertinente de recorrerlo",
+        "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+        "anchor": "re-t06",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01c"
+      }
+    },
+    {
+      "id": "S003-N08",
+      "destination": {
+        "id": "CE-F09",
+        "title": "Reversibilidad real, unidad de recuperación y lugar del efecto",
+        "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+        "anchor": "ce-f09",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H04"
+      }
+    },
+    {
+      "id": "S016-N06",
+      "destination": {
+        "id": "RE-O02",
+        "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+        "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "anchor": "re-o02",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01b"
+      }
+    },
+    {
+      "id": "RE-N-S004-02",
+      "destination": {
+        "id": "RE-E03",
+        "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+        "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "anchor": "re-e03",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H04"
+      }
+    },
+    {
+      "id": "RE-N-S009-02",
+      "destination": {
+        "id": "RE-E03",
+        "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+        "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "anchor": "re-e03",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H03"
+      }
+    },
+    {
+      "id": "RE-N-S010-08",
+      "destination": {
+        "id": "CE-F11",
+        "title": "Continuidad del valor entre modalidades y plataformas",
+        "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+        "anchor": "ce-f11",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01c"
+      }
+    },
+    {
+      "id": "RE-N-S015-04",
+      "destination": {
+        "id": "CE-F19",
+        "title": "Operación intelectual y distribución del trabajo entre persona y medio",
+        "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+        "anchor": "ce-f19",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H02"
+      }
+    },
+    {
+      "id": "RE-N-S015-04",
+      "destination": {
+        "id": "RE-C01",
+        "title": "Una representación distribuye trabajo entre persona y medio",
+        "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "anchor": "re-c01",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H02"
+      }
+    },
+    {
+      "id": "RE-N-S016-04",
+      "destination": {
+        "id": "CE-F07",
+        "title": "Contexto de acción, navegación y transformación de información",
+        "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+        "anchor": "ce-f07",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01b"
+      }
+    },
+    {
+      "id": "RE-N-S017-05",
+      "destination": {
+        "id": "CE-F11",
+        "title": "Continuidad del valor entre modalidades y plataformas",
+        "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+        "anchor": "ce-f11",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H01c"
+      }
+    },
+    {
+      "id": "RE-N-S019-02",
+      "destination": {
+        "id": "RE-O02",
+        "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+        "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "anchor": "re-o02",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H03"
+      }
+    },
+    {
+      "id": "RE-N-S019-03",
+      "destination": {
+        "id": "RE-A04",
+        "title": "Una mediación compartida puede conservar diferencias y cambiar de función",
+        "path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+        "anchor": "re-a04",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H04"
+      }
+    },
+    {
+      "id": "RE-N-C001-02",
+      "destination": {
+        "id": "CE-F25",
+        "title": "Fijaciones y libertades que abren un espacio de acción",
+        "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+        "anchor": "ce-f25",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H03"
+      }
+    },
+    {
+      "id": "RE-N-C001-02",
+      "destination": {
+        "id": "RE-O05",
+        "title": "Una operación persistente conserva la deliberación local mientras cambia el criterio general",
+        "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "anchor": "re-o05",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H03"
+      }
+    },
+    {
+      "id": "RE-N-C005-04",
+      "destination": {
+        "id": "RE-A04",
+        "title": "Una mediación compartida puede conservar diferencias y cambiar de función",
+        "path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+        "anchor": "re-a04",
+        "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+        "stage06_finding": "H04"
+      }
+    }
+  ],
+  "original_non_mutable_fields_preserved": 7030,
+  "csv_json_row_checks": 638,
+  "audit_individual_notes_and_categories_exact": true,
+  "audit_record_pointers_exact": true,
+  "historical_uniform_art_statuses_replaced": 168,
+  "current_manifest_hashes_verified": 95,
+  "document37_existing_links_checked": 17,
+  "document37_links_pending_archive_assembly": [
+    "audit/stage06-independent/README.md"
+  ],
+  "errors": []
+}
