@@ -1,4 +1,339 @@
 {
-  "status": "PENDING_REMOTE_VERIFICATION",
-  "purpose": "Se completará después de crear y comprobar el commit de entrega documental. No acredita todavía persistencia remota."
+  "date": "2026-12-02",
+  "status": "VERIFIED_CONTENT_PUBLICATION",
+  "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+  "branch": "main",
+  "content_commit": "3c1252abba9dcaefa10d8d1bbc1acd6311b7cdb6",
+  "content_tree": "d7c1b2fef5b04b5b8983116bf34f52aca6b5354a",
+  "parent_commit": "32a71bb2c7b735f2f5dd779e325265b825694d07",
+  "baseline_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+  "baseline_tree": "c1a30d4f2213c9079078859673167024e7ac96dd",
+  "remote_head_at_verification": "3c1252abba9dcaefa10d8d1bbc1acd6311b7cdb6",
+  "total_remote_blobs": 219,
+  "tree_truncated": false,
+  "preservation": {
+    "original_blobs": 171,
+    "unchanged_original_blobs": 170,
+    "missing_original_paths": [],
+    "only_changed_original_path": "README.md",
+    "reason": "Navegación y estado vigentes. Todos los expedientes, contratos, maestro, anexo y registros históricos de investigación permanecen con su blob original.",
+    "historical_readme_available_in_baseline": true
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "expected_blob_sha": "861d8ea986b857e8a7a3086f4a0c34e6c74427c0",
+      "remote_blob_sha": "861d8ea986b857e8a7a3086f4a0c34e6c74427c0",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/32-stage05-consolidation-mandate.md",
+      "expected_blob_sha": "365ac5c1fc417b3ec354db1a1e7dc404667561b3",
+      "remote_blob_sha": "365ac5c1fc417b3ec354db1a1e7dc404667561b3",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/33-consolidation-basis-and-scope.md",
+      "expected_blob_sha": "f93295a9e009c451014233c0a2a7c7a36c07123d",
+      "remote_blob_sha": "f93295a9e009c451014233c0a2a7c7a36c07123d",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/34-intellectual-atlas.md",
+      "expected_blob_sha": "60dd55ea29e60153f775bbf0022b6f5575954c6f",
+      "remote_blob_sha": "60dd55ea29e60153f775bbf0022b6f5575954c6f",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/35-intellectual-enrichments.md",
+      "expected_blob_sha": "b984e08164c8ef73a4322bbe28a88fa527bce19f",
+      "remote_blob_sha": "b984e08164c8ef73a4322bbe28a88fa527bce19f",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/36-consolidation-decisions.md",
+      "expected_blob_sha": "f702216ff8a7f0777414d414de21c96112312902",
+      "remote_blob_sha": "f702216ff8a7f0777414d414de21c96112312902",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/37-integral-traceability.md",
+      "expected_blob_sha": "d4e675dff9606f1dd4509b8d2bf1e348e35997d0",
+      "remote_blob_sha": "d4e675dff9606f1dd4509b8d2bf1e348e35997d0",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/38-owner-report.md",
+      "expected_blob_sha": "4680f30500c9d3d32b75fd2ea701b2fa11afd488",
+      "remote_blob_sha": "4680f30500c9d3d32b75fd2ea701b2fa11afd488",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/39-stage06-checkpoint.md",
+      "expected_blob_sha": "d21c6d56a8fb479a5783499ee5fed6d0364c740b",
+      "remote_blob_sha": "d21c6d56a8fb479a5783499ee5fed6d0364c740b",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "expected_blob_sha": "c265169aff4ce62a25bf9d8faa1268b98815eb80",
+      "remote_blob_sha": "c265169aff4ce62a25bf9d8faa1268b98815eb80",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/atlas-materiales.md",
+      "expected_blob_sha": "9d9df41f5406254b16b5bb36329d628d261e621e",
+      "remote_blob_sha": "9d9df41f5406254b16b5bb36329d628d261e621e",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+      "expected_blob_sha": "984bab7a11bc6ed41f6f469185afe282a76fb169",
+      "remote_blob_sha": "984bab7a11bc6ed41f6f469185afe282a76fb169",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/expresion-significado.md",
+      "expected_blob_sha": "f8b0675f3af114b1a5cf7b32515892755f164836",
+      "remote_blob_sha": "f8b0675f3af114b1a5cf7b32515892755f164836",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+      "expected_blob_sha": "693e1f796eecd5ab329e9671f678f42d39e3bc8c",
+      "remote_blob_sha": "693e1f796eecd5ab329e9671f678f42d39e3bc8c",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+      "expected_blob_sha": "3d4c77b461beef4c414347cbb5ff03d3847dc79b",
+      "remote_blob_sha": "3d4c77b461beef4c414347cbb5ff03d3847dc79b",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+      "expected_blob_sha": "28dcfc860c7f7c4b89b906406ec0152775a5dfdd",
+      "remote_blob_sha": "28dcfc860c7f7c4b89b906406ec0152775a5dfdd",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "expected_blob_sha": "b6fe6f4b693eae97e1982e057cb4b0e450ef7e1f",
+      "remote_blob_sha": "b6fe6f4b693eae97e1982e057cb4b0e450ef7e1f",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+      "expected_blob_sha": "657abac577b75022beed2953267f37649511d7a6",
+      "remote_blob_sha": "657abac577b75022beed2953267f37649511d7a6",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+      "expected_blob_sha": "7e424bf8168540b7fae41f4fa96e2b8d45dd7e75",
+      "remote_blob_sha": "7e424bf8168540b7fae41f4fa96e2b8d45dd7e75",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+      "expected_blob_sha": "6818b1df92ff1e1d990d84e65ccd49fce3436e88",
+      "remote_blob_sha": "6818b1df92ff1e1d990d84e65ccd49fce3436e88",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "expected_blob_sha": "dc39d82dd1b239c75d486af7b10ce756f180b294",
+      "remote_blob_sha": "dc39d82dd1b239c75d486af7b10ce756f180b294",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/tiempo-memoria.md",
+      "expected_blob_sha": "be126c7b821e7158601157b351a29f97c98fbec9",
+      "remote_blob_sha": "be126c7b821e7158601157b351a29f97c98fbec9",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/transformacion-funcional.md",
+      "expected_blob_sha": "ca4300b981f033838f38353d714f5ab859465eb0",
+      "remote_blob_sha": "ca4300b981f033838f38353d714f5ab859465eb0",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/historical-context.md",
+      "expected_blob_sha": "9e54975508033096ee8f6a5e9db0f43ffdbd858d",
+      "remote_blob_sha": "9e54975508033096ee8f6a5e9db0f43ffdbd858d",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/00-index.md",
+      "expected_blob_sha": "ff1b0097756473faa0523ff06d28f8c473a1b592",
+      "remote_blob_sha": "ff1b0097756473faa0523ff06d28f8c473a1b592",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "expected_blob_sha": "46bfb5be4560006d662cf94c471d2397a291acad",
+      "remote_blob_sha": "46bfb5be4560006d662cf94c471d2397a291acad",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+      "expected_blob_sha": "2f19ed3b9840138fffbe1e3f00ba59bcec717626",
+      "remote_blob_sha": "2f19ed3b9840138fffbe1e3f00ba59bcec717626",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "expected_blob_sha": "e5def77e2724020c6e610936250206044393e7b6",
+      "remote_blob_sha": "e5def77e2724020c6e610936250206044393e7b6",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "expected_blob_sha": "e4708fda8fc5d79c5edbdeaa538d5beff63e8990",
+      "remote_blob_sha": "e4708fda8fc5d79c5edbdeaa538d5beff63e8990",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+      "expected_blob_sha": "2dc0dfdaab6efac2f6593daa29e6533107a8118f",
+      "remote_blob_sha": "2dc0dfdaab6efac2f6593daa29e6533107a8118f",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+      "expected_blob_sha": "e777c1e2c60a33c88ca1fe5f30a668a5833a63b6",
+      "remote_blob_sha": "e777c1e2c60a33c88ca1fe5f30a668a5833a63b6",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/consolidated/research-context.md",
+      "expected_blob_sha": "28842da6dc4563cbf7b696d21afcb4ef66687d29",
+      "remote_blob_sha": "28842da6dc4563cbf7b696d21afcb4ef66687d29",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/33-origin-register.json",
+      "expected_blob_sha": "2a3319eb5926808b0946a43def3dadf4548fbd93",
+      "remote_blob_sha": "2a3319eb5926808b0946a43def3dadf4548fbd93",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/33-source-snapshot.json",
+      "expected_blob_sha": "c397d6b737fe069d6e9a6b3308078571619eef69",
+      "remote_blob_sha": "c397d6b737fe069d6e9a6b3308078571619eef69",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/34-intellectual-map-specification.json",
+      "expected_blob_sha": "2d53c6c3fbc3256e8c6e12e0187460d9970f25d9",
+      "remote_blob_sha": "2d53c6c3fbc3256e8c6e12e0187460d9970f25d9",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/36-conception-integration-decisions.md",
+      "expected_blob_sha": "f663bc928a7e1a03fc358e4e6e227ad07393312c",
+      "remote_blob_sha": "f663bc928a7e1a03fc358e4e6e227ad07393312c",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/36-realization-decisions.md",
+      "expected_blob_sha": "3abcbed31f5081687e1cb97620b95285fc20433d",
+      "remote_blob_sha": "3abcbed31f5081687e1cb97620b95285fc20433d",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/37-non-k-coverage.csv",
+      "expected_blob_sha": "be7018ef98013029a0da3e7f165c74e788118158",
+      "remote_blob_sha": "be7018ef98013029a0da3e7f165c74e788118158",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/37-non-k-coverage.json",
+      "expected_blob_sha": "515b2422549849b6c766f5eb29014c8d74d6d906",
+      "remote_blob_sha": "515b2422549849b6c766f5eb29014c8d74d6d906",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/37-origin-traceability.csv",
+      "expected_blob_sha": "3392f105f6fb109aa2994fd6d6d94baea2e682c6",
+      "remote_blob_sha": "3392f105f6fb109aa2994fd6d6d94baea2e682c6",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/37-origin-traceability.json",
+      "expected_blob_sha": "807a03576ed70f838c75ab2c05344be4861afd69",
+      "remote_blob_sha": "807a03576ed70f838c75ab2c05344be4861afd69",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/37-reading-register.json",
+      "expected_blob_sha": "4e4907a4cfa9a2fcd801c2d1be1653b1242bb2b2",
+      "remote_blob_sha": "4e4907a4cfa9a2fcd801c2d1be1653b1242bb2b2",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/37-unit-manifest.json",
+      "expected_blob_sha": "6d1af1b8e4ba04cfafd509c5ee28aefc252d953c",
+      "remote_blob_sha": "6d1af1b8e4ba04cfafd509c5ee28aefc252d953c",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/39-conception-coverage-review.md",
+      "expected_blob_sha": "250cec257bce4f2b05cc05630a2e56c0d70ba0ca",
+      "remote_blob_sha": "250cec257bce4f2b05cc05630a2e56c0d70ba0ca",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/39-conception-local-check.json",
+      "expected_blob_sha": "ba9472a0f11cf87a8b0554c81c6de9cf183f0fee",
+      "remote_blob_sha": "ba9472a0f11cf87a8b0554c81c6de9cf183f0fee",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/39-documentary-check.json",
+      "expected_blob_sha": "c191fe01e7783dc1ebaf416b45ea309697ce3ba3",
+      "remote_blob_sha": "c191fe01e7783dc1ebaf416b45ea309697ce3ba3",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/39-lucid-partial-read.json",
+      "expected_blob_sha": "634bbecee2293a844bc93d1c2556b6df4845bdab",
+      "remote_blob_sha": "634bbecee2293a844bc93d1c2556b6df4845bdab",
+      "match": true
+    },
+    {
+      "path": "research/piece-08/evidence/39-lucid-update.json",
+      "expected_blob_sha": "a2f5b843df170720772cb2f2e4213339882e230a",
+      "remote_blob_sha": "a2f5b843df170720772cb2f2e4213339882e230a",
+      "match": true
+    }
+  ],
+  "full_text_readback": [
+    {
+      "path": "README.md",
+      "sha": "861d8ea986b857e8a7a3086f4a0c34e6c74427c0",
+      "contentMatches": true
+    },
+    {
+      "path": "research/piece-08/38-owner-report.md",
+      "sha": "4680f30500c9d3d32b75fd2ea701b2fa11afd488",
+      "contentMatches": true
+    },
+    {
+      "path": "research/piece-08/39-stage06-checkpoint.md",
+      "sha": "d21c6d56a8fb479a5783499ee5fed6d0364c740b",
+      "contentMatches": true
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/00-index.md",
+      "sha": "ff1b0097756473faa0523ff06d28f8c473a1b592",
+      "contentMatches": true
+    }
+  ],
+  "errors": [],
+  "publishing_method": "Git Data API, árboles basados en árbol remoto completo; commit con parent actual y actualización main con expected_sha y force=false. Sin sustituir por historia local.",
+  "verification_scope": "Identidad de archivos, preservación y persistencia remota. No demuestra suficiencia intelectual ni eficacia. El registro de comprobación local conserva sus propios límites.",
+  "proof_record_note": "Este registro se publica en un commit posterior al content_commit. El snapshot de contenido incluía un marcador pendiente en esta ruta; la lista de archivos excluye ese marcador y no pretende contener el hash de este mismo registro.",
+  "remaining_work": "Actualización y verificación del mapa general de Lucid; atlas independiente creado y visualmente examinado, lectura estructurada parcial. No se declara completa la entrega de etapa05 ni cerrado P08."
 }
