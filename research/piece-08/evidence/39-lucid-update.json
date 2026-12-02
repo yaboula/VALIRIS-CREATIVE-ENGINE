@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "status": "PARTIAL: atlas created and visually inspected; general map update not applied",
+  "status": "COMPLETE: general map updated; independent atlas fully read; bidirectional navigation and reload persistence verified",
   "authorization": {
     "source": "research/piece-08/32-stage05-consolidation-mandate.md",
     "sections": [
@@ -23,37 +23,27 @@
     "visual_export_examined": true,
     "visual_observation": "Five main branches, Creative and Realization groups, eight enrichments, material atlas and continuity visible; written reference to the general map present. No major group overlaps observed in the full view.",
     "png_persisted": false,
-    "structured_read": "First fragment only; remote graph not fully counted, links not functionally verified.",
-    "snapshot": 58,
-    "snapshot_fingerprint": "c6215bf5c2502aed9d2ca7747088e2782d742731c8b8f96a11fe38ff1d30f911",
-    "partial_read_artifact": "research/piece-08/evidence/39-lucid-partial-read.json"
+    "structured_read": "Complete Id/Text/ParentId row readback through document clipboard in browser: 151 nodes, 53 CE, 42 RE, 8 EN; complete expected unit ID sets and no missing parents. Repeated after reload.",
+    "partial_read_artifact": "research/piece-08/evidence/39-lucid-partial-read.json",
+    "initial_connector_structured_read": "First fragment only; remote graph not fully counted, links not functionally verified.",
+    "initial_connector_snapshot": 58,
+    "initial_connector_snapshot_fingerprint": "c6215bf5c2502aed9d2ca7747088e2782d742731c8b8f96a11fe38ff1d30f911",
+    "remote_node_count_verified": 151,
+    "bidirectional_general_map_navigation_verified": true,
+    "links_persisted_after_reload": true,
+    "full_readback_artifact": "research/piece-08/evidence/39-lucid-browser-verification.json"
   },
   "general_map": {
-    "status": "NOT_APPLIED",
+    "status": "APPLIED_AND_VERIFIED",
     "target_document_id": "11d7af78-b7c7-47e3-8fd1-05bd0e5cd467",
-    "fresh_read_state": "Metadata only retrieved; current graph and historical node identities unavailable",
-    "preserve": "Preserve all existing historical nodes and relations. The 314-node historical count was supplied by root and has not been independently re-read in this attempt.",
-    "insertion_location": "Existing P08/stage-status branch to be identified from a fresh structured read; no object ID guessed",
-    "proposed_texts": [
-      "P08 · ETAPA 05 — Patrimonio intelectual consolidado",
-      "Corpus de consulta: 53 unidades Creative Engine y 42 unidades Realization Engine",
-      "8 enriquecimientos propios y 30 decisiones razonadas de consolidación",
-      "129 identidades K de origen trazadas; no 129 conocimientos independientes",
-      "Atlas independiente del patrimonio: https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
-      "P08 permanece abierta. Siguiente: ETAPA 06 — auditoría independiente de integridad, profundidad, coherencia, trazabilidad y suficiencia",
-      "P01–P07 cerradas operativamente; CB en pausa. Sin construir skills, arquitectura final de la colección ni Realization Engine"
-    ],
-    "prerequisites_for_safe_application": [
-      "Obtain fresh readable document graph and stable IDs",
-      "Obtain actual documented editing API reference",
-      "Apply only the intended status/link additions or updates, preserving the historical graph",
-      "Read back content and verify intended changes, links, node preservation and layout"
-    ],
-    "blocking_errors": [
-      "MCP -32603 Internal error",
-      "UNAVAILABLE / mcp_network_error: Connection failed"
-    ],
-    "authorization_not_blocked": true
+    "url": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+    "fresh_read_state": "314 previous node identities recovered from document clipboard; 315 after one new traceability node. Four current-status texts updated. Original node identities and parent relations preserved.",
+    "browser_verification_artifact": "research/piece-08/evidence/39-lucid-browser-verification.json",
+    "text_and_rows_equal_after_reload": true,
+    "links_persisted_after_reload": true,
+    "independent_atlas_link_opened_successfully": true,
+    "authorization_not_blocked": true,
+    "remaining_actions": []
   },
   "connector_attempts": {
     "record_type": "stage05_lucid_connector_attempts",
@@ -471,5 +461,36 @@
       }
     ]
   },
-  "limits": "Creation, visual inspection, partial structured read and complete structural verification are different. No general canvas mutation applied. Historical314nodes were not reread in stage05. No sharing, permissions or ownership changes."
+  "limits": "All map delivery actions completed and verified through browser. Historical connector failures and the partial snapshot 58 remain as evidence of that earlier attempt. No sharing, permissions or ownership changes. This is not the independent stage 06 audit.",
+  "previous_status_before_browser_resolution": "PARTIAL: atlas created and visually inspected; general map update not applied",
+  "resolved_at_utc": "2026-12-02T16:09:15.529773+00:00",
+  "browser_verification_artifact": "research/piece-08/evidence/39-lucid-browser-verification.json",
+  "historical_connector_only_general_map_attempt": {
+    "status": "NOT_APPLIED",
+    "target_document_id": "11d7af78-b7c7-47e3-8fd1-05bd0e5cd467",
+    "fresh_read_state": "Metadata only retrieved; current graph and historical node identities unavailable",
+    "preserve": "Preserve all existing historical nodes and relations. The 314-node historical count was supplied by root and has not been independently re-read in this attempt.",
+    "insertion_location": "Existing P08/stage-status branch to be identified from a fresh structured read; no object ID guessed",
+    "proposed_texts": [
+      "P08 · ETAPA 05 — Patrimonio intelectual consolidado",
+      "Corpus de consulta: 53 unidades Creative Engine y 42 unidades Realization Engine",
+      "8 enriquecimientos propios y 30 decisiones razonadas de consolidación",
+      "129 identidades K de origen trazadas; no 129 conocimientos independientes",
+      "Atlas independiente del patrimonio: https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+      "P08 permanece abierta. Siguiente: ETAPA 06 — auditoría independiente de integridad, profundidad, coherencia, trazabilidad y suficiencia",
+      "P01–P07 cerradas operativamente; CB en pausa. Sin construir skills, arquitectura final de la colección ni Realization Engine"
+    ],
+    "prerequisites_for_safe_application": [
+      "Obtain fresh readable document graph and stable IDs",
+      "Obtain actual documented editing API reference",
+      "Apply only the intended status/link additions or updates, preserving the historical graph",
+      "Read back content and verify intended changes, links, node preservation and layout"
+    ],
+    "blocking_errors": [
+      "MCP -32603 Internal error",
+      "UNAVAILABLE / mcp_network_error: Connection failed"
+    ],
+    "authorization_not_blocked": true
+  },
+  "connector_attempts_are_historical": true
 }

@@ -23,7 +23,7 @@ Estos son resultados y responsabilidades, no un número obligatorio de módulos,
 **Decisión de arquitectura (2026-12-02): Creative Engine será una colección de skills especializadas y coordinadas, no una sola skill.** [Decisión del propietario](research/28-creative-engine-collection-decision.md). Número, distribución, coordinación y recursos compartidos pendientes de deliberación. La v0.1 monolítica permanece suspendida.
 
 ## Pieza 01 — Concepto creativo
-Estado actual (2026-12-02): **P01-v1.0 a P07-v1.0 cerradas; P08 con patrimonio documental consolidado como fuente transversal**. H1 y cribado de skills cerrados. Biblioteca propia en pausa. Decisión del propietario del 2026-12-01: cierre operativo de 01 y Creative Behavior independiente en pausa; continuar pieza por pieza. La v0.1 global queda suspendida como antecedente histórico, no como motor vigente.
+Estado actual (2026-12-02): **P01-v1.0 a P07-v1.0 cerradas; entrega de etapa 05 completa, con patrimonio consolidado y mapas Lucid verificados; P08 abierta y etapa 06 no iniciada**. H1 y cribado de skills cerrados. Biblioteca propia en pausa. Decisión del propietario del 2026-12-01: cierre operativo de 01 y Creative Behavior independiente en pausa; continuar pieza por pieza. La v0.1 global queda suspendida como antecedente histórico, no como motor vigente.
 
 La pieza produce una idea generadora de producto, una interpretación de la necesidad, una diferencia sustancial y el valor potencial para el usuario. No exige HTML, diseño visual, funcionalidades detalladas ni código de producción.
 
@@ -75,7 +75,7 @@ La pieza produce una idea generadora de producto, una interpretación de la nece
 
 ## Trabajo vigente — pieza 08
 
-**Estado actualizado, 2026-12-02: patrimonio documental de etapa 05 consolidado y preparado para auditoría; actualización del mapa general de Lucid pendiente por fallos del conector.** La entrega completa de etapa 05 no se declara terminada mientras quede ese remate. P08 permanece abierta; la auditoría independiente, evaluación de suficiencia y aprobación definitiva corresponden a etapa 06. La arquitectura de la colección sigue pendiente.
+**Estado actualizado, 2026-12-02: entrega de etapa 05 completa, con patrimonio documental consolidado y ambos mapas Lucid actualizados y verificados.** Los fallos iniciales del conector quedaron resueltos mediante el navegador. P08 permanece abierta; la auditoría independiente, evaluación de suficiencia y aprobación definitiva corresponden a etapa 06, aún no iniciada y reservada a un inicio explícito. La arquitectura de la colección sigue pendiente.
 
 El [mandato íntegro del propietario](research/piece-08/32-stage05-consolidation-mandate.md) autoriza consolidar el conocimiento desarrollado, sus ejemplos, condiciones, críticas y observaciones, además de las 129 formulaciones de origen. Se conserva la diferencia entre imaginar y juzgar, el valor artístico propio y las aplicaciones diferenciadas de Creative y Realization.
 
@@ -87,8 +87,8 @@ Creative reúne **trece capítulos con 53 unidades documentales y un atlas mater
 - [Dossier de enriquecimientos propios](research/piece-08/35-intellectual-enrichments.md).
 - [Contradicciones y decisiones de consolidación](research/piece-08/36-consolidation-decisions.md).
 - [Trazabilidad: 129 identidades, contenido sin K, lectura y destinos](research/piece-08/37-integral-traceability.md).
-- [Continuidad 06: entrega documental, pendiente técnico y auditoría posterior](research/piece-08/39-stage06-checkpoint.md).
-- [Atlas independiente en Lucid](https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit), creado y examinado visualmente; [evidencia y actualización pendiente del mapa general](research/piece-08/evidence/39-lucid-update.json).
+- [Continuidad 06: entrega completa y auditoría posterior no iniciada](research/piece-08/39-stage06-checkpoint.md).
+- [Atlas independiente en Lucid](https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit), leído íntegramente con 151 nodos, y [mapa general actualizado](https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit), con 315 nodos y su estructura histórica conservada. Enlaces recíprocos y persistencia tras recarga verificados; [registro de actualización](research/piece-08/evidence/39-lucid-update.json) y [verificación por navegador](research/piece-08/evidence/39-lucid-browser-verification.json).
 
 El origen sigue siendo **31 expedientes S y ocho C, con 114 S-K + 15 C-K = 129 candidatas**. Los 509 controles de contenido sin K incluyen perspectivas solapadas y contexto histórico: no son nuevos descubrimientos ni prueba automática de integridad. Los 39 expedientes y los dossiers Realization se releen dentro de su cobertura documentada. S007 conserva ejemplos parciales; S014, S015, S016 y S025 permanecen parciales. Se preservan versiones, licencias, linajes y cursores sin nuevas búsquedas generales o ejecución de recursos externos.
 
@@ -106,7 +106,7 @@ Construir pieza por pieza. Registrar decisiones, evidencia, límites y siguiente
 - [Propuesta de biblioteca de conocimiento especializado](research/strategic-pause/09-future-app-knowledge-library.md): en pausa, no arquitectura aprobada.
 - [Decisión 06: reactivación y alcance mínimo](research/20-decision-06-efficient-creative-engine.md): antecedente histórico, corregido por el [diseño candidato de pieza 01](research/piece-01/06-design-candidate.md).
 
-La skill global v0.1 se conserva únicamente como antecedente suspendido. P01 completada operativamente por decisión del propietario; no se ha demostrado una mejora creativa consistente frente al modelo nativo. P02–P07 completadas operativamente por decisión del propietario. P08: corpus documental de etapa 05 desarrollado y trazado; actualización del mapa general de Lucid pendiente por fallos técnicos. La entrega completa de etapa 05 no se declara cerrada todavía. Los 31 expedientes de skills, ocho complementarios y 129 identidades de origen conservan sus límites documentales. P08 sigue abierta; suficiencia integral y aprobación definitiva reservadas a etapa 06. Creative Engine será una colección de skills; su diseño permanece pendiente. [Continuidad 06](research/piece-08/39-stage06-checkpoint.md).
+La skill global v0.1 se conserva únicamente como antecedente suspendido. P01 completada operativamente por decisión del propietario; no se ha demostrado una mejora creativa consistente frente al modelo nativo. P02–P07 completadas operativamente por decisión del propietario. P08: entrega de etapa 05 completa, con corpus desarrollado y trazado, mapa general actualizado y atlas Lucid verificado íntegramente. Los 31 expedientes de skills, ocho complementarios y 129 identidades de origen conservan sus límites documentales. P08 sigue abierta; suficiencia integral y aprobación definitiva reservadas a etapa 06, cuya auditoría no se ha iniciado. Creative Engine será una colección de skills; su diseño permanece pendiente. [Continuidad 06](research/piece-08/39-stage06-checkpoint.md).
 
 ## Transferencia de contexto — Creative Engine
 

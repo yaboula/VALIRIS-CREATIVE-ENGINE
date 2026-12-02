@@ -77,14 +77,15 @@
   },
   "historical_context_controls": 14,
   "destination_checks": 1579,
-  "markdown_local_link_checks": 836,
+  "markdown_local_link_checks": 843,
   "local_map_specification": {
     "nodes": 151,
     "unique_ids": 151,
     "missing_parents": [],
-    "meaning": "Local input specification, not complete remote readback."
+    "meaning": "Local input specification; complete browser row readback and navigation verification are recorded separately in39-lucid-browser-verification.json."
   },
   "errors": [],
   "remote_publication": "Verificar por árbol y cabeza remotos; este archivo acredita la copia preparada, no la publicación por sí solo.",
-  "lucid": "Atlas creado y observado visualmente; lectura estructurada parcial y actualización del general pendientes, registradas por separado en39-lucid-update.json."
+  "lucid": "Atlas y mapa general actualizados; lectura completa de identidades, textos y padres, enlaces bidireccionales y persistencia tras recarga verificados en39-lucid-browser-verification.json. No auditoría06.",
+  "lucid_browser_verification_pass": true
 }

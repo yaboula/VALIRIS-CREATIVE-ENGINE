@@ -132,15 +132,15 @@ Este corpus no expulsa sensibilidad o composición de Creative. Ambos patrimonio
 
 ## 6. Qué cambia respecto de las 129 formulaciones de partida
 
-Las129 identidades permanecen recuperables. Su número describía formulaciones candidatas acumuladas por procedencia; no una colección de piezas independientes listas para usar. El nuevo patrimonio integra núcleos compartidos, desarrolla especializaciones, relaciona aplicaciones y conserva errores, tensiones y contexto. La reducción a 53 unidades Creative y 42 Realization no significa una pérdida de 34conocimientos: las unidades tienen otra granularidad, se cruzan y contienen desarrollos no numerados.
+Las 129 identidades permanecen recuperables. Su número describía formulaciones candidatas acumuladas por procedencia; no una colección de piezas independientes listas para usar. El nuevo patrimonio integra núcleos compartidos, desarrolla especializaciones, relaciona aplicaciones y conserva errores, tensiones y contexto. La reorganización en 53 unidades Creative y 42 Realization cambia la granularidad: las unidades se cruzan y contienen desarrollos no numerados, por lo que su número no mide conocimiento perdido o ganado.
 
-La matriz de contenido sin K añade 509 controles semánticos desde perspectivas diferentes. Incluye los seis expedientes que no generaron K, descubrimientos sin expediente nuevo y antecedentes históricos expresamente separados. No son 509descubrimientos ni una prueba automática de integridad. Son puntos concretos desde los que comprobar si un caso, condición o matiz se preservó. [Trazabilidad integral](37-integral-traceability.md).
+La matriz de contenido sin K añade 509 controles semánticos desde perspectivas diferentes. Incluye los seis expedientes que no generaron K, descubrimientos sin expediente nuevo y antecedentes históricos expresamente separados. No son 509 descubrimientos ni una prueba automática de integridad. Son puntos concretos desde los que comprobar si un caso, condición o matiz se preservó. [Trazabilidad integral](37-integral-traceability.md).
 
 Las fuentes permanecen intactas con sus versiones, licencias, referencias, ámbitos leídos y pendientes. El corpus desarrollado permite consultar muchas relaciones sin reconstruir todas las etapas de investigación; los originales siguen disponibles para discutirlas. Las síntesis propias se identifican como tales, y los ejemplos no ejecutados siguen siendo hipotéticos.
 
 ## 7. Decisiones y tensiones que no se han borrado
 
-El [registro 36](36-consolidation-decisions.md) explica 30decisiones. Algunas integran redundancias; otras protegen diferencias o corrigen inferencias. Se conservan tensiones legítimas entre contención y multiplicidad, continuidad y ruptura, claridad práctica y apertura interpretativa, decisiones confirmadas y descubrimiento material.
+El [registro 36](36-consolidation-decisions.md) explica 30 decisiones. Algunas integran redundancias; otras protegen diferencias o corrigen inferencias. Se conservan tensiones legítimas entre contención y multiplicidad, continuidad y ruptura, claridad práctica y apertura interpretativa, decisiones confirmadas y descubrimiento material.
 
 También se mantienen incompatibilidades que no resuelve una buena interfaz. Comprender no equivale a apoyar; apoyar no equivale a comprometer; ser capaz de ejecutar no concede autoridad. Condicionar un modelo a un hecho no demuestra el efecto causal de intervenir. Una gráfica perceptivamente precisa no garantiza una buena decisión, y una decisión robusta dentro de modelos examinados no está garantizada frente a todo futuro.
 

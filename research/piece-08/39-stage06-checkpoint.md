@@ -1,12 +1,12 @@
 # P08 — Continuidad 06: patrimonio consolidado y preparación de la auditoría
 
-Fecha: 2026-12-02. El propietario aceptó el dictamen de etapa 04 y autorizó la [etapa 05 de consolidación integral](32-stage05-consolidation-mandate.md). Esta continuidad conserva el resultado documental, su trazabilidad y los límites para el examen posterior. **No ejecuta la auditoría definitiva de etapa 06 ni declara cerrado P08.**
+Fecha: 2026-12-02. El propietario aceptó el dictamen de etapa 04 y autorizó la [etapa 05 de consolidación integral](32-stage05-consolidation-mandate.md). Esta continuidad conserva la entrega completa, su trazabilidad y los límites para el examen posterior. **P08 permanece abierta; la auditoría definitiva de etapa 06 no se ha iniciado.**
 
 Base de investigación: commit `2508e34f1c57832353228f1057a9908710d1698e`, árbol `c1a30d4f2213c9079078859673167024e7ac96dd`. Primera persistencia de etapa 05: commit `32a71bb2c7b735f2f5dd779e325265b825694d07`, árbol `d61f6c1c3b0aace9f4a670edb144416cb8d49b92`. El commit que contiene esta continuidad fija la entrega posterior; sus comprobaciones se registran en la evidencia vinculada. Los números de continuidad y etapa estratégica no se usan como estados intercambiables.
 
 ## 1. Estado de entrega
 
-**El corpus documental de etapa 05 está desarrollado.** Creative, Realization, enriquecimientos, decisiones y matrices están preparados para la revisión posterior. El mapa intelectual independiente se ha creado en Lucid y su vista PNG fue examinada; su lectura estructurada remota quedó parcial. **La actualización del mapa general sigue pendiente por errores del conector. Por tanto, la entrega completa de etapa05 no se declara terminada.** La [evidencia de Lucid](evidence/39-lucid-update.json) conserva el texto exacto del cambio no aplicado y los fallos de lectura/documentación de edición. La autorización del propietario ya existe; falta una vía técnica operativa.
+**La entrega de etapa 05 está completa.** Creative, Realization, enriquecimientos, decisiones y matrices están publicados y preparados para la revisión posterior. El atlas intelectual de Lucid se leyó íntegramente y el mapa general quedó actualizado y verificado, con su estructura histórica conservada. Los fallos iniciales del conector se resolvieron mediante el navegador con sesión activa; no queda un bloqueo de entrega ni una actuación pendiente del propietario. El [registro de actualización](evidence/39-lucid-update.json) y la [verificación por navegador](evidence/39-lucid-browser-verification.json) conservan el intento inicial, su resolución y las comprobaciones finales.
 
 | Dimensión | Estado |
 |---|---|
@@ -18,6 +18,7 @@ Base de investigación: commit `2508e34f1c57832353228f1057a9908710d1698e`, árbo
 | Trazabilidad K |129orígenes únicos con destinos, razones, matices y aplicaciones diferenciadas. |
 | Cobertura sin K |509 controles desde perspectivas de concepción, arte, realización y contexto; incluyen solapamientos y 14 antecedentes históricos separados. No cuenta de nuevos conocimientos. |
 | Lectura |39 expedientes releídos íntegros; Realization también 18/24/30. Registros cruzados e históricos diferenciados. No cobertura completa de fuentes externas. |
+| Lucid | Mapa general: 314 nodos originales y sus padres conservados, cuatro textos actualizados y un nodo de trazabilidad añadido; total 315. Atlas: 151 nodos leídos íntegramente, con 53 CE, 42 RE y 8 EN, sin padres ausentes. Persistencia y enlaces recíprocos verificados. |
 | Estrategia | P01–P07 cerradas operativamente, P08 abierta; arquitectura de colección pendiente; CB en pausa; monolítica v0.1 suspendida. |
 
 ## 2. Entrada a cada entregable del mandato
@@ -26,7 +27,7 @@ Base de investigación: commit `2508e34f1c57832353228f1057a9908710d1698e`, árbo
 |---|---|
 | A · Creative | [Atlas34](34-intellectual-atlas.md) y [corpus Creative](consolidated/creative): visión global, mecanismos, variantes, ejemplos, sensibilidad, composición y juicio. |
 | B · Realization | [Índice independiente](consolidated/realization/00-index.md): seis problemas de oficio, relaciones y condiciones de materialización. |
-| C · Mapa intelectual | [Atlas documental](34-intellectual-atlas.md), [nuevo mapa Lucid](https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit), [especificación](evidence/34-intellectual-map-specification.json) y [evidencia de Lucid](evidence/39-lucid-update.json). |
+| C · Mapa intelectual | [Atlas documental](34-intellectual-atlas.md), [atlas Lucid](https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit), [mapa general actualizado](https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit), [especificación](evidence/34-intellectual-map-specification.json), [registro de actualización](evidence/39-lucid-update.json) y [verificación por navegador](evidence/39-lucid-browser-verification.json). |
 | D · Trazabilidad | [Documento37](37-integral-traceability.md): matrices CSV/JSON de 129 K y contenido sin K, registro de lectura y manifiesto de unidades. |
 | E · Enriquecimientos | [Dossier35](35-intellectual-enrichments.md): ocho relaciones propias desarrolladas con fundamento y contraejemplos. |
 | F · Decisiones | [Registro36](36-consolidation-decisions.md): razones para integrar, distinguir, corregir y conservar tensiones. |
@@ -94,17 +95,19 @@ Los metadatos de licencia, versiones, linajes y derechos de terceros siguen en l
 
 ## 7. Próxima acción y fronteras
 
-Antes de dar por completa la entrega de etapa 05 hay que actualizar y comprobar el mapa general de Lucid. El siguiente trabajo intelectual previsto, después de resolver ese remate documental, es la **auditoría independiente de etapa 06** sobre este conjunto. Su objeto será integridad, profundidad, coherencia, trazabilidad y suficiencia; después corresponderá la deliberación y aprobación definitiva de P08. Esta entrega no anticipa una conclusión favorable ni inicia esa auditoría.
+La entrega de etapa 05 está completa. El siguiente trabajo intelectual previsto es la **auditoría independiente de etapa 06**, cuando se inicie explícitamente. Su objeto será integridad, profundidad, coherencia, trazabilidad y suficiencia; después corresponderá la deliberación y aprobación definitiva de P08. Esta entrega no anticipa una conclusión favorable ni inicia esa auditoría automáticamente.
 
 La arquitectura global vendrá después: cantidad de skills, responsabilidades, coordinación y acceso al conocimiento permanecen abiertos. Los capítulos, unidades y cruces no constituyen una propuesta de esa arquitectura. No se modifican los siete contratos ni se construyen Creative o Realization. Creative Behavior sigue en pausa.
 
 El registro histórico sigue en 790 rutas, con 764 pendientes de pertinencia/linaje;D042–D061 permanecen fuera de ese inventario. Los próximos identificadores disponibles siguen siendoD062, S032 y C009. No se han consumido durante consolidación. Un futuro estudio sólo debería abrirse ante una pregunta sustancial identificada, no porque todavía existan rutas o libros sin leer.
 
-## 8. Persistencia remota y remate pendiente
+## 8. Persistencia remota y verificación de Lucid
 
 La [verificación de publicación](evidence/39-publication-verification.json) registra el commit de entrega documental, el árbol remoto completo, la comprobación de cada archivo publicado y la preservación de la base. La referencia vigente es la cabeza de `main` que contiene esta continuidad y esa evidencia; no la historia del checkout local de trabajo.
 
-El único entregable con una parte técnica pendiente es C: actualizar el estado y añadir el enlace al atlas en el mapa general de Lucid, seguido de una lectura de confirmación. El atlas independiente ya existe y ha sido examinado visualmente; su contenido estructurado se leyó sólo en parte. El [registro de Lucid](evidence/39-lucid-update.json) conserva el cambio preparado con estado `NOT_APPLIED`. No se necesita otra aprobación intelectual del propietario para ese cambio: el mandato ya lo autoriza. Hace falta recuperar una vía de edición que permita leer y verificar el documento.
+El entregable C quedó completado mediante el navegador después de los fallos del conector. En el mapa general se conservaron los 314 nodos originales y las relaciones de parentesco originales, se actualizaron cuatro textos de estado y se añadió un nodo de trazabilidad: total, 315 nodos. En el atlas independiente se leyeron los 151 nodos íntegramente mediante copia del documento desde la interfaz, con exactamente 53 CE, 42 RE y 8 EN y sin padres ausentes. La lectura completa por esta vía resuelve el límite de recuperación inicial; no se atribuye al conector una lectura que no realizó.
 
-Una reanudación debe empezar por este pendiente concreto, preservando la estructura histórica. Después podrá declararse completa la entrega de etapa05, sin cerrar P08 ni iniciar automáticamente la auditoría definitiva. No es necesario reconstruir los corpus ni repetir la investigación para resolver ese remate.
+Los textos, filas y enlaces de ambos mapas coincidieron después de recargar. Los enlaces general→atlas y atlas→general se abrieron y verificaron funcionalmente. Se añadieron enlaces a los documentos 37 y 39 en GitHub desde el mapa general y a los corpus de GitHub desde el atlas; se comprobaron sus destinos persistidos. El [registro de actualización](evidence/39-lucid-update.json) conserva la historia del remate y la [verificación por navegador](evidence/39-lucid-browser-verification.json) documenta la resolución efectiva. El mandato ya autorizaba esta actualización; no requirió otra autorización ni intervención del propietario.
+
+La entrega completa de etapa 05 queda disponible para el examen posterior. P08 continúa abierta; la auditoría de etapa 06 aún no se ha iniciado y queda reservada a un inicio explícito. Los cursores de investigación, límites de evidencia e identidades históricas se conservan; la verificación de los mapas no sustituye el juicio de suficiencia reservado a esa etapa.
 
