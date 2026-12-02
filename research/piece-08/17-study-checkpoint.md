@@ -1,5 +1,7 @@
 # P08 — Punto de continuidad 03: avance documental consolidado
 
+**Nota de continuidad 04 (2026-12-02):** se conserva íntegro el hito03 siguiente. El estado vigente está en [23 — checkpoint04](23-study-checkpoint.md), con [descubrimiento20](20-generative-discovery-register.md), [síntesis21](21-generative-knowledge-synthesis.md) y [cobertura/suficiencia22](22-generative-coverage-and-sufficiency.md). D044 quedó estudiada en S021; no utilizar el cursor histórico de este documento como próximo paso actual.
+
 Fecha: 2026-12-02. El propietario confirmó continuar el encargo de descubrimiento crítico, auditoría de cobertura y estudio profundo, con persistencia en GitHub. Este checkpoint registra el resultado de la continuación y su cursor. **P08 sigue en investigación; no se propone todavía cierre de la fuente, arquitectura o adopción.**
 
 ## 1. Estado vigente

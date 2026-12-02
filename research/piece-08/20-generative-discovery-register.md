@@ -1,0 +1,92 @@
+# P08 — Descubrimiento, selección y cobertura de la investigación generadora
+
+Fecha: 2026-12-02. Base remota verificada: commit `a4613cb991a23520abfe78f459a36561a982f134`, tree `b20f3ec428d5bf2039286d2d5bdda2a547225d11`. Este registro corresponde al [mandato íntegro 19](19-generative-research-mandate.md) y complementa [14](14-candidate-reconciliation.md) y [15](15-search-coverage.md), que permanecen como historia. La [síntesis 21](21-generative-knowledge-synthesis.md), el [juicio de suficiencia 22](22-generative-coverage-and-sufficiency.md) y la [continuidad 04](23-study-checkpoint.md) conservan el resultado y sus límites.
+
+## 1. Preguntas que guiaron el descubrimiento
+
+Se partió de las 96 formulaciones existentes y de las preguntas del mapa 13. El criterio de selección fue encontrar contenido que permitiera **generar una relación funcional, experiencial, representacional o artística diferente**, no sólo describir buenas propiedades de un resultado. Se buscaron operaciones reconstruibles, ejemplos, referencias originales y condiciones de transferencia.
+
+La investigación combinó cuatro vías: invención funcional y transformación de restricciones; oportunidades narrativas e interacción instrumental; cognición externa y concepción de representaciones; observación artística, composición y juicio. Estas vías organizaron el trabajo, sin convertirse en módulos futuros ni en una taxonomía cerrada. Se siguieron dependencias fértiles y se contrastaron especializaciones con el patrimonio antes de contarlas.
+
+El inventario histórico se utilizó para reconocer candidatas y evitar equivalencias falsas. No se releyeron las 790 rutas ni se presentó su cribado anterior como estudio profundo. Las nuevas candidatas se registran **fuera de ese denominador**. La selección tampoco se hizo por estrellas, popularidad o promesas de una portada. Un resultado de búsqueda sólo se promovió a lectura cuando se recuperó su fuente primaria y se pudo delimitar lo efectivamente examinado.
+
+## 2. Unidades estudiadas y decisiones
+
+| Candidata / estudio | Fuente y unidad | Cobertura efectiva | Decisión y K nuevas |
+|---|---|---|---|
+| **D044 / [S021](analyses/S021-oma-brainstorm-triz-lite.md)** | `first-fluke/oh-my-agent`, `.agents/skills/oma-brainstorm` y recurso TRIZ-lite. | Entrada, recurso, workflow, dependencias de interpretación, contexto, licencia, variantes y benchmark contextual: 17 textos. Runtime y conjunto del repositorio fuera de la unidad. | Completa la unidad intelectual pendiente de continuidad 03. **1 K**. El benchmark no corresponde a una versión con TRIZ-lite ni acredita su efecto. |
+| **D046 / [S022](analyses/S022-storylet-system.md)** | `Stanestane/narrative-design-skills`, `skills/design-storylet-system`. | Cuatro textos de unidad y README; contenedor `.skill` inspeccionado, cuatro miembros idénticos por bytes. Ensayo de Emily Short leído como contexto profesional delimitado. | Completo dentro del perímetro. **2 K** sobre oportunidades y retorno. ZIP y fuente local son una distribución, no dos fuentes. |
+| **D047 / [S023](analyses/S023-scene-distillation-zine.md)** | `Zeejay0/gathered-scenes-zine-skill`, `skills/scene-distillation-zine-v1-3`. | Dos textos propios y seis contextuales; cuatro JPG examinados, dos pares de imagen de partida y resultado. | Completo dentro del perímetro. **2 K** sobre transformación observada y apertura interpretativa. No se observaron todas las iteraciones ni recepción. |
+| **D048 / [S024](analyses/S024-idea-to-visual.md)** | `dedene/skills`, `skills/idea-to-visual`. | Seis textos de unidad y README/LICENSE. No hay resultados visuales de la unidad examinados. | Completo dentro del perímetro. **0 K**: especialización de metáfora explicativa ya cubierta por R02/S001/S005/S011. Se conservan crítica y precisión de aplicación. |
+| **D049 / [S025](analyses/S025-music-composition.md)** | `SJY051/music-composition`. | **22 textos íntegros de 137 archivos; 115 pendientes**. El seguimiento añadió videojuegos, composición algorítmica y técnicas del siglo XX. No se escuchó audio. | **Parcial; 4 K** sobre desarrollo, contexto, coexistencia y carácter entre realizaciones diversas. No se atribuye cobertura a géneros, activos o referencias sin leer. |
+| **D050 / [S026](analyses/S026-thinking-triz.md)** | `tjboudreaux/cc-thinking-skills`, `skills/thinking-triz/SKILL.md`. | Único archivo de unidad leído; README, licencia, contrato de evaluación, 25 casos y auditoría contextual. De `evidence.json`, sólo secciones pertinentes, con alcance explícito. | Completo dentro de la unidad delimitada. **2 K**. La propia evidencia contextual declara medición pendiente; los ejemplos se examinan por conservación de requisitos. |
+| **D051 / [S027](analyses/S027-generative-thinking.md)** | `oaustegard/claude-skills`, `generative-thinking`, versión declarada 0.3.0. | Cuatro textos locales, README/LICENSE raíz y equivalencia de la distribución plugin. Cinco fuentes complementarias contrastadas selectivamente en C004. | Completo dentro de la unidad local. **2 K**. Analogía, provocación, SCAMPER y reencuadre no se vuelven a contar; no se adopta la política de razonamiento. |
+| **D053 / [S028](analyses/S028-information-state.md)** | `Stanestane/narrative-design-skills`, `skills/design-information-state`. | Cuatro textos de unidad y README compartido; ZIP inspeccionado y cuatro miembros idénticos. | Completo dentro del perímetro. **2 K** sobre evidencia/posición y adquisición parcial/recomposición. Misma colección que S022, sin corroboración independiente. |
+
+Resultado: **ocho S, siete unidades delimitadas completas y una parcial; quince K de skills**. La palabra completo no incluye automáticamente toda la bibliografía, otros plugins, todas las obras citadas, pruebas de ejecución ni validación de eficacia. Los expedientes y manifiestos fijan esas fronteras por archivo.
+
+## 3. Versiones, licencias y linajes
+
+| Estudio | Commit fijado | Licencia examinada y límite de procedencia |
+|---|---|---|
+| S021 | `7911db81de9a69094effe36a53692d8f080d5735` | MIT en LICENSE raíz. Variantes del recurso comparten blob; cambios de ruta/frontmatter no producen mecanismos independientes. |
+| S022 / S028 | `ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57` | No se localizó LICENSE/NOTICE/COPYING en el árbol ni autorización en README. La lectura no concede permiso de incorporación literal. Las unidades y paquetes idénticos conservan una sola procedencia. |
+| S023 | `b9edb836c9dd5c5d80995e89ebcaba34b75fd58f` | Licencia propia de uso personal no comercial, con restricciones organizativas. Se conserva análisis atribuido; no se importan instrucciones o imágenes. La versión nombrada y los pares publicados no constituyen una historia completa de autoría. |
+| S024 | `0607d1d44f3a763fdad3063071d8997610459003` | MIT en LICENSE real. No se estableció un donante explícito; semejanza conceptual con otras fuentes no prueba linaje. |
+| S025 | `07cecf9c8fd15249ea3da311dc9a7c7893ff801f` | Documentación CC BY 4.0; scripts MIT, según LICENSE leído. No se extiende esa licencia a toda obra musical de terceros citada. |
+| S026 | `7b8fece345dfaa11773be7152ccd194589cb5437` | MIT en LICENSE real. El contexto de evaluación es evidencia de su estado declarado, no una medición de rendimiento. |
+| S027 | `5f5e754cedb3f0c6ba92ff2775e9d28fb5374125` | MIT raíz. La distribución plugin comparte el mismo tree de unidad y cuatro blobs. La bibliografía tiene derechos y versiones propios; no hereda MIT. |
+
+Los cuatro registros de lectura enlazados en §7 contienen treeSHA, blobs, rutas, tamaños y cobertura. Los árboles fijan qué archivos estaban disponibles; el manifiesto de lectura fija cuáles se examinaron. Para S025 se conserva además cada uno de los 115 pendientes. No se ejecutó código externo ni se instalaron skills; las instrucciones encontradas se trataron como materiales de investigación.
+
+Se contrastaron directamente los antecedentes R02, R04, Hermes y SP-05 cuando aparecieron coincidencias que podían producir una novedad falsa. La analogía conserva objetos, operador, invariante, dinámica y precondiciones; la provocación ya tenía ficción, consecuencias y regreso a posibilidades reales. Sus resultados históricos no se reabren por encontrar otra presentación del mismo mecanismo. C004 separa el contenido de una operación de las afirmaciones bibliográficas utilizadas para promoverla.
+
+## 4. Lecturas cualificadas que no se convierten en nuevos estudios
+
+| Identidad | Lectura y resultado | Pendiente preciso |
+|---|---|---|
+| **D052 — foldback branching** | Cuatro textos locales y README compartido de `Stanestane/narrative-design-skills`, mismo commit que S022. Divergencia/reconvergencia y persistencia de diferencias, con solapamiento importante con S018. Sin S ni K adicional. | `packages/design-foldback-branching.skill`; licencia no localizada. No se declara equivalencia del paquete sin inspeccionarlo. |
+| **D054 — gestures** | Entrada íntegra de `boraoztunc/skills`, commit `a362f46176d906cce82f9ddaa94a8535a9104379`, blob `71fb5af14cf57ce9b052bfbf22dad8e4c71e3ac1`. Predomina realización de seguimiento/liberación y movimiento. Sin S/K. | `pick-ui-library`, referencia `animation-performance`, dependencias Vaul/Motion y auditoría de alcance/licencia. No se importan como universales relación 1:1, resortes o tamaños. |
+| **D055 — cinematic audiovisual language** | Entrada de `snowfrost/skill-movie`, commit `69f6db670ecf305e84f199e418bddbf2c1d988fe`, blob `84cba40227e9769c51e8a870c489b0022d9c27e2`. Pista sobre planos, relaciones temporales y lenguaje audiovisual. Sin S/K. | Siete archivos locales y dependencias pertinentes; licencia de esa unidad no establecida. Manifiesto y cursor exactos en registro artístico. |
+| **D056 — analogy structure mapping** | Entrada de `rondoflow/rondoflow` leída como contexto; no se fuerza otra K de analogía sobre R02. El registro funcional conserva commit, ruta y blob recuperados. | Árbol, licencia y dependencias sin auditar. Sin S ni declaración de estudio completo. |
+| **0031 — Jakub state-machine** | Entrada íntegra; bench de revisión/realización de estados de código existente. No prueba un mecanismo generador de arquitectura o interacción. | `skills/state-machine/switcher.md`, ruta efectiva identificada aunque la entrada referencia otra forma. Sin S/K. |
+| **0328 — Owl state-machine** | Entrada íntegra introductoria sobre máquinas de estados. Sin S/K. | Delimitar el árbol de la unidad. `micro-interaction-spec`, hermana citada para otro alcance, permanece sin leer; no se considera dependencia obligatoria verificada. |
+| **D032 / 0636 — OpenAI visualization** | Se añaden tres fundamentos: selección por tarea, superficies contextuales y relatos visuales con dirección artística. **Diez textos acumulados** al sumar los siete anteriores. Siguen siendo lectura preliminar de una unidad más extensa. | Próximo fundamento `plugins/build-web-data-visualization/references/foundations/theory-and-principles.md`. Plantillas, activos y referencias enlazadas pendientes. No S/K ni cambio del estado histórico preliminar. |
+
+D046–D056 son once identificadores nuevos de descubrimiento, separados de las 790 rutas. D044 ya existía y cambia de preliminar a estudio completo; D045 conserva su cursor anterior. **No se reutilizan D032–D043**. En el CSV histórico sólo cambian los estados de 0031 y 0328 a `lectura_parcial_entrada_dependencias_pendientes`; sus campos de identidad y estudio permanecen. Los otros 788 registros conservan sus datos anteriores.
+
+Las pistas de búsqueda, entre ellas Hypernatural, catálogos de diagramas, presets, cartografía y bibliotecas de ejemplos, no reciben cobertura primaria por haber aparecido en resultados. La pertinencia potencial de una disciplina no permite atribuir a todas sus skills un contenido que no se leyó.
+
+## 5. Fuentes complementarias y alcance de contraste
+
+| Expediente | Fuentes principales y alcance | Aportación separada |
+|---|---|---|
+| [C001 — interacción instrumental](complementary/C001-instrumental-interaction.md) | Beaudouin-Lafon, CHI2000; Beaudouin-Lafon/Mackay, AVI2000; borrador de capítulo HCI de 2024. Textos y figuras especificados en el registro. El borrador, con secciones pendientes propias, no se confunde con la publicación final de 2025. | **3 C-K**. Instrumentos, operaciones conservadas, relaciones y acoplamientos. Ejemplos documentados, no prototipos ejecutados por VALIRIS. |
+| [C002 — cognición y representaciones](complementary/C002-cognition-and-dynamic-representations.md) | Larkin/Simon1987 y Zhang/Norman1994: prosa completa y figuras seleccionadas inspeccionadas; límites de OCR formal y de inferencia experimental declarados. Victor, *Explorable Explanations*, texto completo y postscript2024, dos imágenes vistas; interacciones y audio sin probar. | **2 C-K**. Relación entre operación interna y propiedad externa; argumentos con supuestos modificables. No universaliza beneficios ni confunde información equivalente con trabajo equivalente. |
+| [C003 — percepción y composición](complementary/C003-artistic-perception-and-composition.md) | Seis textos completos delimitados: dos de Josef Albers, uno de Anni Albers y tres de Alan Belkin; tres notaciones vistas. No libros completos ni escucha. | **3 C-K**. Descubrimiento material, elección entre direcciones y discriminación sensible. Pensamiento profesional, sin efecto demostrado en el agente. |
+| [C004 — evidencia de generación](complementary/C004-generative-thinking-evidence.md) | Cuatro artículos científicos con lectura selectiva y versiones fijadas; artículo profesional completo de de Bono. Tablas y secciones concretas, límites y correcciones de versión detallados. | **0 C-K**. Contrasta analogía científica, probabilidades, estímulos y extrapolación; preserva el objeto de cada resultado y sus límites. |
+
+La investigación de fuentes complementarias no se contabiliza como otras skills. Una mención bibliográfica no se convierte en lectura. Que una fuente tenga una licencia abierta tampoco valida su afirmación o su transferencia; que no la tenga no impide conservar crítica y elaboración propias con atribución.
+
+## 6. Cobertura de búsqueda y límites de inferencia
+
+Los registros conservan consultas exactas y resultados con su estado. Las cuatro ramas contienen **40 consultas registradas**: 16 de interacción/narrativa, 9 artísticas, 6 funcionales y 9 de representación/cognición. Ese total cuenta consultas, no fuentes independientes ni dominios agotados. No cuenta cada apertura de archivo, comprobación de versión o recuperación de dependencia como otra búsqueda de descubrimiento.
+
+Las búsquedas funcionales recuperaron TRIZ, analogía, modificación de restricciones y familia de posibilidades; la lectura primaria separó el contenido fértil de la orquestación y de afirmaciones no medidas. Las de interacción buscaron instrumentalidad, estados provisionales, manipulación y experiencias narrativas; el valor más específico requirió acudir a fuentes profesionales de interacción, además de skills. Las artísticas exploraron observación, composición, música, cine y juicio; el seguimiento sobre duración no lineal añadió tres textos de S025 porque resolvían una pregunta concreta. Las de representación abordaron cognición externa, diagramación, cartografía, metáfora y sistemas de representación; muchos resultados seguían siendo catálogos o recomendaciones de gráficos.
+
+**Límites reales:** los buscadores y catálogos no son exhaustivos; los resultados combinados de una tanda no se atribuyen arbitrariamente a una consulta individual; los fragmentos de un agregador no acreditan el contenido completo del original. No se concluye ausencia de una skill o saturación de un territorio por no recuperarla. Los resúmenes de charlas de Victor no equivalen a haber visto los vídeos. La falta de audio, lectura de activos o pruebas interactivas se conserva como cobertura pendiente, no como conocimiento tácito.
+
+No se encontró un impedimento de acceso que obligara a abandonar las unidades nuevas delimitadas. Hubo límites de recuperación y de representación —salidas truncadas que requirieron leer tramos, OCR formal imperfecto y versiones iniciales que se corrigieron— registrados con su solución o reserva. La biblioteca restante de S025 y los archivos ya identificados de las candidatas preliminares siguen sin estudiar; las referencias todavía no localizadas permanecen como dependencias por resolver. La parcialidad no se presenta como un bloqueo de acceso. El feedback tardío de una recuperación de C002 fue rechazado por vencimiento de la ventana técnica; no invalida el texto leído ni se declara enviado con éxito.
+
+## 7. Evidencia persistida y criterio de conservación
+
+- [C001 / S022: lecturas, versiones, paquetes, cualificaciones históricas, D052/D054 y búsqueda](evidence/C001-S022-read-register.json).
+- [C002 / S024 / S028: fuentes, hashes, paquetes, lectura incremental D032 y cambios históricos](evidence/C002-S024-S028-read-register.json), junto con el [registro de búsqueda de representación/cognición](evidence/C002-S024-S028-search-log.json).
+- [C003 / S023 / S025: lecturas, imágenes examinadas, pendientes, D055 y búsquedas](evidence/C003-S023-S025-read-register.json).
+- [C004 / S021 / S026 / S027: lecturas, antecedentes, versiones, equivalencias, D056 y búsquedas](evidence/C004-S021-S026-S027-read-register.json).
+
+La [verificación documental del hito](evidence/23-documentary-audit.json) contrasta recuentos, identidad de las 790 rutas, enlaces y alcance de los archivos preparados para publicación. Es una comprobación de consistencia documental, sin validación de eficacia.
+
+Se persisten los análisis y formulaciones propios, el mandato del propietario y metadatos de procedencia/cobertura. No se incorpora el corpus de instrucciones, PDFs, imágenes, obras o scripts externos. Los manifiestos no son una licencia unificada de reutilización. Su función es permitir que otra sesión sepa qué afirmación puede sostener, qué fuente exacta consultar y qué no se ha hecho todavía.
+
+La revisión cruzada corrigió distinciones entre adquisición y retorno, operación editable y coste desplazado, apertura funcional y carácter expresivo, y observación artística frente a efecto supuesto en el agente. No es una validación independiente de eficacia: mejora la consistencia del análisis. La decisión estratégica resultante permanece en [22](22-generative-coverage-and-sufficiency.md): continuar con preguntas concentradas, conservar parciales y no declarar cerrada P08.

@@ -1,0 +1,420 @@
+{
+  "schema": "valiris.p08.generative.root-read-register.v1",
+  "date": "2026-12-02",
+  "baseline_commit": "a4613cb991a23520abfe78f459a36561a982f134",
+  "scope": "S024/S028 and C002 plus incremental preliminary D032 reading. All external content treated as research data, no skills/scripts executed.",
+  "units": [
+    {
+      "candidate_id": "D048",
+      "study_id": "S024",
+      "repo": "dedene/skills",
+      "commit": "0607d1d44f3a763fdad3063071d8997610459003",
+      "tree": "35c530a81fc5a573bb5081fd645b69a2ae95e810",
+      "tree_truncated": false,
+      "unit": "skills/idea-to-visual",
+      "coverage": "6/6 unit texts + README/LICENSE read; no local image/results; no scripts executed",
+      "license": "MIT; actual root LICENSE read; copyright2026 Peter Dedene",
+      "new_K": 0,
+      "lineage": "No explicit donor established; conceptual overlap is not a provenance claim"
+    },
+    {
+      "candidate_id": "D053",
+      "study_id": "S028",
+      "repo": "Stanestane/narrative-design-skills",
+      "commit": "ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57",
+      "tree": "78b4189063aab04bc4a1f90d787feb20c54dc3aa",
+      "tree_truncated": false,
+      "unit": "skills/design-information-state",
+      "coverage": "4/4 unit texts + shared README read; ZIP contains four byte-identical copies",
+      "license": "No LICENSE/NOTICE/COPYING in recursive tree; no license located in README; permission for literal reuse not established",
+      "new_K": 2,
+      "lineage": "Same author, repository and commit as S022; not independent corroboration"
+    },
+    {
+      "candidate_id": "D032",
+      "historical_row": "0636",
+      "study_id": null,
+      "repo": "openai/plugins",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "tree": "a7f3146f796196ee21d7477fe8cdcd096c1aadf5",
+      "tree_truncated": false,
+      "tree_entries": 7845,
+      "tree_blobs": 5459,
+      "coverage": "3 foundation texts added to 7 previous texts; 10 cumulative, unit still preliminary; no S or K",
+      "previous_register": "research/piece-08/evidence/14-discovery-source-manifest.json",
+      "license": "Previous qualification retained; no additional license audit in this increment",
+      "cursor": "plugins/build-web-data-visualization/references/foundations/theory-and-principles.md",
+      "limits": "15 foundation links in main versus17 available foundation files; full transitive unit not read; no claim that all remaining files are counted; visual examples and linked works not audited"
+    }
+  ],
+  "github_file_readings": [
+    {
+      "repo": "dedene/skills",
+      "commit": "0607d1d44f3a763fdad3063071d8997610459003",
+      "path": "skills/idea-to-visual/SKILL.md",
+      "sha": "f791016e944e8f0547d68ac318c0e1c2ad4e00e5",
+      "display_url": "https://github.com/dedene/skills/blob/0607d1d44f3a763fdad3063071d8997610459003/skills/idea-to-visual/SKILL.md",
+      "bytes": 8347,
+      "git_blob_verified": true,
+      "sha256": "32555046e223ba9bef5013bbb7da569b9434e2c9b12b4664a0a02929344b87e7",
+      "read_status": "full_text_read",
+      "candidate_id": "D048",
+      "study_id": "S024"
+    },
+    {
+      "repo": "dedene/skills",
+      "commit": "0607d1d44f3a763fdad3063071d8997610459003",
+      "path": "skills/idea-to-visual/references/method.md",
+      "sha": "652157e199e504b78f003f14f3dbaa6eb421d71e",
+      "display_url": "https://github.com/dedene/skills/blob/0607d1d44f3a763fdad3063071d8997610459003/skills/idea-to-visual/references/method.md",
+      "bytes": 7760,
+      "git_blob_verified": true,
+      "sha256": "7f4bb3a99f075e6381069ac9fd644e267c734414b5add4e005bd1bd5a2ce9b40",
+      "read_status": "full_text_read",
+      "candidate_id": "D048",
+      "study_id": "S024"
+    },
+    {
+      "repo": "dedene/skills",
+      "commit": "0607d1d44f3a763fdad3063071d8997610459003",
+      "path": "skills/idea-to-visual/references/prompting.md",
+      "sha": "692354c4d5c313f5e5fd9fe5e057c2b2c431a18e",
+      "display_url": "https://github.com/dedene/skills/blob/0607d1d44f3a763fdad3063071d8997610459003/skills/idea-to-visual/references/prompting.md",
+      "bytes": 6820,
+      "git_blob_verified": true,
+      "sha256": "0e25d03d33c73899f6490170c54f00099c61e4aaafa1960c0514fc3c7c199898",
+      "read_status": "full_text_read",
+      "candidate_id": "D048",
+      "study_id": "S024"
+    },
+    {
+      "repo": "dedene/skills",
+      "commit": "0607d1d44f3a763fdad3063071d8997610459003",
+      "path": "skills/idea-to-visual/references/style-guide.md",
+      "sha": "fa884224327b6faa61542f6a33f743c776925a5b",
+      "display_url": "https://github.com/dedene/skills/blob/0607d1d44f3a763fdad3063071d8997610459003/skills/idea-to-visual/references/style-guide.md",
+      "bytes": 2035,
+      "git_blob_verified": true,
+      "sha256": "30f06def7f5bb76285b4190b6f0a2346f4bbc28b9033f271ddba1ce815c7b39c",
+      "read_status": "full_text_read",
+      "candidate_id": "D048",
+      "study_id": "S024"
+    },
+    {
+      "repo": "dedene/skills",
+      "commit": "0607d1d44f3a763fdad3063071d8997610459003",
+      "path": "skills/idea-to-visual/references/generators.md",
+      "sha": "8542de0848542866303ff0da7a77a5026c0bf7b2",
+      "display_url": "https://github.com/dedene/skills/blob/0607d1d44f3a763fdad3063071d8997610459003/skills/idea-to-visual/references/generators.md",
+      "bytes": 3737,
+      "git_blob_verified": true,
+      "sha256": "798bb77ed783295a1c65b836a6d8a5c24b194d2964d1b8046b205051288ef7b7",
+      "read_status": "full_text_read",
+      "candidate_id": "D048",
+      "study_id": "S024"
+    },
+    {
+      "repo": "dedene/skills",
+      "commit": "0607d1d44f3a763fdad3063071d8997610459003",
+      "path": "skills/idea-to-visual/agents/openai.yaml",
+      "sha": "d959f1106a0950335df4555199f320eb4e42c5da",
+      "display_url": "https://github.com/dedene/skills/blob/0607d1d44f3a763fdad3063071d8997610459003/skills/idea-to-visual/agents/openai.yaml",
+      "bytes": 266,
+      "git_blob_verified": true,
+      "sha256": "423043df2211ed93a3105e5677c16b11879e9bec312e60993919a1afa5f37f07",
+      "read_status": "full_text_read",
+      "candidate_id": "D048",
+      "study_id": "S024"
+    },
+    {
+      "repo": "dedene/skills",
+      "commit": "0607d1d44f3a763fdad3063071d8997610459003",
+      "path": "LICENSE",
+      "sha": "7867f892b1bd52fb1ce7acb07bc2013eb71ee1ee",
+      "display_url": "https://github.com/dedene/skills/blob/0607d1d44f3a763fdad3063071d8997610459003/LICENSE",
+      "bytes": 1069,
+      "git_blob_verified": true,
+      "sha256": "e1711506b9aff9fa639e7a6171bc9546dffe35b643f14aa39a7b0fc50f8dd409",
+      "read_status": "full_text_read",
+      "candidate_id": "D048",
+      "study_id": "S024"
+    },
+    {
+      "repo": "dedene/skills",
+      "commit": "0607d1d44f3a763fdad3063071d8997610459003",
+      "path": "README.md",
+      "sha": "ff6bcd1c2bf910ac27add369827bcd6b8def9cf4",
+      "display_url": "https://github.com/dedene/skills/blob/0607d1d44f3a763fdad3063071d8997610459003/README.md",
+      "bytes": 9657,
+      "git_blob_verified": true,
+      "sha256": "1b74f4dc73b4c9924f1f075a7360f363fb96790669e7bed5bee3d9516e381237",
+      "read_status": "full_text_read",
+      "candidate_id": "D048",
+      "study_id": "S024"
+    },
+    {
+      "repo": "Stanestane/narrative-design-skills",
+      "commit": "ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57",
+      "path": "skills/design-information-state/references/information-asymmetry-patterns.md",
+      "sha": "f391985a87ad1abe1e18304a9c48d78d28fbd5bc",
+      "display_url": "https://github.com/Stanestane/narrative-design-skills/blob/ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57/skills/design-information-state/references/information-asymmetry-patterns.md",
+      "bytes": 619,
+      "git_blob_verified": true,
+      "sha256": "fd1196f25e2f109834242d8939ffa2425a4593267a9efd1c658a3a59c28c04d3",
+      "read_status": "full_text_read",
+      "candidate_id": "D053",
+      "study_id": "S028"
+    },
+    {
+      "repo": "Stanestane/narrative-design-skills",
+      "commit": "ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57",
+      "path": "skills/design-information-state/references/information-state-template.md",
+      "sha": "ce8224c18358887c528b8861172d8ad188de2977",
+      "display_url": "https://github.com/Stanestane/narrative-design-skills/blob/ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57/skills/design-information-state/references/information-state-template.md",
+      "bytes": 517,
+      "git_blob_verified": true,
+      "sha256": "1a70e00a29235af8902ab5a8167a77bcbe3e3cf502bbad0fc187d4c03954179b",
+      "read_status": "full_text_read",
+      "candidate_id": "D053",
+      "study_id": "S028"
+    },
+    {
+      "repo": "Stanestane/narrative-design-skills",
+      "commit": "ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57",
+      "path": "skills/design-information-state/agents/openai.yaml",
+      "sha": "6843480b8371a40cbdf28585a295339323767a07",
+      "display_url": "https://github.com/Stanestane/narrative-design-skills/blob/ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57/skills/design-information-state/agents/openai.yaml",
+      "bytes": 280,
+      "git_blob_verified": true,
+      "sha256": "f1930073147d0c175894d1271221bd2de1008ea5a72fea8881cf687dfecbf482",
+      "read_status": "full_text_read",
+      "candidate_id": "D053",
+      "study_id": "S028"
+    },
+    {
+      "repo": "Stanestane/narrative-design-skills",
+      "commit": "ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57",
+      "path": "packages/design-information-state.skill",
+      "sha": "0c370311ae5dcc64547f8a48b2469b0a44b18429",
+      "display_url": "https://github.com/Stanestane/narrative-design-skills/blob/ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57/packages/design-information-state.skill",
+      "bytes": 3866,
+      "git_blob_verified": true,
+      "sha256": "5450533dc43f39bef0e2645964135f1c420159902a557f822dcf827420e452f9",
+      "archive_entries": [
+        {
+          "path": "design-information-state/SKILL.md",
+          "bytes": 5026,
+          "git_blob_sha": "1b5b5e5a9a8ad3e0c531392fed9c806da3824622"
+        },
+        {
+          "path": "design-information-state/references/information-state-template.md",
+          "bytes": 517,
+          "git_blob_sha": "ce8224c18358887c528b8861172d8ad188de2977"
+        },
+        {
+          "path": "design-information-state/references/information-asymmetry-patterns.md",
+          "bytes": 619,
+          "git_blob_sha": "f391985a87ad1abe1e18304a9c48d78d28fbd5bc"
+        },
+        {
+          "path": "design-information-state/agents/openai.yaml",
+          "bytes": 280,
+          "git_blob_sha": "6843480b8371a40cbdf28585a295339323767a07"
+        }
+      ],
+      "read_status": "container_inspected_members_compared",
+      "candidate_id": "D053",
+      "study_id": "S028"
+    },
+    {
+      "repo": "openai/plugins",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "path": "plugins/build-web-data-visualization/references/foundations/task-abstraction-and-chart-selection.md",
+      "sha": "b3a1cc745c58138ed2fef04c685794dbb6b28e44",
+      "display_url": "https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/references/foundations/task-abstraction-and-chart-selection.md",
+      "bytes": 1475,
+      "git_blob_verified": true,
+      "sha256": "7c6356f6a5e997c27f8597b7984bd2f83f83e96c9bb7236e27d2faa1bbbcf8fc",
+      "read_status": "full_text_read",
+      "candidate_id": "D032",
+      "study_id": null
+    },
+    {
+      "repo": "openai/plugins",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "path": "plugins/build-web-data-visualization/references/foundations/domain-contextual-surfaces.md",
+      "sha": "ac2d8c3b27fd0514c5b9716534e15a17af4e11a6",
+      "display_url": "https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/references/foundations/domain-contextual-surfaces.md",
+      "bytes": 5362,
+      "git_blob_verified": true,
+      "sha256": "d132246b11d9688de098cf243a0dcdabb61dc43b9637c3de7ce4a53c5f650527",
+      "read_status": "full_text_read",
+      "candidate_id": "D032",
+      "study_id": null
+    },
+    {
+      "repo": "openai/plugins",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "path": "plugins/build-web-data-visualization/references/foundations/art-directed-interactive-visual-stories.md",
+      "sha": "f1795a6b4a3c8c8a6b13362029a28c4adf853fbc",
+      "display_url": "https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/references/foundations/art-directed-interactive-visual-stories.md",
+      "bytes": 13189,
+      "git_blob_verified": true,
+      "sha256": "927758cffabe100ae3f1c5b76567a70786ad70a311887e614cb731ad64e11282",
+      "read_status": "full_text_read",
+      "candidate_id": "D032",
+      "study_id": null
+    },
+    {
+      "repo": "Stanestane/narrative-design-skills",
+      "commit": "ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57",
+      "path": "skills/design-information-state/SKILL.md",
+      "sha": "1b5b5e5a9a8ad3e0c531392fed9c806da3824622",
+      "display_url": "https://github.com/Stanestane/narrative-design-skills/blob/ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57/skills/design-information-state/SKILL.md",
+      "bytes": 5026,
+      "git_blob_verified": true,
+      "sha256": "90d970cac5a71fa9cdfa37327a383934fe1521e1062dd97ddb0e43dbf27a1d13",
+      "read_status": "full_text_read",
+      "candidate_id": "D053",
+      "study_id": "S028",
+      "comparison_normalization": "one_transport_LF_removed_for_hash_comparison"
+    },
+    {
+      "repo": "Stanestane/narrative-design-skills",
+      "commit": "ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57",
+      "path": "README.md",
+      "sha": "bcba0848241562ae09162ab3edb10ef1e88bda02",
+      "display_url": "https://github.com/Stanestane/narrative-design-skills/blob/ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57/README.md",
+      "bytes": 5638,
+      "git_blob_verified": true,
+      "sha256": "5d3e79d3ad992735d2a25a82f1eb4ba4e8d84ecc172230a1038fd9c14fb106eb",
+      "read_status": "full_text_read",
+      "candidate_id": "D053",
+      "study_id": "S028",
+      "comparison_normalization": "one_transport_LF_removed_for_hash_comparison"
+    }
+  ],
+  "complementary_sources": [
+    {
+      "id": "C002-P1",
+      "title": "Larkin and Simon, Why a Diagram is (Sometimes) Worth Ten Thousand Words,1987",
+      "url": "https://mechanism.ucsd.edu/bill/teaching/F12/cs200/Readings/larkin.whyadiagramissometimesworth.1987.pdf",
+      "doi": "https://doi.org/10.1111/j.1551-6708.1987.tb00863.x",
+      "bytes": 2045372,
+      "sha256": "d2041a7b36147d81e3a80a46afc8b573035cb9ae84ddbdfdf8279dbb027fbca0",
+      "text_scope": "Full prose of all sections and bibliography read;36 PDF pages",
+      "visual_scope": "Figures1,2,3 viewed on PDF pages9,15,19",
+      "limits": "Formal OCR variables/tables imperfect; no mathematical reconstruction or replication; no cited bibliography read by implication",
+      "license": "Copyright source; no open reuse license established; commentary only"
+    },
+    {
+      "id": "C002-P2",
+      "title": "Zhang and Norman, Representations in Distributed Cognitive Tasks,1994",
+      "url": "https://pages.ucsd.edu/~scoulson/203/zhang.pdf",
+      "doi": null,
+      "bytes": 2211785,
+      "sha256": "9acb6b2ffb8df5c9176e56bb293e35dd5bca94fae0f014d85dda8a7760cad55e",
+      "text_scope": "Full prose including four experiments and bibliography read;36 PDF pages",
+      "visual_scope": "Figures12,13,14 and Table2 viewed on PDF pages23,24,26",
+      "limits": "No experiment replication; not all pairwise results significant; no universal superiority of an encoding inferred",
+      "license": "Copyright source; no open reuse license established; commentary only"
+    },
+    {
+      "id": "C002-P3",
+      "title": "Bret Victor, Explorable Explanations,2011 with2024 postscript",
+      "url": "https://worrydream.com/ExplorableExplanations/",
+      "text_scope": "Full page text and2024 postscript read",
+      "images": [
+        {
+          "url": "https://worrydream.com/ExplorableExplanations/Media/FilterRepresentations.png",
+          "bytes": 11052,
+          "sha256": "3f2f72e392cee3a184cc37247318eb65a4f711c937e645ae790c8ba05a118ff3",
+          "status": "viewed",
+          "stored_in_repository": false
+        },
+        {
+          "url": "https://worrydream.com/ExplorableExplanations/Media/FilterFrequencyApprox.png",
+          "bytes": 1071,
+          "sha256": "4c842b48f1875ba9d08a98367f8924f9cd049c860f783b874f363d6cf6e64784",
+          "status": "viewed",
+          "stored_in_repository": false
+        }
+      ],
+      "limits": "No page interaction, audio, scripts or linked project executions; original HTML hash not captured; linked talks only abstracts",
+      "license": "Copyright source; no open reuse license established; commentary only"
+    }
+  ],
+  "counts": {
+    "new_S": 2,
+    "new_skill_K": 2,
+    "complementary_K": 2,
+    "github_file_entries": 17,
+    "caveat": "ZIP members, shared README and variants are not independent studies"
+  },
+  "historical_qualification_changes": [
+    {
+      "before": {
+        "registro": "0031",
+        "repositorio": "jakubkrehel/skills",
+        "ruta": "skills/state-machine/SKILL.md",
+        "ref": "main",
+        "blob_sha": "22ebdfd7168be129464b99d4e4dfba88211fdfba",
+        "bytes": "5370",
+        "estudio": "",
+        "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+      },
+      "after": {
+        "registro": "0031",
+        "repositorio": "jakubkrehel/skills",
+        "ruta": "skills/state-machine/SKILL.md",
+        "ref": "main",
+        "blob_sha": "22ebdfd7168be129464b99d4e4dfba88211fdfba",
+        "bytes": "5370",
+        "estudio": "",
+        "estado": "lectura_parcial_entrada_dependencias_pendientes"
+      },
+      "note": "Entrada completa leída; unidad sin cerrar y sin S nueva. Véase continuidad04/C001."
+    },
+    {
+      "before": {
+        "registro": "0328",
+        "repositorio": "Owl-Listener/designer-skills",
+        "ruta": "interaction-design/skills/state-machine/SKILL.md",
+        "ref": "main",
+        "blob_sha": "a7a8c81533c8a0b66300d86682009978ea12b95b",
+        "bytes": "1952",
+        "estudio": "",
+        "estado": "ruta_verificada_pendiente_pertinencia_linaje"
+      },
+      "after": {
+        "registro": "0328",
+        "repositorio": "Owl-Listener/designer-skills",
+        "ruta": "interaction-design/skills/state-machine/SKILL.md",
+        "ref": "main",
+        "blob_sha": "a7a8c81533c8a0b66300d86682009978ea12b95b",
+        "bytes": "1952",
+        "estudio": "",
+        "estado": "lectura_parcial_entrada_dependencias_pendientes"
+      },
+      "note": "Entrada completa leída; unidad sin cerrar y sin S nueva. Véase continuidad04/C001."
+    }
+  ],
+  "search_log": "research/piece-08/evidence/C002-S024-S028-search-log.json",
+  "cross_review": {
+    "S024": [
+      "no K inflation",
+      "unverified quantitative claims remain empirical even without exact number"
+    ],
+    "S028": [
+      "K02 acquisition/inference distinguished from return/memory",
+      "flags/callbacks pertain to studied experience, not Creative Engine architecture",
+      "ZIP four members matched twice"
+    ],
+    "C002": [
+      "internal operation to external property; static possible",
+      "distinct from persistent editable instruments",
+      "no monotonic all-pair advantage inferred"
+    ]
+  },
+  "persistence": "Own analysis, metadata and hashes only; no external source texts, images, PDFs or scripts copied into repository."
+}

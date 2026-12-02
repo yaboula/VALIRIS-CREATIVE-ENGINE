@@ -1,5 +1,7 @@
 # P08 — Registro de candidatos reconciliado, no corpus cerrado
 
+**Actualización de navegación, continuidad 04 (2026-12-02):** este registro y su nota03 permanecen históricos. El [registro20](20-generative-discovery-register.md) documenta D044 y D046–D056, versiones, lecturas y linajes; el [checkpoint23](23-study-checkpoint.md) contiene el estado vigente. Las 790 rutas se mantienen separadas de las candidatas nuevas.
+
 **Nota de continuidad, 2026-12-02:** el contenido siguiente se conserva como registro histórico de preparación. El estado vigente, las adiciones D042–D045 y las versiones estudiadas se consultan en [reconciliación 03](14-candidate-reconciliation.md) y [checkpoint 03](17-study-checkpoint.md). D032–D041 ya figuran en la verificación C histórica; no se renumeran.
 
 Fecha: 2026-12-01. [Sondeo original](02-discovery-seeds.md), [auditoría y protocolo](03-study-preparation.md). Fuente adicional: informe de investigación avanzada «Habilidades de diseño e interfaces descubiertas» (14 entradas nominales en conversación). 22 semillas + 14 entradas - 5 coincidencias nominales = 31 registros de descubrimiento; NO son 31 skills independientes. Colecciones, agregadores, variantes y subskills pueden solaparse. Las URLs de entradas nuevas son rutas/repositories indicados por el informe; no verificados independientemente en esta preparación. Ninguna entrada está adoptada, analizada, ni se ha confirmado licencia, versión o ruta para esta fase. Mantener todos los candidatos hasta exclusión justificada.
