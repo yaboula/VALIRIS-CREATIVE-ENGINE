@@ -1,0 +1,517 @@
+{
+  "stage": "P08 etapa04; collaboration, negotiation and shared agency",
+  "date": "2026-12-02",
+  "baseline_commit": "9c60790fcb12bcd0c567f8e449e9f5eba9b92491",
+  "baseline_skill_K": 111,
+  "baseline_complementary_K": 8,
+  "status": "Complete justified reading and analysis. S029 and C005 written; no external execution or empirical product validation.",
+  "source_directory_is_transient": "/workspace/scratch/07750c07de5e/source_reads/stage04_collaboration",
+  "no_external_source_code_executed": true,
+  "no_external_corpus_copied_into_VALIRIS": true,
+  "queries": [
+    {
+      "n": 1,
+      "engine": "system2",
+      "query": "\"boundary negotiating artifacts\" Lee pdf"
+    },
+    {
+      "n": 2,
+      "engine": "system2",
+      "query": "Clark Brennan 1991 Grounding in communication pdf"
+    },
+    {
+      "n": 3,
+      "engine": "system2",
+      "query": "github \"SKILL.md\" \"collaborative\" \"negotiation\""
+    },
+    {
+      "n": 4,
+      "engine": "system2",
+      "query": "github \"SKILL.md\" \"CSCW\""
+    },
+    {
+      "n": 5,
+      "engine": "system1",
+      "query": "site.depts.washington.edu csclab Lee \"Boundary Negotiating Artifacts\" pdf"
+    },
+    {
+      "n": 6,
+      "engine": "system1",
+      "query": "site.web.stanford.edu clark \"Grounding in communication\" 1991"
+    },
+    {
+      "n": 7,
+      "engine": "system1",
+      "query": "github \"SKILL.md\" \"co-design\" collaboration"
+    },
+    {
+      "n": 8,
+      "engine": "system1",
+      "query": "github \"SKILL.md\" \"meta-design\" OR \"common ground\" collaborative"
+    },
+    {
+      "n": 9,
+      "engine": "system1",
+      "query": "site.pon.harvard.edu \"seven elements\" negotiation interests alternatives options commitments"
+    },
+    {
+      "n": 10,
+      "engine": "system1",
+      "query": "site.pon.harvard.edu \"contingent\" \"measurable\" agreement"
+    },
+    {
+      "n": 11,
+      "engine": "system1",
+      "query": "Gerhard Fischer meta-design manifesto end-user development 2004 pdf"
+    }
+  ],
+  "skills": [
+    {
+      "D": "D057",
+      "S": "S029",
+      "repository": "clubdenegociacion/negotiation-skill",
+      "commit": "fc3f40a7882ea5306fd81cc48f4f7f97fb6831b6",
+      "commit_date": "2026-04-05T01:14:50Z",
+      "tree": "8bd6831ac836f969f93a0f8154106372ce3621c9",
+      "tree_truncated": false,
+      "unit": "whole_repository",
+      "coverage": "7/7filesreadcomplete;2directories",
+      "license": "MIT full text in README; no separate LICENSE file",
+      "package_version": "1.0.0",
+      "files": [
+        {
+          "path": "negotiation-SKILL.md",
+          "blob": "c90727523d6d2121743f0472f67b623c30f0e3c7",
+          "local_bytes": 16859,
+          "local_sha256": "0782bfbb2bcb4a8414f38ac7db93560e314da74ee1fb1a3a2f6fef7659fdbf35",
+          "local_git_blob": "c90727523d6d2121743f0472f67b623c30f0e3c7",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 16859,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "SKILL.md"
+        },
+        {
+          "path": "negotiation/README.md",
+          "blob": "11171e02f150d345fbcb6ad916b1e13a1bb729f6",
+          "local_bytes": 5098,
+          "local_sha256": "b5408244da9f19729a08bc29932b7fa2a9e5a5c973483f4ff62dfc40ebee53b0",
+          "local_git_blob": "11171e02f150d345fbcb6ad916b1e13a1bb729f6",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 5098,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "README.md"
+        },
+        {
+          "path": "negotiation/assets/preparation-template.md",
+          "blob": "fcdd22204d6b45c118c8d2f62ee81854ca26ecef",
+          "local_bytes": 4618,
+          "local_sha256": "7869fb2af0b3b604ab27626b52e8c87a629105bf7f6e91e8661def0a3c59a3fe",
+          "local_git_blob": "fcdd22204d6b45c118c8d2f62ee81854ca26ecef",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 4618,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "assets/preparation-template.md"
+        },
+        {
+          "path": "negotiation/package.json",
+          "blob": "a940e691819feceed009e13ec688e0103dba0ea5",
+          "local_bytes": 852,
+          "local_sha256": "2c60cf42a9b28d2a4e61a88856685546230550987fa92ecc9948be5aba5a4a31",
+          "local_git_blob": "a940e691819feceed009e13ec688e0103dba0ea5",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 852,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "package.json"
+        },
+        {
+          "path": "negotiation/references/collaborative-framework.md",
+          "blob": "0dd6fb4502ffb43e3cab02aafecd2de5dbb831ab",
+          "local_bytes": 30893,
+          "local_sha256": "0f743efd918d65ef86864f7f8640284640ecc6b580db0c7777c505a3a1fd0721",
+          "local_git_blob": "0dd6fb4502ffb43e3cab02aafecd2de5dbb831ab",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 30893,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "references/collaborative-framework.md"
+        },
+        {
+          "path": "negotiation/references/maan-guide.md",
+          "blob": "240109c3e2518f32d8dd05e731c112fd5bccfef2",
+          "local_bytes": 9881,
+          "local_sha256": "95727ea582e17074bfa91ebe6187e16a0b34f2e59c87311cc62f127d8d05f046",
+          "local_git_blob": "240109c3e2518f32d8dd05e731c112fd5bccfef2",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 9881,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "references/maan-guide.md"
+        },
+        {
+          "path": "negotiation/references/seven-elements.md",
+          "blob": "0d923b5fb911cad95878630fd2115249c50eb927",
+          "local_bytes": 23074,
+          "local_sha256": "3d32822b21fec3c74387064c07ea1c2fbae1aad44388c66428ebef59bfb2d515",
+          "local_git_blob": "0d923b5fb911cad95878630fd2115249c50eb927",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 23074,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "references/seven-elements.md"
+        }
+      ],
+      "external_links_status": "Two scoped PON professional contrasts completed; commercial/install links not studied or executed; all bundled references read.",
+      "runtime_evals": "No runtime implementation or empirical eval suite in 7-file tree; roleplay instructions are not observed outcomes"
+    },
+    {
+      "D": "D061",
+      "S": null,
+      "repository": "HughLee824/skills",
+      "commit": "782c6c02c45eed99eae57e6654dc80d64c946ee9",
+      "commit_date": "2026-11-08T15:02:44Z",
+      "tree": "3a3a3394aab11bb3daa466870957d6a755cc17fa",
+      "tree_truncated": false,
+      "unit": "skills/common-ground",
+      "unit_tree": "bd9e195cb892969a4faf44c8cb1687ed5ab4fb32",
+      "coverage": "3/3unitfiles+3rootcontextfilesreadcomplete;notwholecollection",
+      "license": "Apache2.0 rootLICENSE fullread;NOTICE read",
+      "files": [
+        {
+          "path": "common-ground-SKILL.md",
+          "blob": "5d6a78e233208519b9d95d6500fdc8138f54c906",
+          "local_bytes": 8209,
+          "local_sha256": "8bb9769e9f630d5c66dc1fb1752d42710c34808588405b4fdbf904407dfba622",
+          "local_git_blob": "5d6a78e233208519b9d95d6500fdc8138f54c906",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 8209,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "skills/common-ground/SKILL.md"
+        },
+        {
+          "path": "common-ground/skills/common-ground/agents/openai.yaml",
+          "blob": "8b9502f32dc0ed846f46c20b7056735fdfc58c02",
+          "local_bytes": 299,
+          "local_sha256": "e16ac063acc2665eb8bb4024a3df8ef5c90ae9c714d7312ae9203892e5fb4e11",
+          "local_git_blob": "8b9502f32dc0ed846f46c20b7056735fdfc58c02",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 299,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "skills/common-ground/agents/openai.yaml"
+        },
+        {
+          "path": "common-ground/skills/common-ground/references/alignment-record.md",
+          "blob": "56bcce357ee23f5a19e5d3977d29c26fef400962",
+          "local_bytes": 1874,
+          "local_sha256": "29028b5901ef7997439c0298634997415eadbc097b312d5652fcb0119bf467cb",
+          "local_git_blob": "56bcce357ee23f5a19e5d3977d29c26fef400962",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 1874,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "skills/common-ground/references/alignment-record.md"
+        },
+        {
+          "path": "common-ground/README.md",
+          "blob": "0dbd2d53e15e555a4480dda7b46d020cb5f8d4d9",
+          "local_bytes": 8800,
+          "local_sha256": "655c369eb04aa9413d31dea57cc9b4896b5e112712feab30fd9ccf7875448270",
+          "local_git_blob": "0dbd2d53e15e555a4480dda7b46d020cb5f8d4d9",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 8800,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "README.md"
+        },
+        {
+          "path": "common-ground/LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "local_bytes": 11357,
+          "local_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "local_git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 11357,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "LICENSE"
+        },
+        {
+          "path": "common-ground/NOTICE",
+          "blob": "2459783b165e163adaeb6d5351981346ecb8c7c2",
+          "local_bytes": 777,
+          "local_sha256": "f46574e5c99097ab11a58e6f927063ba6a1f134ea76c6db4bd87574cec2057aa",
+          "local_git_blob": "2459783b165e163adaeb6d5351981346ecb8c7c2",
+          "blob_matches_local": true,
+          "status": "read_complete",
+          "source_bytes": 777,
+          "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal.",
+          "source_path": "NOTICE"
+        }
+      ],
+      "outcome": "No S/K proposed; user-agent grounding/assumption record converges with existing epistemic distinctions and CB; not generator of shared product agency",
+      "not_read": [
+        "README.zh-CN.md",
+        "docs/assets/skills-overview.webp",
+        "other skills and their resources",
+        "CONTRIBUTING.md",
+        "SECURITY.md",
+        ".claude-plugin/marketplace.json"
+      ],
+      "not_read_reason": "Translation/catalog illustration/contribution-security-installation metadata or separate skills; outside scoped qualification; not claimed complete repository",
+      "declared_influences": [
+        "Matt Pocock Grilling skill",
+        "Anthropic field guide to finding unknowns",
+        "known/unknown framing"
+      ],
+      "influences_read": false,
+      "independence": "Influences declared in README; no lineage from Clark/Brennan demonstrated"
+    }
+  ],
+  "historical_qualifications": [
+    {
+      "row": "0193",
+      "repository": "podo/design-agent-skills",
+      "path": "skills/design-negotiation/SKILL.md",
+      "commit": null,
+      "coverage": "Historical entry blob fully read; no whole-repository claim",
+      "file": {
+        "path": "podo-negotiation-stub.md",
+        "blob": "2cf614a9df8a6e7b5ed7b5bd1d7fc88cd598ba8c",
+        "local_bytes": 2720,
+        "local_sha256": "f858bf72880b527e56b37d4205e082a79944f613fd7cf285063b20dce781ec37",
+        "local_git_blob": "2cf614a9df8a6e7b5ed7b5bd1d7fc88cd598ba8c",
+        "blob_matches_local": true,
+        "status": "read_complete",
+        "source_bytes": 2720,
+        "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal."
+      },
+      "outcome": "Explicit catalog stub delegates to Owl upstream; not independent knowledge"
+    },
+    {
+      "row": "0303",
+      "repository": "Owl-Listener/designer-skills",
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "tree": "6abe62b59a28e9abb7891d3e991537b4456ef9cd",
+      "tree_truncated": false,
+      "unit": "designer-toolkit/skills/design-negotiation",
+      "unit_tree": "25d60d8fbc6184482e075453b9b193e797eab8d6",
+      "coverage": "1/1unitfilecomplete; adjacent business-design link not read, no full dependency claim",
+      "file": {
+        "path": "owl-design-negotiation.md",
+        "blob": "17af93f0f02a70d76098ec9c463ad4ea73242ebc",
+        "local_bytes": 5595,
+        "local_sha256": "babd5f3ecc46b436fa6496cbfbdc66a6480905ebf04e158a9bf0fa81f0e5db5f",
+        "local_git_blob": "17af93f0f02a70d76098ec9c463ad4ea73242ebc",
+        "blob_matches_local": true,
+        "status": "read_complete",
+        "source_bytes": 5595,
+        "retrieval_normalization": "Removed one extra trailing newline introduced by local patch serialization; exact Git blob verified after removal."
+      },
+      "license": "MIT known from earlier same-commit studies; root license not reread stage04",
+      "outcome": "Professional design advocacy/scope/risk framing; no new K/S; aesthetic judgment not subordinated to commercial argument in VALIRIS"
+    }
+  ],
+  "complementary_primaries": [
+    {
+      "url": "https://depts.washington.edu/csclab/wordpress/wp-content/uploads/Lee-2007.pdf",
+      "bytes": 825885,
+      "sha256": "e710a6ff20957b4a27488be55b036e5849a3ef77fce12d2a952944032a04d5e2",
+      "pages": 33,
+      "metadata": {
+        "format": "PDF 1.3",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "3B2 Total Publishing System 8.07e/W",
+        "producer": "Acrobat Distiller 6.0.1 (Windows)",
+        "creationDate": "D:20070602064425+05'30'",
+        "modDate": "D:20070602064933+05'30'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_chars": 78394,
+      "id": "lee-2007",
+      "text_status": "read_complete",
+      "bibliography_status": "read_as_bibliography_only_not_referenced_works",
+      "figures_status": "8 of 8 figures inspected visually.",
+      "figure_pdf_pages": [
+        14,
+        15,
+        16,
+        18,
+        20,
+        22,
+        23,
+        26
+      ],
+      "scope": "Full 33-page 2007 author-hosted journal copy. 2005 prior version not read and not independent.",
+      "license": "Springer copyright; no open reuse license identified"
+    },
+    {
+      "url": "https://web.stanford.edu/~clark/1990s/Clark%2C%20H.H.%20_%20Brennan%2C%20S.E.%20_Grounding%20in%20communication_%201991.pdf",
+      "bytes": 447507,
+      "sha256": "24f58bb93eb8008b88a0ce1314d5db9fddfe3715157d4a3dc2b2f0d7fd4f33da",
+      "pages": 12,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Adobe Acrobat 7.08",
+        "producer": "Adobe Acrobat 7.08 Paper Capture Plug-in",
+        "creationDate": "D:20070710110409-06'00'",
+        "modDate": "D:20070710130439-07'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "text_chars": 56560,
+      "id": "clark-brennan-1991",
+      "text_status": "read_complete",
+      "bibliography_status": "read_as_bibliography_only_not_referenced_works",
+      "figures_status": "Table1 on PDF page9 visually inspected; all text of PDF page11 read visually.",
+      "scope": "Full 12 PDF pages, printed127–149. PDF page11 (printed146–147), without OCR, read visually after rotation; remaining text read from extraction.",
+      "license": "No open reuse license identified in author-hosted chapter"
+    },
+    {
+      "url": "https://l3d.colorado.edu/wp-content/uploads/2011/09/CACM-meta-design.pdf",
+      "bytes": 555011,
+      "sha256": "58025d2a29702e27a6606c4fb2fde6017f5bf7e37ede8fb7b460ce9ca52529c0",
+      "pages": 7,
+      "metadata": {
+        "format": "PDF 1.3",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Word",
+        "producer": "Mac OS X 10.2.8 Quartz PDFContext",
+        "creationDate": "D:20040511221606Z00'00'",
+        "modDate": "D:20040511221606Z00'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "id": "fischer-et-al-2004-meta-design",
+      "text_status": "read_complete",
+      "bibliography_status": "read_as_bibliography_only_not_referenced_works",
+      "figures_status": "3 of 3 figures inspected visually.",
+      "figure_pdf_pages": [
+        2,
+        3,
+        5
+      ],
+      "scope": "Full 7-page author version created2004-05-11; no claim of identity to the five-page final CACM article.",
+      "license": "No open reuse license identified in author version"
+    }
+  ],
+  "professional_contrasts": [
+    {
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/a-contingent-agreement-can-allow-negotiators-to-agree-to-disagree/",
+      "bytes": 206783,
+      "sha256": "9f2734f1ada49e43f56d9743954cb5dcf676a10f32bec5a7b0f690d4054458f6",
+      "status": "article_body_read_complete",
+      "id": "PON-contingency",
+      "title": "A Contingent Agreement Can Allow Negotiators to Agree to Disagree",
+      "author": "Katie Shonk",
+      "publication_date": "2018-09-03",
+      "scope": "Title, standfirst, author/date, all article body and four hazards; navigation, comments and linked articles not studied",
+      "reading_locator": "Extracted text lines129–162",
+      "license": "PON site copyright; no open reuse license identified",
+      "evidence_class": "Professional explanatory article; not independent empirical validation of the skill or news cases",
+      "retrieval": "Web open failed twice; direct public HTTP retrieval succeeded; source HTML hashed"
+    },
+    {
+      "id": "PON-seven-elements",
+      "url": "https://www.pon.harvard.edu/category/glossary/",
+      "canonical_entry_url": "https://www.pon.harvard.edu/glossary/seven-elements/",
+      "publication_date": "2009-04-13",
+      "author": "PON Staff",
+      "status": "full_short_entry_read_in_official_archive",
+      "scope": "Seven-elements glossary entry only, lines124–127 of web-open archive; not all glossary pages or referenced handbook",
+      "source_reference": "turn401787793view1",
+      "direct_entry_access": "Web open failed; direct HTTP redirect loop. Full entry is available on official archive, so this bounded attribution check is complete.",
+      "license": "PON copyright; no open reuse license identified",
+      "evidence_class": "Earlier professional documentation of framework; not proof of textual copying or exclusive origin"
+    }
+  ],
+  "discovery_only": [
+    "AndurilCode/craftwork negotiation-strategy",
+    "wondelai/skills negotiation",
+    "KziGeez negotiation results",
+    "jschouinard negotiation results",
+    "sethmblack/skill-stephen-covey",
+    "simota/agent-skills vision",
+    "inanna-malick/agent-skills write-agent-prompts",
+    "brycewang-stanford CSCW publication workflow results"
+  ],
+  "discovery_only_limit": "Search snippets only: no claim of complete contents, quality, independence or reading. No new S/K.",
+  "outputs": {
+    "S029": "../analyses/S029-negotiation-skill.md",
+    "C005": "../complementary/C005-shared-agency.md",
+    "observations": "stage04-collaboration-observations.md"
+  },
+  "new_formulations": {
+    "skill": [
+      "S029-K01",
+      "S029-K02"
+    ],
+    "complementary": [
+      "C005-K01",
+      "C005-K02",
+      "C005-K03"
+    ],
+    "total_increment": 5,
+    "qualified_without_K": [
+      "D061",
+      "0193",
+      "0303"
+    ],
+    "not_global_project_recount": true
+  },
+  "sufficiency": {
+    "judgment": "The collaboration/shared-agency gap is sufficiently addressed for stage05 intellectual consolidation, within general P08 scope. No claim that P08 is closed.",
+    "covered_decisions": [
+      "Joint construction and repair of meaning without treating understanding as agreement",
+      "Transformable interdependent proposals and authorized conditional consequences",
+      "Mediation across perspectives and changing operational role of artifacts",
+      "Community evolution of contribution forms and responsibilities",
+      "Asynchronous replies tied to their proposal, with non-response left ambiguous"
+    ],
+    "remaining_contextual_gap": "Authority, representation and power arrangements in a concrete institutional or coercive domain require situated study; the current corpus does not determine who may bind whom.",
+    "remaining_realization_and_experience": [
+      "Fidelity and identity of references after material changes",
+      "Concurrent proposals and responses; scope/version consistency",
+      "Actual recognition of consequences and burdens by participants",
+      "Sustainable maintenance and adoption of community extensions"
+    ],
+    "not_executed": [
+      "External skills or code",
+      "Prototype or implementation",
+      "Human evaluation",
+      "Stage05 consolidation",
+      "Stage06 final audit or P08 closure"
+    ]
+  },
+  "cross_checks": [
+    {
+      "files": [
+        "S030-live-programming-holes.md",
+        "C006-computational-possibilities.md",
+        "C008-uncertainty-and-model-exploration.md"
+      ],
+      "scope": "Current stage04 drafts read completely for conceptual delta checks, not new external source studies.",
+      "result": "No K duplication identified; explicit parallel distinctions added in S029-K02 and C005-K03. Two wording suggestions on C008 reported to root, no shared file edited."
+    },
+    {
+      "reviewer": "p08_discovery",
+      "scope": "C005-K03 against C006-K02 and C001/S027",
+      "result": "Delta accepted. Prior-knowledge wording corrected: C001 editable operation/fixations/couplings; S027 families and displacement of constrained object, rather than operation extraction or S026 recomposition."
+    }
+  ]
+}

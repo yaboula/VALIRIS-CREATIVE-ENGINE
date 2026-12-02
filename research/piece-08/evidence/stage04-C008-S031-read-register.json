@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-02",
+  "stage": "04",
+  "baseline_commit": "9c60790fcb12bcd0c567f8e449e9f5eba9b92491",
+  "dossier": [
+    "S031",
+    "C008"
+  ],
+  "new_K": {
+    "S031": 0,
+    "C008": 2
+  },
+  "units": {
+    "S031": {
+      "discovery": "D058",
+      "unit_files": 2,
+      "files_read": 2,
+      "state": "complete_delimited_local_unit",
+      "additional_context_texts": 3,
+      "license": "local CC BY-NC-SA4.0, repository MIT; scope not flattened"
+    },
+    "D060": {
+      "unit_files": 27,
+      "files_read": 1,
+      "files_pending": 26,
+      "S": null,
+      "new_K": 0,
+      "state": "entry_read_unit_partial",
+      "cursor": "skills/hypothesis-generation/references/concepts_and_workflow.md"
+    }
+  },
+  "repository_texts": [
+    {
+      "source": "oracle-entry",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "ref": "4c84072e38c381581b8217a314211d24cc20a4d3",
+      "path": "skills/what-if-oracle/SKILL.md",
+      "scope": "S031 local",
+      "blob": "dc6b38f8dd501155017f5d23099bdc0513fe5ab9",
+      "status": "full_text_read",
+      "git_blob_verified": true,
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/what-if-oracle/SKILL.md"
+    },
+    {
+      "source": "oracle-reference",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "ref": "4c84072e38c381581b8217a314211d24cc20a4d3",
+      "path": "skills/what-if-oracle/references/scenario-templates.md",
+      "scope": "S031 local",
+      "blob": "5158f770fc915f836093435b7778333ca2f89dd3",
+      "status": "full_text_read",
+      "git_blob_verified": true,
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/what-if-oracle/references/scenario-templates.md"
+    },
+    {
+      "source": "kdense-license",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "ref": "4c84072e38c381581b8217a314211d24cc20a4d3",
+      "path": "LICENSE.md",
+      "scope": "root license MIT; local override recorded",
+      "blob": "eb246475fd5a66b9bb56176f3a718984632dd98d",
+      "status": "full_text_read",
+      "git_blob_verified": true,
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/LICENSE.md"
+    },
+    {
+      "source": "oracle-upstream-entry",
+      "repo": "ashrafkahoush-ux/Claude-consciousness-skills",
+      "ref": "23cebd4aeb8d80c68088b9944b68c559accb4c11",
+      "path": "what-if-oracle/SKILL.md",
+      "scope": "lineage entry only",
+      "blob": "8bcb53d38b116a738c8685a999487ea4c2507e2c",
+      "status": "full_text_read",
+      "git_blob_verified": true,
+      "url": "https://github.com/ashrafkahoush-ux/Claude-consciousness-skills/blob/23cebd4aeb8d80c68088b9944b68c559accb4c11/what-if-oracle/SKILL.md"
+    },
+    {
+      "source": "oracle-upstream-license",
+      "repo": "ashrafkahoush-ux/Claude-consciousness-skills",
+      "ref": "23cebd4aeb8d80c68088b9944b68c559accb4c11",
+      "path": "LICENSE",
+      "scope": "lineage license declared CC BY-NC-SA4.0",
+      "blob": "26ab6986e3e51ffe0699002b8689578170653a11",
+      "status": "full_text_read",
+      "git_blob_verified": true,
+      "url": "https://github.com/ashrafkahoush-ux/Claude-consciousness-skills/blob/23cebd4aeb8d80c68088b9944b68c559accb4c11/LICENSE"
+    },
+    {
+      "source": "hypothesis-entry",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "ref": "4c84072e38c381581b8217a314211d24cc20a4d3",
+      "path": "skills/hypothesis-generation/SKILL.md",
+      "scope": "D060 entry; not S",
+      "blob": "cac00e1e0980402f14722af084e9305fdf965a57",
+      "status": "full_text_read",
+      "git_blob_verified": true,
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/hypothesis-generation/SKILL.md"
+    }
+  ],
+  "D060_pending_files": [
+    {
+      "path": "skills/hypothesis-generation/assets/evidence_ledger_template.csv",
+      "sha": "e91799a4e12a8941ddf452a6fba869eb1a05cd41",
+      "bytes": 581,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/falsification_controls_template.json",
+      "sha": "258c493dc8c25378bab7a93d64642c39b5aedd0f",
+      "bytes": 5880,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/hypothesis_record_template.json",
+      "sha": "78ab50f224116cf2bec46aa8f35bff77056a9c6f",
+      "bytes": 13768,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/operationalization_template.json",
+      "sha": "6343b5507c3f1b1c87855202b14c52d8281ddbab",
+      "bytes": 2208,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/prediction_rival_matrix_template.csv",
+      "sha": "d9d0b2307d11604a876d52272d41577a8908655b",
+      "bytes": 1638,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/preregistration_scaffold_template.md",
+      "sha": "4a41dbe3a44f4abf3bc1914eb3e0be87d3d95274",
+      "bytes": 5102,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/search_boundary_template.json",
+      "sha": "0e6194a27e07b111461c8c0b30248803be860b56",
+      "bytes": 1114,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/source_ledger.csv",
+      "sha": "423448ea95e6ba3e7a7b240af52765608f3cd476",
+      "bytes": 15163,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/references/causal_inference_and_claims.md",
+      "sha": "c56fef6dadc9096d7f4fdcdb3e194a177edc1a34",
+      "bytes": 7993,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/references/concepts_and_workflow.md",
+      "sha": "af467819cd718758d9fc1f7026dc621c4f175844",
+      "bytes": 7341,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/references/ethics_safety_and_ai.md",
+      "sha": "59820c17d38f414a28f6e48a416707a6ecb4c5e1",
+      "bytes": 10507,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/references/experimental_design_patterns.md",
+      "sha": "0367eca3f1b5cc02d96f1f046369e4879cd3fffe",
+      "bytes": 9765,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/references/hypothesis_quality_criteria.md",
+      "sha": "528014c80d4061886f25e8ce154720278cf35a05",
+      "bytes": 8035,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/references/literature_search_strategies.md",
+      "sha": "c3853bb66444e177123908981de418a4fca57b2a",
+      "bytes": 8046,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/references/preregistration_and_open_science.md",
+      "sha": "4875ac1562c14c9b5b710da9aa4ea358eb31e5bd",
+      "bytes": 7751,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/references/security_validation.md",
+      "sha": "0dd50874c382fb4f1de5851af1582a31eea3a072",
+      "bytes": 4199,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/references/source_ledger.md",
+      "sha": "281f8e8c9ac92aaa83275ac9e2b8f36a912a860f",
+      "bytes": 10009,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/references/tool_reference.md",
+      "sha": "518ff707b96640d8aaa5303735a9ef8eb832c76e",
+      "bytes": 8397,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/_common.py",
+      "sha": "abf004f9e85c100651151a4e22fd4675d8b00e38",
+      "bytes": 15316,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/audit_evidence_ledger.py",
+      "sha": "5f673348aa88f2edf5fa1104a0e41cb5e9fbbe18",
+      "bytes": 12069,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/check_falsification_controls.py",
+      "sha": "7b3bd8d50eace01da68ce51e01e3b137533b04b2",
+      "bytes": 16477,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/check_operationalization.py",
+      "sha": "1ece30af5bed0caac2d3b1d9d32f8ba0d25b100f",
+      "bytes": 8086,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/generate_preregistration_scaffold.py",
+      "sha": "18bb2f1172fb16c06970865a8ddf3beafa4dc1f8",
+      "bytes": 14287,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/lint_causal_claims.py",
+      "sha": "4c0bfc3d4a93e145bd23e282f966d802bfe3a40e",
+      "bytes": 6809,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/validate_hypothesis_schema.py",
+      "sha": "036c39da7c145eb1672634052d1b69268822881a",
+      "bytes": 38955,
+      "status": "not_read",
+      "executed": false
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/validate_prediction_matrix.py",
+      "sha": "7b0dd7aa6ec737a5d637d6bab7b33e880546edd2",
+      "bytes": 9815,
+      "status": "not_read",
+      "executed": false
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "HOP2015",
+      "authors": "Hullman;Resnick;Adar",
+      "title": "Hypothetical Outcome Plots Outperform Error Bars and Violin Plots for Inferences about Reliability of Variable Ordering",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0142444",
+      "doi": "10.1371/journal.pone.0142444",
+      "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0142444&type=printable",
+      "pdf_bytes": 1678601,
+      "sha256": "48883d54a191bff3f95b5afb67d4f07b0fbb4ebfd266499b99feb4bacfd647fa",
+      "pdf_pages": 25,
+      "read": "full prose and bibliography; formulas extracted as image gaps not fully audited",
+      "visual_pages": [
+        2
+      ],
+      "visual_figures": [
+        1,
+        2
+      ],
+      "animation_experienced": false,
+      "supplements_read": false
+    },
+    {
+      "id": "Bus2016",
+      "authors": "Kay;Kola;Hullman;Munson",
+      "title": "When (ish) is My Bus?",
+      "url": "https://idl.uw.edu/papers/when-ish-is-my-bus",
+      "doi": "10.1145/2858036.2858558",
+      "pdf_url": "https://idl.cs.washington.edu/files/2016-WhenIsMyBus-CHI.pdf",
+      "pdf_bytes": 1842246,
+      "sha256": "02cdc0598e87697bc1c0c29c9afc31250155201f90b0849f9adfb059dbbfa3df",
+      "pdf_pages": 12,
+      "read": "full text and bibliography",
+      "visual_pages": [
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "visual_figures": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "application_used": false,
+      "supplements_read": false
+    },
+    {
+      "id": "Bankes1993",
+      "authors": "Steve Bankes",
+      "title": "Exploratory Modeling for Policy Analysis",
+      "url": "https://pubsonline.informs.org/doi/10.1287/opre.41.3.435",
+      "doi": "10.1287/opre.41.3.435",
+      "pdf_url": "https://www.pipelinephysics.com/DiscussionGroup/Papers/DMDU/Bankes%201993.pdf",
+      "pdf_bytes": 647207,
+      "sha256": "f9999c38808a5da7ee7ce67a03001fb45ff23eb35a79c3a4eb19b24c94e9d4e9",
+      "pdf_pages": 16,
+      "printed_pages": "435–449",
+      "read": "full extracted prose and bibliography; column-order faults checked for core argument on physical7–9 / printed440–442",
+      "visual_pages": [
+        7,
+        8,
+        9
+      ],
+      "empirical_user_study": false
+    },
+    {
+      "id": "Padilla2021",
+      "authors": "Padilla;Powell;Kay;Hullman",
+      "title": "Uncertain About Uncertainty",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7868089/",
+      "doi": "10.3389/fpsyg.2020.579267",
+      "published": "2021-01-22",
+      "volume_year": 2020,
+      "pdf_url": "https://www.pipelinephysics.com/DiscussionGroup/Papers/Management/Padilla%20et%20al%202021.pdf",
+      "pdf_bytes": 4992712,
+      "sha256": "713d319a4f006ff86bd379e7fb27779818a4761125fff79b570191ee7b7f70db",
+      "pdf_pages": 23,
+      "read": "full text both experiments and bibliography",
+      "visual_pages": [
+        3,
+        7
+      ],
+      "visual_figures": [
+        1,
+        4,
+        5
+      ],
+      "reanalyzed": false
+    },
+    {
+      "id": "Kale2020v3",
+      "authors": "Kale;Kay;Hullman",
+      "title": "Visual Reasoning Strategies for Effect Size Judgments and Decisions",
+      "url": "https://idl.uw.edu/papers/effect-size-judgments",
+      "doi": "10.1109/TVCG.2020.3030335",
+      "version": "arXiv2007.14516v3, 12Sep2020 author's version, observed in PDF; filename2021 does not override version",
+      "pdf_url": "https://idl.cs.washington.edu/files/2021-EffectSizeJudgments-VIS.pdf",
+      "pdf_bytes": 4119448,
+      "sha256": "8725125c6d14aa78a29dc3158f1812546e58f7e5cfd0fd6db237c0bf37a6b801",
+      "pdf_pages": 11,
+      "read": "full text and bibliography; parser-generated numerical chart tables rejected, statistical implementation not audited",
+      "visual_pages": [
+        1,
+        7
+      ],
+      "visual_figures": [
+        1,
+        5,
+        6,
+        7,
+        8
+      ],
+      "reanalyzed": false
+    }
+  ],
+  "exclusions": "No external skills/scripts installed or executed. Own PDF retrieval/rendering/hash utilities only. No new experimental participants, models or app implementations.",
+  "preservation": "Repository contains metadata and original analysis only, not copies of papers, source code, pictures or source text."
+}

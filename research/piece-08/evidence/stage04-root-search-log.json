@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-02",
+  "stage": "04",
+  "research_front": "uncertainty and model exploration",
+  "baseline_total_K": 119,
+  "exact_skill_queries": [
+    {
+      "query": {
+        "query": "agent skills uncertainty visualization hypothetical outcomes quantile dotplots alternative hypotheses causal models",
+        "skills": "only",
+        "k": 6,
+        "objective": "[deep-research] Identify generative knowledge for collaborative and computational product conception and artistic judgement using primary sources and agent skills."
+      },
+      "results": [
+        {
+          "id": "doc:https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/statistical-and-uncertainty-visualization/SKILL.md",
+          "url": "https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/statistical-and-uncertainty-visualization/SKILL.md",
+          "title": "Statistical and Uncertainty Visualization",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        },
+        {
+          "id": "doc:https://github.com/k-dense-ai/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/what-if-oracle/SKILL.md",
+          "url": "https://github.com/k-dense-ai/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/what-if-oracle/SKILL.md",
+          "title": "What-If Oracle — Research Scenario Planning",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        },
+        {
+          "id": "doc:https://www.skills.sh/orchestra-research/ai-research-skills/pyvene-interventions",
+          "url": "https://www.skills.sh/orchestra-research/ai-research-skills/pyvene-interventions",
+          "title": "pyvene-interventions",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        },
+        {
+          "id": "doc:https://github.com/k-dense-ai/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/hypothesis-generation/SKILL.md",
+          "url": "https://github.com/k-dense-ai/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/hypothesis-generation/SKILL.md",
+          "title": "Scientific Hypothesis Generation",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        },
+        {
+          "id": "doc:https://github.com/forsvn-labs/conquistador/blob/091ff76bdaa5b3ca8f90361660510b6591578fb5/skills/conquistador/commands/diagnose/agents/hypothesis-agent.md",
+          "url": "https://github.com/forsvn-labs/conquistador/blob/091ff76bdaa5b3ca8f90361660510b6591578fb5/skills/conquistador/commands/diagnose/agents/hypothesis-agent.md",
+          "title": "Hypothesis agent",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        },
+        {
+          "id": "doc:https://github.com/pymc-labs/causalpy/blob/994a4cd2d5bb142bdcd4cceb991e849b12890156/causalpy/skills/README.md",
+          "url": "https://github.com/pymc-labs/causalpy/blob/994a4cd2d5bb142bdcd4cceb991e849b12890156/causalpy/skills/README.md",
+          "title": "User-Facing Agent Skills",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        }
+      ]
+    },
+    {
+      "query": {
+        "query": "agent skill robust decision making exploratory modeling scenario discovery deep uncertainty model comparison",
+        "skills": "only",
+        "k": 6,
+        "objective": "[deep-research] Identify generative knowledge for collaborative and computational product conception and artistic judgement using primary sources and agent skills."
+      },
+      "results": [
+        {
+          "id": "doc:https://github.com/k-dense-ai/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/docs/skills.md",
+          "url": "https://github.com/k-dense-ai/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/docs/skills.md",
+          "title": "Scientific Skills",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        },
+        {
+          "id": "doc:https://github.com/a5c-ai/babysitter/blob/feb68abe397acc14f32b34984975c48fedba2b33/library/specializations/domains/business/decision-intelligence/skills/sensitivity-analyzer/SKILL.md",
+          "url": "https://github.com/a5c-ai/babysitter/blob/feb68abe397acc14f32b34984975c48fedba2b33/library/specializations/domains/business/decision-intelligence/skills/sensitivity-analyzer/SKILL.md",
+          "title": "Sensitivity Analyzer",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        },
+        {
+          "id": "doc:https://github.com/a5c-ai/babysitter/blob/feb68abe397acc14f32b34984975c48fedba2b33/library/specializations/domains/business/business-strategy-advanced/skills/strategy-stress-testing-skill/SKILL.md",
+          "url": "https://github.com/a5c-ai/babysitter/blob/feb68abe397acc14f32b34984975c48fedba2b33/library/specializations/domains/business/business-strategy-advanced/skills/strategy-stress-testing-skill/SKILL.md",
+          "title": "Strategy Stress Testing Skill",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        },
+        {
+          "id": "doc:https://github.com/jkitchin/skillz/blob/4775feec8c945ab6337103ff1606e46c533de14c/skills/scientific/design-of-experiments/SKILL.md",
+          "url": "https://github.com/jkitchin/skillz/blob/4775feec8c945ab6337103ff1606e46c533de14c/skills/scientific/design-of-experiments/SKILL.md",
+          "title": "Design of Experiments (DOE) - Interactive Expert",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        },
+        {
+          "id": "doc:https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/multi-agent-debate-reasoning/SKILL.md",
+          "url": "https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/multi-agent-debate-reasoning/SKILL.md",
+          "title": "/multi-agent-debate-reasoning G�� Multi-Agent Debate Meta-Reasoner",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        },
+        {
+          "id": "doc:https://claudemarketplaces.com/skills/k-dense-ai/scientific-agent-skills/skills/uncertainty-and-units",
+          "url": "https://claudemarketplaces.com/skills/k-dense-ai/scientific-agent-skills/skills/uncertainty-and-units",
+          "title": "Uncertainty And Units",
+          "reading_status": "resultado de descubrimiento; lectura primaria sólo cuando figura en qualified"
+        }
+      ]
+    }
+  ],
+  "primary_index": {
+    "query_exact": null,
+    "note": "Se conserva resultado de consulta de descubrimiento; la cadena literal de esa consulta no se retuvo en el registro local. No se reconstruye como si fuera exacta.",
+    "results": [
+      {
+        "paperId": "7513925804524243699",
+        "primaryId": "arxiv:2007.14516",
+        "title": "Visual Reasoning Strategies for Effect Size Judgments and Decisions",
+        "ids": {
+          "arxiv": [
+            "2007.14516"
+          ]
+        }
+      },
+      {
+        "paperId": "7380502916642267765",
+        "primaryId": "pmcid:PMC7868089",
+        "title": "Uncertain About Uncertainty: How Qualitative Expressions of Forecaster Confidence Impact Decision-Making With Uncertainty Visualizations.",
+        "ids": {
+          "doi": [
+            "10.3389/fpsyg.2020.579267"
+          ],
+          "pmcid": [
+            "PMC7868089"
+          ],
+          "pmid": [
+            "33564298"
+          ]
+        }
+      },
+      {
+        "paperId": "1751949430892482220",
+        "primaryId": "pmid:30136961",
+        "title": "Hypothetical Outcome Plots Help Untrained Observers Judge Trends in Ambiguous Data.",
+        "ids": {
+          "doi": [
+            "10.1109/TVCG.2018.2864909"
+          ],
+          "pmid": [
+            "30136961"
+          ]
+        }
+      },
+      {
+        "paperId": "4995354576961790555",
+        "primaryId": "pmcid:PMC12488006",
+        "title": "The decision uncertainty toolkit: Risk measures and visual outputs to support decision making during public health crises.",
+        "ids": {
+          "doi": [
+            "10.1371/journal.pone.0332522"
+          ],
+          "pmcid": [
+            "PMC12488006"
+          ],
+          "pmid": [
+            "41032497"
+          ]
+        }
+      },
+      {
+        "paperId": "6456391303703128734",
+        "primaryId": "pmcid:PMC9580861",
+        "title": "Uncertainty Visualization: Concepts, Methods, and Applications in Biological Data Visualization.",
+        "ids": {
+          "doi": [
+            "10.3389/fbinf.2022.793819"
+          ],
+          "pmcid": [
+            "PMC9580861"
+          ],
+          "pmid": [
+            "36304261"
+          ]
+        }
+      },
+      {
+        "paperId": "2625359635462032969",
+        "primaryId": "arxiv:1808.01217",
+        "title": "Sounding Spider: An Efficient Way for Representing Uncertainties in High Dimensions",
+        "ids": {
+          "arxiv": [
+            "1808.01217"
+          ]
+        }
+      },
+      {
+        "paperId": "3889099522166983486",
+        "primaryId": "arxiv:1908.01697",
+        "title": "Why Authors Don't Visualize Uncertainty",
+        "ids": {
+          "arxiv": [
+            "1908.01697"
+          ]
+        }
+      }
+    ]
+  },
+  "qualified": [
+    {
+      "id": "D058",
+      "S": "S031",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "unit": "skills/what-if-oracle",
+      "decision": "unidad delimitada completa;0K;convergencia y corrección de linaje"
+    },
+    {
+      "id": "D060",
+      "S": null,
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "unit": "skills/hypothesis-generation",
+      "decision": "entrada íntegra 1/27 locales;0K;26 pendientes; investigación científica y convergencia con S004/S028",
+      "cursor": "skills/hypothesis-generation/references/concepts_and_workflow.md"
+    }
+  ],
+  "search_hit_limits": "Resultados de índice no son lecturas primarias; candidatas de implementación o metodología general no ascendidas a S. No prueba ausencia universal.",
+  "primary_selected": [
+    "Hullman/Resnick/Adar2015 HOP",
+    "Kay/Kola/Hullman/Munson2016 Bus",
+    "Bankes1993 Exploratory Modeling",
+    "Padilla/Powell/Kay/Hullman2021",
+    "Kale/Kay/Hullman2020 author-v3"
+  ],
+  "convergence": "Las nuevas representaciones profundizan operaciones y límites; no ofrecen gráfico universal. S031/D060 repiten parcialmente contraste de supuestos ya presente. No justifica expansión por tamaño."
+}

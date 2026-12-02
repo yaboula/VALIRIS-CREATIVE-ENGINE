@@ -1,0 +1,1566 @@
+{
+  "schema": "valiris.p08.stage04.art-read-register.v1",
+  "date": "2026-12-02",
+  "researcher": "/root/p08_art_sources",
+  "baseline": {
+    "commit": "9c60790fcb12bcd0c567f8e449e9f5eba9b92491",
+    "studies": 28,
+    "skill_formulations": 111,
+    "complementary_formulations": 8,
+    "total_candidate_formulations": 119
+  },
+  "authorization_scope": "Stage04 culmination: research, primary-source reading and visual examination. Stages05/06, architecture, implementations, new VALIRIS skills, pilots and contract changes excluded.",
+  "deliverable": "../complementary/C007-artistic-judgment-through-real-works.md",
+  "new_S": 0,
+  "new_D": 0,
+  "new_K": 0,
+  "contribution": "Three real case families specialize and qualify existing C003-K01/02/03, S023-K01/02 and S025-K04. No new independent formulation is claimed.",
+  "counts": {
+    "primary_text_pages": 9,
+    "full_substantive_text_pages": 8,
+    "partial_project_catalogue_pages": 1,
+    "full_archive_item_records": 5,
+    "archive_catalogue_search_records": 22,
+    "distinct_published_visual_resources_observed": 12,
+    "extracted_frames_observed": 16,
+    "video_excerpts_recovered": 1,
+    "complete_films_played": 0,
+    "audio_items_heard": 0,
+    "D055_new_files_read": 2,
+    "D055_total_local_files_read": 3,
+    "D055_local_unit_files": 8,
+    "D055_local_files_pending": 5,
+    "web_search_queries": 13,
+    "search_result_cards": 73,
+    "opened_page_cards_in_search_call": 1
+  },
+  "counting_cautions": [
+    "Texts, archive records, images and frames are separate denominators, not interchangeable evidence units.",
+    "Five of 22 Matisse photographs are observed; remaining 17 are not missing access but unstudied scope.",
+    "Three LeWitt photographs show three different drawings, not two observed installations of the same drawing.",
+    "Search-result cards include repeats and special video/news cards; they are not unique sources, corpus coverage or independent support.",
+    "Frames span a 115.16-second excerpt; inspection of sixteen stills is not continuous viewing or sound reception."
+  ],
+  "primary_texts": [
+    {
+      "id": "C007-P01",
+      "kind": "artist retrospective essay",
+      "coverage": "Full substantive essay read",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.kentridge.studio/fortuna-neither-programme-nor-chance-in-the-making-of-images/",
+      "bytes": 187933,
+      "sha256": "2ea305e745e704aa6aa3ae10619352a83251c3aee3e3c7bad92f599dd7ed19a8",
+      "title": "Fortuna: Neither Programme nor Chance in the Making of Images",
+      "author": "William Kentridge",
+      "historical_context": "Lecture 1993; first published 1994, subsequently 1998 catalogue, as stated on artist site",
+      "license": "Artist site reserves rights; no open license identified",
+      "evidence_type": "Author account; not experimental evidence"
+    },
+    {
+      "id": "C007-P02",
+      "kind": "artist retrospective essay",
+      "coverage": "Full substantive essay read",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.kentridge.studio/thick-time-drawings-for-projection/",
+      "bytes": 175312,
+      "sha256": "a580d7fed8ae201334f5a3622397b0f743feb84edb035876252ffe708349965b",
+      "title": "Thick Time: Drawings for Projection",
+      "author": "William Kentridge",
+      "historical_context": "2009 as stated on artist site",
+      "license": "Artist site reserves rights; no open license identified",
+      "evidence_type": "Author account; not a universal method"
+    },
+    {
+      "id": "C007-P03",
+      "kind": "artist project catalogue",
+      "coverage": "Partial: introduction/credits and Mine section only; other film sections not studied",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.kentridge.studio/william-kentridge-projects/drawings-for-projection/",
+      "bytes": 2342447,
+      "sha256": "4fb6672c6b4c8ba4320c63be31cabeaff6db83ecb06d290a1ecfcd136a66c0e7",
+      "title": "Drawings for Projection",
+      "author": "William Kentridge studio",
+      "license": "Artist site reserves rights; no open license identified",
+      "evidence_type": "Project metadata and source of published visual materials",
+      "metadata_conflicts": [
+        "Mine heading says 1990; film credits and associated drawings say 1991. Dossier uses 1991 with this discrepancy retained."
+      ],
+      "pending": "Other project sections and other drawings not examined; full film not viewed"
+    },
+    {
+      "id": "C007-P04",
+      "kind": "institutional artwork/process account",
+      "coverage": "Full substantive page read",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://massmoca.org/event/walldrawing51/",
+      "bytes": 160812,
+      "sha256": "5000c75083fea72e2d73843c64a8f60f691866c338f446be824f57b9bdb2c5f9",
+      "title": "Wall Drawing 51",
+      "author": "MASS MoCA",
+      "license": "No open license identified; museum publication and artwork rights retained",
+      "evidence_type": "Museum account of instruction, first installations and architectural dependence"
+    },
+    {
+      "id": "C007-P05",
+      "kind": "institutional artwork/process account",
+      "coverage": "Full substantive page read",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://massmoca.org/event/walldrawing797/",
+      "bytes": 156656,
+      "sha256": "b8e99698c381f66f2dfd7ca8736657ac0d9c0840060af89b65f95b518be545ea",
+      "title": "Wall Drawing 797",
+      "author": "MASS MoCA",
+      "license": "No open license identified; museum publication and artwork rights retained",
+      "evidence_type": "Museum account of first drafter tests, chosen line and subsequent copying; those tests not visually available in material read"
+    },
+    {
+      "id": "C007-P06",
+      "kind": "institutional artwork record",
+      "coverage": "Full substantive artwork record read",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.sfmoma.org/artwork/FC.512/",
+      "bytes": 56786,
+      "sha256": "4b1c00aed2cc0429f615c61c0fb56488fea91777dcef78eb261990f8162d997c",
+      "title": "Wall Drawing 273, September 1975",
+      "author": "SFMOMA",
+      "license": "Artwork page credits The LeWitt Estate / Artists Rights Society; no open license identified",
+      "evidence_type": "Artwork metadata and one photograph, not all seven walls"
+    },
+    {
+      "id": "C007-P07",
+      "kind": "artist interview transcript with institutional commentary",
+      "coverage": "Full page and interview transcript read; audio/video not played",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://fisher.access.sfmoma.org/534/",
+      "bytes": 14776,
+      "sha256": "8a4bd8b04264f09a1170c73cb01e8e6ef6df8b7d8bb3374856b561d0a6dc55f2",
+      "title": "Gallery 534 — Sol LeWitt, Wall Drawing 273",
+      "author": "SFMOMA; Sol LeWitt interview transcript",
+      "historical_context": "Interview recorded 1999, re-edited 2022 as stated on page",
+      "license": "Site reserves rights; no open license identified",
+      "evidence_type": "Artist statements plus museum description; no observation of whole gallery or performance"
+    },
+    {
+      "id": "C007-P08",
+      "kind": "primary exhibition curatorial text",
+      "coverage": "Full substantive gallery text read; gallery illustration not inspected",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2012/matisse/gallery-seven",
+      "bytes": 116249,
+      "sha256": "5b3f00a9acd77719b2e9213526d86efd59af376b210e3dcfac78b8b19b1b4e6e",
+      "title": "Matisse: In Search of True Painting — Gallery Seven",
+      "author": "The Metropolitan Museum of Art",
+      "license": "No open license identified for text or images",
+      "evidence_type": "Curatorial account of photographs and exhibited stages; original letters not read"
+    },
+    {
+      "id": "C007-P09",
+      "kind": "primary institutional exhibition release",
+      "coverage": "Full substantive English exhibition release read; linked PDF/images not inspected",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.metmuseum.org/ko/press-releases/matisse-2012-exhibitions",
+      "bytes": 127479,
+      "sha256": "6f1bc1e82ce310e388f08fba651befa3b18d1d4f30224fabf45ed5dc8fff6b95",
+      "title": "Matisse: In Search of True Painting",
+      "author": "The Metropolitan Museum of Art",
+      "historical_context": "2012–2013 exhibition; page header and release footer use different dates, not treated as a single original publication date",
+      "license": "No open license identified",
+      "evidence_type": "Curatorial interpretation, not a reception experiment"
+    }
+  ],
+  "archive": {
+    "query": {
+      "id": "C007-BMA-index",
+      "kind": "archive catalogue query",
+      "coverage": "Search metadata for 22 records inspected; only five full records and photographs read",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://artbma.contentdm.oclc.org/digital/api/search/collection/p15264dc/searchterm/Large%20Reclining%20Nude/field/all/mode/all/conn/and/maxRecords/100",
+      "bytes": 21674,
+      "sha256": "20b8c964acf64727260517f367fade23e0519379d47eca741e3096adab7eb51a",
+      "query": "Large Reclining Nude",
+      "record_count": 22,
+      "images_observed": 5,
+      "other_images_not_observed": 17,
+      "not_a_web_search_query": true
+    },
+    "selected_records": [
+      {
+        "id": "C007-BMA-I",
+        "kind": "original archive catalogue record",
+        "coverage": "Full item metadata record read",
+        "retrieved_on": "2026-12-02",
+        "local_copy": "Transient reading copy only; not included in repository",
+        "url": "https://artbma.contentdm.oclc.org/digital/api/singleitem/collection/p15264dc/id/154",
+        "bytes": 3405,
+        "sha256": "643672cb1f660e66f7baa3ea7f7d39a46e60ad804c6e9f5d6873491bb9651d6c",
+        "title": "Large Reclining Nude by Henri Matisse, State I",
+        "archive_identifier": "CP30.6.1",
+        "date_original_field": "1935-05-03",
+        "photographer": "Unknown;",
+        "license": "Archive requires permission for reproduction and notes possible copyright, fees and restrictions; no open license established",
+        "page_url": "https://artbma.contentdm.oclc.org/digital/collection/p15264dc/id/154/",
+        "image_url": "https://artbma.contentdm.oclc.org/iiif/2/p15264dc:154/full/full/0/default.jpg",
+        "evidence_type": "Archive metadata for a historical photograph, not the original painting seen in person"
+      },
+      {
+        "id": "C007-BMA-VI",
+        "kind": "original archive catalogue record",
+        "coverage": "Full item metadata record read",
+        "retrieved_on": "2026-12-02",
+        "local_copy": "Transient reading copy only; not included in repository",
+        "url": "https://artbma.contentdm.oclc.org/digital/api/singleitem/collection/p15264dc/id/170",
+        "bytes": 3409,
+        "sha256": "635408eb3ef63de03065c5a6b6ec606e2cf1138285bcfab86fdfabb96ca5ce40",
+        "title": "Large Reclining Nude by Henri Matisse, State VI",
+        "archive_identifier": "CP30.6.6",
+        "date_original_field": "1935-05-23",
+        "photographer": "Unknown;",
+        "license": "Archive requires permission for reproduction and notes possible copyright, fees and restrictions; no open license established",
+        "page_url": "https://artbma.contentdm.oclc.org/digital/collection/p15264dc/id/170/",
+        "image_url": "https://artbma.contentdm.oclc.org/iiif/2/p15264dc:170/full/full/0/default.jpg",
+        "evidence_type": "Archive metadata for a historical photograph, not the original painting seen in person"
+      },
+      {
+        "id": "C007-BMA-XII",
+        "kind": "original archive catalogue record",
+        "coverage": "Full item metadata record read",
+        "retrieved_on": "2026-12-02",
+        "local_copy": "Transient reading copy only; not included in repository",
+        "url": "https://artbma.contentdm.oclc.org/digital/api/singleitem/collection/p15264dc/id/156",
+        "bytes": 3419,
+        "sha256": "6f7df676c52547f2fcacbe476e1516467c3a316a16dc3aade3be419e2eb0e82b",
+        "title": "Large Reclining Nude by Henri Matisse, State XII",
+        "archive_identifier": "CP.30.6.12",
+        "date_original_field": "1935-08-20",
+        "photographer": "Unknown;",
+        "license": "Archive requires permission for reproduction and notes possible copyright, fees and restrictions; no open license established",
+        "page_url": "https://artbma.contentdm.oclc.org/digital/collection/p15264dc/id/156/",
+        "image_url": "https://artbma.contentdm.oclc.org/iiif/2/p15264dc:156/full/full/0/default.jpg",
+        "evidence_type": "Archive metadata for a historical photograph, not the original painting seen in person",
+        "metadata_conflict": "Date Original field is 1935-08-20; prose description repeats May 3, 1935. Conflict retained; sequence identification XII does not depend on resolving the date."
+      },
+      {
+        "id": "C007-BMA-XVII",
+        "kind": "original archive catalogue record",
+        "coverage": "Full item metadata record read",
+        "retrieved_on": "2026-12-02",
+        "local_copy": "Transient reading copy only; not included in repository",
+        "url": "https://artbma.contentdm.oclc.org/digital/api/singleitem/collection/p15264dc/id/161",
+        "bytes": 3434,
+        "sha256": "dd3587c58a47d34971c87bf637078fccefbd3655467d6568284d8945be5c9ef2",
+        "title": "Large Reclining Nude by Henri Matisse, State XVII",
+        "archive_identifier": "CP30.6.17",
+        "date_original_field": "1935-09-14",
+        "photographer": "Unknown;",
+        "license": "Archive requires permission for reproduction and notes possible copyright, fees and restrictions; no open license established",
+        "page_url": "https://artbma.contentdm.oclc.org/digital/collection/p15264dc/id/161/",
+        "image_url": "https://artbma.contentdm.oclc.org/iiif/2/p15264dc:161/full/full/0/default.jpg",
+        "evidence_type": "Archive metadata for a historical photograph, not the original painting seen in person"
+      },
+      {
+        "id": "C007-BMA-22",
+        "kind": "original archive catalogue record",
+        "coverage": "Full item metadata record read",
+        "retrieved_on": "2026-12-02",
+        "local_copy": "Transient reading copy only; not included in repository",
+        "url": "https://artbma.contentdm.oclc.org/digital/api/singleitem/collection/p15264dc/id/174",
+        "bytes": 3428,
+        "sha256": "d1e09ac726e4ebb6529cb8344ee0d5211e6fdce7a0f52069e89df556c3136ee4",
+        "title": "Large Reclining Nude by Henri Matisse, State 22",
+        "archive_identifier": "CP30.6.22",
+        "date_original_field": "1935-10-30",
+        "photographer": "Unknown;",
+        "license": "Archive requires permission for reproduction and notes possible copyright, fees and restrictions; no open license established",
+        "page_url": "https://artbma.contentdm.oclc.org/digital/collection/p15264dc/id/174/",
+        "image_url": "https://artbma.contentdm.oclc.org/iiif/2/p15264dc:174/full/full/0/default.jpg",
+        "evidence_type": "Archive metadata for a historical photograph, not the original painting seen in person"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "C007-V01",
+      "kind": "visual resource",
+      "coverage": "Published montage of Mine frames",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.kentridge.studio/wp-content/uploads/2020/10/William_Kentridge_Drawing_for_Projection_Mine_004.png",
+      "bytes": 1286235,
+      "sha256": "9ffd51589e5df0c15376144626fd9040cc38f7e57781c349ae4adb71f5d170ea",
+      "source_id": "C007-P03",
+      "observed": true,
+      "observation_limit": "Observed directly as a static montage; no timing or audio inferred",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    },
+    {
+      "id": "C007-V02",
+      "kind": "visual resource",
+      "coverage": "Drawing for Mine, studio asset 553s",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.kentridge.studio/wp-content/uploads/imported/553s.jpg",
+      "bytes": 5658765,
+      "sha256": "1be01ceedfa3aa14e98fe232f1ee6ab1032660d858eab40d3113b8074707f1f0",
+      "source_id": "C007-P03",
+      "observed": true,
+      "observation_limit": "Observed directly, large published JPEG",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    },
+    {
+      "id": "C007-V03",
+      "kind": "visual resource",
+      "coverage": "Drawing for Mine, studio asset 556s, published 800px version",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.kentridge.studio/wp-content/uploads/imported/556s-800x588.jpg",
+      "bytes": 147694,
+      "sha256": "3d4914d4fcbc5b942fc56d3ad7f6deb8e50d2962a33a6894829a5094ced3be22",
+      "source_id": "C007-P03",
+      "observed": true,
+      "observation_limit": "Observed directly; larger file downloaded but not visually inspected",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    },
+    {
+      "id": "C007-V04",
+      "kind": "visual resource",
+      "coverage": "Drawing for Mine, studio asset 557s, published 800px version",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.kentridge.studio/wp-content/uploads/imported/557s-800x679.jpg",
+      "bytes": 191361,
+      "sha256": "baac299c7b8986ad0e70aba9e6d625681d3ff8a78eba40acac8727e27d88ecf2",
+      "source_id": "C007-P03",
+      "observed": true,
+      "observation_limit": "Observed directly; larger file downloaded but not visually inspected",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    },
+    {
+      "id": "C007-V05",
+      "kind": "visual resource",
+      "coverage": "Wall Drawing 51 installation photograph",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://massmoca.org/wp-content/uploads/2015/12/sol_lewitt_51.jpg",
+      "bytes": 1057932,
+      "sha256": "b12fcd528a5a7ed765bc0a75e7be7dc137b0aa62da71d0f4ea0f71c37406ae49",
+      "source_id": "C007-P04",
+      "observed": true,
+      "observation_limit": "Observed directly; one photograph of one installation, not first Turin installations",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    },
+    {
+      "id": "C007-V06",
+      "kind": "visual resource",
+      "coverage": "Wall Drawing 273 photograph",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://d1hhug17qm51in.cloudfront.net/www-media/2026/08/19121212/FC.512_10N_LEWITT_512_V1R3-web.jpg",
+      "bytes": 172537,
+      "sha256": "6d1d4a63ec0c6df48c50227c5f1a27d00730e070ac4fdf4326f86fbaacfdb667",
+      "source_id": "C007-P06",
+      "observed": true,
+      "observation_limit": "Observed directly; one front-facing wall view, not all seven walls or immersive experience",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    },
+    {
+      "id": "C007-V07",
+      "kind": "visual resource",
+      "coverage": "Wall Drawing 797 detail photograph",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://massmoca.org/wp-content/uploads/2015/12/797-1.jpg",
+      "bytes": 917016,
+      "sha256": "6f24d048200e4e1a1bdfb12413bf9f79003d208cf7f2caaaf8985afc4caa352f",
+      "source_id": "C007-P05",
+      "observed": true,
+      "observation_limit": "Observed directly; cropped field of lines, no architectural scale or earlier trial lines visible",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    },
+    {
+      "id": "C007-V08",
+      "kind": "visual resource",
+      "coverage": "Large Reclining Nude — State I",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://artbma.contentdm.oclc.org/iiif/2/p15264dc:154/full/full/0/default.jpg",
+      "bytes": 85870,
+      "sha256": "bdec391a7eb50e56ec0d554b9672889b8ab6d35505ff0335d26fa18a6aee24b7",
+      "source_id": "C007-BMA-I",
+      "observed": true,
+      "observation_limit": "Observed directly; digitized black-and-white historical photograph, not calibrated color of painting",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    },
+    {
+      "id": "C007-V09",
+      "kind": "visual resource",
+      "coverage": "Large Reclining Nude — State VI",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://artbma.contentdm.oclc.org/iiif/2/p15264dc:170/full/full/0/default.jpg",
+      "bytes": 89030,
+      "sha256": "c6b8f8e97358d19892fb25e8b56d91a61b61c83441191b75c80f961b168f0e25",
+      "source_id": "C007-BMA-VI",
+      "observed": true,
+      "observation_limit": "Observed directly; patch boundaries and overlaps visible; support and exact technique not established",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    },
+    {
+      "id": "C007-V10",
+      "kind": "visual resource",
+      "coverage": "Large Reclining Nude — State XII",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://artbma.contentdm.oclc.org/iiif/2/p15264dc:156/full/full/0/default.jpg",
+      "bytes": 109081,
+      "sha256": "43eae17d7f504232e8b7247e06ba8bfba0507f2df3af3e05bd6dd8f615dd221e",
+      "source_id": "C007-BMA-XII",
+      "observed": true,
+      "observation_limit": "Observed directly; digitized black-and-white historical photograph",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    },
+    {
+      "id": "C007-V11",
+      "kind": "visual resource",
+      "coverage": "Large Reclining Nude — State XVII",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://artbma.contentdm.oclc.org/iiif/2/p15264dc:161/full/full/0/default.jpg",
+      "bytes": 103665,
+      "sha256": "b2f08101a74d546e4bee42d6a798f0b36ee0cb6dfaed386c0fcadbed4e1e94db",
+      "source_id": "C007-BMA-XVII",
+      "observed": true,
+      "observation_limit": "Observed directly; digitized black-and-white historical photograph",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    },
+    {
+      "id": "C007-V12",
+      "kind": "visual resource",
+      "coverage": "Large Reclining Nude — State 22",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://artbma.contentdm.oclc.org/iiif/2/p15264dc:174/full/full/0/default.jpg",
+      "bytes": 104622,
+      "sha256": "53b5be8172b6674102310f835ebdff65cabe12117c55dee83f7cc012d270f9d8",
+      "source_id": "C007-BMA-22",
+      "observed": true,
+      "observation_limit": "Observed directly; digitized black-and-white historical photograph, not color painting",
+      "rights": "Refer to parent source; no third-party image persisted in repository"
+    }
+  ],
+  "temporal_source": {
+    "id": "C007-V13",
+    "kind": "temporal source",
+    "coverage": "Video-only public excerpt recovered; 16 static frames inspected, not uninterrupted playback",
+    "retrieved_on": "2026-12-02",
+    "local_copy": "Transient reading copy only; not included in repository",
+    "url": "https://player.vimeo.com/video/473437808",
+    "bytes": 4339939,
+    "sha256": "afc65827ffc10569e6901c4c1224f599c286a31c5c007aa1b926accc9198e6c4",
+    "derivation": "Public embedded HLS video-only stream, 426x240; 19 segments plus initialization, remuxed locally; audio not downloaded",
+    "title": "Mine — official embedded excerpt",
+    "duration_seconds": 115.16,
+    "dimensions": [
+      426,
+      240
+    ],
+    "frame_rate": "25/1",
+    "audio_downloaded": false,
+    "audio_heard": false,
+    "full_film_viewed": false,
+    "full_film_duration_as_credit": "5:50",
+    "source_id": "C007-P03",
+    "frames": [
+      {
+        "excerpt_timestamp_seconds": 0,
+        "bytes": 25527,
+        "sha256": "fe38dc60e12fbb3170924f4e81d83faef2685a95c0312e74dbf77aa48ba477aa",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 10,
+        "bytes": 23020,
+        "sha256": "a690c5450b6cf71fc24327be0e0c5a0b6d1d57343586a70f511baefb8320e54a",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 20,
+        "bytes": 25696,
+        "sha256": "6cfd41ee751c774839182430ad5f6eb5c62ae5355ebd1d9565e1940623140a5e",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 30,
+        "bytes": 26597,
+        "sha256": "af75490f24127fd8a863e4da06f7e3f3287d095498912f9cc7b5dfe82afaf83f",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 40,
+        "bytes": 28093,
+        "sha256": "63be07596d191ed0421442b37b7385331291a1476125bad3a7aa461fec7832ba",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 42,
+        "bytes": 27829,
+        "sha256": "e323156168651974ae11d00c4fb58d098dc192f096bf10667b6a0be66f6cd193",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 44,
+        "bytes": 26909,
+        "sha256": "eb39d7e4d1e0b7b089a9e0a2ead10306b1c930503a59481164372bcfcbe652c3",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 46,
+        "bytes": 28602,
+        "sha256": "4905c988a40ce8af97dd476fc106e40fc43328106367419d0b4d601353ea2c34",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 48,
+        "bytes": 20762,
+        "sha256": "c56625b745ab5b64c436ecf9ca4aac16069645f3f4acea05b4146087b0df286f",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 50,
+        "bytes": 20742,
+        "sha256": "df0035d32de5c12fc7ecaca91383d5283be6c4f7586f1b4f992d7ed934d3faa7",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 60,
+        "bytes": 23126,
+        "sha256": "2006efff007c963fb0445fc9aa06468ff02d3ea5e199a97ea2d1a4761c76a36e",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 70,
+        "bytes": 23771,
+        "sha256": "3ffeab37ff9577c6f0936b627b2baf4e441d4e92e6dbfc1a0fe4e81680ef37aa",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 80,
+        "bytes": 20214,
+        "sha256": "7c115932bebabb447165c2971a1c393045e1ec987e92933f9a0bc96688a46b57",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 90,
+        "bytes": 25275,
+        "sha256": "d16b3b3226d2204438d57180fb1f24ef28cc1bdbf6705b5243632cd48bd2a9dd",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 100,
+        "bytes": 25050,
+        "sha256": "eaccdbf4eb1f4aca97c317e21314b994fbdbb3b2f59854467e2039ad51fe9974",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      },
+      {
+        "excerpt_timestamp_seconds": 110,
+        "bytes": 26722,
+        "sha256": "c83a70ab14d5ed454f63929ad9e6873641aaf6a41e7334f47cd4ade2ce421fd9",
+        "observed": true,
+        "observation_mode": "Static extracted frame inspected directly; not continuous playback",
+        "source_id": "C007-V13"
+      }
+    ],
+    "rights": "Artist-owned excerpt; no video or frames persisted in repository",
+    "sampling_reason": "Initial 10-second sampling identified the plunger sequence; 42,44,46,48 seconds added to inspect that transformation",
+    "failure_history": [
+      "Standalone public player config endpoint returned HTTP 403; not retried or bypassed. Public embedded HTML contained ordinary playback configuration.",
+      "Initial ffmpeg remote-HLS retrieval timed out after 45 seconds. Public HLS parts were then downloaded via ordinary HTTPS and remuxed locally, with no audio stream."
+    ],
+    "security_note": "Ephemeral CDN playback URLs are omitted. Only canonical embed URL, source hashes and sampling metadata are retained.",
+    "retrieved_parts": [
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 842,
+        "sha256": "ec775e94c967f38691e6aebcd49f59eee30f1ba829e4a00eff5b71956cb0540b",
+        "segment_duration_seconds": null,
+        "part_index": 0,
+        "kind": "initialization"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 215867,
+        "sha256": "cad9c3b6ef6980f76b828119654176f654161889a4a516d158389788dd5c7d1c",
+        "segment_duration_seconds": 6.08,
+        "part_index": 1,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 216278,
+        "sha256": "d735145618b2b68c5a50418173eb8f9e97c1a7c3b127d7b85133997c95802ab7",
+        "segment_duration_seconds": 6.0,
+        "part_index": 2,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 230864,
+        "sha256": "a8d90af79a91e6f4806d316d96a8772761e51ac84a26b9053f08efcbd142d50d",
+        "segment_duration_seconds": 6.16,
+        "part_index": 3,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 224828,
+        "sha256": "7e2b61944920b66a027a82e5af167786dd0fbb56fd720fc40ab4c91580110dc9",
+        "segment_duration_seconds": 6.08,
+        "part_index": 4,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 223739,
+        "sha256": "e23d57f108a2bc00635c07ae824c3a2f2c6cadcd67d4f3dc23fdf348e6dedd4d",
+        "segment_duration_seconds": 6.08,
+        "part_index": 5,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 225314,
+        "sha256": "f7d67cb63d0b0a6bb3b53cdaa27465c4a5688e9444be6dae54a3fdfb8d426dac",
+        "segment_duration_seconds": 6.08,
+        "part_index": 6,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 210168,
+        "sha256": "0222667e80f97fc0638fc0486995c492961a82338bf3b55504e538d3ef2bc020",
+        "segment_duration_seconds": 6.08,
+        "part_index": 7,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 222627,
+        "sha256": "9d3c003a3ee0f33bfeceb3325800cc1f2eee64170592e6769be638a39a9aab06",
+        "segment_duration_seconds": 6.08,
+        "part_index": 8,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 245148,
+        "sha256": "2529dcb12c543371242d1c301d4bf612708067cb7334211c80f6560465e91939",
+        "segment_duration_seconds": 6.08,
+        "part_index": 9,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 233594,
+        "sha256": "5ad274a08679b5d0cc279052deff7120d03948f6e51336c1433f86c87ebed17d",
+        "segment_duration_seconds": 6.08,
+        "part_index": 10,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 238243,
+        "sha256": "aad0a561f8bc0c7bd57eea63846c95f05ec841ee5c8bcbab89b7bc8824f3e933",
+        "segment_duration_seconds": 6.08,
+        "part_index": 11,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 230422,
+        "sha256": "ef231d2e2944762ed6590ce6136276e8c896835e261d43bdd95ab15ad0bd3648",
+        "segment_duration_seconds": 6.08,
+        "part_index": 12,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 238911,
+        "sha256": "486a4e0e5a79bf715b4c7d610f616712ac1d0f07d6466bd7ec3d629a31942dea",
+        "segment_duration_seconds": 6.08,
+        "part_index": 13,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 236388,
+        "sha256": "fd7203088f2f161d4f727b2017b3f8eb294064daa9af8167f24306c6c4077b1d",
+        "segment_duration_seconds": 6.08,
+        "part_index": 14,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 221696,
+        "sha256": "2b5fabea51a90b56699e497f69d7054e660330adb9e3a4abc37b080c2850cdd6",
+        "segment_duration_seconds": 6.08,
+        "part_index": 15,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 247648,
+        "sha256": "9daa753a49bd6cdd5fdaa0197cd88469dee2d33f18bcfee7d29dc278b2ee3f14",
+        "segment_duration_seconds": 6.08,
+        "part_index": 16,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 221942,
+        "sha256": "de7624f0268784e1b571ee65f7567ac65293cbc016a338bb4d6157b99967ecbd",
+        "segment_duration_seconds": 6.08,
+        "part_index": 17,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 224314,
+        "sha256": "96bfe4522fde3f3f2dca5f47de1b39ce4dc413d0a4c4f77d98df8c8e8dcb4785",
+        "segment_duration_seconds": 6.08,
+        "part_index": 18,
+        "kind": "video segment"
+      },
+      {
+        "canonical_source": "https://player.vimeo.com/video/473437808",
+        "bytes": 235551,
+        "sha256": "42ebc8fcd99dea1109af2ce8d5839e552d063d697f0d2f9b5f3d99c4989c8fda",
+        "segment_duration_seconds": 5.72,
+        "part_index": 19,
+        "kind": "video segment"
+      }
+    ]
+  },
+  "unobserved_duplicate_downloads": [
+    {
+      "id": "download-only-1",
+      "kind": "unobserved duplicate resolution",
+      "coverage": "Downloaded but this resolution not inspected",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.kentridge.studio/wp-content/uploads/imported/556s.jpg",
+      "bytes": 5226976,
+      "sha256": "88415301c52366f73f7e6f6400a5996fc694cffc9f849f11e74b168406bbb13d",
+      "observed": false
+    },
+    {
+      "id": "download-only-2",
+      "kind": "unobserved duplicate resolution",
+      "coverage": "Downloaded but this resolution not inspected",
+      "retrieved_on": "2026-12-02",
+      "local_copy": "Transient reading copy only; not included in repository",
+      "url": "https://www.kentridge.studio/wp-content/uploads/imported/557s.jpg",
+      "bytes": 8384785,
+      "sha256": "bbbf4b22474bd68ea3cb5a06b30ca00dfce36531fcce7145d0332d287e5a165d",
+      "observed": false
+    }
+  ],
+  "skill_candidate_increment": {
+    "id": "D055",
+    "study": null,
+    "repository": "snowfrost/skill-movie",
+    "unit": "cinematic-audiovisual-language",
+    "commit": "69f6db670ecf305e84f199e418bddbf2c1d988fe",
+    "tree": "24ce61bb3e8c49793add2c13997eede2a62e4e97",
+    "date": "2026-08-23T01:34:19Z",
+    "root_files": 993,
+    "tree_truncated": false,
+    "entry_read": true,
+    "entry": {
+      "path": "cinematic-audiovisual-language/SKILL.md",
+      "blob_sha": "84cba40227e9769c51e8a870c489b0022d9c27e2",
+      "bytes": 26477,
+      "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/SKILL.md",
+      "coverage": "full entry text read"
+    },
+    "unit_manifest": [
+      {
+        "path": "cinematic-audiovisual-language/SKILL.md",
+        "blob_sha": "84cba40227e9769c51e8a870c489b0022d9c27e2",
+        "bytes": 26477,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/SKILL.md",
+        "coverage": "full entry text read"
+      },
+      {
+        "path": "cinematic-audiovisual-language/agents/openai.yaml",
+        "blob_sha": "2d2b888b0a970fe9baf61c85b3d8d0fb7fd9f692",
+        "bytes": 284,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/agents/openai.yaml",
+        "coverage": "pending"
+      },
+      {
+        "path": "cinematic-audiovisual-language/references/ai-video-shot-planning.md",
+        "blob_sha": "29c841362e52b8e29c5e4b50ac5e15054c438294",
+        "bytes": 5260,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/ai-video-shot-planning.md",
+        "coverage": "pending"
+      },
+      {
+        "path": "cinematic-audiovisual-language/references/continuity-space-editing.md",
+        "blob_sha": "c8fd683feae62269fb0a37f0171f68f365fb450d",
+        "bytes": 5026,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/continuity-space-editing.md",
+        "coverage": "pending"
+      },
+      {
+        "path": "cinematic-audiovisual-language/references/shot-function-grammar.md",
+        "blob_sha": "1b4d7c25defcc8258b418f6253ec5d73d5e3b44c",
+        "bytes": 3389,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/shot-function-grammar.md",
+        "coverage": "Full file read in stage04",
+        "read_date": "2026-12-02"
+      },
+      {
+        "path": "cinematic-audiovisual-language/references/sound-rhythm.md",
+        "blob_sha": "edcd815d7aeed82d3ddf4ea31730882b4fce0488",
+        "bytes": 2251,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/sound-rhythm.md",
+        "coverage": "pending"
+      },
+      {
+        "path": "cinematic-audiovisual-language/references/source-map.md",
+        "blob_sha": "bcdde40b918f99f6109c3de5c47a654b8b5b274a",
+        "bytes": 2862,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/source-map.md",
+        "coverage": "Full file read in stage04",
+        "read_date": "2026-12-02"
+      },
+      {
+        "path": "cinematic-audiovisual-language/references/staging-mise-en-scene.md",
+        "blob_sha": "7a4800acdd11d365f72efbe314946a2d9bcf469a",
+        "bytes": 3116,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/staging-mise-en-scene.md",
+        "coverage": "pending"
+      }
+    ],
+    "coverage": "Qualified partial candidate, 3/8 local files read; cross-unit dependencies not read; no S or K",
+    "license_status": "No repository-root or local unit LICENSE found in tree; licenses under unrelated units do not establish this unit's license. README not read.",
+    "lineage": "Source-map now read: declares audiovisual course material, StudioBinder, Filmmakers Academy, College Film & Media, Adobe and Introduction to Film Sound. Linked sources not read in this continuation; declared lineage does not verify derivation or independent support.",
+    "question": "How can a change in viewpoint, visible residue or sound transform anticipation rather than merely add spectacular motion?",
+    "potential": "Entry discusses temporal hinges as visible residue/present action/anticipatory cue/consequence, motivated viewpoint and camera-action-information coupling.",
+    "cautions": "Do not adopt a requirement that every shot advance one verbalized function, mandatory motion/diversity gates or mappings from angle to fixed emotion. Artist accounts and actual works allow contemplative, ambiguous or locally non-narrative value.",
+    "cursor": [
+      "cinematic-audiovisual-language/agents/openai.yaml",
+      "cinematic-audiovisual-language/references/ai-video-shot-planning.md",
+      "cinematic-audiovisual-language/references/continuity-space-editing.md",
+      "cinematic-audiovisual-language/references/sound-rhythm.md",
+      "cinematic-audiovisual-language/references/staging-mise-en-scene.md"
+    ],
+    "cross_dependencies": [
+      {
+        "path": "action-choreography-reference/SKILL.md",
+        "blob_sha": "2af7f5445110d5d2d65c2d717f1a30b946db14d9",
+        "bytes": 33102,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/action-choreography-reference/SKILL.md",
+        "coverage": "pending"
+      },
+      {
+        "path": "action-showcase-direction/SKILL.md",
+        "blob_sha": "77fdcc24d1fbf08dabd9bb5ec8c0c750c1a3dbc2",
+        "bytes": 11024,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/action-showcase-direction/SKILL.md",
+        "coverage": "pending"
+      },
+      {
+        "path": "ai-material-realism/SKILL.md",
+        "blob_sha": "76bb6cfa1651a010205df227712c1577c6e5adcf",
+        "bytes": 15609,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/ai-material-realism/SKILL.md",
+        "coverage": "pending"
+      },
+      {
+        "path": "cinematic-music-sound-design/SKILL.md",
+        "blob_sha": "70088918b4d95c4819a0348476f4b46d6f806965",
+        "bytes": 8862,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-music-sound-design/SKILL.md",
+        "coverage": "pending"
+      },
+      {
+        "path": "high-tension-shot-design/SKILL.md",
+        "blob_sha": "ab123feff4b995d92505322c8efb8bfc381c5946",
+        "bytes": 10511,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/high-tension-shot-design/SKILL.md",
+        "coverage": "pending"
+      },
+      {
+        "path": "master-shot-camera-planning/SKILL.md",
+        "blob_sha": "816ac5bf2badd64b321553f8dedaf81a5c5622cc",
+        "bytes": 7538,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/master-shot-camera-planning/SKILL.md",
+        "coverage": "pending"
+      },
+      {
+        "path": "shot-information-progression/SKILL.md",
+        "blob_sha": "e78d95a8c3a7e688d8ba6bc2474e239e0b16c572",
+        "bytes": 9182,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/shot-information-progression/SKILL.md",
+        "coverage": "pending"
+      }
+    ],
+    "unresolved_reference": "think-one-step-further: mentioned in entry; no matching top-level SKILL path identified in inspected tree.",
+    "access_blockers": [],
+    "previous_local_coverage": "1/8",
+    "local_files_read": 3,
+    "local_files_total": 8,
+    "local_files_pending": 5,
+    "new_files_read": 2,
+    "stage04_finding": "Shot grammar supplies functions and conditional suggestions but also angle/emotion recipes. Source-map is bibliographic guidance. No actual visual comparison or distinct generative mechanism retained beyond S023/S025/C003. Candidate remains partial; no blanket rejection of unread files.",
+    "next_question": "Would staging-mise-en-scene or sound-rhythm supply a differentiated relation demonstrable in actual work, rather than categories and recipes? Optional question-led continuation; not a condition for stage05."
+  },
+  "search_log": [
+    {
+      "batch": 1,
+      "results": [
+        {
+          "title": "Stereoscope - William Kentridge | The Broad",
+          "url": "https://www.thebroad.org/art/william-kentridge/stereoscope",
+          "reference": "turn335342761search0",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Thick Time: Drawings for Projection | Kentridge.studio",
+          "url": "https://www.kentridge.studio/thick-time-drawings-for-projection/",
+          "reference": "turn335342761search1",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "Fortuna: Neither Programme nor Chance in the Making of Images | Kentridge.studio",
+          "url": "https://www.kentridge.studio/fortuna-neither-programme-nor-chance-in-the-making-of-images/",
+          "reference": "turn335342761search2",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "Floor 6: William Kentridge - William Kentridge (exiting Kiefer) – SFMOMA Access",
+          "url": "https://fisher.access.sfmoma.org/620/",
+          "reference": "turn335342761search3",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Projects 68 : William Kentridge : the Museum of Modern Art, April 15-June 8, 1999",
+          "url": "https://assets.moma.org/documents/moma_catalogue_188_300294224.pdf#page=3",
+          "reference": "turn335342761search8",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "William Kentridge | Art21",
+          "url": "https://art21.org/artist/william-kentridge/",
+          "reference": "turn335342761search4",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Wall Drawing 51 | MASS MoCA",
+          "url": "https://massmoca.org/event/walldrawing51/",
+          "reference": "turn335342761search5",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "SFMOMA · Recreate Sol LeWitt's \"Wall Drawing 273\"",
+          "url": "https://www.sfmoma.org/read/drawing-with-instructions/",
+          "reference": "turn335342761search6",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Sol LeWitt · SFMOMA",
+          "url": "https://www.sfmoma.org/artist/Sol_LeWitt/",
+          "reference": "turn335342761search7",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        }
+      ],
+      "engine": "system1",
+      "queries": [
+        "site.kentridge.studio drawing erasure film process Stereoscope",
+        "site.art21.org William Kentridge erasure drawing process transcript",
+        "site.massmoca.org Sol LeWitt wall drawing 51 architectural points",
+        "site.sfmoma.org Sol LeWitt same drawing different wall instructions"
+      ],
+      "date": "2026-12-02",
+      "result_assignment": "Provider returned a combined batch; individual result-to-query attribution is not reconstructed."
+    },
+    {
+      "batch": 2,
+      "results": [
+        {
+          "title": "Sol LeWitt, Wall Drawing 273, September 1975 · SFMOMA",
+          "url": "https://www.sfmoma.org/artwork/FC.512/",
+          "reference": "turn255843858search0",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "SFMOMA · Recreate Sol LeWitt's \"Wall Drawing 273\"",
+          "url": "https://www.sfmoma.org/read/drawing-with-instructions/",
+          "reference": "turn255843858search1",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "CDAN | WILLIAM KENTRIDGE",
+          "url": "https://www.cdan.es/exposicion/william-kentridge-mina/",
+          "reference": "turn255843858search2",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Biography | William Kentridge | Kentridge.studio |",
+          "url": "https://www.kentridge.studio/kentridge-biography/",
+          "reference": "turn255843858search3",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Drawings for Projection | William Kentridge",
+          "url": "https://www.kentridge.studio/william-kentridge-projects/drawings-for-projection/",
+          "reference": "turn255843858search4",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "William Kentridge 1990s Chronology | Kentridge.studio",
+          "url": "https://www.kentridge.studio/william-kentridge-1990s-chronology/",
+          "reference": "turn255843858search5",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "William Kentridge | Goodman Gallery Screenings | Goodman Gallery",
+          "url": "https://goodman-gallery.com/william-kentridge-goodman-screenings",
+          "reference": "turn255843858search6",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Art | William Kentridge",
+          "url": "https://www.kentridge.studio/explore-by-year/",
+          "reference": "turn255843858search7",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Mine | National Museum of African Art",
+          "url": "https://africa.si.edu/collection/object/nmafa_96-34-2",
+          "reference": "turn255843858search8",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Record <I>Mine</I> | Collections Search Center, Smithsonian Institution",
+          "url": "https://collections.si.edu/search/detail/edanmdm%3Anmafa_96-34-2?print=yes",
+          "reference": "turn255843858search9",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "1991 Mine (HIGH RES) by artist William Kentridge - YouTube",
+          "url": "https://www.youtube.com/watch?v=mXBxB6-YdG8",
+          "reference": "turn255843858youtube45",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Sol LeWitt: A Wall Drawing Retrospective — Google Arts & Culture",
+          "url": "https://artsandculture.google.com/story/ygWRcTdreqHKIA?hl=en",
+          "reference": "turn255843858search10",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "William Kentridge – Artists – Weltkulturerbe Völklinger Hütte",
+          "url": "https://guide.voelklinger-huette.org/public/en/kuenstlerinnen/william-kentridge/",
+          "reference": "turn255843858search11",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "someTitle",
+          "url": "https://aias.au.dk/fileadmin/www.aias.au.dk/Papers/Performing_Memory_in_Art_and_Popular_Culture_----__PART_I_Staging_Memory_.pdf#page=14",
+          "reference": "turn255843858search46",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Floor 5: Sol LeWitt Wall Drawing 273 - Sol LeWitt Wall Drawing 273 (exiting Lewitt) – SFMOMA Access",
+          "url": "https://fisher.access.sfmoma.org/518/",
+          "reference": "turn255843858search12",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Extracts of 5 Charcoal Animations by artist William Kentridge (HIGH RES) 1989 - 1994 - YouTube",
+          "url": "https://www.youtube.com/watch?v=cMbRuWeTslg",
+          "reference": "turn255843858youtube47",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "\"Like a musical score\": Variability and Multiplicity in Sol LeWitt's 1970s Wall Drawings",
+          "url": "https://umfa.utah.edu/sites/default/files/2024-01/Like-a-musical-score-Variability-and-Multiplicity.pdf#page=11",
+          "reference": "turn255843858search48",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "REVISTA CIENTÍFICA DE CINE Y FOTOGRAFÍA",
+          "url": "https://revistas.uma.es/index.php/fotocinema/article/viewFile/7593/7037#page=30",
+          "reference": "turn255843858search49",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Kentridge nos habla de muchas cosas en sus obras, pero de los temas que más nos habla son los que representan su faceta como dibujante en los que manifiesta todo aquello que le importa, con lo que se siente lo suficientemente implicado y conectado como para dedicar horas de trabajo en la realización de dibujos de gran formato y, sobre todo, para sus animaciones con la técnica de la STOP MOTION. (Alvares, L., 2023, p. 121)",
+          "url": "https://repositorio.utmachala.edu.ec/server/api/core/bitstreams/e3d5ad2d-73b3-406a-8082-800f363e2893/content#page=30",
+          "reference": "turn255843858search50",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "William Kentridge Mine 1991 | Art.co.za | Art in South Africa",
+          "url": "https://www.art.co.za/williamkentridge/mine.php",
+          "reference": "turn255843858search13",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "\u0003Discontinuities between legal",
+          "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/66585e7a-9673-4f62-ba6d-845c75970661/content#page=9",
+          "reference": "turn255843858search51",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Fortuna: Neither Programme nor Chance in the Making of Images | Kentridge.studio",
+          "url": "https://www.kentridge.studio/fortuna-neither-programme-nor-chance-in-the-making-of-images/",
+          "reference": "turn255843858search14",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "Works – William Kentridge – People – Bard",
+          "url": "https://bard.emuseum.com/people/876/william-kentridge/objects",
+          "reference": "turn255843858search15",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "2024 3-5 Summer Math Adventure",
+          "url": "https://s3.amazonaws.com/amo_hub_content/Association1956/files/Summer%20Math%20Program/2024%203-5%20Summer%20Math%20Adventure.pdf#page=16",
+          "reference": "turn255843858search52",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Follow the Lines · SFMOMA",
+          "url": "https://www.sfmoma.org/read/follow-the-lines/",
+          "reference": "turn255843858search16",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Sol Says - nels.city",
+          "url": "https://nels.city/sol-says",
+          "reference": "turn255843858search17",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Floor 5: Sol LeWitt Wall Drawing 273 - Sol LeWitt Wall Drawing 273 (exiting LeWitt Interpretive Space) – SFMOMA Access",
+          "url": "https://fisher.access.sfmoma.org/534/",
+          "reference": "turn255843858search18",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "Wall Drawing 797 | MASS MoCA",
+          "url": "https://massmoca.org/event/walldrawing797/",
+          "reference": "turn255843858search19",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "Conceptos y referentes de dibujo | Concepto",
+          "url": "https://arts.recursos.uoc.edu/referents-dibuix/es/concepto/",
+          "reference": "turn255843858search20",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Sol LeWitt · SFMOMA",
+          "url": "https://www.sfmoma.org/artist/Sol_LeWitt/?pg-artwork=4",
+          "reference": "turn255843858search21",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Amateur Art Reviews: Sol LeWitt’s Wall Drawing 273 | by garrett kamps | Medium",
+          "url": "https://gkamps.medium.com/amateur-art-reviews-sol-lewitts-wall-drawing-273-61d1c600413",
+          "reference": "turn255843858search22",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Art & Artists · SFMOMA",
+          "url": "https://www.sfmoma.org/artists-artworks/?_collection_id=155&_on_view=0&_page=15",
+          "reference": "turn255843858search23",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Sol LeWitt: A Wall Drawing Retrospective | MASS MoCA",
+          "url": "https://massmoca.org/sol-lewitt/",
+          "reference": "turn255843858search24",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Floor 5: Sol LeWitt - Sol LeWitt (exiting LeWitt Wall Drawing 273) – SFMOMA Access",
+          "url": "https://fisher.access.sfmoma.org/516/",
+          "reference": "turn255843858search25",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Drawings for Projection | William Kentridge",
+          "url": "https://www.kentridge.studio/william-kentridge-projects/drawings-for-projection/",
+          "reference": "turn255843858view0",
+          "kind": "opened_page_in_same_call",
+          "study_status": "Selected primary source; see exact coverage register"
+        }
+      ],
+      "engine": "system2",
+      "queries": [
+        "site.massmoca.org LeWitt wall drawing 118 drafter copies line",
+        "site.kentridge.studio \"Mine\" \"1991\" video",
+        "site.art21.org \"William Kentridge\" \"Breathe\" \"transcript\"",
+        "site.sfmoma.org \"Wall Drawing 273\""
+      ],
+      "date": "2026-12-02",
+      "result_assignment": "Provider returned a combined batch; individual result-to-query attribution is not reconstructed."
+    },
+    {
+      "batch": 3,
+      "results": [
+        {
+          "title": "Large Reclining Nude by Henri Matisse, State XVII | Claribel Cone and Etta Cone Papers | BMA Library and Archives Digital Collections",
+          "url": "https://artbma.contentdm.oclc.org/digital/collection/p15264dc/id/161/",
+          "reference": "turn432703556search0",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "Gallery Seven",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2012/matisse/gallery-seven",
+          "reference": "turn432703556search1",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "Wall Drawing 51 | MASS MoCA",
+          "url": "https://massmoca.org/event/walldrawing51/",
+          "reference": "turn432703556search2",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "Wall Drawing 51 by Sol LeWitt on Cuseum",
+          "url": "https://app.cuseum.com/art/sol-lewitt-wall-drawing-51",
+          "reference": "turn432703556search3",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "ENCUENTRO NACIONAL SOBRE REGISTRO, DOCUMENTACIÓN Y CATALOGACIÓN DE ARTE CONTEMPORÁNEO",
+          "url": "https://senip.cultura.gob.ar/wp-content/uploads/2018/11/LibroENAC.pdf#page=59",
+          "reference": "turn432703556search8",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Welcome to *Sol LeWitt: A Wall Drawing Retrospective, a collaboration of the Yale University Art Gallery, the Williams College Museum of Art, and MASS MoCA. On view here are 105 wall drawings, installed on three floors of a 27,000 square foot mill building specially renovated for this show. The work will be on view for an unprecedented 25-year period.*",
+          "url": "https://massmoca.org/wp-content/uploads/2019/05/Sol_LeWitt_gallery_guide.pdf#page=2",
+          "reference": "turn432703556search9",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Matisse: In Search of True Painting—An Exploration of Matisse’s Painting Process—Opens December 4 at Metropolitan Museum December 4, 2012—March 17, 2013 - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/ko/press-releases/matisse-2012-exhibitions",
+          "reference": "turn432703556search4",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "Henri Matisse: Photographs of a painting in progress - The National Centre For Drawing",
+          "url": "https://drawing.nas.edu.au/henri-matisse-photographs-of-a-painting-in-progress/",
+          "reference": "turn432703556search5",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Events | MASS MoCA",
+          "url": "https://massmoca.org/calendar-of-events/week/",
+          "reference": "turn432703556search6",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Sol LeWitt: A Wall Drawing Retrospective | MASS MoCA",
+          "url": "https://massmoca.org/sol-lewitt/?id=414",
+          "reference": "turn432703556search7",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        }
+      ],
+      "engine": "system1",
+      "queries": [
+        "site.artbma.org \"Large Reclining Nude\" photographs states",
+        "site.metmuseum.org Matisse \"Dream\" \"photographs\" 1935",
+        "site.massmoca.org/event/walldrawing797/",
+        "site.yale.edu LeWitt \"Wall Drawing 51\""
+      ],
+      "date": "2026-12-02",
+      "result_assignment": "Provider returned a combined batch; individual result-to-query attribution is not reconstructed."
+    },
+    {
+      "batch": 4,
+      "results": [
+        {
+          "title": "Large Reclining Nude by Henri Matisse, State XVII | Claribel Cone and Etta Cone Papers | BMA Library and Archives Digital Collections",
+          "url": "https://artbma.contentdm.oclc.org/digital/collection/p15264dc/id/161/",
+          "reference": "turn851346102search0",
+          "kind": "search_result",
+          "study_status": "Selected primary source; see exact coverage register"
+        },
+        {
+          "title": "Henri Matisse, a retrospective :",
+          "url": "https://www.moma.org/documents/moma_catalogue_375_300063063.pdf#page=9",
+          "reference": "turn851346102search12",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Henri Matisse, a retrospective : September 24, 1992-January 12, 1993",
+          "url": "https://assets.moma.org/documents/moma_catalogue_375_300063063.pdf#page=9",
+          "reference": "turn851346102search13",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "# VISUALS FOR THE PRESS",
+          "url": "https://www.musee-matisse-nice.org/wp-content/uploads/2023/06/DP_Matisse1930_Opus64_ENG.pdf#page=11",
+          "reference": "turn851346102search14",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Henri Matisse, *Large Reclining Nude* (1935), oil on canvas, The Baltimore Museum of Art: The Cone Collection, formed by Dr. Claribel Cone and Miss Etta Cone of Baltimore, Maryland, BMA 1950.258 ©Succession H. Matisse, Paris/Artists Rights Society (ARS), New York",
+          "url": "https://images.artsmia.org/wp-content/uploads/2014/01/01070231/PRL140623_Matisse_PressRelease.pdf#page=2",
+          "reference": "turn851346102search15",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "# HIGHLIGHTS OF THE EXHIBITION",
+          "url": "https://www.musee-matisse-nice.org/wp-content/uploads/2023/06/DP_Matisse1930_Opus64_ENG.pdf#page=3",
+          "reference": "turn851346102search16",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Richard Diebenkorn",
+          "url": "https://s3.amazonaws.com/artbma/documents/press/matissediebenkorn_checklist.pdf#page=12",
+          "reference": "turn851346102search17",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "'Baltimore Museum Of Art' images and/or videos results",
+          "url": "https://www.bridgemanimages.com/en-US/baltimore-museum-of-art",
+          "reference": "turn851346102search1",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "ITP 63: Large Reclining Nude (The Pink Nude) by Henri Matisse | Andrew Graham-Dixon",
+          "url": "https://www.andrewgrahamdixon.com/archive/itp-63-large-reclining-nude-the-pink-nude-by-henri-matisse.html",
+          "reference": "turn851346102search2",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Art Authority - Over 70,000 works of art by Artist, Period and Location",
+          "url": "https://community.artauthority.net/work.asp?pos=47&wid=130639",
+          "reference": "turn851346102search3",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "A Modern Influence: Henri Matisse, Etta Cone, and Baltimore - Baltimore Museum of Art",
+          "url": "https://artbma.org/exhibition/a-modern-influence-henri-matisse-etta-cone-and-baltimore/?ftag=YHF4eb9d17",
+          "reference": "turn851346102search4",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Large Reclining Nude The Pink Nude (1935) by Henri Matisse – Artchive",
+          "url": "https://www.artchive.com/artwork/large-reclining-nude/-the-pink-nude-henri-matisse-1935/",
+          "reference": "turn851346102search5",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "'Reclining' images and/or videos results page 1 of 68",
+          "url": "https://www.bridgemanimages.com/en/image-licensing/reclining",
+          "reference": "turn851346102search6",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "'1935' images and/or videos results page 1 of 383",
+          "url": "https://bridgeman-frontend-staging.bridgeman-dev.com/en/image-licensing/1935",
+          "reference": "turn851346102search7",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Search Results",
+          "url": "https://sql.we-envision.com/aa/searchbytitle.php?major=yes&roomid=0&showname=Search+Results&title=nude",
+          "reference": "turn851346102search8",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "'Reclining' images and/or videos results page 1 of 68",
+          "url": "https://bridgeman-frontend-staging.bridgeman-dev.com/en/image-licensing/reclining",
+          "reference": "turn851346102search9",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Charles Demuth I Saw the Figure 5 in",
+          "url": "https://slidetodoc.com/charles-demuth-i-saw-the-figure-5-in/",
+          "reference": "turn851346102search10",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Large Reclining Nude (The Pink Nude) by Henri Matisse | TheHistoryOfArt.org",
+          "url": "https://thehistoryofart.thekissprint.com/henri-matisse/pink-nude/",
+          "reference": "turn851346102search11",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "Grande nudo disteso (Matisse)",
+          "url": "https://it.wikipedia.org/wiki/Grande_nudo_disteso_%28Matisse%29",
+          "reference": "turn851346102search18",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        },
+        {
+          "title": "How Picasso's friend Heinz Berggruen amassed one of the world's great private art collections",
+          "url": "https://www.ft.com/content/3ef58f2c-094f-473c-a537-4b3c5c4b9d0c",
+          "reference": "turn851346102news19",
+          "kind": "search_result",
+          "study_status": "Discovery pointer only; not counted as primary reading or corroboration"
+        }
+      ],
+      "engine": "system2",
+      "queries": [
+        "site.artbma.org collection \"Large Reclining Nude\" 1935 painting"
+      ],
+      "date": "2026-12-02",
+      "result_assignment": "Provider returned a combined batch; individual result-to-query attribution is not reconstructed.",
+      "outcome": "No color painting was inspected. PDF/collection pointers retained without extending the study."
+    }
+  ],
+  "known_access_events": [
+    {
+      "url": "https://artbma.contentdm.oclc.org/digital/collection/p15264dc/id/161/",
+      "event": "Generic web renderer returned a JavaScript-only shell. The public catalogue API and IIIF image endpoint supplied records/images, so the selected archive material is not blocked."
+    },
+    {
+      "url": "http://massmocawp.wpengine.com/wp-content/uploads/2016/02/20.mp4",
+      "event": "Web click failed; video not obtained or observed. It was not required for the retained static photograph and process-text comparison."
+    }
+  ],
+  "remaining_materials": [
+    {
+      "material": "Remaining 17 BMA state photographs; original correspondence; color/physical painting",
+      "status": "Not studied; optional for finer historical/material claims, not asserted as covered"
+    },
+    {
+      "material": "Complete Mine, other Mine drawings, sound and uninterrupted excerpt playback",
+      "status": "Not experienced; any sound/rhythm judgement would require them"
+    },
+    {
+      "material": "Two installations of a single LeWitt drawing; original drafter trials; in-person scale",
+      "status": "Not observed; variability across same-work realizations is documented by museum, not directly compared here"
+    },
+    {
+      "material": "D055 five local files, seven resolved cross-skill entries and unresolved think-one-step-further reference",
+      "status": "Partial skill coverage; no access error claimed for unstudied files"
+    },
+    {
+      "material": "Secondary search pointers, external sources cited by D055, linked PDFs and videos",
+      "status": "Not read unless explicitly listed above"
+    }
+  ],
+  "sufficiency_judgement": "Artistic front is sufficiently addressed to contribute to stage05 consolidation as a documented research base: actual observations now constrain the generative principles and expose losses, reversals and residual interpretation. This does not prove acquired sensitivity, performance or universal artistic coverage. Future sound, physical-scale or duration-specific choices would need relevant material evidence.",
+  "persistence_note": "Only metadata, original analysis, hashes and stable source URLs are persisted. Third-party texts/images/video remain transient and are not committed. Temporary absolute paths, player tokens and signed CDN URLs are omitted. Hashes identify retrieved bytes, not immutable bibliographic editions or reproduction permission."
+}

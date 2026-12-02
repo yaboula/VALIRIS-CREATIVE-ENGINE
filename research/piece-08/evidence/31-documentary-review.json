@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-02",
+  "scope": "Localized stage04 delivery consistency review; not stage06 final audit or integral consolidation",
+  "baseline_commit": "9c60790fcb12bcd0c567f8e449e9f5eba9b92491",
+  "baseline_tree": "1a954061b18340a5c15e880ad7c92fde61276e54",
+  "baseline_tree_nontruncated": true,
+  "baseline_blob_count": 149,
+  "counts": {
+    "S": 31,
+    "S_complete_delimited_units": 26,
+    "S_core_complete_examples_partial": [
+      "S007"
+    ],
+    "S_partial": [
+      "S014",
+      "S015",
+      "S016",
+      "S025"
+    ],
+    "S_K": 114,
+    "C": 8,
+    "C_K": 15,
+    "total_candidate_K": 129,
+    "new_S_K": 3,
+    "new_C_K": 7,
+    "new_K": 10,
+    "historical_rows": 790,
+    "historical_pending_relevance_lineage": 764
+  },
+  "new_K_headings": {
+    "S029-negotiation-skill.md": [
+      "S029-K01",
+      "S029-K02"
+    ],
+    "S030-live-programming-holes.md": [
+      "S030-K01"
+    ],
+    "S031-what-if-oracle.md": [],
+    "C005-shared-agency.md": [
+      "C005-K01",
+      "C005-K02",
+      "C005-K03"
+    ],
+    "C006-computational-possibilities.md": [
+      "C006-K01",
+      "C006-K02"
+    ],
+    "C007-artistic-judgment-through-real-works.md": [],
+    "C008-uncertainty-and-model-exploration.md": [
+      "C008-K01",
+      "C008-K02"
+    ]
+  },
+  "csv_identity_columns_preserved": [
+    "registro",
+    "repositorio",
+    "ruta",
+    "ref",
+    "blob_sha",
+    "bytes"
+  ],
+  "csv_only_changes": [
+    {
+      "row": "0193",
+      "field": "estado",
+      "before": "ruta_verificada_pendiente_pertinencia_linaje",
+      "after": "entrada_stub_leida_linaje_explicito_sin_estudio_independiente"
+    },
+    {
+      "row": "0303",
+      "field": "estado",
+      "before": "ruta_verificada_pendiente_pertinencia_linaje",
+      "after": "unidad_textual_leida_contexto_profesional_sin_estudio_independiente"
+    }
+  ],
+  "owner_mandate_exact_bytes": true,
+  "owner_mandate_sha256": "aa2e73c5f31aa64e04cbcfd329fd1f9ab9830487658b97c8a9ffd7e598b870d6",
+  "relative_links_checked": 220,
+  "broken_relative_links": [],
+  "json_files_parsed": 6,
+  "source_observation_limits": {
+    "art_published_images_observed": 12,
+    "art_frames_observed": 16,
+    "audio_items_heard": 0,
+    "continuous_playback": false,
+    "full_film_viewed": false,
+    "art_new_K": 0,
+    "own_examples": "hypothetical; not implemented or evaluated"
+  },
+  "review_corrections": [
+    "C008-K01 recognizes C002-K01 antecedent and retains dependence/conditioning delta; scenarios complete only within declared scope",
+    "Conditioning separated from causal intervention",
+    "Model plausibility and authority may constrain conception, not just Realization",
+    "C006 temporal example corrected to causally effective alternatives with voice fixed",
+    "S030 preserves known per-instance contexts; contexts are not necessarily pending",
+    "External effects require reconsidering conceptual scope beyond the pure-calculus source",
+    "LeWitt evidence limited to three different works, no observed two installations of one work",
+    "Sufficiency threshold covers missing foundation, mechanism or decisive contradiction, not only inability to formulate question",
+    "Duplicate cross-reference paragraph removed"
+  ],
+  "historical_documents_policy": "Publish only listed owned paths on full baseline tree; only README and two CSV state cells modify existing blobs. Master transfer, original annex, contracts and earlier dossiers remain unchanged.",
+  "artifact_hashes_excluding_this_self_referential_review": [
+    {
+      "path": "README.md",
+      "bytes": 22796,
+      "git_blob_sha": "e0d08eee557333e6592b8b118183d792d5978544",
+      "sha256": "9113867ae7a2b2758b55b48411cdbe4bff74ba5ec1bd2a8a6c22a68a54820022",
+      "baseline_blob_sha": "c9f952d2c27572bec3585775f889d815e39878a7"
+    },
+    {
+      "path": "research/piece-08/08-path-register.csv",
+      "bytes": 134346,
+      "git_blob_sha": "6ac24e9f0392bb4e4985a4f80596fab2b679d49c",
+      "sha256": "55f9603bcec9e188b12483e1151e26e0231c2b0fc44325e23921cb0fc850e980",
+      "baseline_blob_sha": "b29048874316047079f33a563f0615f30a949574"
+    },
+    {
+      "path": "research/piece-08/25-stage04-research-mandate.md",
+      "bytes": 15454,
+      "git_blob_sha": "d084cffb6fd5e45614227decfac2f78628fecb2a",
+      "sha256": "aa2e73c5f31aa64e04cbcfd329fd1f9ab9830487658b97c8a9ffd7e598b870d6",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/26-stage04-discovery-register.md",
+      "bytes": 14182,
+      "git_blob_sha": "ae80151e1d7893a9c24dd8300427c53ede6655ef",
+      "sha256": "48a8800b8ec9ec0c123a7c71eb2d9930b91a099abace562833a401a30681e890",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/27-stage04-knowledge-synthesis.md",
+      "bytes": 20662,
+      "git_blob_sha": "883c7c5c2173da2213591bf2b847879c4ee7860e",
+      "sha256": "84ef393c77f960f0012cc15b4a84e374abdc70cb45ad7f39af73a5f258f6a1b4",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/28-stage04-coverage.md",
+      "bytes": 11012,
+      "git_blob_sha": "3473d8074638c0d26ef1c6356862fac726942893",
+      "sha256": "8afc7c0d201a395c5a0cbd1c332283a159747cd9411ef3bbdbc006b6f818b68c",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/29-stage04-culmination-assessment.md",
+      "bytes": 14178,
+      "git_blob_sha": "0bb41f4ecaa7cd2d041235e119571e8559b1675f",
+      "sha256": "0c2187fa841cd9a1a826d4ddeb3e7deee16af45cab91ebe6fe657689a9a707c9",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/30-stage04-realization-increment.md",
+      "bytes": 16575,
+      "git_blob_sha": "92fb9e5c8e710a2f96ed04aa9530d7852c6d6cf2",
+      "sha256": "9b409aef27feb18cb3f2e2106866071e00fdaacc9840f4663f00d94237163bdf",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/31-study-checkpoint.md",
+      "bytes": 13414,
+      "git_blob_sha": "1c344bb50a55c3ae71977b454bba75c3faf5a5cf",
+      "sha256": "e614dae5ad5c4502e0eaf7289153afca3eff6caa398ea6601d1bced10cded5da",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/analyses/S029-negotiation-skill.md",
+      "bytes": 22720,
+      "git_blob_sha": "7b4d78b28a8f6cd201c6467c9ad41a3d2c5c6945",
+      "sha256": "ac86c5b69ba8857adc9ad16ee3141f4b6ab30bb3df158277963aeed1148ca7cc",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/analyses/S030-live-programming-holes.md",
+      "bytes": 18774,
+      "git_blob_sha": "7aedd32651002116f37040be9790447e7d8543ef",
+      "sha256": "69cdb3b44ba6e549a5b4bf2c2825326a145de31e3da160e3367a0227fba4118b",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/analyses/S031-what-if-oracle.md",
+      "bytes": 11554,
+      "git_blob_sha": "2840c5a991ba43cc297cc1ccb92f944004138aef",
+      "sha256": "c8e2f240d642ead0af017988a0fee768f41c42f0a7eb1e233a9a4111b5c73f19",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/complementary/C005-shared-agency.md",
+      "bytes": 29089,
+      "git_blob_sha": "f2a6f99dd4a2810c3fae05d241360491ba957627",
+      "sha256": "de1d2fcbdabe086d6e5aaa540c99e30e7fcd387274e3e33a4ffbde5fe8ec4e61",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/complementary/C006-computational-possibilities.md",
+      "bytes": 27907,
+      "git_blob_sha": "3e70c2dfd8e00c9113a99e626dd19aa94cbeaa0f",
+      "sha256": "50765b78fc5ec638117e008962b5f59a57e5a1e2d650eaee41e259455c2eb148",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+      "bytes": 38894,
+      "git_blob_sha": "61a65bd2050f0aa9381ca2fd4d03fec0aba02f9c",
+      "sha256": "a45d837c73a7fc82e219df64afb5d5de0ccf4a204a03c87bb0a841e841bd014f",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md",
+      "bytes": 23195,
+      "git_blob_sha": "64962ffea9f985d48ec66a128c98db2f4b239724",
+      "sha256": "f11a306278f956005335dd80c99a79377efcfa9eaac73028f8ca0b0c98feedfe",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/evidence/stage04-C005-S029-read-register.json",
+      "bytes": 23598,
+      "git_blob_sha": "bc4f12c7ff1545aa4c9e5654d50bce8781a1f8d0",
+      "sha256": "e918ae0c94bb353ef77b7b67f9c11687e169e804210d584aa87a7c9573899784",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/evidence/stage04-C008-S031-read-register.json",
+      "bytes": 14176,
+      "git_blob_sha": "3fb12f412d3f672c9d98dbed47819343fd2f265e",
+      "sha256": "75482c37437317aef8fb6486a04722f1db8651beb5822ed43a659a3f145da027",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/evidence/stage04-S030-C006-read-register.json",
+      "bytes": 47847,
+      "git_blob_sha": "d9aba67d4f10eabaa571b3022a5304aab5d7f269",
+      "sha256": "36fa5bbb43d60fd90b989e06317b89a5b3e45691ab5022365286b0dd830fdcdb",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/evidence/stage04-collaboration-observations.md",
+      "bytes": 7952,
+      "git_blob_sha": "f624b6b4e0f46401c65c415b3d7d7c423de2368b",
+      "sha256": "a19b6f4b002460af2989e50a84a17a48258c9cac3f642f8f838812eeebb48e4f",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/evidence/stage04-root-search-log.json",
+      "bytes": 11042,
+      "git_blob_sha": "fa13cd71c4b3d677f64e18349d9baac740966a88",
+      "sha256": "69f82564f22a95c934752837aa640f41b70ae7df89c5f2a82b6ed6a5d4d7b24d",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/evidence/C007-stage04-art-read-register.json",
+      "bytes": 79544,
+      "git_blob_sha": "09e1484fc9b5cf9ba6bdd1c8545bb76eb615e455",
+      "sha256": "8d1100f5d387edeafe22965e7d07ce51799a707730c57653eb2a59901fd49ad2",
+      "baseline_blob_sha": null
+    },
+    {
+      "path": "research/piece-08/evidence/31-lucid-update.json",
+      "bytes": 9029,
+      "git_blob_sha": "cbd6d410bc8b6e46eafebe75fa0e688cf8a2dd96",
+      "sha256": "3b39cb32cd25c56d8eb12e0e86617e0e4954bd1c18509882b0b8948b3bca7967",
+      "baseline_blob_sha": null
+    }
+  ],
+  "owned_publish_paths": [
+    "README.md",
+    "research/piece-08/08-path-register.csv",
+    "research/piece-08/25-stage04-research-mandate.md",
+    "research/piece-08/26-stage04-discovery-register.md",
+    "research/piece-08/27-stage04-knowledge-synthesis.md",
+    "research/piece-08/28-stage04-coverage.md",
+    "research/piece-08/29-stage04-culmination-assessment.md",
+    "research/piece-08/30-stage04-realization-increment.md",
+    "research/piece-08/31-study-checkpoint.md",
+    "research/piece-08/analyses/S029-negotiation-skill.md",
+    "research/piece-08/analyses/S030-live-programming-holes.md",
+    "research/piece-08/analyses/S031-what-if-oracle.md",
+    "research/piece-08/complementary/C005-shared-agency.md",
+    "research/piece-08/complementary/C006-computational-possibilities.md",
+    "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+    "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md",
+    "research/piece-08/evidence/stage04-C005-S029-read-register.json",
+    "research/piece-08/evidence/stage04-C008-S031-read-register.json",
+    "research/piece-08/evidence/stage04-S030-C006-read-register.json",
+    "research/piece-08/evidence/stage04-collaboration-observations.md",
+    "research/piece-08/evidence/stage04-root-search-log.json",
+    "research/piece-08/evidence/C007-stage04-art-read-register.json",
+    "research/piece-08/evidence/31-lucid-update.json",
+    "research/piece-08/evidence/31-documentary-review.json"
+  ],
+  "persistence_checks": "Lucid independent readback is recorded in 31-lucid-update.json. Git publication uses fresh-head lease, full base tree, blob verification and subsequent branch/content readback; resulting commit identity is reported with the delivery, not embedded recursively in itself.",
+  "not_performed": [
+    "Stage05 integral consolidation",
+    "Stage06 final sufficiency audit or closure",
+    "Architecture or VALIRIS skill construction",
+    "External skill or source-code execution",
+    "New VALIRIS experiments"
+  ],
+  "qualification": "Documentary checks establish traceability and consistency, not creative efficacy."
+}
