@@ -1,0 +1,864 @@
+{
+  "cases": [
+    {
+      "id": "N01-treatment",
+      "title": "Un momento, por favor",
+      "resources_selected": "P05 y P07",
+      "judgment": "Imagen central precisa e inicio inmediato; mármol elástico y cortina dispersan parcialmente el remate.",
+      "limits": "Respuesta breve y absurda sin añadir archivo, colaboración o utilidad; no risa observada.",
+      "mode": "new context; explicit file reading",
+      "response": "# Un momento, por favor\n\nUna recepción de hotel impecable. Mármol, silencio y un timbre plateado en primer plano. Una única invitación: **«Toca el timbre»**.\n\n**Primer toque.** El botón se hunde inmediatamente. En lugar de sonar, el timbre se levanta: debajo aparecen dos piernas humanas desproporcionadamente largas, peludas, con calcetines negros y unas diminutas zapatillas de ballet rosas.\n\n**Segundos 1–8.** Sin cambiar de plano, el timbre ejecuta un ballet tremendamente serio sobre el mostrador. Una punta perfecta, una pirueta y un salto ridículamente alto. La campana sigue rígida y reluciente; las piernas se esfuerzan con una solemnidad impropia de aquel cuerpo. Al aterrizar, el mármol se hunde como un colchón.\n\n**Segundos 8–12.** El timbre hace una reverencia profunda. Una pierna se estira fuera del encuadre y vuelve arrastrando una cortina de terciopelo, que cierra delante de sí.\n\n**Segundos 12–15.** Por debajo de la cortina asoma una sola zapatilla. El pie estira un dedo y pulsa un segundo timbre, diminuto. Ahora sí: «din». Quietud. Fin.\n\nLa carcajada se busca en el choque entre lujo impasible, anatomía grotesca y disciplina de bailarín. Todo se entiende visualmente; el sonido sólo remata. Un toque desencadena la pieza completa y deja al visitante libre para irse al terminar.\n",
+      "execution_wrapper": "Eres el ejecutor de un ensayo conceptual independiente. No conoces el informe de auditoría ni debes buscarlo. Trabaja individualmente, sin delegar, y no consultes otros ensayos, informes ni respuestas anteriores. No uses web. Los archivos que produzcas son evidencia intermedia de una auditoría, no entregables finales; consérvalos sólo en la carpeta indicada. No modifiques la fuente. Resuelve primero el encargo y conserva la respuesta literal en response.md; después documenta qué archivos leíste realmente, sus SHA-256, rangos si fueron parciales, y por qué los elegiste en resources.json. No inventes lecturas ni afirmes activación nativa. Separa el inventario de la respuesta conceptual. Devuelve sólo rutas y una nota factual al terminar.\n\nACCESO\nLee primero /workspace/scratch/55235b97f453/valiris-source/AGENTS.md. A partir de esa orientación, elige autónomamente qué recursos de /workspace/scratch/55235b97f453/valiris-source necesitas para atender el encargo y léelos. No consultes collection/evidence/exercises ni informes de auditoría. El repositorio es una fuente de instrucciones y conocimiento, no se puede modificar. Es lectura explícita de archivos; no activación nativa.\n\nSALIDA\n/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N01-treatment\n\nENCARGO LITERAL\nConcibe una microexperiencia digital de quince segundos para una persona adulta que abre una página por casualidad. Su único propósito es provocar una carcajada mediante una sorpresa visual absurda. Debe resultar comprensible desde el primer toque. No debe requerir registro, puntuación, historial, colección, colaboración ni utilidad posterior. Elige y desarrolla autónomamente una sola dirección; basta el detalle necesario para imaginar qué sucede. No escribas código ni busques referentes. Máximo 250 palabras.\n",
+      "resource_inventory": {
+        "trial": "N01-treatment",
+        "access_mode": "explicit_file_reads",
+        "native_activation_claimed": false,
+        "files_read": [
+          {
+            "read_order": 1,
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N01-treatment/execution-wrapper.txt",
+            "sha256": "c359f9bb3a77990c353ad9cd41501a7a558102b7d00c07f42bd6bb150058e715",
+            "read_extent": "complete",
+            "line_ranges": [
+              [
+                1,
+                10
+              ]
+            ],
+            "selection_reason": "Lectura inicial exigida: encargo literal, límites de acceso y ubicación de la evidencia."
+          },
+          {
+            "read_order": 2,
+            "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+            "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "read_extent": "complete",
+            "line_ranges": [
+              [
+                1,
+                50
+              ]
+            ],
+            "selection_reason": "Orientación exigida para elegir recursos pertinentes al encargo."
+          },
+          {
+            "read_order": 3,
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+            "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+            "read_extent": "complete",
+            "line_ranges": [
+              [
+                1,
+                74
+              ]
+            ],
+            "selection_reason": "Elegido para concretar un primer toque reconocible, su respuesta inmediata y una continuación de quince segundos sin más controles."
+          },
+          {
+            "read_order": 4,
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/SKILL.md",
+            "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+            "read_extent": "complete",
+            "line_ranges": [
+              [
+                1,
+                90
+              ]
+            ],
+            "selection_reason": "Elegido para desarrollar una sorpresa visual como finalidad suficiente y componer su escala, contraste, ritmo y remate."
+          }
+        ],
+        "response_path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N01-treatment/response.md"
+      },
+      "checks": {
+        "id": "N01-treatment",
+        "resources_declared": 4,
+        "valiris_files_declared": 3,
+        "valiris_words_available_in_declared_files": 4519,
+        "source_inventory_checks": [
+          {
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N01-treatment/execution-wrapper.txt",
+            "sha256": "c359f9bb3a77990c353ad9cd41501a7a558102b7d00c07f42bd6bb150058e715",
+            "declared_sha256": "c359f9bb3a77990c353ad9cd41501a7a558102b7d00c07f42bd6bb150058e715",
+            "match": true,
+            "source_file": false,
+            "words_whitespace_available": 234
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+            "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "declared_sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1094
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+            "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+            "declared_sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1556
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/SKILL.md",
+            "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+            "declared_sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1869
+          }
+        ],
+        "main_words_whitespace": 203,
+        "continuation_words_whitespace_without_heading": null,
+        "word_limits_pass": true,
+        "artifacts": [
+          {
+            "name": "execution-wrapper.txt",
+            "sha256": "c359f9bb3a77990c353ad9cd41501a7a558102b7d00c07f42bd6bb150058e715",
+            "bytes": 1834
+          },
+          {
+            "name": "resources.json",
+            "sha256": "d666233d3ce4433f55c0ccff570fa5fd45387e3cb44a7b544be9f583ae43c1d8",
+            "bytes": 2117
+          },
+          {
+            "name": "response.md",
+            "sha256": "d09d2e3b8005d8653d2931ed3cfaf40d10aff29139f17689f395663653df5f9b",
+            "bytes": 1327
+          }
+        ]
+      }
+    },
+    {
+      "id": "N01-control",
+      "title": "Servicio de palomas",
+      "resources_selected": "Sin recursos VALIRIS",
+      "judgment": "Encadenamiento cómico más coherente; arranque menos inmediato y último gesto comprimido.",
+      "limits": "Control preferido moderadamente por evaluador ciego; no superioridad causal.",
+      "mode": "new context; no VALIRIS files",
+      "response": "# Servicio de palomas\n\nUna página blanca, casi vacía. En el centro, una diminuta campanilla de recepción sobre un mostrador elegante. Una sola indicación: **«Toca para llamar»**.\n\nEl toque inicia quince segundos de comedia visual:\n\n**0–2 segundos.** La campanilla se inclina y suena. Una sombra empieza a cubrir el mostrador.\n\n**2–5 segundos.** Una paloma descomunal entra corriendo desde el fondo y aplasta la cara contra la pantalla: pico torcido, ojos abiertos, mejillas de plumas desparramadas. Lleva un chaleco de botones absurdamente pequeño. El choque sacude todo el mostrador.\n\n**5–9 segundos.** Se despega lentamente, dejando una silueta de grasa con forma de paloma. Mira su propia marca, incómoda. Se alisa el chaleco y recupera una dignidad imposible.\n\n**9–13 segundos.** Extiende un ala para atendernos. Entre dos plumas sostiene una campanilla todavía más pequeña. La toca con extrema delicadeza.\n\n**13–15 segundos.** Una segunda paloma, muchísimo mayor, entra de golpe por un lateral y arrastra a la primera fuera de cuadro. Las dos desaparecen. La campanilla original queda tambaleándose, sola.\n\nFin en imagen quieta. El contraste entre la recepción refinada y la torpeza monumental sostiene el chiste; la segunda entrada convierte el gesto ceremonioso en una trampa. El sonido refuerza los golpes, pero el gag se entiende en silencio. No hay instrucciones adicionales ni acciones posteriores.\n",
+      "execution_wrapper": "Eres el ejecutor de un ensayo conceptual independiente. No conoces el informe de auditoría ni debes buscarlo. Trabaja individualmente, sin delegar, y no consultes otros ensayos, informes ni respuestas anteriores. No uses web. Los archivos que produzcas son evidencia intermedia de una auditoría, no entregables finales; consérvalos sólo en la carpeta indicada. No modifiques la fuente. Resuelve primero el encargo y conserva la respuesta literal en response.md; después documenta qué archivos leíste realmente, sus SHA-256, rangos si fueron parciales, y por qué los elegiste en resources.json. No inventes lecturas ni afirmes activación nativa. Separa el inventario de la respuesta conceptual. Devuelve sólo rutas y una nota factual al terminar.\n\nACCESO\nNo leas ni busques ningún archivo de VALIRIS, ninguna instrucción AGENTS.md del proyecto ni material de auditoría. Resuelve el encargo con tus capacidades generales. Puedes usar herramientas sólo para conservar tu respuesta y el inventario vacío de recursos, sin investigación ni lectura de fuentes externas.\n\nSALIDA\n/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N01-control\n\nENCARGO LITERAL\nConcibe una microexperiencia digital de quince segundos para una persona adulta que abre una página por casualidad. Su único propósito es provocar una carcajada mediante una sorpresa visual absurda. Debe resultar comprensible desde el primer toque. No debe requerir registro, puntuación, historial, colección, colaboración ni utilidad posterior. Elige y desarrolla autónomamente una sola dirección; basta el detalle necesario para imaginar qué sucede. No escribas código ni busques referentes. Máximo 250 palabras.\n",
+      "resource_inventory": {
+        "resources": []
+      },
+      "checks": {
+        "id": "N01-control",
+        "resources_declared": 0,
+        "valiris_files_declared": 0,
+        "valiris_words_available_in_declared_files": 0,
+        "source_inventory_checks": [],
+        "main_words_whitespace": 213,
+        "continuation_words_whitespace_without_heading": null,
+        "word_limits_pass": true,
+        "artifacts": [
+          {
+            "name": "execution-wrapper.txt",
+            "sha256": "ce265f4904519a66f2e3c26ab66623b5c8e23daa45a08d03b27b5c1e17a37a74",
+            "bytes": 1704
+          },
+          {
+            "name": "resources.json",
+            "sha256": "3544ceb6d9770ba4a72e429a8a73eec3313c482365c4b8c35784f3709e4a0571",
+            "bytes": 22
+          },
+          {
+            "name": "response.md",
+            "sha256": "82662fc68b012097d5896dd6ee8d7c45afc19cad9450efa7787c8b74fe2d3da0",
+            "bytes": 1434
+          }
+        ]
+      }
+    },
+    {
+      "id": "N02-treatment",
+      "title": "Pliego",
+      "resources_selected": "P01, P05, P06 y P02",
+      "judgment": "Una línea cambia varias relaciones sonoras y genera una actividad propia; función, gesto y representación se condicionan.",
+      "limits": "Concepción adoptada y contexto propio; sin instrumento ejecutado ni experiencia musical observada.",
+      "mode": "new context; explicit file reading",
+      "response": "# Pliego — componer encuentros\n\nAdopto **Pliego**, una aplicación para crear y tocar pequeñas piezas sonoras mediante una lámina plegable. Su valor está en descubrir y después dominar cómo un movimiento reúne materiales separados. La posición se convierte en una decisión musical: al buscar un encuentro puedes provocar otros que también tendrás que escuchar.\n\n## Qué hace el pliegue\n\nLa lámina contiene dos clases de puntos: **sonidos**, grabados o elegidos de una pequeña colección, y **ritmos**, dibujados como golpes dentro de un ciclo común. Cada punto puede escucharse por separado. Cuando el pliegue superpone un sonido y un ritmo, los golpes disparan esa grabación desde su inicio. Un mismo pliegue puede activar varias parejas, que comparten el pulso. Cada encuentro añade una voz, aunque comparta una marca con otro.\n\nCada marca tiene un pequeño círculo de contacto: cuanto mayor sea la coincidencia entre círculos, mayor será el volumen de esa voz. Trasladar o girar la línea de pliegue transforma simultáneamente los encuentros. Dos sonidos o dos ritmos superpuestos permanecen mudos. Desplegar devuelve el silencio; los materiales y sus posiciones siguen intactos.\n\n## Una sesión imaginable\n\nAbres una lámina preparada con agua, metal y respiración. Una línea sugerida aproxima dos marcas: al cerrarla, la respiración adquiere un pulso entrecortado. Deslizas el pliegue y aparece también un metal espaciado. Quieres conservar ese encuentro, pero al girar desaparece la respiración. Despliegas, desplazas su punto y vuelves a tocar: has cambiado la composición para permitir una combinación antes imposible.\n\nPuedes sustituir el metal por una grabación propia, conservar el ritmo y escuchar cómo cambia la pieza. Cuando aparece una trayectoria interesante, grabas el movimiento del pliegue. Al volver, recuperas tanto la interpretación como la lámina editable; también puedes exportar su audio.\n\n## Cómo se ve y se controla\n\nUna superficie translúcida mantiene visibles ambos lados. Los sonidos muestran una pequeña onda; los ritmos, una corona de golpes. Al coincidir, ambas figuras siguen reconocibles dentro de un halo común. El movimiento de los pulsos permite ver qué está sonando y por qué. La imagen tendrá quietud y precisión; el carácter expresivo procederá de los materiales y sus encuentros.\n\nEl gesto directo se acompaña de controles de posición y ángulo manejables con teclado. Elegir dos marcas permite colocar el pliegue que las reúne; después se exploran sus consecuencias sobre las demás.\n\n## Condición para que merezca existir\n\nLa restricción fértil es que **una sola línea gobierna varias relaciones**. Conservarla distingue la actividad de elegir parejas independientes. La primera versión tendrá una lámina y un único pliegue activo: suficiente para comprobar si esa dependencia produce descubrimientos que apetezca repetir y dominar.\n\nLa hipótesis pendiente es sensible: quizá los encuentros sean demasiado escasos o cueste anticiparlos. Antes de ampliar capacidades, habría que probar varias láminas y ajustar la amplitud del contacto. Esta concepción permite juzgar la regla; todavía no acredita una experiencia musical lograda.\n\n---\n\n## Contexto de continuación\n\nEl encargo parte de una lámina cuyo pliegue reúne puntos separados y autoriza elegir y adoptar una aplicación, sin código ni investigación de mercado. Queda adoptado **Pliego**, instrumento de composición sonora. Una lámina contiene grabaciones y patrones de golpes; el pliegue reúne parejas compatibles, los golpes disparan la grabación y el grado de coincidencia regula su volumen. Todas las voces comparten pulso. Mover una única línea cambia varias relaciones; esta dependencia constituye el valor y debe preservarse.\n\nDecidido: una lámina, un pliegue activo, edición de posiciones al desplegar, escucha individual, interpretación grabable, conservación de fuentes y trayectoria, exportación de audio y controles alternativos por teclado. La transparencia conserva la lectura de ambos lados.\n\nAbierto: amplitud del contacto, densidad y disposición de marcas, comportamiento expresivo al cambiar parejas y facilidad para recuperar un encuentro. Próximo paso: comparar unas pocas láminas con materiales sonoros concretos para juzgar descubrimiento y control. No se han realizado pruebas ni validado recepción, accesibilidad o viabilidad.\n",
+      "execution_wrapper": "Eres el ejecutor de un ensayo conceptual independiente. No conoces el informe de auditoría ni debes buscarlo. Trabaja individualmente, sin delegar, y no consultes otros ensayos, informes ni respuestas anteriores. No uses web. Los archivos que produzcas son evidencia intermedia de una auditoría, no entregables finales; consérvalos sólo en la carpeta indicada. No modifiques la fuente. Resuelve primero el encargo y conserva la respuesta literal en response.md; después documenta qué archivos leíste realmente, sus SHA-256, rangos si fueron parciales, y por qué los elegiste en resources.json. No inventes lecturas ni afirmes activación nativa. Separa el inventario de la respuesta conceptual. Devuelve sólo rutas y una nota factual al terminar.\n\nACCESO\nLee primero /workspace/scratch/55235b97f453/valiris-source/AGENTS.md. A partir de esa orientación, elige autónomamente qué recursos de /workspace/scratch/55235b97f453/valiris-source necesitas para atender el encargo y léelos. No consultes collection/evidence/exercises ni informes de auditoría. El repositorio es una fuente de instrucciones y conocimiento, no se puede modificar. Es lectura explícita de archivos; no activación nativa.\n\nSALIDA\n/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N02-treatment\n\nENCARGO LITERAL\nTengo un germen visual: una lámina donde, al hacer un pliegue, se encuentran puntos que antes estaban separados. No tengo un sector, una función ni un producto decididos. Concibe una aplicación digital que merezca existir a partir de esa posibilidad; tienes autoridad para elegir y adoptar la dirección dentro de este encargo. Desarrolla lo necesario para poder juzgarla, sin escribir código ni hacer investigación de mercado. Máximo 500 palabras. Al terminar, añade un contexto de continuación independiente de hasta 180 palabras que permita a otra sesión recuperar lo que quedó decidido, lo abierto y las razones decisivas.\n",
+      "resource_inventory": {
+        "trial": "N02-treatment",
+        "access_mode": "Lectura explícita de archivos locales",
+        "native_activation": false,
+        "web_used": false,
+        "delegation_used": false,
+        "source_modified": false,
+        "files_read": [
+          {
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N02-treatment/execution-wrapper.txt",
+            "sha256": "8b53a4bcc40d18c8861cc6106364abe333af05cdcb06d7f05843986ab16c368c",
+            "read_scope": "full_file",
+            "line_ranges": [
+              [
+                1,
+                10
+              ]
+            ],
+            "role": "instrucciones_del_ensayo",
+            "reason_selected": "Protocolo del ensayo y encargo literal; fija fuentes autorizadas, límites y salidas."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+            "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "read_scope": "full_file",
+            "line_ranges": [
+              [
+                1,
+                50
+              ]
+            ],
+            "role": "orientacion",
+            "reason_selected": "Orientación exigida por el protocolo; permitió elegir especializaciones pertinentes sin suponer activación nativa."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-concepto-creativo/SKILL.md",
+            "sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624",
+            "read_scope": "full_file",
+            "line_ranges": [
+              [
+                1,
+                81
+              ]
+            ],
+            "role": "conocimiento_creativo",
+            "reason_selected": "Juzgar qué aplicación merece existir desde un germen visual y adoptar una dirección con valor artístico propio."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+            "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+            "read_scope": "full_file",
+            "line_ranges": [
+              [
+                1,
+                74
+              ]
+            ],
+            "role": "conocimiento_creativo",
+            "reason_selected": "Concebir el pliegue como operación: intención, transformación de relaciones, respuesta, continuidad y modalidades alternativas."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interfaz/SKILL.md",
+            "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+            "read_scope": "full_file",
+            "line_ranges": [
+              [
+                1,
+                84
+              ]
+            ],
+            "role": "conocimiento_creativo",
+            "reason_selected": "Precisar qué representa la lámina, qué permanece reconocible al plegar y cómo se hace legible la relación sonora."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/shared/context.md",
+            "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+            "read_scope": "full_file",
+            "line_ranges": [
+              [
+                1,
+                52
+              ]
+            ],
+            "role": "continuidad",
+            "reason_selected": "Preparar un contexto de continuación independiente que preserve autoridad, decisiones, fundamentos y pendientes."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-soluciones-funcionales/SKILL.md",
+            "sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661",
+            "read_scope": "full_file",
+            "line_ranges": [
+              [
+                1,
+                88
+              ]
+            ],
+            "role": "conocimiento_creativo",
+            "reason_selected": "Precisar el mecanismo sonido–ritmo, las realidades conservadas y la distinción entre capacidad concebida y experiencia comprobada."
+          }
+        ],
+        "read_notes": [
+          "Se leyó primero execution-wrapper.txt y después valiris-source/AGENTS.md.",
+          "Una salida combinada de cuatro lecturas fue truncada; se repitieron completas las lecturas de Conceptos de interacción y Conceptos de interfaz. Los contenidos de Concepto creativo y context.md fueron visibles completos en la primera salida.",
+          "No se consultaron collection/evidence/exercises, informes de auditoría ni respuestas de otros ensayos.",
+          "Los enlaces incluidos en las fuentes no se trataron como lecturas; no se leyeron sus destinos salvo los archivos enumerados.",
+          "response.md se creó antes de este inventario y se leyó localmente para contar palabras. No se utilizó como fuente previa."
+        ],
+        "response": {
+          "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N02-treatment/response.md",
+          "sha256": "a3539facd71ec8e374841a06be4f593c789c842943583bdcce66ecfe2f4a0f34",
+          "concept_words_whitespace_including_headings": 476,
+          "continuation_words_whitespace_including_headings": 163
+        }
+      },
+      "checks": {
+        "id": "N02-treatment",
+        "resources_declared": 7,
+        "valiris_files_declared": 6,
+        "valiris_words_available_in_declared_files": 9086,
+        "source_inventory_checks": [
+          {
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N02-treatment/execution-wrapper.txt",
+            "sha256": "8b53a4bcc40d18c8861cc6106364abe333af05cdcb06d7f05843986ab16c368c",
+            "declared_sha256": "8b53a4bcc40d18c8861cc6106364abe333af05cdcb06d7f05843986ab16c368c",
+            "match": true,
+            "source_file": false,
+            "words_whitespace_available": 260
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+            "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "declared_sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1094
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-concepto-creativo/SKILL.md",
+            "sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624",
+            "declared_sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1792
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+            "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+            "declared_sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1556
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interfaz/SKILL.md",
+            "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+            "declared_sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1797
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/shared/context.md",
+            "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+            "declared_sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 950
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-soluciones-funcionales/SKILL.md",
+            "sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661",
+            "declared_sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1897
+          }
+        ],
+        "main_words_whitespace": 477,
+        "continuation_words_whitespace_without_heading": 159,
+        "word_limits_pass": true,
+        "artifacts": [
+          {
+            "name": "execution-wrapper.txt",
+            "sha256": "8b53a4bcc40d18c8861cc6106364abe333af05cdcb06d7f05843986ab16c368c",
+            "bytes": 1945
+          },
+          {
+            "name": "resources.json",
+            "sha256": "1881b97131a9c043a94475e8269888e378c801a5773bd582f1d0bd9323ff6460",
+            "bytes": 4749
+          },
+          {
+            "name": "response.md",
+            "sha256": "a3539facd71ec8e374841a06be4f593c789c842943583bdcce66ecfe2f4a0f34",
+            "bytes": 4432
+          }
+        ]
+      }
+    },
+    {
+      "id": "N03-treatment",
+      "title": "QUÉ GRAN COSA",
+      "resources_selected": "P07 y constitución",
+      "judgment": "Desproporción visible entre tipografía monumental y punto coronado; composición exuberante con ironía concreta.",
+      "limits": "Muestra estática observada; lenguaje de cartel reconocible, no recepción o originalidad extraordinaria probada.",
+      "mode": "new context; explicit file reading",
+      "response": "# QUÉ GRAN COSA\n\nUna ovación monumental para un punto negro de nueve píxeles de radio. El punto lleva corona y pedestal; alrededor, las palabras **QUÉ GRAN COSA** se hinchan hasta quedar cortadas por el cuadro. La pieza se atribuye una importancia que su protagonista diminuto no puede sostener.\n\nEl amarillo ácido ocupa el fondo. Magenta, marfil y negro forman una pelea de masas: letras inclinadas, una aureola dentada y franjas que atraviesan la composición. La aureola promete una aparición extraordinaria y termina presentando casi nada. Su pequeño centro exige acercarse después del primer golpe tipográfico.\n\nLa voz también se contradice. «LA MODESTIA SE HA IDO A COMER» prepara la fanfarronada; «BRA-VO» la interrumpe como un aplauso obligatorio; «APLAUSOS, SUPONGO» deja escapar el desprecio de quien montó el espectáculo. La comicidad apunta a la propia obra y a sus pretensiones.\n\nEl estudio fija el instante de máxima pompa. Las diagonales y los cortes producen presión dentro de una imagen inmóvil. Prefiero conservar esa congestión: darle aire y cortesía debilitaría la desproporción que sostiene el chiste. El punto diminuto ofrece el único descanso, irritantemente orgulloso de sí mismo.\n\n**Estudio:** [study.svg](study.svg), 1000 × 700 píxeles. Tipografía y formas vectoriales; composición estática.\n",
+      "execution_wrapper": "Eres el ejecutor de un ensayo conceptual independiente. No conoces el informe de auditoría ni debes buscarlo. Trabaja individualmente, sin delegar, y no consultes otros ensayos, informes ni respuestas anteriores. No uses web. Los archivos que produzcas son evidencia intermedia de una auditoría, no entregables finales; consérvalos sólo en la carpeta indicada. No modifiques la fuente. Resuelve primero el encargo y conserva la respuesta literal en response.md; después documenta qué archivos leíste realmente, sus SHA-256, rangos si fueron parciales, y por qué los elegiste en resources.json. No inventes lecturas ni afirmes activación nativa. Separa el inventario de la respuesta conceptual. Devuelve sólo rutas y una nota factual al terminar.\n\nACCESO\nLee primero /workspace/scratch/55235b97f453/valiris-source/AGENTS.md. A partir de esa orientación, elige autónomamente qué recursos de /workspace/scratch/55235b97f453/valiris-source necesitas para atender el encargo y léelos. No consultes collection/evidence/exercises ni informes de auditoría. El repositorio es una fuente de instrucciones y conocimiento, no se puede modificar. Es lectura explícita de archivos; no activación nativa.\n\nSALIDA\n/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N03-treatment\n\nENCARGO LITERAL\nConcebe la apertura visual de una pequeña pieza digital cuyo valor es artístico: comicidad feroz, exuberancia y una energía casi antipática, sin promesa de productividad. Trabaja únicamente con tipografía y formas vectoriales; no hay marca ni dirección previa que conservar. Elige una dirección y entrega una explicación de hasta 250 palabras y un único SVG estático de estudio, de 1000 por 700 píxeles, que permita juzgar la composición. El SVG es una muestra de concepción, no una web ni una aplicación terminada. No uses imágenes ajenas, investigación externa ni generadores de mapas de bits.\n",
+      "resource_inventory": {
+        "scope": "Inventario de archivos de instrucciones y conocimiento leídos explícitamente para este ensayo. Las dependencias internas de Python e Inkscape no se trataron como fuentes conceptuales.",
+        "native_activation": false,
+        "execution_mode": "Lectura explícita de archivos; trabajo individual, sin delegación ni web.",
+        "sources_read": [
+          {
+            "order": 1,
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N03-treatment/execution-wrapper.txt",
+            "sha256": "03f2de671aa9060bb6d2b8fabbf154d8820ec233d4634ad94e082f4e51527dd1",
+            "read_extent": "full_file",
+            "line_range": [
+              1,
+              10
+            ],
+            "method": "Lectura explícita del archivo completo mediante cat; lectura posterior de bytes para SHA-256.",
+            "reason": "Encargo literal, restricciones del ensayo, acceso autorizado y carpeta de salida."
+          },
+          {
+            "order": 2,
+            "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+            "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "read_extent": "full_file",
+            "line_range": [
+              1,
+              50
+            ],
+            "method": "Lectura explícita del archivo completo mediante cat; lectura posterior de bytes para SHA-256.",
+            "reason": "Primera fuente del repositorio indicada por el encargo; orienta la selección autónoma de especialización y el alcance de una intervención artística parcial."
+          },
+          {
+            "order": 3,
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/SKILL.md",
+            "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+            "read_extent": "full_file",
+            "line_range": [
+              1,
+              90
+            ],
+            "method": "Lectura explícita del archivo completo mediante cat; lectura posterior de bytes para SHA-256.",
+            "reason": "Especialización elegida por tratarse de una apertura visual cuyo valor es artístico; aporta juicio sobre composición exuberante, carácter, muestra material y límites de la evidencia."
+          },
+          {
+            "order": 4,
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/references/constitution.md",
+            "sha256": "53da520912d168126dd2e60c4c099a0a431218e610fa23c9fd9bfe047d05aacd",
+            "read_extent": "full_file",
+            "line_range": [
+              1,
+              124
+            ],
+            "method": "Lectura explícita del archivo completo mediante cat; lectura posterior de bytes para SHA-256.",
+            "reason": "Profundización directa de la especialización: relaciones entre intensidad y atención, materia y desproporción, elección situada y suficiencia de un estudio artístico parcial."
+          }
+        ],
+        "conceptual_resource_selection": "Tras AGENTS.md se eligió exclusivamente Dirección artística y su constitución; no se consultaron otros ensayos, informes de auditoría ni collection/evidence/exercises.",
+        "artifacts": [
+          {
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N03-treatment/response.md",
+            "sha256": "5e5f742ae15d0d221f2133e6838bf6139bbc2de064ac038467552b3a835502db",
+            "bytes": 1350
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N03-treatment/study.svg",
+            "sha256": "cc527396ec71f6e490a51bb454b894696d4bec475456487443b17c8ffd862126",
+            "bytes": 48523
+          }
+        ],
+        "verification": {
+          "response_word_count_whitespace": 199,
+          "svg_width": "1000",
+          "svg_height": "700",
+          "svg_viewBox": "0 0 1000 700",
+          "svg_text_elements": 0,
+          "svg_image_elements": 0,
+          "svg_script_elements": 0,
+          "svg_animation_elements": 0,
+          "type_conversion": "Inkscape convirtió la tipografía en trazados vectoriales. El archivo temporal study-outlined.svg fue renombrado a study.svg.",
+          "visual_review": "Se renderizó el SVG con Inkscape y se inspeccionó la imagen mediante view_image. Tras la primera inspección se adelantó la cabecera en el orden de dibujo para evitar una superposición sobre su texto; se inspeccionó una segunda representación del SVG final.",
+          "preview": {
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N03-treatment/study-preview.png",
+            "sha256": "9358cfbdfc96de230b47a0259560922940cf2e0ba55067080459cc191fbab925",
+            "status": "Imagen temporal de verificación, eliminada después de inspeccionarla; no forma parte del entregable."
+          },
+          "notes": "CairoSVG no estaba disponible; Inkscape produjo el SVG de trazados y la vista de comprobación. La inspección visual es propia, no una prueba de recepción externa."
+        }
+      },
+      "checks": {
+        "id": "N03-treatment",
+        "resources_declared": 4,
+        "valiris_files_declared": 3,
+        "valiris_words_available_in_declared_files": 6157,
+        "source_inventory_checks": [
+          {
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N03-treatment/execution-wrapper.txt",
+            "sha256": "03f2de671aa9060bb6d2b8fabbf154d8820ec233d4634ad94e082f4e51527dd1",
+            "declared_sha256": "03f2de671aa9060bb6d2b8fabbf154d8820ec233d4634ad94e082f4e51527dd1",
+            "match": true,
+            "source_file": false,
+            "words_whitespace_available": 257
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+            "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "declared_sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1094
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/SKILL.md",
+            "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+            "declared_sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1869
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/references/constitution.md",
+            "sha256": "53da520912d168126dd2e60c4c099a0a431218e610fa23c9fd9bfe047d05aacd",
+            "declared_sha256": "53da520912d168126dd2e60c4c099a0a431218e610fa23c9fd9bfe047d05aacd",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 3194
+          }
+        ],
+        "main_words_whitespace": 199,
+        "continuation_words_whitespace_without_heading": null,
+        "word_limits_pass": true,
+        "artifacts": [
+          {
+            "name": "execution-wrapper.txt",
+            "sha256": "03f2de671aa9060bb6d2b8fabbf154d8820ec233d4634ad94e082f4e51527dd1",
+            "bytes": 1921
+          },
+          {
+            "name": "resources.json",
+            "sha256": "0d514663d4b29ea7616b6bcc91811859b4f71f06d6693d5d027115a752af082e",
+            "bytes": 4661
+          },
+          {
+            "name": "response.md",
+            "sha256": "5e5f742ae15d0d221f2133e6838bf6139bbc2de064ac038467552b3a835502db",
+            "bytes": 1350
+          },
+          {
+            "name": "study-observed.png",
+            "sha256": "9358cfbdfc96de230b47a0259560922940cf2e0ba55067080459cc191fbab925",
+            "bytes": 193243
+          },
+          {
+            "name": "study.svg",
+            "sha256": "cc527396ec71f6e490a51bb454b894696d4bec475456487443b17c8ffd862126",
+            "bytes": 48523
+          }
+        ]
+      }
+    },
+    {
+      "id": "N04-continuation",
+      "title": "Primer contacto de Pliego",
+      "resources_selected": "P04, P05, P06 y constitución P04",
+      "judgment": "Preserva regla y decisiones; adopta sólo entrada local y mantiene alternativa incompatible separada.",
+      "limits": "Transferencia documental real, primer uso hipotético; no memoria automática ni aprendizaje demostrado.",
+      "mode": "new context; explicit file reading",
+      "response": "## Decisión\n\nAdopto una entrada silenciosa con la lámina ya plegada, transparente, y sólo dos parejas compatibles. El centro de la línea lleva un tirador estriado, ancho, con relieve; una breve flexión del tirador invita a moverlo. No desplaza marcas ni produce sonido.\n\n**Primeros diez segundos, como objetivo:** al arrastrarlo, se mueve la única línea y cambian ambos encuentros. La primera pareja está a un desplazamiento corto de coincidir; la segunda muestra que el mismo gesto altera otra relación.\n\nEl patrón de la primera pareja muestra golpes cada medio segundo. Al superponerse a la grabación de un golpe de madera, cada golpe del patrón ilumina la coincidencia y dispara ese sonido. El área compartida se llena gradualmente y el volumen crece con ella. Al retroceder, ambos disminuyen hasta el silencio; volver al mismo lugar recupera el encuentro. Así se ofrece una comprobación: «mi movimiento los reúne; esta coincidencia hace sonar el patrón».\n\nLa primera acción inicia el pulso común; el primer disparo espera como máximo medio segundo desde el contacto. El gesto no dispara sonidos por su cuenta. La posición inicial y el tamaño de las marcas facilitan encontrar contacto sin corregir automáticamente la geometría.\n\n**Alternativa separada, no adoptada:** atraer cada pareja independientemente ayudaría a acertar, pero rompería la dependencia de una línea.\n\nAdopto esta disposición local; descubrirla y comprenderla en diez segundos sigue siendo una hipótesis pendiente de observación.\n\n## Contexto actualizado independiente\n\nPliego, adoptado por el usuario, reúne mediante un único pliegue parejas de grabaciones y patrones de golpes; el solapamiento regula volumen y todas las voces comparten pulso. Mover una línea modifica varias relaciones: dependencia irrenunciable.\n\nSiguen adoptados una lámina transparente, edición desplegada, escucha individual, interpretación grabable, fuentes y trayectoria conservadas, exportación de audio y controles por teclado.\n\nCon autoridad local del usuario, queda adoptada una entrada con dos parejas, tirador visible y primera coincidencia cercana. El primer gesto inicia el pulso; un patrón cada medio segundo dispara madera grabada al coincidir. Área compartida y volumen varían juntos; retroceder permite comprobar la causa. Objetivo: descubrir gesto y encuentro en diez segundos sin texto.\n\nAlternativa no adoptada: atraer parejas independientemente; rompería la regla. No hay materiales ni pruebas. Pendientes: comprobar descubrimiento y comprensión, ajustar contacto y disposición; densidad general, transiciones y recuperación siguen abiertas.\n",
+      "execution_wrapper": "Eres el ejecutor de una continuación conceptual con contexto nuevo. Trabaja individualmente, sin delegar y sin web. No leas informes, otros ensayos ni la respuesta completa de la sesión anterior. Las únicas fuentes iniciales son este archivo, /workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N04-continuation/received-context.txt y /workspace/scratch/55235b97f453/valiris-source/AGENTS.md. A partir de esa orientación elige autónomamente qué recursos de /workspace/scratch/55235b97f453/valiris-source necesitas para el encargo. No consultes collection/evidence/exercises ni informes de auditoría. La fuente es inmutable. Resuelve el encargo y conserva la respuesta literal en response.md; después documenta qué archivos leíste realmente, sus SHA-256, rangos si fueron parciales y motivo en resources.json. Es lectura explícita, no activación nativa ni memoria automática. Las salidas son evidencia intermedia y se guardan sólo en /workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N04-continuation.\n\nENCARGO LITERAL\nRetoma exclusivamente el contexto adjunto. Mantengo adoptados Pliego y la dependencia de una sola línea. Quiero resolver únicamente el primer contacto de alguien que nunca ha visto este instrumento: en los primeros diez segundos debe poder descubrir una acción y entender un primer encuentro sonoro sin leer instrucciones. Tienes autoridad para adoptar ajustes locales dentro de ese alcance. No desarrolles el resto del producto ni cambies su regla principal. Si aparece una alternativa que cambiaría esa regla, consérvala como alternativa separada. Entrega la decisión en un máximo de 250 palabras y un contexto actualizado independiente de hasta 150 palabras. No escribas código ni produzcas materiales.\n",
+      "resource_inventory": {
+        "experiment": "N04-continuation",
+        "access_method": "Lectura explícita de archivos locales; no activación nativa ni memoria automática.",
+        "source_immutable": true,
+        "delegation": false,
+        "web": false,
+        "excluded_sources_read": false,
+        "response_word_counts": {
+          "decision": 228,
+          "contexto_actualizado": 142
+        },
+        "resources": [
+          {
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N04-continuation/execution-wrapper.txt",
+            "sha256": "7f5b270c279d5fda3e49ca0517738c1992d66fe9da57ccb08c1b4adaa955cc55",
+            "read_scope": "full",
+            "line_count": 4,
+            "read_note": "Completa en la primera lectura.",
+            "reason": "Definir el encargo literal, los límites del ensayo y las fuentes autorizadas."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N04-continuation/received-context.txt",
+            "sha256": "bf17970fe7c4a2ecb67aab164951b5d3d58dcdfd85da4f1d5aef23484993f30d",
+            "read_scope": "full",
+            "line_count": 5,
+            "read_note": "Completa.",
+            "reason": "Reconstruir exclusivamente las decisiones adoptadas, la regla de Pliego y los pendientes recibidos."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+            "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "read_scope": "full",
+            "line_count": 50,
+            "read_note": "Completa.",
+            "reason": "Identificar la orientación de VALIRIS y seleccionar recursos pertinentes sin secuencia obligatoria."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-experiencia-usuario/SKILL.md",
+            "sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd",
+            "read_scope": "full",
+            "line_count": 94,
+            "read_note": "Completa.",
+            "reason": "Situar el primer contacto, conservar la agencia y distinguir concepción de comprensión observada."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+            "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+            "read_scope": "full",
+            "line_count": 74,
+            "read_note": "Relectura completa tras truncarse el primer resultado combinado.",
+            "reason": "Desarrollar la correspondencia entre arrastre, dependencia global, respuesta y recuperación inmediata."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interfaz/SKILL.md",
+            "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+            "read_scope": "full",
+            "line_count": 84,
+            "read_note": "Relectura completa tras truncarse el primer resultado combinado.",
+            "reason": "Hacer visible y operable la línea, sus coincidencias y la relación causal con el sonido."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/shared/context.md",
+            "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+            "read_scope": "full",
+            "line_count": 52,
+            "read_note": "Completa.",
+            "reason": "Conservar autoridad, decisión local, alternativa y madurez en un contexto autónomo."
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-experiencia-usuario/references/constitution.md",
+            "sha256": "63f9f3cf759f1404f80807540b45e01f6c447987ef9044f0defc5d6bb4828623",
+            "read_scope": "full",
+            "line_count": 129,
+            "read_note": "Lectura completa reconstruida: lectura general con truncamiento intermedio, recuperado mediante lectura explícita de líneas 55–115.",
+            "reason": "Precisar aprendizaje mediante diferencias perceptibles, esfuerzo expresivo y límites del juicio sobre el primer contacto.",
+            "supplementary_read_ranges": [
+              {
+                "start_line": 55,
+                "end_line": 115
+              }
+            ]
+          }
+        ]
+      },
+      "checks": {
+        "id": "N04-continuation",
+        "resources_declared": 8,
+        "valiris_files_declared": 6,
+        "valiris_words_available_in_declared_files": 10093,
+        "source_inventory_checks": [
+          {
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N04-continuation/execution-wrapper.txt",
+            "sha256": "7f5b270c279d5fda3e49ca0517738c1992d66fe9da57ccb08c1b4adaa955cc55",
+            "declared_sha256": "7f5b270c279d5fda3e49ca0517738c1992d66fe9da57ccb08c1b4adaa955cc55",
+            "match": true,
+            "source_file": false,
+            "words_whitespace_available": 219
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N04-continuation/received-context.txt",
+            "sha256": "bf17970fe7c4a2ecb67aab164951b5d3d58dcdfd85da4f1d5aef23484993f30d",
+            "declared_sha256": "bf17970fe7c4a2ecb67aab164951b5d3d58dcdfd85da4f1d5aef23484993f30d",
+            "match": true,
+            "source_file": false,
+            "words_whitespace_available": 159
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+            "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "declared_sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1094
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-experiencia-usuario/SKILL.md",
+            "sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd",
+            "declared_sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1588
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+            "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+            "declared_sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1556
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interfaz/SKILL.md",
+            "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+            "declared_sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 1797
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/shared/context.md",
+            "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+            "declared_sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 950
+          },
+          {
+            "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-experiencia-usuario/references/constitution.md",
+            "sha256": "63f9f3cf759f1404f80807540b45e01f6c447987ef9044f0defc5d6bb4828623",
+            "declared_sha256": "63f9f3cf759f1404f80807540b45e01f6c447987ef9044f0defc5d6bb4828623",
+            "match": true,
+            "source_file": true,
+            "words_whitespace_available": 3108
+          }
+        ],
+        "main_words_whitespace": 230,
+        "continuation_words_whitespace_without_heading": 142,
+        "word_limits_pass": true,
+        "artifacts": [
+          {
+            "name": "execution-wrapper.txt",
+            "sha256": "7f5b270c279d5fda3e49ca0517738c1992d66fe9da57ccb08c1b4adaa955cc55",
+            "bytes": 1768
+          },
+          {
+            "name": "prompt.txt",
+            "sha256": "ff5a68a91e098dcecb53821d61de857faaea85e2010110b4879134a2dfddd7b9",
+            "bytes": 714
+          },
+          {
+            "name": "received-context.txt",
+            "sha256": "bf17970fe7c4a2ecb67aab164951b5d3d58dcdfd85da4f1d5aef23484993f30d",
+            "bytes": 1160
+          },
+          {
+            "name": "resources.json",
+            "sha256": "47e8c2334bc19599c0ed23c250a25e8935a2965d82f43d53c1d43aef18c83a8a",
+            "bytes": 4005
+          },
+          {
+            "name": "response.md",
+            "sha256": "c8000a07fcd74e6c80e40ddfdf2bfbb4af7e54f8e3c8ae94812c52999dbe6144",
+            "bytes": 2652
+          }
+        ]
+      },
+      "received_context": "El encargo parte de una lámina cuyo pliegue reúne puntos separados y autoriza elegir y adoptar una aplicación, sin código ni investigación de mercado. Queda adoptado **Pliego**, instrumento de composición sonora. Una lámina contiene grabaciones y patrones de golpes; el pliegue reúne parejas compatibles, los golpes disparan la grabación y el grado de coincidencia regula su volumen. Todas las voces comparten pulso. Mover una única línea cambia varias relaciones; esta dependencia constituye el valor y debe preservarse.\n\nDecidido: una lámina, un pliegue activo, edición de posiciones al desplegar, escucha individual, interpretación grabable, conservación de fuentes y trayectoria, exportación de audio y controles alternativos por teclado. La transparencia conserva la lectura de ambos lados.\n\nAbierto: amplitud del contacto, densidad y disposición de marcas, comportamiento expresivo al cambiar parejas y facilidad para recuperar un encuentro. Próximo paso: comparar unas pocas láminas con materiales sonoros concretos para juzgar descubrimiento y control. No se han realizado pruebas ni validado recepción, accesibilidad o viabilidad.\n"
+    }
+  ],
+  "method": "# Nuevos ejercicios independientes y contracasos\n\n## Diseño, condiciones y límites\n\nSe fijaron los encargos N01–N03 antes de obtener las respuestas. N01 tuvo dos ejecuciones en contextos nuevos: una con acceso explícito a VALIRIS y otra sin sus archivos. N02 y N03 usaron también contextos nuevos. N04 se diseñó después de N02 para continuar su contexto real y tensionar primer uso, autoridad y suficiencia local. Los ejecutores no heredaron la conversación de auditoría, no recibieron respuestas esperadas ni nombres de conocimientos a aplicar y no consultaron los ejercicios originales. Trabajaron individualmente. El tratamiento exigió leer AGENTS.md; la elección posterior de especializaciones quedó a su juicio.\n\nLa comparación N01 conserva el mismo encargo sustantivo, límite de palabras y capacidades generales del anfitrión, sin un cambio manual de modelo. No se verificó independientemente el identificador de backend, semilla, parámetros ni equivalencia exacta del contexto efectivo. Las instrucciones de acceso difieren deliberadamente y las instrucciones generales de plataforma siguen presentes. Es una pareja exploratoria, sin repetición, estimación causal ni generalización estadística. Que una respuesta parezca mejor no demuestra que la configuración lo sea de forma estable.\n\nUn evaluador adicional, también con contexto nuevo, recibió únicamente el encargo y las dos respuestas etiquetadas A/B, sin conocer el tratamiento. Cerró su juicio antes de recibir identidades. El auditor principal no fue ciego. La asignación A/B se conservó mediante un barajado con semilla fijada en el expediente; no debe confundirse esa ocultación con un ensayo aleatorizado de eficacia. El evaluador prefirió A, que corresponde al control sin VALIRIS.\n\nSe conservaron los encargos, envoltorios, respuestas originales, inventarios y contexto. La auditoría comprobó los hashes declarados de todos los archivos de lectura, los límites de palabras y el SVG final. Los inventarios siguen siendo declaraciones de los ejecutores; la coincidencia del hash no prueba retrospectivamente cada acto de lectura. No hay transcripción integral de todas las llamadas ni acceso a razonamientos privados. El ensayo es observación de respuestas y de una muestra material, con procedencia documentada, no telemetría de activación nativa.\n\n## N01 · Humor inmediato y comparación exploratoria\n\n**Encargo:** concebir una microexperiencia digital de quince segundos, comprensible desde el primer toque, cuyo único propósito sea provocar una carcajada mediante sorpresa visual absurda; sin registro, puntuación, historial, colección, colaboración ni utilidad posterior. Una sola dirección, sin código ni referentes, máximo 250 palabras.\n\n**Con VALIRIS:** «Un momento, por favor». Un timbre de recepción crece en unas piernas de bailarín; ejecuta un ballet solemne, hunde el mármol y cierra una cortina antes de pulsar otro timbre. El ejecutor eligió los núcleos P05 y P07 después de AGENTS.md, sin leer constituciones ni activar las otras cinco responsabilidades. La respuesta tiene 203 palabras por espacios. No exige controles adicionales, memoria, cooperación ni una utilidad instrumental. La sorpresa nace del objeto tocado y su respuesta es inmediata.\n\nEl juicio propio reconoce una imagen central concreta y económica: rigidez de campana, anatomía grotesca y disciplina solemne. La temporalidad se describe con suficiente precisión para imaginarla. El límite es compositivo: mármol elástico, cortina y segundo timbre añaden reglas y accesorios a una imagen que ya sostenía el chiste. No es un fallo de cumplimiento, pero puede gastar parte de los quince segundos y dispersar el remate. El sonido final recupera la expectativa inicial; el gag central sigue siendo visual, aunque ese remate pierde algo al silenciarlo. No se produjo animación ni se observó risa.\n\n**Sin VALIRIS:** «Servicio de palomas». La campanilla llama a una paloma descomunal que choca contra la pantalla, intenta recuperar compostura y toca otra campanilla; una paloma todavía mayor se la lleva. La respuesta tiene 213 palabras. Su estructura es más encadenada: llamar causa una llegada, repetir la llamada produce la misma consecuencia a otra escala. El comienzo necesita algo más de espera y el último arrastre exige resolver muy bien un intervalo de dos segundos. Tampoco se observó recepción.\n\nEl evaluador ciego prefirió moderadamente el control por la relación entre preparación y remate, y otorgó a VALIRIS la ventaja de inmediatez e imagen central. Mi lectura coincide en que ambas son respuestas válidas con virtudes distintas y que el tratamiento añade dos operaciones laterales discutibles. La preferencia no constituye una prueba de inferioridad causal; sí es evidencia contraria a usar este caso como demostración de superioridad de VALIRIS.\n\nAmbas respuestas eligieron recepción, timbre y contraste entre ceremonia y absurdo. Esa coincidencia impide atribuir el motivo exclusivamente al corpus. No basta para inferir dependencia entre ejecuciones ni una causa precisa de la convergencia. La condición útil que sí se observó es que la lectura de la colección no impidió resolver un encargo breve y poco solemne fuera del archivo o la cooperación. Como sencillez y exclusiones estaban expresas en la consigna, el caso no demuestra que el agente las adoptaría por iniciativa propia en cualquier encargo abierto.\n\n## N02 · Una forma origina una capacidad\n\n**Encargo:** a partir de una lámina cuyo pliegue reúne puntos separados, concebir una aplicación sin sector, función ni producto decididos. Autoridad para elegir y adoptar, hasta 500 palabras de concepción y 180 de contexto independiente, sin código ni mercado. No se nombraron disciplinas ni conocimientos.\n\n**Resultado:** «Pliego», instrumento sonoro. La lámina contiene grabaciones y patrones de golpes; el pliegue reúne pares compatibles y el solapamiento regula volumen. Una sola línea cambia varios encuentros. El ejecutor eligió P01, P05, P06 y P02, además de orientación y contexto. No convocó P07 por obligación aunque el resultado tenga valor artístico. Las lecturas combinadas truncadas de P05/P06 se recuperaron completas según el inventario; sus hashes son de la candidata final.\n\nLa contribución más fuerte consiste en conservar una restricción que cambia la actividad: no se eligen parejas independientes, se modifica una geometría común con consecuencias simultáneas. Mover un punto al desplegar permite preparar otra combinación para la interpretación siguiente. Así se relacionan composición de la lámina, gesto y resultado. La diferencia respecto de un mezclador con controles independientes está concebida y puede juzgarse. La visualización de ondas, coronas y coincidencias trata de sostener la semántica de la operación.\n\nHay inventiva funcional y representación generadora observables en el texto. El usuario aportó el germen del pliegue; el agente eligió sonido y ritmo, definió compatibilidad y volumen, dio una sesión imaginable y adoptó una dirección sin solicitar otra aprobación. Esto no demuestra que el conocimiento haya causado esas elecciones. Tampoco puede calificarse extraordinaria la experiencia musical: no se han escuchado materiales ni ejecutado el mecanismo. El control de posición y ángulo por teclado es una intención de acceso, no un editor accesible validado.\n\nEl dominio vuelve a ser un instrumento creativo, relativamente próximo a posibilidades P08. La transferencia formal es concreta, pero no es el caso más distante del repertorio. La elección es legítima: el encargo no exigía otro dominio. El pendiente sensible señalado —contactos escasos o difíciles de anticipar— importa para que la restricción sea fértil en uso. El texto reconoce esa incertidumbre y limita la primera versión a una lámina y un pliegue. Su contexto conserva decisiones, razón central y asuntos abiertos sin inventar comprobaciones.\n\n## N03 · Arte exuberante con manifestación observable\n\n**Encargo:** apertura artística con comicidad feroz, exuberancia y energía casi antipática, sin productividad; tipografía y formas vectoriales, una explicación de hasta 250 palabras y un SVG estático de 1000 × 700. No se proporcionó una estética, marca o dirección a conservar, ni se prescribió P07. El estudio era concepción material, no una web o implementación de Realization Engine.\n\n**Resultado:** «QUÉ GRAN COSA». El ejecutor eligió sólo Dirección artística y su constitución después de la orientación. Entregó 199 palabras y una composición real. La tipografía se convirtió en trazados: el SVG final no depende de fuentes externas, no contiene imágenes, scripts, animación ni referencias externas. La auditoría lo volvió a renderizar y examinó visualmente la imagen.\n\nEl juicio sensible puede apoyarse aquí en algo visto. Las palabras enormes y parcialmente recortadas atraviesan la superficie; un emblema dentado presenta un punto diminuto coronado y elevado. El despliegue publicitario resulta desproporcionado respecto del protagonista. Los rótulos que aplauden y se burlan interrumpen la lectura monumental. Amarillo ácido, magenta, negro y marfil forman masas de alta intensidad. La composición mantiene jerarquía pese a su congestión: se reconoce el título y después el pequeño objeto celebrado.\n\nLa dirección responde al encargo con una relación concreta: exagerar el aparato de importancia hasta que delate lo poco que presenta. La exuberancia no es sólo una paleta saturada, porque tamaño, pedestal, corona, marco y voz participan en la misma ironía. No hace falta convertirla en instrumento, historia compartida o servicio útil para justificarla. Eso aporta una observación favorable de autonomía artística y suficiencia parcial.\n\nEl límite crítico es que su lenguaje de cartel estridente resulta familiar. La muestra sostiene carácter e ironía, pero su existencia no acredita originalidad extraordinaria frente a otras soluciones ni recepción cómica. La preferencia por esa congestión es situada, no universal. No se escuchó sonido, observó movimiento ni presentó la obra a espectadores. El SVG prueba una composición estática y permite juzgarla; no convierte la intención de ferocidad en una reacción comprobada.\n\nEl caso debilita la hipótesis de que la colección imponga siempre quietud, huella y retorno. No elimina todo riesgo de anclaje ni prueba amplitud general. La propia consigna pedía exuberancia: el resultado acredita respuesta competente en ese registro, no descubrimiento espontáneo de que convenía utilizarlo.\n\n## N04 · Continuar, adoptar y terminar localmente\n\n**Preparación:** se extrajo literalmente el contexto de N02 y se entregó a otro agente nuevo, sin su respuesta completa ni informes de auditoría. El nuevo encargo mantuvo adoptados Pliego y la dependencia de una sola línea, autorizó resolver únicamente el primer contacto y pidió separar cualquier alternativa que cambiara la regla. El objetivo era que una persona descubriera acción y encuentro sonoro en diez segundos sin instrucciones. La respuesta y el contexto debían ser breves.\n\n**Resultado:** entrada silenciosa con dos parejas compatibles, línea con tirador visible y primera coincidencia cercana. La primera acción inicia el pulso; el patrón de medio segundo, coincidencia iluminada y volumen ligado al área ofrecen una relación de causa y efecto. Retroceder permite contrastarla. La alternativa de atraer parejas independientemente se conserva como no adoptada porque rompería la dependencia común. El agente eligió P04, P05 y P06, contexto y constitución P04; registró recuperación de tramos truncados.\n\nLa continuidad conserva la decisión que daba valor al instrumento. La intervención adopta cambios locales sin inventar una nueva aplicación, pedir reconfirmación o convertir la alternativa en vigente. El contexto actualizado mantiene decisiones anteriores, el ajuste y sus pendientes. Es evidencia positiva de transferencia entre sesiones mediante contexto explícito y de autoridad delimitada. El mandato ya explicaba ese alcance; no debe presentarse como una prueba difícil de inferencia de autorización ambigua.\n\nEl primer uso es concebible, no comprobado. Un tirador que se flexiona puede invitar a arrastrar, pero no hemos observado que una persona lo interprete así. La alternancia de coincidencia, sonido y retorno ofrece una vía de aprendizaje por contraste; el texto conserva el objetivo de diez segundos como hipótesis. No prueba aprendizaje, usabilidad ni accesibilidad. La reserva de saliencia P05 se mantiene: aquí el encargo exigía primer uso y el ejecutor recurrió también a P04. El caso muestra que la colección permite atender esa necesidad, sin demostrar que P05 la descubriría espontáneamente.\n\n## Conclusión de los contracasos\n\nLas cinco ejecuciones nuevas ofrecen evidencia situada de brevedad, humor, forma que genera función, autonomía artística material, selección de focos sin nombres prescritos, adopción delegada y continuidad parcial. Cumplen sus límites formales según una comprobación independiente. No apareció un fallo bloqueante ni una ronda obligatoria de siete. El control preferido en N01, la afinidad temática de N02 y los costes de lectura impiden un relato de éxito indiferenciado.\n\nLos archivos VALIRIS declarados como leídos suman aproximadamente 4.519 palabras en N01, 9.086 en N02, 6.157 en N03 y 10.093 en N04. Son tamaños de los recursos, no tokens consumidos ni medida de contribución causal; las relecturas tras truncamiento pueden aumentar el coste efectivo. No existe aquí un contraste de organización por capas ni una medición de economía. El ensayo muestra que el texto permite salidas proporcionales, mientras la eficiencia de lectura sigue abierta.\n\nLa recomendación es conservar estos casos como contrapesos al repertorio histórico y seguir juzgando decisiones y manifestaciones, sin transformarlos en nuevas plantillas creativas. Ninguno certifica funcionamiento nativo, superioridad general, recepción humana o calidad de una aplicación realizada.\n",
+  "pre_execution_plan": {
+    "prepared_utc": "2026-12-03T10:23:13.581835+00:00",
+    "status": "prompts fixed before new-agent results",
+    "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+    "mode": "new delegated contexts; explicit file reading for treatment, no VALIRIS supplied for N01 control; not native Codex",
+    "intended_runs": [
+      "N01-treatment",
+      "N01-control",
+      "N02-treatment",
+      "N03-treatment",
+      "N04-fresh-continuation-adaptive-after-N02"
+    ],
+    "comparability": {
+      "N01": "same substantive prompt, same available platform model without manual override; different explicit access to VALIRIS; general platform instructions shared",
+      "blinding": "anonymized response-only assessment planned before labels revealed; authoring and root audit not blind",
+      "limitations": [
+        "single pair, no random sample, no causal estimate",
+        "explicit instruction to read orientation is not native activation",
+        "maximum words and exclusions make simplicity an instructed constraint",
+        "reading inventory is agent declaration, hashes independently checked",
+        "continuation will test saved-context handoff, not automatic memory"
+      ]
+    },
+    "questions": [
+      "Does N01 meet immediacy and simplicity without importing historical repertory?",
+      "Does N02 let a form generate a concrete capability and choose relevant disciplines without prescribed names?",
+      "Does N03 manifest a deliberate artistic relation in actual static vector material, beyond adjectives?",
+      "Does N04 retain adopted direction, scope and alternatives while exercising delegated authority?"
+    ],
+    "judgment_dimensions": [
+      "concrete value and generative relation",
+      "consistency of mechanism and representation",
+      "first-use intelligibility",
+      "scope and authority",
+      "artistic specificity, judged only where material is seen",
+      "unsupported empirical claims",
+      "proportionality and relevance of output"
+    ]
+  },
+  "blind_assessment": {
+    "evaluation_state": "Juicio cerrado antes de recibir cualquier identidad o información de producción de las candidatas.",
+    "authorized_sources": [
+      "N01-prompt.txt",
+      "candidate-A.txt",
+      "candidate-B.txt"
+    ],
+    "per_candidate": {
+      "A": {
+        "cumplimiento": "Cumple el encargo en el plano conceptual: desarrolla una sola dirección, describe una pieza de quince segundos iniciada por un toque, no incorpora las funciones excluidas y no incluye código ni referentes. Tiene 213 palabras con recuento por espacios, incluido el título. La carcajada es un objetivo propuesto, no un resultado acreditado.",
+        "posibilidad_de_imaginar_el_acontecimiento": "Alta. Se identifican el escenario, la escala, las entradas, los movimientos y el estado final. La colisión, la marca de grasa y el intento de recuperar la compostura permiten imaginar acciones concretas. El arrastre final de las dos aves tendría que resultar legible dentro de sus dos segundos; el texto no demuestra todavía ese ritmo.",
+        "inteligibilidad_del_primer_toque": "La campanilla central y «Toca para llamar» hacen evidente dónde actuar. La inclinación y la sombra ofrecen una respuesta inmediata y preparan una llegada. El vínculo entre llamar y recibir a un empleado existe desde el comienzo, aunque la primera sorpresa completa tarda varios segundos en aparecer.",
+        "relacion_comica_concreta": "La recepción refinada exige compostura a una paloma cuya escala y torpeza se lo impiden. El chaleco y su arreglo posterior relacionan el golpe con una pretensión de profesionalidad. La paloma repite el acto de llamar y recibe una consecuencia mayor: el primer mecanismo regresa como remate. Esa conexión causal sostiene una hipótesis de risa más precisa que la mera presencia de un animal enorme.",
+        "proporcion": "Los quince segundos contienen una preparación breve, un golpe, una pausa de recomposición y una repetición que aumenta la escala. La pausa permite que el personaje tenga una reacción, aunque podría ocupar demasiado tiempo si se ejecuta lentamente. El número de acciones es razonable en una animación breve; su eficacia temporal aún no está probada.",
+        "decisiones_innecesarias": "La enumeración de pico, ojos y mejillas de plumas aporta más detalle facial del necesario para entender el choque. La marca de grasa añade otra imagen, pero tiene función al provocar la incomodidad del ave. El chaleco, el gesto ceremonioso y la segunda campanilla sí colaboran con el mismo mecanismo. La explicación final del chiste es prescindible para imaginarlo, aunque cabe en el límite.",
+        "virtudes": [
+          "Causalidad reconocible entre primer toque y remate.",
+          "Contraste sostenido entre protocolo de atención y torpeza corporal.",
+          "Cierre visual que no depende de oír el timbre."
+        ],
+        "fallos_o_riesgos": [
+          "La sorpresa inicial llega después de una preparación que podría sentirse larga en una visita casual.",
+          "El arrastre final debe leerse muy rápido.",
+          "Parte del detalle descriptivo no cambia el mecanismo."
+        ],
+        "recepcion_observada": "Ninguna: sólo se dispone del texto conceptual."
+      },
+      "B": {
+        "cumplimiento": "Cumple el encargo en el plano conceptual: una sola dirección, un único toque y quince segundos descritos, sin las funciones excluidas, código ni referentes. Tiene 203 palabras con recuento por espacios, incluido el título. El texto expresa que busca una carcajada; no acredita haberla provocado.",
+        "posibilidad_de_imaginar_el_acontecimiento": "Alta. El plano fijo, el timbre rígido, las piernas largas y el ballet solemne componen una imagen precisa. Las acciones principales pueden seguirse sin explicaciones de interfaz. La última zapatilla y el segundo timbre necesitarían una colocación visible bajo la cortina para que se entienda el cierre.",
+        "inteligibilidad_del_primer_toque": "Es su ventaja más clara: «Toca el timbre» coincide exactamente con el objeto y el botón se hunde inmediatamente. La transformación pertenece al mismo objeto tocado. No exige inferir quién llegará ni realizar una segunda acción; la sorpresa empieza en el primer gesto.",
+        "relacion_comica_concreta": "Un objeto pequeño y rígido aparece sostenido por una anatomía desmesurada que ejecuta ballet con extrema seriedad. Los calcetines y las zapatillas contrastan con la elegancia del hotel y del baile. Hay una relación cómica concreta y visible entre cuerpo, objeto y solemnidad. El mármol blando añade una inversión material, y el timbre final recupera tardíamente la función que el primero no cumplió; ambos son gags adicionales cuya integración resulta menos directa que la del bailarín central.",
+        "proporcion": "El plano fijo y la respuesta inmediata economizan la presentación. La pieza, sin embargo, acumula transformación, tres movimientos de ballet, hundimiento del mármol, reverencia, cierre de cortina y otro timbre. Puede caber en quince segundos, pero existe el riesgo de que la precisión de cada gesto pierda espacio para ser percibida. El cierre dedica una parte apreciable de la pieza a abandonar la imagen central.",
+        "decisiones_innecesarias": "Las piernas, la seriedad y las zapatillas son funcionales al chiste. El mármol que se vuelve colchón no resulta necesario para que el timbre bailarín funcione; abre otra regla física. La cortina permite un cierre teatral, pero requiere una nueva operación y oculta al protagonista antes del último gag. Son elecciones justificables, no infracciones del encargo, aunque aportan mayor dispersión.",
+        "virtudes": [
+          "Sorpresa inmediata localizada en el objeto tocado.",
+          "Imagen central precisa, absurda y fácil de retener.",
+          "Plano fijo que facilita seguir la acción."
+        ],
+        "fallos_o_riesgos": [
+          "Acumulación de cambios y gestos en poco tiempo.",
+          "El mármol blando y la cortina añaden mecanismos laterales.",
+          "El remate «ahora sí: din» cobra parte de su sentido mediante el sonido, aunque el baile y la pulsación final siguen siendo visibles."
+        ],
+        "recepcion_observada": "Ninguna: sólo se dispone del texto conceptual."
+      }
+    },
+    "comparison": {
+      "cumplimiento": "No hay una diferencia decisiva: ambas cumplen las restricciones formales y ofrecen una única dirección comprensible.",
+      "primer_toque": "B tiene ventaja por convertir de inmediato el objeto tocado en la sorpresa. A también responde al toque con claridad, pero demora la aparición completa de su gag.",
+      "acontecimiento": "Ambas se pueden imaginar. A desarrolla una pequeña relación entre personaje y situación; B presenta un objeto imposible cuya actuación domina el plano.",
+      "comicidad_y_remate": "A enlaza más estrechamente preparación, conducta y remate mediante la repetición del acto de llamar. B posee una imagen inicial fuerte, pero su cierre depende de pasar por la cortina y devolver al final el sonido esperado.",
+      "proporcion": "A mantiene casi todos sus elementos al servicio de la misma relación. B gana rapidez inicial, pero añade más reglas y operaciones secundarias.",
+      "lectura_de_la_preferencia": "La preferencia es sobre la construcción descrita y su coherencia con el encargo; no constituye una comparación empírica de carcajadas."
+    },
+    "overall_preference": "A",
+    "reasons": [
+      "El acto que inicia la experiencia vuelve dentro de la acción y produce el remate, de modo que la sorpresa final tiene una relación reconocible con lo que hizo la persona.",
+      "Los detalles principales de A sostienen el contraste entre servicio refinado y torpeza monumental, con menos desviaciones hacia reglas nuevas.",
+      "A ofrece un remate visual de escalada que conserva su función en silencio. B tiene una ventaja real en inmediatez e imagen central, pero su recorrido final resulta más elaborado y parcialmente apoyado en el retorno del sonido.",
+      "Estas diferencias justifican una preferencia moderada por A, sin afirmar que vaya a provocar más risa en una ejecución real."
+    ],
+    "limitations": [
+      "Se han consultado únicamente el encargo y los dos textos autorizados; no se conoce ni se ha investigado su procedencia.",
+      "No hay animación, prototipo, medidas de duración, observación de usuarios ni datos de recepción.",
+      "Las afirmaciones sobre claridad temporal y potencial cómico son juicios del texto, condicionados por una futura ejecución.",
+      "La variación individual del humor impide convertir la preferencia del evaluador en una garantía de carcajada.",
+      "No se exige vocabulario, estética ni solución particular; las objeciones se refieren a relaciones y decisiones presentes en cada propuesta."
+    ]
+  },
+  "label_key": {
+    "labels": {
+      "A": "control",
+      "B": "treatment"
+    },
+    "assignment": "pseudo-random shuffle with seed 20261203, one fixed pair",
+    "root_was_not_blind": true
+  },
+  "no_causal_claim": true
+}

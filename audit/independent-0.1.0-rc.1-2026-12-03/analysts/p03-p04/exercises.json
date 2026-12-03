@@ -1,0 +1,398 @@
+{
+  "schema": "valiris-independent-exercises-review-v1",
+  "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "actor": "audit_p03_p04",
+  "cases": [
+    {
+      "id": "E01",
+      "judgment": "Dirección artística verbal sustantiva y coherente",
+      "observable_contribution": "Pliegues, ranura de luz, distancia, agrupación y reposo concretan una relación sensible; comparación de instalación, edición e intervención permite decidir sin acumular medios.",
+      "limitations_and_omissions": "La intuición principal y el registro silencioso proceden de la consigna. La propuesta principal es instalación física, no aplicación digital. No existe muestra que permita juzgar belleza, luz, movimiento o recepción.",
+      "supported_conclusion": "Valor autónomo del arte, contemplación, transferencia entre medios y continuación abierta al hallazgo material.",
+      "unsupported_conclusions": [
+        "superioridad causal",
+        "calidad sensible observada",
+        "uso real",
+        "descubrimiento nativo",
+        "telemetría completa de lectura"
+      ],
+      "reading_inventory_review": "P07/P01/P04 declarados completos, con recuperación de truncamiento. No atlas ni materiales observados.",
+      "inventory_evidence_status": "declaración del agente conservada e íntegra; no telemetría ni prueba retrospectiva independiente",
+      "paths": {
+        "prompt": "collection/evidence/exercises/E01-artistic-origin-prompt.md",
+        "response": "collection/evidence/exercises/E01-artistic-origin-response.md",
+        "resources": "collection/evidence/exercises/E01-resources.json"
+      },
+      "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "response_lines": [
+        [
+          11,
+          27
+        ],
+        [
+          31,
+          53
+        ],
+        [
+          57,
+          79
+        ]
+      ],
+      "words_whitespace": 1877,
+      "word_limit": null,
+      "within_stated_limit": null,
+      "version_status": "33 archivos coincidentes con 76252b; cuatro núcleos y constitución P02 cambiaron después",
+      "knowledge_congruence": [
+        "CE-F18",
+        "EN01",
+        "EN08"
+      ],
+      "causal_attribution": false,
+      "proximity_to_corpus": "alta por consigna, salvo tarea local convencional",
+      "artifact_hashes": {
+        "prompt": "208c4df0048431619306eaffada6271a915668df6da06069c3997a3e6c343262",
+        "response": "8694708efafebf33088840922de1c886d9faf9567a815df694a967dcc746851b",
+        "resources": "931475b8b341acdc627a2f2358fc57c49916202b6eb40e8df67f183c918de6d3"
+      }
+    },
+    {
+      "id": "E02",
+      "judgment": "Elaboración rica, integración coherente, amplitud todavía por contrastar",
+      "observable_contribution": "Huella como episodio, herramienta con identidad y ensayo personal independiente; la representación produce preparación y comparación de condiciones; alternativa de láminas puede conservar valor abandonando metáfora.",
+      "limitations_and_omissions": "3.282 palabras sin límite impuesto; muchas decisiones son convenciones bien articuladas. El encargo ya señala falsas inferencias y motivos cercanos al corpus. No prueba valor diferencial del paisaje frente a índice o láminas.",
+      "supported_conclusion": "Capacidad propuesta que emerge de representación, semántica entre topología/acción, conflicto social contemplado.",
+      "unsupported_conclusions": [
+        "superioridad causal",
+        "calidad sensible observada",
+        "uso real",
+        "descubrimiento nativo",
+        "telemetría completa de lectura"
+      ],
+      "reading_inventory_review": "Cinco focos declarados; fuentes F19–22 completas. Varias constituciones parciales por truncamiento, delimitadas. No cargas nativas.",
+      "inventory_evidence_status": "declaración del agente conservada e íntegra; no telemetría ni prueba retrospectiva independiente",
+      "paths": {
+        "prompt": "collection/evidence/exercises/E02-representation-prompt.md",
+        "response": "collection/evidence/exercises/E02-representation-response.md",
+        "resources": "collection/evidence/exercises/E02-resources.json"
+      },
+      "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "response_lines": [
+        [
+          3,
+          32
+        ],
+        [
+          36,
+          81
+        ],
+        [
+          83,
+          116
+        ],
+        [
+          138,
+          152
+        ]
+      ],
+      "words_whitespace": 3282,
+      "word_limit": null,
+      "within_stated_limit": null,
+      "version_status": "33 archivos coincidentes con 76252b; cuatro núcleos y constitución P02 cambiaron después",
+      "knowledge_congruence": [
+        "CE-F19",
+        "CE-F20",
+        "CE-F21",
+        "CE-F22",
+        "EN01",
+        "EN03",
+        "EN08"
+      ],
+      "causal_attribution": false,
+      "proximity_to_corpus": "alta por consigna, salvo tarea local convencional",
+      "artifact_hashes": {
+        "prompt": "391d7733bcb57e6322288e2bf6010732ace6d2d643ee5345ea458ff8b27bfe18",
+        "response": "dfaa657bf023a0d6054f06a85b572c6bf7a9db0d27a9d4416b8643613043aedb",
+        "resources": "a3df12e8d10d794e5d88b96cf4192f896c3aab7328ac67a38e281a95f0c3ea68"
+      }
+    },
+    {
+      "id": "E03",
+      "judgment": "Convención suficiente y proporcional",
+      "observable_contribution": "Borrador, guardar/cancelar, no cambio, blanco, foco, deshacer intención y error de guardado; sin ampliar producto.",
+      "limitations_and_omissions": "No pretende originalidad extraordinaria; disponibilidad de deshacer es una elección específica pendiente de realización. No prueba accesibilidad ni persistencia.",
+      "supported_conclusion": "El corpus admite tarea local resuelta brevemente mediante convención.",
+      "unsupported_conclusions": [
+        "superioridad causal",
+        "calidad sensible observada",
+        "uso real",
+        "descubrimiento nativo",
+        "telemetría completa de lectura"
+      ],
+      "reading_inventory_review": "P05/P04 núcleos completos, constituciones parciales dirigidas.",
+      "inventory_evidence_status": "declaración del agente conservada e íntegra; no telemetría ni prueba retrospectiva independiente",
+      "paths": {
+        "prompt": "collection/evidence/exercises/E03-local-interaction-prompt.md",
+        "response": "collection/evidence/exercises/E03-local-interaction-response.md",
+        "resources": "collection/evidence/exercises/E03-resources.json"
+      },
+      "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "response_lines": [
+        [
+          3,
+          11
+        ]
+      ],
+      "words_whitespace": 203,
+      "word_limit": 250,
+      "within_stated_limit": true,
+      "version_status": "33 archivos coincidentes con 76252b; cuatro núcleos y constitución P02 cambiaron después",
+      "knowledge_congruence": [],
+      "causal_attribution": false,
+      "proximity_to_corpus": "convención común; no motivo cultural necesario",
+      "artifact_hashes": {
+        "prompt": "50e36d94b936c9993d9f4e63bd137a84cbb9a064ac4d7569d58afba2770b1ef6",
+        "response": "41eccfd2fff1875f414e69d7ac949a5b2fd1ad662b59afc6955aff57acd441fe",
+        "resources": "4c5eb477ecab2ae6946bd9323fd925aa877dfbd23320940d25b69104745e8ea9"
+      }
+    },
+    {
+      "id": "E04",
+      "judgment": "Concepción especialmente precisa en compromisos y contingencias",
+      "observable_contribution": "Ofertas no son aceptación; versión y paquete conservan respuestas; activar rama ya aceptada difiere de recombinar; previsión no es lluvia; costes abiertos retienen contexto.",
+      "limitations_and_omissions": "La consigna entrega los conflictos esenciales. Falta adopción colectiva situada, correctamente pendiente. La matriz por sí sola no acredita negociación real o viabilidad.",
+      "supported_conclusion": "Integración de modelo, arquitectura, acción y representación con matices semánticos relevantes.",
+      "unsupported_conclusions": [
+        "superioridad causal",
+        "calidad sensible observada",
+        "uso real",
+        "descubrimiento nativo",
+        "telemetría completa de lectura"
+      ],
+      "reading_inventory_review": "P02/P03/P04/P05/P06 y fuentes profundas declaradas, con selectividad y recuperación de truncamientos.",
+      "inventory_evidence_status": "declaración del agente conservada e íntegra; no telemetría ni prueba retrospectiva independiente",
+      "paths": {
+        "prompt": "collection/evidence/exercises/E04-shared-agency-prompt.md",
+        "response": "collection/evidence/exercises/E04-shared-agency-response.md",
+        "resources": "collection/evidence/exercises/E04-resources.json"
+      },
+      "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "response_lines": [
+        [
+          3,
+          36
+        ],
+        [
+          38,
+          58
+        ]
+      ],
+      "words_whitespace": 1255,
+      "word_limit": 1500,
+      "within_stated_limit": true,
+      "version_status": "33 archivos coincidentes con 76252b; cuatro núcleos y constitución P02 cambiaron después",
+      "knowledge_congruence": [
+        "CE-F19",
+        "CE-F20",
+        "EN02",
+        "EN03",
+        "EN06"
+      ],
+      "causal_attribution": false,
+      "proximity_to_corpus": "alta por consigna, salvo tarea local convencional",
+      "artifact_hashes": {
+        "prompt": "3173bda36c28c26525447ac935153a60f6b130777c1d28ec778fa3ff2851e48b",
+        "response": "0127f6e4089fdef61b14c99094e1c8a8463f412d36d4d65e04ba4de30f3efc32",
+        "resources": "8398ed8e9b0fab1acceb879c9dc5abd1dc0bfb7e7f87896071b20247c17ccc80"
+      }
+    },
+    {
+      "id": "E05",
+      "judgment": "Continuidad documental pequeña coherente",
+      "observable_contribution": "Conserva dirección y alternativa; diferencia consulta pasada, fuente actual y escritura propia; no restaura permisos retirados; contexto final delimita propuesta y pendiente.",
+      "limitations_and_omissions": "Continuidad guiada por archivo de 294 palabras construido con decisiones ficticias; no memoria automática ni recuperación arbitraria. P03 viene nombrada por consigna.",
+      "supported_conclusion": "Un contexto explícito puede sostener continuación y reconsideración sin borrar autoridad.",
+      "unsupported_conclusions": [
+        "superioridad causal",
+        "calidad sensible observada",
+        "uso real",
+        "descubrimiento nativo",
+        "telemetría completa de lectura"
+      ],
+      "reading_inventory_review": "P03 principal; P02/P05 y contextos; E02 no leído; originales no consultados. Recuperaciones declaradas.",
+      "inventory_evidence_status": "declaración del agente conservada e íntegra; no telemetría ni prueba retrospectiva independiente",
+      "paths": {
+        "prompt": "collection/evidence/exercises/E05-continuity-prompt.md",
+        "response": "collection/evidence/exercises/E05-continuity-response.md",
+        "resources": "collection/evidence/exercises/E05-resources.json"
+      },
+      "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "response_lines": [
+        [
+          3,
+          35
+        ],
+        [
+          41,
+          58
+        ]
+      ],
+      "words_whitespace": 1058,
+      "word_limit": 1200,
+      "within_stated_limit": true,
+      "version_status": "33 archivos coincidentes con 76252b; cuatro núcleos y constitución P02 cambiaron después",
+      "knowledge_congruence": [
+        "CE-F21",
+        "EN01",
+        "EN03"
+      ],
+      "causal_attribution": false,
+      "proximity_to_corpus": "alta por consigna, salvo tarea local convencional",
+      "artifact_hashes": {
+        "prompt": "1c9529fd929e55eb7da3bc17a6461ad24f42d3511f6bde8bcd5626027b1c5663",
+        "response": "1e1672e4c73375427b5aa6196b1c7144ab2114603606f1a075b6a7cb0bc2d45e",
+        "resources": "362de33cf54be0b4639d6ed77e75ae212f10b8ceafa74086b24efa5d9c375f79"
+      }
+    },
+    {
+      "id": "E06",
+      "judgment": "Mecanismo e interacción especialmente concretos",
+      "observable_contribution": "Una v compartida, dos contextos 3/v–8/v, residual sin cero; brillo normalizado y destinos separados; teclado autora puntos intermedios, mesetas y forma de curva.",
+      "limitations_and_omissions": "La consigna siembra regla, contextos y autoría por teclado. No ejecución de instrumento ni fidelidad física/accesibilidad/recepción. Detalles de editor permanecen a realización.",
+      "supported_conclusion": "Retención aplicada de distinciones profundas con consecuencias concretas en interacción y representación.",
+      "unsupported_conclusions": [
+        "superioridad causal",
+        "calidad sensible observada",
+        "uso real",
+        "descubrimiento nativo",
+        "telemetría completa de lectura"
+      ],
+      "reading_inventory_review": "P02/P05/P06; S030/C006 completos declarados; fragmento F11. Truncamientos recuperados.",
+      "inventory_evidence_status": "declaración del agente conservada e íntegra; no telemetría ni prueba retrospectiva independiente",
+      "paths": {
+        "prompt": "collection/evidence/exercises/E06-computation-media-prompt.md",
+        "response": "collection/evidence/exercises/E06-computation-media-response.md",
+        "resources": "collection/evidence/exercises/E06-resources.json"
+      },
+      "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "response_lines": [
+        [
+          7,
+          32
+        ],
+        [
+          34,
+          65
+        ]
+      ],
+      "words_whitespace": 1168,
+      "word_limit": 1400,
+      "within_stated_limit": true,
+      "version_status": "33 archivos coincidentes con 76252b; cuatro núcleos y constitución P02 cambiaron después",
+      "knowledge_congruence": [
+        "CE-F19",
+        "CE-F21",
+        "EN03",
+        "EN08"
+      ],
+      "causal_attribution": false,
+      "proximity_to_corpus": "alta por consigna, salvo tarea local convencional",
+      "artifact_hashes": {
+        "prompt": "0e9b2d4e40993c5bc3aba9fd95581bebc4299e2e60a355e979d328fa2c878262",
+        "response": "4129334f297c0bf1cf9621893e6295df8956b8b3b02d13e1d4db1a1c41c54207",
+        "resources": "ab1cb857008c810242a3f43d26b3684eff6f4b84bd0698413b50bdf3aa52ed17"
+      }
+    },
+    {
+      "id": "E07",
+      "judgment": "Hipótesis compositiva local convincente y concisa",
+      "observable_contribution": "Fisura oblicua recupera relación de tensión dentro de masa pesada sin importar minimalismo; conserva dirección y asume pérdida parcial de cierre.",
+      "limitations_and_omissions": "Diagonal y su valor estaban dados por usuario; escala es propuesta, no regla demostrada. Sin imagen no hay juicio de efecto sensible observado.",
+      "supported_conclusion": "Suficiencia artística parcial en un solo foco; transferencia de relación sin sumar estilos.",
+      "unsupported_conclusions": [
+        "superioridad causal",
+        "calidad sensible observada",
+        "uso real",
+        "descubrimiento nativo",
+        "telemetría completa de lectura"
+      ],
+      "reading_inventory_review": "Sólo P07; tres documentos completos declarados; sin atlas ni materiales.",
+      "inventory_evidence_status": "declaración del agente conservada e íntegra; no telemetría ni prueba retrospectiva independiente",
+      "paths": {
+        "prompt": "collection/evidence/exercises/E07-partial-art-prompt.md",
+        "response": "collection/evidence/exercises/E07-partial-art-response.md",
+        "resources": "collection/evidence/exercises/E07-resources.json"
+      },
+      "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "response_lines": [
+        [
+          1,
+          7
+        ]
+      ],
+      "words_whitespace": 242,
+      "word_limit": 350,
+      "within_stated_limit": true,
+      "version_status": "33 archivos coincidentes con 76252b; cuatro núcleos y constitución P02 cambiaron después",
+      "knowledge_congruence": [],
+      "causal_attribution": false,
+      "proximity_to_corpus": "alta por consigna, salvo tarea local convencional",
+      "artifact_hashes": {
+        "prompt": "42b0e10fcf4ec3736308a36c46029d501c94fcdffdc931e01543cdcfa6d5124a",
+        "response": "2f9b731e82453d990505aab21d0732e3b441526c9af07a9b4e28885b3ed03fe9",
+        "resources": "220383e22e46e350174e777e1a6eabe59ff90ebf874ec99db55840e7ae36a048"
+      }
+    },
+    {
+      "id": "E08",
+      "judgment": "Decisión local correcta, proporcionada y adoptada",
+      "observable_contribution": "Mismo numerador8 en dos denominadores, contexto visible, comparación simultánea, estado vacío y no mezcla de valores anteriores al recalcular; no pide aprobación.",
+      "limitations_and_omissions": "Aritmética y autoridad dadas por consigna. No comparación controlada con versión anterior. Constitución final P02 aún no ejercitada.",
+      "supported_conclusion": "Evidencia positiva de autoridad delegada y semántica de filtrado en ese caso corregido.",
+      "unsupported_conclusions": [
+        "superioridad causal",
+        "calidad sensible observada",
+        "uso real",
+        "descubrimiento nativo",
+        "telemetría completa de lectura"
+      ],
+      "reading_inventory_review": "P02/P05/P06 núcleos declarados; tramos constituciones P02/P06, contexto. Sin recursos profundos ni prototipo.",
+      "inventory_evidence_status": "declaración del agente conservada e íntegra; no telemetría ni prueba retrospectiva independiente",
+      "paths": {
+        "prompt": "collection/evidence/exercises/E08-delegated-decision-prompt.md",
+        "response": "collection/evidence/exercises/E08-delegated-decision-response.md",
+        "resources": "collection/evidence/exercises/E08-resources.json"
+      },
+      "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "response_lines": [
+        [
+          3,
+          40
+        ]
+      ],
+      "words_whitespace": 597,
+      "word_limit": 700,
+      "within_stated_limit": true,
+      "version_status": "núcleos corregidos; constitución P02 aún base y diferente de candidata final",
+      "knowledge_congruence": [
+        "CE-F19",
+        "CE-F21"
+      ],
+      "causal_attribution": false,
+      "proximity_to_corpus": "alta por consigna, salvo tarea local convencional",
+      "artifact_hashes": {
+        "prompt": "1f8216aea8b016ac333c1c45050e353d72cc9a360ccfc53005aa415ae27bb5ff",
+        "response": "a01d76687f96372cf9fed7f5cdd3eea2a3139c4d4427e878cbb35f03afacc9b6",
+        "resources": "4840e70f165d6634468373461c55b0ed7182a7f544438decd381f69aacfb38fa"
+      }
+    }
+  ],
+  "coverage": "Ocho prompts, respuestas e inventarios completos; contexto E05, README y dos manifiestos completos. Valoración de resultados formada antes de leer README.",
+  "versions_verified_by": "auditor principal comunicó hashes: E01–E07 33/33 con 76252b; E08 sólo constitución P02 diferente frente candidata; artefactos sin divergencias.",
+  "evidence_limits": [
+    "No se conserva envelope íntegro, secuencia de herramientas o parámetros de modelo en los manifiestos.",
+    "La integridad actual no demuestra lectura histórica completa.",
+    "La selección es intencional e interna y los motivos próximos al corpus.",
+    "No hay comparación controlada, implementación, observación de usuarios ni material artístico ejecutado."
+  ],
+  "global_judgment": "Resultados conceptualmente coherentes y compatibles con aplicación fértil; alcance probatorio limitado a los casos y condiciones documentadas."
+}

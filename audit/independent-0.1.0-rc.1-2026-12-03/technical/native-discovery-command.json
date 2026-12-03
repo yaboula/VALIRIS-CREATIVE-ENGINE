@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python3",
+    "/workspace/scratch/55235b97f453/valiris-source/collection/scripts/check_discovery.py",
+    "--root",
+    "/workspace/scratch/55235b97f453/valiris-source",
+    "--report",
+    "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/native-discovery-independent.json"
+  ],
+  "exit_code": 1,
+  "stdout": "{'surface': 'Codex App Server skills/list', 'passed': False, 'failure': 'App Server exited before response 1: 1', 'model_execution': False, 'personal_configuration_modified': False}\n",
+  "stderr": "",
+  "scope": "independent retry of inspected discovery script; no permission/authentication/config file changes"
+}

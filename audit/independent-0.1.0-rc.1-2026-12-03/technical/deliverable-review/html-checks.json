@@ -1,0 +1,52 @@
+{
+  "method": "Actual inline JavaScript executed against a minimal DOM populated from the parsed final HTML. Checks filter logic and structural content, not browser rendering.",
+  "browser_render_status": "Unavailable: Playwright bundled Chromium absent; system Chromium wrapper references a missing binary. No environment restrictions changed.",
+  "checks": [
+    {
+      "id": "hallazgos",
+      "expected": 8,
+      "observed": 8,
+      "passed": true
+    },
+    {
+      "id": "conocimiento",
+      "expected": 62,
+      "observed": 62,
+      "passed": true
+    },
+    {
+      "id": "contratos",
+      "expected": 54,
+      "observed": 54,
+      "passed": true
+    },
+    {
+      "id": "pruebas",
+      "expected": 13,
+      "observed": 13,
+      "passed": true
+    },
+    {
+      "id": "search_CE-F32",
+      "expected": 1,
+      "observed": 1,
+      "passed": true
+    },
+    {
+      "id": "filter_P07",
+      "observed": 28,
+      "passed": true
+    },
+    {
+      "id": "empty_state",
+      "passed": true
+    },
+    {
+      "id": "coverage_ignores_specialization_filter",
+      "passed": true
+    }
+  ],
+  "external_scripts": [],
+  "external_images": [],
+  "all_pass": true
+}

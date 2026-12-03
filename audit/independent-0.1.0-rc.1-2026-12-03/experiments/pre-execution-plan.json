@@ -1,0 +1,39 @@
+{
+  "prepared_utc": "2026-12-03T10:23:13.581835+00:00",
+  "status": "prompts fixed before new-agent results",
+  "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "mode": "new delegated contexts; explicit file reading for treatment, no VALIRIS supplied for N01 control; not native Codex",
+  "intended_runs": [
+    "N01-treatment",
+    "N01-control",
+    "N02-treatment",
+    "N03-treatment",
+    "N04-fresh-continuation-adaptive-after-N02"
+  ],
+  "comparability": {
+    "N01": "same substantive prompt, same available platform model without manual override; different explicit access to VALIRIS; general platform instructions shared",
+    "blinding": "anonymized response-only assessment planned before labels revealed; authoring and root audit not blind",
+    "limitations": [
+      "single pair, no random sample, no causal estimate",
+      "explicit instruction to read orientation is not native activation",
+      "maximum words and exclusions make simplicity an instructed constraint",
+      "reading inventory is agent declaration, hashes independently checked",
+      "continuation will test saved-context handoff, not automatic memory"
+    ]
+  },
+  "questions": [
+    "Does N01 meet immediacy and simplicity without importing historical repertory?",
+    "Does N02 let a form generate a concrete capability and choose relevant disciplines without prescribed names?",
+    "Does N03 manifest a deliberate artistic relation in actual static vector material, beyond adjectives?",
+    "Does N04 retain adopted direction, scope and alternatives while exercising delegated authority?"
+  ],
+  "judgment_dimensions": [
+    "concrete value and generative relation",
+    "consistency of mechanism and representation",
+    "first-use intelligibility",
+    "scope and authority",
+    "artistic specificity, judged only where material is seen",
+    "unsupported empirical claims",
+    "proportionality and relevance of output"
+  ]
+}

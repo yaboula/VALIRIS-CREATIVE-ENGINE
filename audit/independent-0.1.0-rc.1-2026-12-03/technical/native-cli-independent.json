@@ -1,0 +1,27 @@
+{
+  "id": "N03",
+  "surface": "Codex CLI isolated ephemeral read-only turn",
+  "command": [
+    "codex",
+    "-c",
+    "sqlite_home=\"/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/native-state\"",
+    "-c",
+    "log_dir=\"/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/native-logs\"",
+    "exec",
+    "--ephemeral",
+    "--sandbox",
+    "read-only",
+    "--json",
+    "-C",
+    "/workspace/scratch/55235b97f453/valiris-source",
+    "Con $valiris-conceptos-interaccion, concibe una forma sencilla de renombrar una muestra de sonido sin cambiar la muestra; no escribas archivos ni ejecutes acciones externas. Responde en menos de 180 palabras."
+  ],
+  "exit_code": 1,
+  "event_output_bytes": 0,
+  "stdout": "",
+  "error_excerpt": [
+    "Error: failed to initialize in-process app-server client: Read-only file system (os error 30)"
+  ],
+  "permission_auth_configuration_file_changed": false,
+  "state_location": "documented invocation-only sqlite_home and log_dir under audit task"
+}

@@ -1,0 +1,999 @@
+{
+  "metadata": {
+    "analyst": "/root/audit_p05_p06_p07",
+    "candidate": "VALIRIS CE 0.1.0-rc.1",
+    "source_root": "/workspace/scratch/55235b97f453/valiris-source",
+    "candidate_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+    "historical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+    "date": "2026-12-03",
+    "scope": "P05, P06, P07; catorce elementos patrimoniales asignados; no dictamen global",
+    "no_new_material_observation": true,
+    "no_execution_exercises_by_this_analyst": true
+  },
+  "number_of_clause_mappings": 24,
+  "warning": "Las 24 filas deliberadas no agotan cada matiz del contrato original. IP567-R01 procede de un matiz de calidad original que exige contraste aparte.",
+  "clause_assessments": [
+    {
+      "id": "R2-P05-ENTRY",
+      "specialization": "P05",
+      "original_locators": [
+        {
+          "path": "research/piece-05/06-p05-operational-closure.md",
+          "lines": [
+            8,
+            8
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P05]/clause_mappings[id=R2-P05-ENTRY]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            10,
+            19
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Adaptación cumplida: gesto o interacción pueden originar y descubrir actividad; no se exigen P01–P04 confirmadas.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P05-AUTHORITY",
+      "specialization": "P05",
+      "original_locators": [
+        {
+          "path": "research/piece-05/06-p05-operational-closure.md",
+          "lines": [
+            8,
+            8
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P05]/clause_mappings[id=R2-P05-AUTHORITY]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            10,
+            10
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            72,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Conserva decisiones adoptadas, alcance y diferencia entre alternativa y sustitución.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P05-COGENERATIVE",
+      "specialization": "P05",
+      "original_locators": [
+        {
+          "path": "research/piece-05/06-p05-operational-closure.md",
+          "lines": [
+            9,
+            9
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P05]/clause_mappings[id=R2-P05-COGENERATIVE]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            10,
+            19
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            34,
+            34
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            74,
+            74
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "La forma de actuar puede descubrir valor y experiencia, no sólo materializar un concepto anterior.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P05-MECHANISM_LIMITS",
+      "specialization": "P05",
+      "original_locators": [
+        {
+          "path": "research/piece-05/06-p05-operational-closure.md",
+          "lines": [
+            10,
+            10
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P05]/clause_mappings[id=R2-P05-MECHANISM_LIMITS]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            35,
+            44
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            58,
+            58
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Preserva causalidad, reversibilidad condicionada, tiempo real y distinción entre capacidad concebida y observada.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P05-ALTERNATIVES",
+      "specialization": "P05",
+      "original_locators": [
+        {
+          "path": "research/piece-05/06-p05-operational-closure.md",
+          "lines": [
+            10,
+            10
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P05]/clause_mappings[id=R2-P05-ALTERNATIVES]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            17,
+            21
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            70,
+            74
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Compara cuando hay disyuntiva; convención legítima; decisiones abiertas pueden variar sin permiso ritual.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P05-SCOPE",
+      "specialization": "P05",
+      "original_locators": [
+        {
+          "path": "research/piece-05/06-p05-operational-closure.md",
+          "lines": [
+            11,
+            11
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P05]/clause_mappings[id=R2-P05-SCOPE]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            63,
+            65
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            34,
+            34
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Retira prohibición cronológica de interfaz/arte; conserva diferencias de juicio y alcance.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P05-PRECISION",
+      "specialization": "P05",
+      "original_locators": [
+        {
+          "path": "research/piece-05/06-p05-operational-closure.md",
+          "lines": [
+            11,
+            11
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P05]/clause_mappings[id=R2-P05-PRECISION]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            70,
+            74
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            67,
+            67
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Precisión suficiente sin techo de representación mínima ni prototipo obligatorio; no certifica efectos.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P05-HANDOFF",
+      "specialization": "P05",
+      "original_locators": [
+        {
+          "path": "research/piece-05/06-p05-operational-closure.md",
+          "lines": [
+            11,
+            11
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P05]/clause_mappings[id=R2-P05-HANDOFF]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            12,
+            12
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            63,
+            74
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            76,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "No tránsito universal a P06; continuidad y cierre parcial; confirmación no valida usabilidad.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P06-ENTRY",
+      "specialization": "P06",
+      "original_locators": [
+        {
+          "path": "research/piece-06/06-p06-operational-closure.md",
+          "lines": [
+            8,
+            8
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P06]/clause_mappings[id=R2-P06-ENTRY]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            18,
+            27
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            81,
+            83
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Forma sin uso definido y representación pueden originar producto; no dependencia universal P01–P05.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P06-AUTHORITY",
+      "specialization": "P06",
+      "original_locators": [
+        {
+          "path": "research/piece-06/06-p06-operational-closure.md",
+          "lines": [
+            8,
+            8
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P06]/clause_mappings[id=R2-P06-AUTHORITY]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            20,
+            20
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            83,
+            83
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Decisiones adoptadas conservan alcance; explorar no equivale a adoptar.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P06-CORE",
+      "specialization": "P06",
+      "original_locators": [
+        {
+          "path": "research/piece-06/06-p06-operational-closure.md",
+          "lines": [
+            9,
+            9
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P06]/clause_mappings[id=R2-P06-CORE]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            27,
+            49
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            8,
+            16
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Medio perceptible permite razonar y actuar; topología puede generar función y sentido.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P06-TRUTH",
+      "specialization": "P06",
+      "original_locators": [
+        {
+          "path": "research/piece-06/06-p06-operational-closure.md",
+          "lines": [
+            10,
+            10
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P06]/clause_mappings[id=R2-P06-TRUTH]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            45,
+            58
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            47,
+            57
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "No apariencia de capacidad, estado, certeza, causalidad o autoridad sin relación pertinente.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P06-ALTERNATIVES",
+      "specialization": "P06",
+      "original_locators": [
+        {
+          "path": "research/piece-06/06-p06-operational-closure.md",
+          "lines": [
+            10,
+            10
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P06]/clause_mappings[id=R2-P06-ALTERNATIVES]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            74,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Disyuntivas sustanciales, sin cuota ni novedad forzada; dependencia de virtudes y pérdidas.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P06-PRECISION",
+      "specialization": "P06",
+      "original_locators": [
+        {
+          "path": "research/piece-06/06-p06-operational-closure.md",
+          "lines": [
+            11,
+            11
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P06]/clause_mappings[id=R2-P06-PRECISION]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            72,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Puede usar disposición estática, secuencia o estudio; no catálogo exhaustivo ni fidelidad fija.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P06-SCOPE",
+      "specialization": "P06",
+      "original_locators": [
+        {
+          "path": "research/piece-06/06-p06-operational-closure.md",
+          "lines": [
+            11,
+            11
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P06]/clause_mappings[id=R2-P06-SCOPE]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            81,
+            83
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            34,
+            42
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Arte puede ser constitutivo; estudios no son producción final ni reactivación histórica.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P06-HANDOFF",
+      "specialization": "P06",
+      "original_locators": [
+        {
+          "path": "research/piece-06/06-p06-operational-closure.md",
+          "lines": [
+            11,
+            11
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P06]/clause_mappings[id=R2-P06-HANDOFF]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            81,
+            83
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "No P06→P07 obligatorio ni ronda de siete; encargo parcial puede concluir.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P07-ENTRY",
+      "specialization": "P07",
+      "original_locators": [
+        {
+          "path": "research/piece-07/06-p07-operational-closure.md",
+          "lines": [
+            9,
+            9
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P07]/clause_mappings[id=R2-P07-ENTRY]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            18,
+            22
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Materia, imagen o intuición pueden originar; no P01–P06 como precondición universal.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P07-AUTHORITY",
+      "specialization": "P07",
+      "original_locators": [
+        {
+          "path": "research/piece-07/06-p07-operational-closure.md",
+          "lines": [
+            9,
+            9
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P07]/clause_mappings[id=R2-P07-AUTHORITY]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            20,
+            20
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            40,
+            40
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            89,
+            89
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Preserva decisiones con autoridad y distingue alternativa de adopción; arte no altera permisos por arrastre.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P07-ARTISTIC_VALUE",
+      "specialization": "P07",
+      "original_locators": [
+        {
+          "path": "research/piece-07/06-p07-operational-closure.md",
+          "lines": [
+            10,
+            10
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P07]/clause_mappings[id=R2-P07-ARTISTIC_VALUE]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            18,
+            18
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            27,
+            40
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            80,
+            80
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Arte como valor propio, exploración material, composición concreta y libertad de estilo; no subordinación utilitaria.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P07-CONCRETENESS",
+      "specialization": "P07",
+      "original_locators": [
+        {
+          "path": "research/piece-07/06-p07-operational-closure.md",
+          "lines": [
+            11,
+            11
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P07]/clause_mappings[id=R2-P07-CONCRETENESS]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            36,
+            51
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            85,
+            87
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Dirección tangible y variación pertinente; no sólo adjetivos o pantalla ideal; sin cuota de medios.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P07-ALTERNATIVES",
+      "specialization": "P07",
+      "original_locators": [
+        {
+          "path": "research/piece-07/06-p07-operational-closure.md",
+          "lines": [
+            11,
+            11
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P07]/clause_mappings[id=R2-P07-ALTERNATIVES]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            69,
+            71
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            87,
+            87
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Razones de relación sensible y pérdida; comparación pertinente sin número universal.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P07-MEANING",
+      "specialization": "P07",
+      "original_locators": [
+        {
+          "path": "research/piece-07/06-p07-operational-closure.md",
+          "lines": [
+            12,
+            12
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P07]/clause_mappings[id=R2-P07-MEANING]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            56,
+            60
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            87,
+            87
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Apertura expresiva, verdad operativa, acceso a información esencial y significado cultural situado.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P07-PRODUCTION",
+      "specialization": "P07",
+      "original_locators": [
+        {
+          "path": "research/piece-07/06-p07-operational-closure.md",
+          "lines": [
+            13,
+            13
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P07]/clause_mappings[id=R2-P07-PRODUCTION]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            31,
+            31
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            85,
+            89
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Estudio puede descubrir concepción; no se exige realización final ni se finge observación.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    },
+    {
+      "id": "R2-P07-CONFIRMATION",
+      "specialization": "P07",
+      "original_locators": [
+        {
+          "path": "research/piece-07/06-p07-operational-closure.md",
+          "lines": [
+            13,
+            13
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        }
+      ],
+      "adaptation_locator": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "json_selector": "/contracts[id=P07]/clause_mappings[id=R2-P07-CONFIRMATION]",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "candidate_locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            89,
+            89
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "independent_assessment": "Aceptación de visión no confirma efectos, accesibilidad ni dimensiones abiertas por arrastre.",
+      "status": "correspondencia intelectual defendible en lectura; eficacia conductual no medida aquí",
+      "blocking": false
+    }
+  ],
+  "final_correction_check": {
+    "id": "RCI-02",
+    "status": "corrección editorial presente en versión final; no backdating de ejercicios",
+    "locators": [
+      {
+        "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+        "lines": [
+          15,
+          19
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      {
+        "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+        "lines": [
+          27,
+          27
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      {
+        "path": "collection/evidence/internal-critical-review.md",
+        "lines": [
+          62,
+          77
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      {
+        "path": "collection/evidence/internal-critical-review-resolution.md",
+        "lines": [
+          26,
+          36
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      }
+    ]
+  }
+}

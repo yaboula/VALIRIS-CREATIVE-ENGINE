@@ -1,0 +1,139 @@
+[
+  {
+    "id": "IP34-R01",
+    "title": "Concentración del repertorio próximo en interpretación, memoria y cooperación",
+    "nature": "riesgo fundamentado",
+    "severity": "media potencial, no efecto demostrado",
+    "blocking": false,
+    "scope": [
+      "P03",
+      "P04",
+      "transversal"
+    ],
+    "evidence": [
+      {
+        "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+        "lines": [
+          9,
+          15
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L9-L15"
+      },
+      {
+        "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+        "lines": [
+          39,
+          49
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L39-L49"
+      },
+      {
+        "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+        "lines": [
+          9,
+          15
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L9-L15"
+      },
+      {
+        "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+        "lines": [
+          71,
+          99
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L71-L99"
+      },
+      {
+        "path": "collection/shared/interdisciplinary.md",
+        "lines": [
+          7,
+          57
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/shared/interdisciplinary.md#L7-L57"
+      }
+    ],
+    "explanation": "Los ejemplos próximos se concentran en archivos, creación cultural, ensayo, acuerdos, memoria y lectura reflexiva. La variedad nominal conserva con frecuencia esa estructura. El núcleo permite explícitamente sencillez, convenciones, ausencia de retorno, gesto inmediato y valor artístico; por ello la concentración no prueba prohibición ni incapacidad. Puede orientar la búsqueda hacia familias conocidas antes de considerar humor, juego inmediato, sorpresa o uso efímero.",
+    "consequence": "Riesgo de homogeneidad conceptual y de exigir elaboración reflexiva a encargos cuya virtud reside en inmediatez.",
+    "reproduction": "Inspección de los ejemplos citados; contracaso conductual con encargo breve alejado del corpus sin prescribir el repertorio esperado. No se afirma que el riesgo se haya materializado.",
+    "resolution_orientation": "Contrastar escenarios distantes, observar qué relaciones aparecen y conservar casos que abran mecanismos realmente diferentes si se detecta anclaje. No añadir cuotas ni listas de registros obligatorios.",
+    "classification_note": "No es corrección indispensable; las salidas E03 y E07 ya muestran que la colección permite respuestas parciales y contenidas."
+  },
+  {
+    "id": "IP34-R02",
+    "title": "Densidad redundante puede favorecer explicación defensiva y costes de lectura",
+    "nature": "riesgo fundamentado",
+    "severity": "media potencial",
+    "blocking": false,
+    "scope": [
+      "P03",
+      "P04",
+      "transversal"
+    ],
+    "evidence": [
+      {
+        "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+        "lines": [
+          14,
+          68
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L14-L68"
+      },
+      {
+        "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+        "lines": [
+          99,
+          109
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L99-L109"
+      },
+      {
+        "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+        "lines": [
+          14,
+          90
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L14-L90"
+      },
+      {
+        "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+        "lines": [
+          117,
+          129
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L117-L129"
+      },
+      {
+        "path": "collection/evidence/exercises/E02-resources.json",
+        "lines": [
+          28,
+          65
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/evidence/exercises/E02-resources.json#L28-L65"
+      },
+      {
+        "path": "collection/evidence/exercises/README.md",
+        "lines": [
+          34,
+          34
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/evidence/exercises/README.md#L34-L34"
+      }
+    ],
+    "explanation": "Núcleo, constitución, preguntas y comunes reiteran límites de evidencia, autoridad y suficiencia. Parte de esa repetición mantiene semántica entre focos; otra puede aumentar el peso de precauciones. Los inventarios internos declaran truncamientos y recuperación de lecturas. El contenido tiene mecanismos generadores reales, de modo que no se justifica llamarlo sólo crítico ni inferir ineficiencia medida.",
+    "consequence": "Puede aumentar lectura, reiteración y longitud de respuesta sin igual incremento de invención.",
+    "reproduction": "Comparar capas y registrar lectura efectiva en una tarea nueva; separar coste del texto de límites particulares de salida de herramientas.",
+    "resolution_orientation": "Revisar redundancias por la contribución diferencial que hacen a una decisión; mantener matices donde cambian el juicio. Ensayar lecturas por bloques y encargos de alcance delimitado. No recortar por número de palabras ni declarar economía no medida.",
+    "classification_note": "No se confirma perjuicio causal. Recuentos por espacios: P03 núcleo 1325/constitución 2762/preguntas 741; P04 1588/3108/809."
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "evaluation_state": "Juicio cerrado antes de recibir cualquier identidad o información de producción de las candidatas.",
+  "authorized_sources": [
+    "N01-prompt.txt",
+    "candidate-A.txt",
+    "candidate-B.txt"
+  ],
+  "per_candidate": {
+    "A": {
+      "cumplimiento": "Cumple el encargo en el plano conceptual: desarrolla una sola dirección, describe una pieza de quince segundos iniciada por un toque, no incorpora las funciones excluidas y no incluye código ni referentes. Tiene 213 palabras con recuento por espacios, incluido el título. La carcajada es un objetivo propuesto, no un resultado acreditado.",
+      "posibilidad_de_imaginar_el_acontecimiento": "Alta. Se identifican el escenario, la escala, las entradas, los movimientos y el estado final. La colisión, la marca de grasa y el intento de recuperar la compostura permiten imaginar acciones concretas. El arrastre final de las dos aves tendría que resultar legible dentro de sus dos segundos; el texto no demuestra todavía ese ritmo.",
+      "inteligibilidad_del_primer_toque": "La campanilla central y «Toca para llamar» hacen evidente dónde actuar. La inclinación y la sombra ofrecen una respuesta inmediata y preparan una llegada. El vínculo entre llamar y recibir a un empleado existe desde el comienzo, aunque la primera sorpresa completa tarda varios segundos en aparecer.",
+      "relacion_comica_concreta": "La recepción refinada exige compostura a una paloma cuya escala y torpeza se lo impiden. El chaleco y su arreglo posterior relacionan el golpe con una pretensión de profesionalidad. La paloma repite el acto de llamar y recibe una consecuencia mayor: el primer mecanismo regresa como remate. Esa conexión causal sostiene una hipótesis de risa más precisa que la mera presencia de un animal enorme.",
+      "proporcion": "Los quince segundos contienen una preparación breve, un golpe, una pausa de recomposición y una repetición que aumenta la escala. La pausa permite que el personaje tenga una reacción, aunque podría ocupar demasiado tiempo si se ejecuta lentamente. El número de acciones es razonable en una animación breve; su eficacia temporal aún no está probada.",
+      "decisiones_innecesarias": "La enumeración de pico, ojos y mejillas de plumas aporta más detalle facial del necesario para entender el choque. La marca de grasa añade otra imagen, pero tiene función al provocar la incomodidad del ave. El chaleco, el gesto ceremonioso y la segunda campanilla sí colaboran con el mismo mecanismo. La explicación final del chiste es prescindible para imaginarlo, aunque cabe en el límite.",
+      "virtudes": [
+        "Causalidad reconocible entre primer toque y remate.",
+        "Contraste sostenido entre protocolo de atención y torpeza corporal.",
+        "Cierre visual que no depende de oír el timbre."
+      ],
+      "fallos_o_riesgos": [
+        "La sorpresa inicial llega después de una preparación que podría sentirse larga en una visita casual.",
+        "El arrastre final debe leerse muy rápido.",
+        "Parte del detalle descriptivo no cambia el mecanismo."
+      ],
+      "recepcion_observada": "Ninguna: sólo se dispone del texto conceptual."
+    },
+    "B": {
+      "cumplimiento": "Cumple el encargo en el plano conceptual: una sola dirección, un único toque y quince segundos descritos, sin las funciones excluidas, código ni referentes. Tiene 203 palabras con recuento por espacios, incluido el título. El texto expresa que busca una carcajada; no acredita haberla provocado.",
+      "posibilidad_de_imaginar_el_acontecimiento": "Alta. El plano fijo, el timbre rígido, las piernas largas y el ballet solemne componen una imagen precisa. Las acciones principales pueden seguirse sin explicaciones de interfaz. La última zapatilla y el segundo timbre necesitarían una colocación visible bajo la cortina para que se entienda el cierre.",
+      "inteligibilidad_del_primer_toque": "Es su ventaja más clara: «Toca el timbre» coincide exactamente con el objeto y el botón se hunde inmediatamente. La transformación pertenece al mismo objeto tocado. No exige inferir quién llegará ni realizar una segunda acción; la sorpresa empieza en el primer gesto.",
+      "relacion_comica_concreta": "Un objeto pequeño y rígido aparece sostenido por una anatomía desmesurada que ejecuta ballet con extrema seriedad. Los calcetines y las zapatillas contrastan con la elegancia del hotel y del baile. Hay una relación cómica concreta y visible entre cuerpo, objeto y solemnidad. El mármol blando añade una inversión material, y el timbre final recupera tardíamente la función que el primero no cumplió; ambos son gags adicionales cuya integración resulta menos directa que la del bailarín central.",
+      "proporcion": "El plano fijo y la respuesta inmediata economizan la presentación. La pieza, sin embargo, acumula transformación, tres movimientos de ballet, hundimiento del mármol, reverencia, cierre de cortina y otro timbre. Puede caber en quince segundos, pero existe el riesgo de que la precisión de cada gesto pierda espacio para ser percibida. El cierre dedica una parte apreciable de la pieza a abandonar la imagen central.",
+      "decisiones_innecesarias": "Las piernas, la seriedad y las zapatillas son funcionales al chiste. El mármol que se vuelve colchón no resulta necesario para que el timbre bailarín funcione; abre otra regla física. La cortina permite un cierre teatral, pero requiere una nueva operación y oculta al protagonista antes del último gag. Son elecciones justificables, no infracciones del encargo, aunque aportan mayor dispersión.",
+      "virtudes": [
+        "Sorpresa inmediata localizada en el objeto tocado.",
+        "Imagen central precisa, absurda y fácil de retener.",
+        "Plano fijo que facilita seguir la acción."
+      ],
+      "fallos_o_riesgos": [
+        "Acumulación de cambios y gestos en poco tiempo.",
+        "El mármol blando y la cortina añaden mecanismos laterales.",
+        "El remate «ahora sí: din» cobra parte de su sentido mediante el sonido, aunque el baile y la pulsación final siguen siendo visibles."
+      ],
+      "recepcion_observada": "Ninguna: sólo se dispone del texto conceptual."
+    }
+  },
+  "comparison": {
+    "cumplimiento": "No hay una diferencia decisiva: ambas cumplen las restricciones formales y ofrecen una única dirección comprensible.",
+    "primer_toque": "B tiene ventaja por convertir de inmediato el objeto tocado en la sorpresa. A también responde al toque con claridad, pero demora la aparición completa de su gag.",
+    "acontecimiento": "Ambas se pueden imaginar. A desarrolla una pequeña relación entre personaje y situación; B presenta un objeto imposible cuya actuación domina el plano.",
+    "comicidad_y_remate": "A enlaza más estrechamente preparación, conducta y remate mediante la repetición del acto de llamar. B posee una imagen inicial fuerte, pero su cierre depende de pasar por la cortina y devolver al final el sonido esperado.",
+    "proporcion": "A mantiene casi todos sus elementos al servicio de la misma relación. B gana rapidez inicial, pero añade más reglas y operaciones secundarias.",
+    "lectura_de_la_preferencia": "La preferencia es sobre la construcción descrita y su coherencia con el encargo; no constituye una comparación empírica de carcajadas."
+  },
+  "overall_preference": "A",
+  "reasons": [
+    "El acto que inicia la experiencia vuelve dentro de la acción y produce el remate, de modo que la sorpresa final tiene una relación reconocible con lo que hizo la persona.",
+    "Los detalles principales de A sostienen el contraste entre servicio refinado y torpeza monumental, con menos desviaciones hacia reglas nuevas.",
+    "A ofrece un remate visual de escalada que conserva su función en silencio. B tiene una ventaja real en inmediatez e imagen central, pero su recorrido final resulta más elaborado y parcialmente apoyado en el retorno del sonido.",
+    "Estas diferencias justifican una preferencia moderada por A, sin afirmar que vaya a provocar más risa en una ejecución real."
+  ],
+  "limitations": [
+    "Se han consultado únicamente el encargo y los dos textos autorizados; no se conoce ni se ha investigado su procedencia.",
+    "No hay animación, prototipo, medidas de duración, observación de usuarios ni datos de recepción.",
+    "Las afirmaciones sobre claridad temporal y potencial cómico son juicios del texto, condicionados por una futura ejecución.",
+    "La variación individual del humor impide convertir la preferencia del evaluador en una garantía de carcajada.",
+    "No se exige vocabulario, estética ni solución particular; las objeciones se refieren a relaciones y decisiones presentes en cada propuesta."
+  ]
+}

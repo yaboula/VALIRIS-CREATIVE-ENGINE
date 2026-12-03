@@ -1,0 +1,1517 @@
+{
+  "schema": "valiris-independent-knowledge-review-v1",
+  "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "actor": "audit_p03_p04",
+  "count": 11,
+  "elements": [
+    {
+      "id": "CE-F17",
+      "title": "Oportunidades que transforman lo posible",
+      "source": {
+        "path": "research/piece-08/consolidated/creative/tiempo-memoria.md",
+        "lines": [
+          6,
+          20
+        ],
+        "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/tiempo-memoria.md#L6-L20"
+      },
+      "source_identity_at_candidate": {
+        "bytes_identical": true,
+        "sha256": "b061a1ac1891a98f59b3d1fb12363d38e53f8abd544df9821989bcf1de4b36f7"
+      },
+      "preservation": "original conservado byte a byte frente a base",
+      "availability": "archivo presente y rutas declaradas a recurso profundo; resolución técnica global a cargo del auditor principal",
+      "intellectual_judgment": "P03 conserva condiciones, efectos, disponibilidad/ofrecimiento/elección y oportunidades simultáneas; P04 incorpora agencia y espera. La conversión a organización es generadora, no un listado de estados.",
+      "nuance_and_losses": "Coste combinatorio y foldback quedan más profundos en el capítulo/S022; el núcleo reconoce cruces y secuencia legítima. No se detecta pérdida sustancial de condiciones.",
+      "direct_evidence": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "lines": [
+            40,
+            46
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L40-L46"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "lines": [
+            37,
+            49
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L37-L49"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "lines": [
+            87,
+            95
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L87-L95"
+        }
+      ],
+      "destinations": [
+        {
+          "specialization": "P02",
+          "declared_skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+          "declared_constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+          "declared_question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Concebir oportunidades según condiciones reales y efectos que abren o cierran otras.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa",
+            "locators_and_judgment": "núcleo34; constitución61; preguntas47: oportunidades y posible/ofrecido/elegido",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P03",
+          "declared_skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+          "declared_constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-oportunidades",
+          "declared_question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-tiempo",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Organizar oportunidades con condiciones y consecuencias permite que la actividad disponible cambie por relaciones surgidas durante el trabajo."
+        },
+        {
+          "specialization": "P04",
+          "declared_skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+          "declared_constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+          "declared_question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Disponibilidad, ofrecimiento y elección se separan para concebir oportunidades y espera sin imponer actividad permanente."
+        }
+      ],
+      "execution_use": "Se evalúa aparte en exercises.json. La correspondencia textual no acredita causalidad ni lectura efectiva.",
+      "blocking_loss_found": false
+    },
+    {
+      "id": "CE-F18",
+      "title": "Retorno con memoria pertinente",
+      "source": {
+        "path": "research/piece-08/consolidated/creative/tiempo-memoria.md",
+        "lines": [
+          23,
+          37
+        ],
+        "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/tiempo-memoria.md#L23-L37"
+      },
+      "source_identity_at_candidate": {
+        "bytes_identical": true,
+        "sha256": "b061a1ac1891a98f59b3d1fb12363d38e53f8abd544df9821989bcf1de4b36f7"
+      },
+      "preservation": "original conservado byte a byte frente a base",
+      "availability": "archivo presente y rutas declaradas a recurso profundo; resolución técnica global a cargo del auditor principal",
+      "intellectual_judgment": "Ambos núcleos conciben cambio de pregunta o capacidad al volver; P04 distingue retomar una interrupción de volver por motivación nueva.",
+      "nuance_and_losses": "Conserva rectificación, retirada, cierre, no inferir aprendizaje y no imponer recurrencia. La separación entre observación e interpretación se desarrolla en constitución.",
+      "direct_evidence": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "lines": [
+            44,
+            46
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L44-L46"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "lines": [
+            47,
+            49
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L47-L49"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "lines": [
+            68,
+            70
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L68-L70"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "lines": [
+            87,
+            99
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L87-L99"
+        }
+      ],
+      "destinations": [
+        {
+          "specialization": "P01",
+          "declared_skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+          "declared_constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#retorno",
+          "declared_question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-retorno",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Concebir retorno que cambia capacidad o significado mediante memoria pertinente.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa",
+            "locators_and_judgment": "núcleo52; constitución57: capacidad/interpretación al retornar",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P02",
+          "declared_skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+          "declared_constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+          "declared_question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Concebir memoria que cambia capacidad o interpretación al volver.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa",
+            "locators_and_judgment": "núcleo34; constitución63",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P03",
+          "declared_skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+          "declared_constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-oportunidades",
+          "declared_question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-tiempo",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "El retorno conserva un referente y transforma pregunta o capacidad mediante memoria pertinente."
+        },
+        {
+          "specialization": "P04",
+          "declared_skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+          "declared_constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+          "declared_question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Un retorno transforma pregunta, interpretación o capacidad a partir de memoria pertinente."
+        },
+        {
+          "specialization": "P07",
+          "declared_skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#tiempo-y-apertura",
+          "declared_constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#desarrollo-recontextualizacion-contrapunto",
+          "declared_question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#tiempo-y-lineas",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Usa historia del encuentro para pensar cómo cambia el significado de un retorno a una relación persistente.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "selectiva próxima",
+            "locators_and_judgment": "núcleo47; constitución44: retorno expresivo, sin recompensa ni archivo exhaustivo",
+            "no_execution_or_material_observation": true
+          }
+        }
+      ],
+      "execution_use": "Se evalúa aparte en exercises.json. La correspondencia textual no acredita causalidad ni lectura efectiva.",
+      "blocking_loss_found": false,
+      "observed_textual_congruence": [
+        {
+          "exercise": "E01",
+          "response": "collection/evidence/exercises/E01-artistic-origin-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        }
+      ]
+    },
+    {
+      "id": "CE-F19",
+      "title": "Operación intelectual y distribución del trabajo",
+      "source": {
+        "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+        "lines": [
+          6,
+          22
+        ],
+        "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#L6-L22"
+      },
+      "source_identity_at_candidate": {
+        "bytes_identical": true,
+        "sha256": "80656b16355636caf4dde48f473d163ba029f6b48de39fb4ddeedf44a52519cf"
+      },
+      "preservation": "original conservado byte a byte frente a base",
+      "availability": "archivo presente y rutas declaradas a recurso profundo; resolución técnica global a cargo del auditor principal",
+      "intellectual_judgment": "P04 convierte externalización de memoria/comparación en elección sobre esfuerzo valioso; el ejemplo aprendizaje frente a consulta hace operativa la distinción. P06 focal conserva simultaneidad y comparabilidad.",
+      "nuance_and_losses": "No fija cifras de capacidad ni presupone que visibilidad sea reconocimiento. Las condiciones empíricas de estudios permanecen en fuente; no se usan como leyes universales.",
+      "direct_evidence": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "lines": [
+            30,
+            34
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L30-L34"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "lines": [
+            23,
+            33
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L23-L33"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            27,
+            31
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-conceptos-interfaz/SKILL.md#L27-L31"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            8,
+            16
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-conceptos-interfaz/references/constitution.md#L8-L16"
+        }
+      ],
+      "destinations": [
+        {
+          "specialization": "P01",
+          "declared_skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+          "declared_constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#medios",
+          "declared_question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-representacion",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Reconocer que externalizar memoria, búsqueda e inferencia puede producir una actividad nueva y cambiar el concepto.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa",
+            "locators_and_judgment": "núcleo39; constitución44: memoria/búsqueda/inferencia",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P02",
+          "declared_skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+          "declared_constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+          "declared_question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Externalizar búsqueda, memoria o inferencia para producir capacidad cognitiva nueva.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa",
+            "locators_and_judgment": "núcleo36; constitución65",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P04",
+          "declared_skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-agencia",
+          "declared_constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-esfuerzo",
+          "declared_question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-esfuerzo",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Distribuir memoria, búsqueda y comparación puede sostener la elaboración de criterios sin sustituir el juicio de la persona."
+        },
+        {
+          "specialization": "P05",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#modalidades",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+          "declared_question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Reconocer trabajo de comparación que una disposición exterioriza y una enumeración puede perder.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "selectiva próxima",
+            "locators_and_judgment": "constitución65: narrar todos valores puede perder tendencia; no toda topología",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P06",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#medio-de-pensamiento",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#trabajo-mental-y-topologia",
+          "declared_question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#trabajo-y-topologia",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Exterioriza memoria, comparación y seguimiento en relaciones estables; contempla simultaneidad útil y medio estático."
+        }
+      ],
+      "execution_use": "Se evalúa aparte en exercises.json. La correspondencia textual no acredita causalidad ni lectura efectiva.",
+      "blocking_loss_found": false,
+      "observed_textual_congruence": [
+        {
+          "exercise": "E02",
+          "response": "collection/evidence/exercises/E02-representation-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E04",
+          "response": "collection/evidence/exercises/E04-shared-agency-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E06",
+          "response": "collection/evidence/exercises/E06-computation-media-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E08",
+          "response": "collection/evidence/exercises/E08-delegated-decision-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        }
+      ]
+    },
+    {
+      "id": "CE-F20",
+      "title": "Topologías con operaciones y pérdidas distintas",
+      "source": {
+        "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+        "lines": [
+          25,
+          37
+        ],
+        "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#L25-L37"
+      },
+      "source_identity_at_candidate": {
+        "bytes_identical": true,
+        "sha256": "80656b16355636caf4dde48f473d163ba029f6b48de39fb4ddeedf44a52519cf"
+      },
+      "preservation": "original conservado byte a byte frente a base",
+      "availability": "archivo presente y rutas declaradas a recurso profundo; resolución técnica global a cargo del auditor principal",
+      "intellectual_judgment": "P03 permite perspectivas legítimas por tiempo, relación o actividad; P06 distingue matriz, red, árbol y secuencia por inferencias. Se preserva la posibilidad de una sola vista suficiente.",
+      "nuance_and_losses": "Las inferencias falsas de causalidad, pertenencia, proximidad y prioridad quedan próximas. No impone topología ganadora ni algoritmos concretos.",
+      "direct_evidence": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "lines": [
+            32,
+            36
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L32-L36"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "lines": [
+            27,
+            33
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L27-L33"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            27,
+            31
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-conceptos-interfaz/SKILL.md#L27-L31"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            10,
+            16
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-conceptos-interfaz/references/constitution.md#L10-L16"
+        }
+      ],
+      "destinations": [
+        {
+          "specialization": "P01",
+          "declared_skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+          "declared_constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#medios",
+          "declared_question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-representacion",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Examinar cómo matriz, árbol o red permiten o impiden pensar relaciones y alteran el valor posible.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa",
+            "locators_and_judgment": "núcleo39; constitución46",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P02",
+          "declared_skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+          "declared_constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+          "declared_question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Elegir topología por relaciones reales y actividad que debe permitir pensar.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "selectiva núcleo y desarrollo próximo",
+            "locators_and_judgment": "núcleo36 genérico; constitución67 topología y contraejemplo",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P03",
+          "declared_skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-ambitos",
+          "declared_constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-contextos",
+          "declared_question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-ambitos",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Perspectivas por tiempo, relación o actividad abren razonamientos diferentes sobre referentes reconocibles."
+        },
+        {
+          "specialization": "P06",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#medio-de-pensamiento",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#trabajo-mental-y-topologia",
+          "declared_question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#trabajo-y-topologia",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Compara topologías por inferencias: árbol, matriz, grafo y secuencia conservan relaciones y pérdidas diferentes."
+        }
+      ],
+      "execution_use": "Se evalúa aparte en exercises.json. La correspondencia textual no acredita causalidad ni lectura efectiva.",
+      "blocking_loss_found": false,
+      "observed_textual_congruence": [
+        {
+          "exercise": "E02",
+          "response": "collection/evidence/exercises/E02-representation-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E04",
+          "response": "collection/evidence/exercises/E04-shared-agency-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        }
+      ]
+    },
+    {
+      "id": "CE-F21",
+      "title": "Perspectiva, granularidad, canal y semántica",
+      "source": {
+        "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+        "lines": [
+          40,
+          56
+        ],
+        "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#L40-L56"
+      },
+      "source_identity_at_candidate": {
+        "bytes_identical": true,
+        "sha256": "80656b16355636caf4dde48f473d163ba029f6b48de39fb4ddeedf44a52519cf"
+      },
+      "preservation": "original conservado byte a byte frente a base",
+      "availability": "archivo presente y rutas declaradas a recurso profundo; resolución técnica global a cargo del auditor principal",
+      "intellectual_judgment": "P03/P04 sintetizan continuidad de razonamiento y actividad. P06 conserva explícitamente las cuatro distinciones de fuente y el ejemplo de promedio que oculta interrupción.",
+      "nuance_and_losses": "La selección por responsabilidad no equivale a pérdida global: referente, versión, permisos, denominador y agregación conservan desarrollo directo en P06.",
+      "direct_evidence": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "lines": [
+            23,
+            33
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L23-L33"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "lines": [
+            76,
+            78
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L76-L78"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "lines": [
+            105,
+            113
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L105-L113"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            36,
+            40
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-conceptos-interfaz/SKILL.md#L36-L40"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            21,
+            29
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-conceptos-interfaz/references/constitution.md#L21-L29"
+        }
+      ],
+      "destinations": [
+        {
+          "specialization": "P02",
+          "declared_skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+          "declared_constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+          "declared_question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Separar perspectiva, granularidad, modalidad e interpretación semántica al transformar representación.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo36; constitución69 conserva proyección/granularidad/modalidad/semántica",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P03",
+          "declared_skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-ambitos",
+          "declared_constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-contextos",
+          "declared_question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-ambitos",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Se distingue continuidad de identidad, información, razonamiento y expresión al transformar proyecciones y medios."
+        },
+        {
+          "specialization": "P04",
+          "declared_skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-medios",
+          "declared_constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-modalidades",
+          "declared_question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-medios",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Se examina qué significado y razonamiento se conserva en proyecciones y modalidades distintas."
+        },
+        {
+          "specialization": "P05",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#modalidades",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+          "declared_question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Conservar la pregunta y el referente al cambiar canal y granularidad.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "selectiva próxima",
+            "locators_and_judgment": "núcleo56–58; constitución63–67; preguntas36: problema/referente entre modalidades, no cuatro distinciones completas",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P06",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#identidad-pregunta-canal",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referente-y-transformacion",
+          "declared_question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#identidad-y-pregunta",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Mantiene cuatro decisiones: identidad/proyección, fenómeno/granularidad, pregunta/canal y semántica de datos."
+        },
+        {
+          "specialization": "P07",
+          "declared_skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#significado-y-medios",
+          "declared_constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#expresion-y-significado",
+          "declared_question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#significado-y-canal",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Relaciona canal y pregunta: una alternativa puede conservar acceso a consecuencias y organizar pensamiento de otra manera.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "selectiva próxima",
+            "locators_and_judgment": "núcleo60; constitución72: continuidad sensible al cambiar canal",
+            "no_execution_or_material_observation": true
+          }
+        }
+      ],
+      "execution_use": "Se evalúa aparte en exercises.json. La correspondencia textual no acredita causalidad ni lectura efectiva.",
+      "blocking_loss_found": false,
+      "observed_textual_congruence": [
+        {
+          "exercise": "E02",
+          "response": "collection/evidence/exercises/E02-representation-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E05",
+          "response": "collection/evidence/exercises/E05-continuity-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E06",
+          "response": "collection/evidence/exercises/E06-computation-media-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E08",
+          "response": "collection/evidence/exercises/E08-delegated-decision-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        }
+      ]
+    },
+    {
+      "id": "CE-F22",
+      "title": "Metáforas que expresan relaciones concretas",
+      "source": {
+        "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+        "lines": [
+          59,
+          73
+        ],
+        "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#L59-L73"
+      },
+      "source_identity_at_candidate": {
+        "bytes_identical": true,
+        "sha256": "80656b16355636caf4dde48f473d163ba029f6b48de39fb4ddeedf44a52519cf"
+      },
+      "preservation": "original conservado byte a byte frente a base",
+      "availability": "archivo presente y rutas declaradas a recurso profundo; resolución técnica global a cargo del auditor principal",
+      "intellectual_judgment": "El destino fuerte inspeccionado es P06: recipiente, habilitación conjunta y competencia expresan modelos distintos; texto e imagen pueden aportar información no redundante o tensión artística. P03 no lo declara como destino individual.",
+      "nuance_and_losses": "Conserva libertad de no usar metáfora y de una imagen con valor autónomo. Los desarrollos detallados de S024 quedan accesibles. Añadir cero K no ha eliminado su contenido generador.",
+      "direct_evidence": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            45,
+            49
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-conceptos-interfaz/SKILL.md#L45-L49"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            34,
+            42
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-conceptos-interfaz/references/constitution.md#L34-L42"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+          "lines": [
+            20,
+            24
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-conceptos-interfaz/references/questions.md#L20-L24"
+        }
+      ],
+      "destinations": [
+        {
+          "specialization": "P01",
+          "declared_skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+          "declared_constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#medios",
+          "declared_question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-representacion",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Examinar qué mundo y actividad propone una metáfora; permitir tensiones entre texto e imagen.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa",
+            "locators_and_judgment": "núcleo39; constitución48: metáfora propone mundo y actividad",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P02",
+          "declared_skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+          "declared_constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+          "declared_question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Examinar relaciones y promesas introducidas por una metáfora.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo36; constitución71 depósito/taller/conversación genera capacidades",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P06",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#semantica-y-capacidad",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#modelo-expresado-y-capacidad",
+          "declared_question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#forma-y-consecuencia",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Examina el modelo implícito de acumulación, habilitación o competencia; texto e imagen pueden contribuir relaciones diferentes."
+        }
+      ],
+      "execution_use": "Se evalúa aparte en exercises.json. La correspondencia textual no acredita causalidad ni lectura efectiva.",
+      "blocking_loss_found": false,
+      "observed_textual_congruence": [
+        {
+          "exercise": "E02",
+          "response": "collection/evidence/exercises/E02-representation-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        }
+      ]
+    },
+    {
+      "id": "EN01",
+      "title": "Continuidad como transformación de lectura",
+      "source": {
+        "path": "research/piece-08/35-intellectual-enrichments.md",
+        "lines": [
+          7,
+          29
+        ],
+        "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md#L7-L29"
+      },
+      "source_identity_at_candidate": {
+        "bytes_identical": true,
+        "sha256": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b"
+      },
+      "preservation": "original conservado byte a byte frente a base",
+      "availability": "archivo presente y rutas declaradas a recurso profundo; resolución técnica global a cargo del auditor principal",
+      "intellectual_judgment": "P03 organiza referente estable y encuentro variable; P04 permite revisión de una interpretación sin fijarla como identidad personal.",
+      "nuance_and_losses": "Separa fuente, interpretación, capacidad y compromiso. La continuidad no exige mejorar cada visita ni modificar permisos.",
+      "direct_evidence": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "lines": [
+            44,
+            46
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L44-L46"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "lines": [
+            47,
+            49
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L47-L49"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "lines": [
+            87,
+            99
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L87-L99"
+        }
+      ],
+      "destinations": [
+        {
+          "specialization": "P01",
+          "declared_skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+          "declared_constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#retorno",
+          "declared_question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-retorno",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Relacionar continuidad referencial y transformación sensible para concebir productos de retorno.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa",
+            "locators_and_judgment": "núcleo52; constitución59: identidad/continuidad sensible",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P02",
+          "declared_skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+          "declared_constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+          "declared_question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Concebir continuidad referencial y transformación del encuentro como relaciones que se afectan.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo34; constitución119",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P03",
+          "declared_skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+          "declared_constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-oportunidades",
+          "declared_question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-tiempo",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Un referente estable permite transformar el encuentro y la pregunta mediante contexto y memoria pertinente."
+        },
+        {
+          "specialization": "P04",
+          "declared_skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+          "declared_constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+          "declared_question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "El mismo referente puede permitir otra lectura cuando cambian contexto, pregunta o antecedentes pertinentes."
+        },
+        {
+          "specialization": "P05",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#generacion",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#referente",
+          "declared_question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#juzgar",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Acceso al retorno que cambia lectura mientras conserva fuente y permiso.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "acceso contextual",
+            "locators_and_judgment": "preguntas41; no caso integral propio",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P06",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#identidad-pregunta-canal",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referente-y-transformacion",
+          "declared_question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#identidad-y-pregunta",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Conserva fuente/referente y admite que retorno e historia cambien significado del encuentro.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "selectiva próxima",
+            "locators_and_judgment": "núcleo38; constitución29",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P07",
+          "declared_skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#tiempo-y-apertura",
+          "declared_constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#desarrollo-recontextualizacion-contrapunto",
+          "declared_question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#tiempo-y-lineas",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Relaciona identidad preservada, memoria de encuentro y transformación de significado al volver.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "selectiva próxima",
+            "locators_and_judgment": "núcleo47; constitución44",
+            "no_execution_or_material_observation": true
+          }
+        }
+      ],
+      "execution_use": "Se evalúa aparte en exercises.json. La correspondencia textual no acredita causalidad ni lectura efectiva.",
+      "blocking_loss_found": false,
+      "observed_textual_congruence": [
+        {
+          "exercise": "E01",
+          "response": "collection/evidence/exercises/E01-artistic-origin-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E02",
+          "response": "collection/evidence/exercises/E02-representation-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E05",
+          "response": "collection/evidence/exercises/E05-continuity-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        }
+      ]
+    },
+    {
+      "id": "EN02",
+      "title": "Propuesta compartida como material editable",
+      "source": {
+        "path": "research/piece-08/35-intellectual-enrichments.md",
+        "lines": [
+          31,
+          53
+        ],
+        "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md#L31-L53"
+      },
+      "source_identity_at_candidate": {
+        "bytes_identical": true,
+        "sha256": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b"
+      },
+      "preservation": "original conservado byte a byte frente a base",
+      "availability": "archivo presente y rutas declaradas a recurso profundo; resolución técnica global a cargo del auditor principal",
+      "intellectual_judgment": "P03 y P04 permiten respuestas materiales y versiones de propuestas, con comprensión/apoyo/compromiso distintos. La transformación de propuesta puede generar actividad antes de acuerdo.",
+      "nuance_and_losses": "En estos destinos la inversión computacional detallada queda más lejana; la dimensión organizativa y experiencial está plenamente desarrollada. No debe contarse cada destino como la totalidad de EN02.",
+      "direct_evidence": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "lines": [
+            71,
+            81
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L71-L81"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "lines": [
+            58,
+            62
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L58-L62"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "lines": [
+            73,
+            81
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L73-L81"
+        }
+      ],
+      "destinations": [
+        {
+          "specialization": "P01",
+          "declared_skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+          "declared_constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#autoria",
+          "declared_question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-autoria",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Concebir una propuesta compartida como material editable con dependencias.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "núcleo parcial y constitución sustantiva",
+            "locators_and_judgment": "núcleo43 parcial; constitución72 acuerdos como material editable",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P02",
+          "declared_skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#agencia",
+          "declared_constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+          "declared_question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Concebir propuesta manipulable que conserva dependencias y diferencia ensayo de versión comprometida.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo63; constitución121 manipular causas y dependencias",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P03",
+          "declared_skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+          "declared_constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-compartido",
+          "declared_question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-compartido",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Una propuesta compartida puede permanecer material editable mientras las respuestas conservan versión y alcance."
+        },
+        {
+          "specialization": "P04",
+          "declared_skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-participacion",
+          "declared_constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-cooperacion",
+          "declared_question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-cooperacion",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "La propuesta compartida puede transformarse materialmente mientras comprensión, apoyo y obligación mantienen alcance."
+        },
+        {
+          "specialization": "P05",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#compartida",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#mundo",
+          "declared_question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#conotros",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Relacionar operación editable con objeto y alcance de un acuerdo.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo49; constitución56–58",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P06",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referencias-y-compromisos",
+          "declared_question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#trabajo-compartido",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Convierte una propuesta conjunta en material editable con versiones y dependencias representables.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo67; constitución77–85: comprensión/apoyo/compromiso, paquete y versión",
+            "no_execution_or_material_observation": true
+          }
+        }
+      ],
+      "execution_use": "Se evalúa aparte en exercises.json. La correspondencia textual no acredita causalidad ni lectura efectiva.",
+      "blocking_loss_found": false,
+      "observed_textual_congruence": [
+        {
+          "exercise": "E04",
+          "response": "collection/evidence/exercises/E04-shared-agency-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        }
+      ]
+    },
+    {
+      "id": "EN03",
+      "title": "Trabajos diferentes con lo abierto",
+      "source": {
+        "path": "research/piece-08/35-intellectual-enrichments.md",
+        "lines": [
+          55,
+          82
+        ],
+        "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md#L55-L82"
+      },
+      "source_identity_at_candidate": {
+        "bytes_identical": true,
+        "sha256": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b"
+      },
+      "preservation": "original conservado byte a byte frente a base",
+      "availability": "archivo presente y rutas declaradas a recurso profundo; resolución técnica global a cargo del auditor principal",
+      "intellectual_judgment": "P03 distingue obra deliberadamente abierta de operación aún incompleta; P04 diferencia información, modelo, valores, compromiso e interpretación artística para permitir acciones distintas.",
+      "nuance_and_losses": "No impone taxonomía universal ni aplica propiedades de cálculo puro a efectos externos. La formulación en núcleo ya es generadora y la constitución concreta casos.",
+      "direct_evidence": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "lines": [
+            52,
+            56
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L52-L56"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "lines": [
+            55,
+            65
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L55-L65"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "lines": [
+            50,
+            52
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L50-L52"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "lines": [
+            55,
+            65
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L55-L65"
+        }
+      ],
+      "destinations": [
+        {
+          "specialization": "P01",
+          "declared_skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+          "declared_constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#retorno",
+          "declared_question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-retorno",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Distinguir cálculo incompleto, hipótesis incierta y apertura compositiva para decidir qué trabajo produce cada una.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "núcleo parcial y constitución sustantiva",
+            "locators_and_judgment": "núcleo52/54 parcial; constitución61",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P02",
+          "declared_skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#operaciones",
+          "declared_constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+          "declared_question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Dar tratamiento distinto a regla ausente, estimación, interpretación, permiso y apertura artística.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo47/74; constitución123 cinco aperturas",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P03",
+          "declared_skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+          "declared_constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-trabajo",
+          "declared_question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-trabajo",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Diferenciar decisión pendiente, construcción incompleta y apertura artística permite dar lugar a trabajos y ámbitos distintos."
+        },
+        {
+          "specialization": "P04",
+          "declared_skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-aprendizaje",
+          "declared_constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-abierto",
+          "declared_question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-abierto",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Distinguir formas de apertura permite aprender, ensayar, cuestionar o contemplar de maneras diferentes."
+        },
+        {
+          "specialization": "P05",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#consecuencia",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#construccion",
+          "declared_question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#construir",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Reconocer distinta acción posible con regla ausente, incertidumbre y apertura.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "selectiva próxima",
+            "locators_and_judgment": "núcleo37; constitución45/76",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P06",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#modelos-y-aperturas",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#construcciones-y-libertades",
+          "declared_question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#formas-de-apertura",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Distingue hueco, dato desconocido, incompatibilidad, variación, interpretación y compromiso como fuentes de trabajos diferentes.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo58; constitución70–72",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P07",
+          "declared_skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#desarrollo-compartido",
+          "declared_constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#campos-abiertos",
+          "declared_question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#aperturas-distintas",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Mantiene trabajos diferentes para apertura artística, hueco, dato incierto, incompatibilidad y compromiso pendiente.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo78; constitución57; preguntas34–38",
+            "no_execution_or_material_observation": true
+          }
+        }
+      ],
+      "execution_use": "Se evalúa aparte en exercises.json. La correspondencia textual no acredita causalidad ni lectura efectiva.",
+      "blocking_loss_found": false,
+      "observed_textual_congruence": [
+        {
+          "exercise": "E02",
+          "response": "collection/evidence/exercises/E02-representation-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E04",
+          "response": "collection/evidence/exercises/E04-shared-agency-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E05",
+          "response": "collection/evidence/exercises/E05-continuity-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E06",
+          "response": "collection/evidence/exercises/E06-computation-media-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        }
+      ]
+    },
+    {
+      "id": "EN06",
+      "title": "Representación que hace discutible la decisión que organiza",
+      "source": {
+        "path": "research/piece-08/35-intellectual-enrichments.md",
+        "lines": [
+          130,
+          152
+        ],
+        "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md#L130-L152"
+      },
+      "source_identity_at_candidate": {
+        "bytes_identical": true,
+        "sha256": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b"
+      },
+      "preservation": "original conservado byte a byte frente a base",
+      "availability": "archivo presente y rutas declaradas a recurso profundo; resolución técnica global a cargo del auditor principal",
+      "intellectual_judgment": "P03 incorpora principalmente cambio de papel y autoridad del artefacto; P04 permite discutir modelos, valores y resultados. Su núcleo solo no desarrolla toda comparación entre familias de explicaciones.",
+      "nuance_and_losses": "Incorporación selectiva: límites más próximos que algunos mecanismos; constitución y preguntas facilitan profundizar. No se confunde transparencia con legitimidad ni parámetro con estructura.",
+      "direct_evidence": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "lines": [
+            36,
+            36
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L36-L36"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "lines": [
+            73,
+            81
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L73-L81"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "lines": [
+            50,
+            52
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L50-L52"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "lines": [
+            55,
+            65
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L55-L65"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "lines": [
+            29,
+            45
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L29-L45"
+        }
+      ],
+      "destinations": [
+        {
+          "specialization": "P01",
+          "declared_skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+          "declared_constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#medios",
+          "declared_question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-representacion",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Concebir representación que haga discutibles supuestos, estructura y papel de una decisión.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "selectiva, papel institucional débil",
+            "locators_and_judgment": "núcleo43; constitución50 principalmente modelo y supuestos",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P02",
+          "declared_skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#conocimiento",
+          "declared_constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+          "declared_question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Hacer discutibles resultados, supuestos, estructura y papel mediador de una representación.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo54/61; constitución129 resultados/supuestos/estructura/papel social",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P03",
+          "declared_skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-ambitos",
+          "declared_constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-compartido",
+          "declared_question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-compartido",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Un artefacto que pasa de explorar a organizar decisiones necesita un cambio de papel reconocible y autorizado."
+        },
+        {
+          "specialization": "P04",
+          "declared_skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-aprendizaje",
+          "declared_constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-abierto",
+          "declared_question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-abierto",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "La persona puede discutir el modelo, la propuesta y el papel organizador del artefacto que sustenta una decisión."
+        },
+        {
+          "specialization": "P05",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#compartida",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#mundo",
+          "declared_question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#conotros",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Hacer examinable el papel organizador de la representación.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "selectiva próxima",
+            "locators_and_judgment": "núcleo49; constitución56 geometría no produce acuerdo justo",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P06",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#modelos-y-aperturas",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#evidencia-y-argumento",
+          "declared_question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#evidencia-modelo-decision",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Permite cuestionar resultado, explicación, valor y autoridad mediante una representación discutible.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo54–56; constitución47–57 y77–85: supuesto/argumento/autoridad",
+            "no_execution_or_material_observation": true
+          }
+        }
+      ],
+      "execution_use": "Se evalúa aparte en exercises.json. La correspondencia textual no acredita causalidad ni lectura efectiva.",
+      "blocking_loss_found": false,
+      "observed_textual_congruence": [
+        {
+          "exercise": "E04",
+          "response": "collection/evidence/exercises/E04-shared-agency-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        }
+      ]
+    },
+    {
+      "id": "EN08",
+      "title": "Tres continuidades al cambiar de medio",
+      "source": {
+        "path": "research/piece-08/35-intellectual-enrichments.md",
+        "lines": [
+          178,
+          200
+        ],
+        "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md#L178-L200"
+      },
+      "source_identity_at_candidate": {
+        "bytes_identical": true,
+        "sha256": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b"
+      },
+      "preservation": "original conservado byte a byte frente a base",
+      "availability": "archivo presente y rutas declaradas a recurso profundo; resolución técnica global a cargo del auditor principal",
+      "intellectual_judgment": "Acción, razonamiento y expresión están distinguidos en ambos núcleos. P04 desarrolla trayectoria gestual, composición por posiciones y nuevos valores del medio alternativo.",
+      "nuance_and_losses": "No equivalencia sensible automática, no inferioridad automática del medio alternativo ni accesibilidad certificada. Tipografía y geometría de realización permanecen fuera del desarrollo de P03/P04 por alcance.",
+      "direct_evidence": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "lines": [
+            25,
+            33
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L25-L33"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "lines": [
+            76,
+            78
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L76-L78"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "lines": [
+            105,
+            113
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L105-L113"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            40,
+            40
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-conceptos-interfaz/SKILL.md#L40-L40"
+        }
+      ],
+      "destinations": [
+        {
+          "specialization": "P01",
+          "declared_skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+          "declared_constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#medios",
+          "declared_question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Reconocer que cambiar de medio puede conservar una pregunta y abrir otra experiencia.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo54; constitución52/85",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P02",
+          "declared_skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+          "declared_constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+          "declared_question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Concebir traducción entre modalidades por actividad y razonamiento que debe conservar.",
+          "corroboration": {
+            "actor": "audit_p01_p02",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo25; constitución133",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P03",
+          "declared_skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-ambitos",
+          "declared_constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-contextos",
+          "declared_question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-ambitos",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Cambiar medio puede conservar una pregunta y originar otra actividad, distinguiendo acción, razonamiento y expresión."
+        },
+        {
+          "specialization": "P04",
+          "declared_skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-medios",
+          "declared_constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-modalidades",
+          "declared_question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-medios",
+          "audit_scope": "lectura directa de destinos por este analista",
+          "declared_contribution": "Otro medio puede conservar una pregunta o capacidad y originar una experiencia distinta con valor propio."
+        },
+        {
+          "specialization": "P05",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#modalidades",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+          "declared_question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Distinguir continuidad de acción, razonamiento y expresión.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo56–58; constitución63–67",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P06",
+          "declared_skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#identidad-pregunta-canal",
+          "declared_constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referente-y-transformacion",
+          "declared_question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#identidad-y-pregunta",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Separa continuidad de acción, pensamiento y expresión al concebir otro medio.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo36–40; constitución21–29",
+            "no_execution_or_material_observation": true
+          }
+        },
+        {
+          "specialization": "P07",
+          "declared_skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#significado-y-medios",
+          "declared_constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#expresion-y-significado",
+          "declared_question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#significado-y-canal",
+          "audit_scope": "corroboración textual por analista de ese paquete, lectura directa reportada",
+          "declared_contribution": "Separa continuidades de acción, pensamiento y expresión para que otro medio tenga agencia y calidad propia.",
+          "corroboration": {
+            "actor": "audit_p05_p06_p07",
+            "incorporation_level": "directa con desarrollo próximo",
+            "locators_and_judgment": "núcleo60; constitución72",
+            "no_execution_or_material_observation": true
+          }
+        }
+      ],
+      "execution_use": "Se evalúa aparte en exercises.json. La correspondencia textual no acredita causalidad ni lectura efectiva.",
+      "blocking_loss_found": false,
+      "observed_textual_congruence": [
+        {
+          "exercise": "E01",
+          "response": "collection/evidence/exercises/E01-artistic-origin-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E02",
+          "response": "collection/evidence/exercises/E02-representation-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        },
+        {
+          "exercise": "E06",
+          "response": "collection/evidence/exercises/E06-computation-media-response.md",
+          "claim": "Respuesta conservada muestra relación congruente; la lectura es autodeclarada y no se atribuye causalidad."
+        }
+      ]
+    }
+  ]
+}

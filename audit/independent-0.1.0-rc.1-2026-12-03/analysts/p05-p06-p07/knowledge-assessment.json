@@ -1,0 +1,2394 @@
+{
+  "metadata": {
+    "analyst": "/root/audit_p05_p06_p07",
+    "candidate": "VALIRIS CE 0.1.0-rc.1",
+    "source_root": "/workspace/scratch/55235b97f453/valiris-source",
+    "candidate_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+    "historical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+    "date": "2026-12-03",
+    "scope": "P05, P06, P07; catorce elementos patrimoniales asignados; no dictamen global",
+    "no_new_material_observation": true,
+    "no_execution_exercises_by_this_analyst": true
+  },
+  "expected_ids": [
+    "CE-A01",
+    "CE-A02",
+    "CE-A03",
+    "CE-A04",
+    "CE-A05",
+    "CE-A06",
+    "CE-A07",
+    "CE-A08",
+    "CE-A09",
+    "CE-A10",
+    "EN04",
+    "EN05",
+    "EN07",
+    "ATLAS"
+  ],
+  "number_of_elements": 14,
+  "distance_legend": {
+    "sustantiva próxima": "Mecanismo y límite reconocibles sin salir de núcleo/constitución; no significa eficacia observada.",
+    "selectiva": "Se desarrolla una relación pertinente a la especialización; otras dimensiones quedan en el canon.",
+    "acceso": "Ruta pertinente preservada, sin desarrollo equivalente de toda la unidad.",
+    "corroboración": "Evaluación ajena identificada; no se suma a la cobertura de lectura propia."
+  },
+  "records": [
+    {
+      "id": "CE-A01",
+      "fuente": {
+        "path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+        "lines": [
+          11,
+          39
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "66d46a7956c50a906b1e38f706518442ef6a48f43cb665f4779d57d846771483",
+        "sha256_original": "66d46a7956c50a906b1e38f706518442ef6a48f43cb665f4779d57d846771483"
+      },
+      "relacion_intelectual_evaluada": "Práctica situada, transferencia de propiedad dinámica y transformación de una relación observada abren orígenes diferentes.",
+      "matices_y_limites_clave": "No convertir sector en estética ni analogía en identidad de efectos.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Relación observada como germen; tres aperturas desarrolladas.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                48,
+                48
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                77,
+                77
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/questions.md",
+              "lines": [
+                64,
+                64
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#origen-y-materia",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#origen-transformacion-materia",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#origen-material"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "El núcleo distingue fuentes de invención y hace que la materia transforme intención; la constitución desarrolla el caso de huellas. Es elaboración de un ejemplo heredado, no observación material nueva ni demostración de originalidad distante.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                27,
+                31
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                8,
+                18
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                5,
+                9
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "CE-A02",
+      "fuente": {
+        "path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+        "lines": [
+          43,
+          73
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "66d46a7956c50a906b1e38f706518442ef6a48f43cb665f4779d57d846771483",
+        "sha256_original": "66d46a7956c50a906b1e38f706518442ef6a48f43cb665f4779d57d846771483"
+      },
+      "relacion_intelectual_evaluada": "La materia puede cambiar la intención; estudio controlado y transformación conjunta tienen fines diferentes.",
+      "matices_y_limites_clave": "No atribuir una causa aislada cuando cambian varias propiedades; hipótesis escrita no es muestra observada.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Materia cambia intención; constitución elabora Matisse/Kentridge con límites de observación.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                50,
+                50
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                79,
+                79
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P02",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+            "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+            "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "indicio en núcleo; desarrollo cercano",
+          "evaluacion": "Excepción expresiva en núcleo; constitución desarrolla transformación material y singularidad.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+              "lines": [
+                74,
+                74
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+              "lines": [
+                127,
+                127
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#origen-y-materia",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#origen-transformacion-materia",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#origen-material"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "El núcleo distingue fuentes de invención y hace que la materia transforme intención; la constitución desarrolla el caso de huellas. Es elaboración de un ejemplo heredado, no observación material nueva ni demostración de originalidad distante.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                27,
+                31
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                8,
+                18
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                5,
+                9
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "CE-A03",
+      "fuente": {
+        "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+        "lines": [
+          11,
+          41
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "6039c2764237a9f0bdc331b5e4d69440c0ff915cb9a5fa1e7ef12648f819e673",
+        "sha256_original": "6039c2764237a9f0bdc331b5e4d69440c0ff915cb9a5fa1e7ef12648f819e673"
+      },
+      "relacion_intelectual_evaluada": "Distinguir referencia que inspira, evidencia material, modelo técnico y autoridad de una dirección.",
+      "matices_y_limites_clave": "Sin original o versión previa no inferir fidelidad, evolución ni originalidad; calidad y licencia son distintas.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#juicio",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-eleccion"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Distingue inspiración, precedente, evidencia y autoridad; juicio situado.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                48,
+                48
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                59,
+                65
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                90,
+                90
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#referencias-materiales",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#mirar-y-atribuir"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Los papeles y autoridad de una referencia se distinguen en núcleo, no sólo en enlaces; constitución y preguntas recuperan casos y condiciones de comparación.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                65,
+                67
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                79,
+                95
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                48,
+                53
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "CE-A04",
+      "fuente": {
+        "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+        "lines": [
+          11,
+          41
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8",
+        "sha256_original": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8"
+      },
+      "relacion_intelectual_evaluada": "Gramática de relaciones; parentesco entre manifestaciones, continuidad entre situaciones y reconocimiento humano son distintos.",
+      "matices_y_limites_clave": "Hibridación y excepciones posibles; genealogía técnica o símbolo repetido no acreditan reconocimiento.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P04",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+            "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+            "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva selectiva",
+          "evaluacion": "Carácter e intensidad variable según situación, conservando identidad.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+              "lines": [
+                70,
+                70
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+              "lines": [
+                93,
+                93
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#componer-caracter",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#gramatica-atencion",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#parentesco-atencion"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Gramática, tres problemas de identidad, intensidad, autoridad expresiva y organización de atención permiten concebir relaciones. Exuberancia, convención e hibridación siguen abiertas; no se convierten en reglas universales.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                36,
+                40
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                23,
+                31
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                12,
+                18
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "CE-A05",
+      "fuente": {
+        "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+        "lines": [
+          45,
+          81
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8",
+        "sha256_original": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8"
+      },
+      "relacion_intelectual_evaluada": "Autoridad expresiva, intensidad y organización de atención son variables distintas de composición.",
+      "matices_y_limites_clave": "No universalizar sobriedad, protagonismo único, contraste o regla de armonía; los recursos artesanales no son leyes.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#componer-caracter",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#gramatica-atencion",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#parentesco-atencion"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Gramática, tres problemas de identidad, intensidad, autoridad expresiva y organización de atención permiten concebir relaciones. Exuberancia, convención e hibridación siguen abiertas; no se convierten en reglas universales.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                36,
+                40
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                23,
+                31
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                12,
+                18
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "CE-A06",
+      "fuente": {
+        "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+        "lines": [
+          85,
+          117
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8",
+        "sha256_original": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8"
+      },
+      "relacion_intelectual_evaluada": "Desarrollo, recontextualización y contrapunto producen relaciones temporales diferentes.",
+      "matices_y_limites_clave": "No imponer arco, clímax o variación; simultaneidad no basta para contrapunto; analogía musical no acredita efecto visual.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Diferencia tres mecanismos temporales; sin ejemplo material nuevo.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                52,
+                52
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                81,
+                81
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P03",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+            "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-sensible",
+            "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-sensible"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Desarrollo/recontextualización/contrapunto como organización, no arco obligatorio.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+              "lines": [
+                46,
+                46
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+              "lines": [
+                85,
+                95
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P04",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+            "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+            "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva selectiva",
+          "evaluacion": "Desarrollo temporal experiencial con límites de transferencia.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+              "lines": [
+                70,
+                70
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+              "lines": [
+                93,
+                99
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P05",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#generacion",
+            "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+            "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+            "layers": "B"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "acceso con afinidad selectiva",
+          "evaluacion": "El núcleo abre ritmo/pausa y otras temporalidades desde P07, y la constitución trata trayectorias y medios. No desarrolla por sí mismo la tríada desarrollo/recontextualización/contrapunto. El canon sigue accesible; no contar como incorporación equivalente a P07.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+              "lines": [
+                63,
+                65
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+              "lines": [
+                63,
+                67
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+              "lines": [
+                36,
+                36
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#tiempo-y-apertura",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#desarrollo-recontextualizacion-contrapunto",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#tiempo-y-lineas"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Desarrollo, recontextualización y contrapunto tienen mecanismos distintos, un ejemplo armónico y contracasos de fusión/quietud. La analogía conserva límites de medio y no atribuye escucha.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                45,
+                47
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                36,
+                46
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                21,
+                27
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "CE-A07",
+      "fuente": {
+        "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+        "lines": [
+          121,
+          147
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8",
+        "sha256_original": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8"
+      },
+      "relacion_intelectual_evaluada": "Distinguir generación de candidatos de un campo abierto que forma parte de la obra; autoría sobre dependencias y libertades.",
+      "matices_y_limites_clave": "Reglas coherentes no garantizan calidad de encuentros; obra fija, contemplación y duración breve legítimas.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Campo de realizaciones, invariantes/variación y juicio.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                52,
+                52
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                83,
+                83
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/questions.md",
+              "lines": [
+                64,
+                68
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P02",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+            "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+            "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Regla no garantiza interés; constitución separa dos juicios.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+              "lines": [
+                74,
+                74
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+              "lines": [
+                125,
+                125
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P03",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+            "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-sensible",
+            "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-sensible"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Campo de encuentros distinto de calidad; orden fijo y duración libre conservados.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+              "lines": [
+                46,
+                46
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+              "lines": [
+                89,
+                93
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P04",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+            "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+            "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva selectiva",
+          "evaluacion": "Apertura de encuentros no impone permanencia o variación; límites experienciales.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+              "lines": [
+                70,
+                70
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+              "lines": [
+                93,
+                99
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#tiempo-y-apertura",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#campos-abiertos",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#autoria-abierta"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Distingue candidatos seleccionados y obra variable, autoría de libertades, regla válida y encuentro valioso. Conserva obra fija, contemplación y duración libre. Dos juicios diferentes están explícitos.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                49,
+                51
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                76,
+                76
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                51,
+                61
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                30,
+                38
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "CE-A08",
+      "fuente": {
+        "path": "research/piece-08/consolidated/creative/expresion-significado.md",
+        "lines": [
+          11,
+          53
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "44fc64a6cb0f23dee8be65cb0471399a1a1ab7dc798d36e9d1a6f6bcd7267dc1",
+        "sha256_original": "44fc64a6cb0f23dee8be65cb0471399a1a1ab7dc798d36e9d1a6f6bcd7267dc1"
+      },
+      "relacion_intelectual_evaluada": "Apertura expresiva y precisión operativa pueden coexistir; tiempo, voz y medio conservan significados propios.",
+      "matices_y_limites_clave": "No falsear estado, duración, emoción o actividad; traducción de canal no garantiza equivalencia sensible.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Ambigüedad expresiva frente a efectos operativos.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                54,
+                54
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                85,
+                85
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P02",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+            "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+            "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Apertura y traducción preservan efectos; canal distinto no equivale a cualidad sensible.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+              "lines": [
+                74,
+                74
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+              "lines": [
+                133,
+                133
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P04",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-consecuencias",
+            "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-efectos",
+            "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-efectos"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Apertura artística y hechos; cambio de medio/afecto sin equivalencia automática.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+              "lines": [
+                42,
+                42
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+              "lines": [
+                47,
+                49
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+              "lines": [
+                107,
+                113
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P05",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#modalidades",
+            "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+            "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+            "layers": "A/B"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "incorporación selectiva próxima",
+          "evaluacion": "Desarrolla continuidad de acción, pensamiento y expresión y preserva verdad de compromisos; transcripción/timbre y lista/tendencia son contracasos concretos. No reproduce toda la amplitud artística de voz/ambigüedad.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+              "lines": [
+                42,
+                44
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+              "lines": [
+                56,
+                58
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+              "lines": [
+                63,
+                67
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+              "lines": [
+                36,
+                36
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        },
+        {
+          "specialization": "P06",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#semantica-y-capacidad",
+            "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#modelo-expresado-y-capacidad",
+            "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#forma-y-consecuencia"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima según responsabilidad",
+          "evaluacion": "La forma puede tener valor artístico propio; cuando declara estado, acción o relación no puede insinuar capacidad inexistente. La apertura de imagen no se reduce a representación de datos.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+              "lines": [
+                38,
+                49
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+              "lines": [
+                34,
+                42
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+              "lines": [
+                20,
+                25
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#significado-y-medios",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#expresion-y-significado",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#significado-y-canal"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Apertura expresiva precisa y verdad de guardar/enviar/borrar se sostienen juntas. Trata voz, tiempo real, estado de reposo y traducción de canal sin equivalencia sensible o cultural universal.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                56,
+                60
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                66,
+                74
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                41,
+                45
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "CE-A09",
+      "fuente": {
+        "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+        "lines": [
+          45,
+          87
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "6039c2764237a9f0bdc331b5e4d69440c0ff915cb9a5fa1e7ef12648f819e673",
+        "sha256_original": "6039c2764237a9f0bdc331b5e4d69440c0ff915cb9a5fa1e7ef12648f819e673"
+      },
+      "relacion_intelectual_evaluada": "Distinguir defecto, intención no sostenida y elección entre alternativas logradas; razones situadas y pérdidas.",
+      "matices_y_limites_clave": "No puntuación universal; versiones posteriores no son mejores por ser posteriores; comparabilidad condicionada.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#juicio",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-eleccion"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Preferencia situada y clases de juicio preservadas.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                59,
+                65
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                92,
+                92
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#juicio-transferencia",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#juicio-y-transferencia"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Tres clases de juicio y comparabilidad material están en núcleo/constitución; reconoce intuición y preferencia legítima sin acreditarlas como recepción.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                69,
+                71
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                87,
+                89
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                100,
+                110
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                56,
+                60
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "CE-A10",
+      "fuente": {
+        "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+        "lines": [
+          91,
+          127
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "6039c2764237a9f0bdc331b5e4d69440c0ff915cb9a5fa1e7ef12648f819e673",
+        "sha256_original": "6039c2764237a9f0bdc331b5e4d69440c0ff915cb9a5fa1e7ef12648f819e673"
+      },
+      "relacion_intelectual_evaluada": "Investigar genericidad como intercambiabilidad en relación con objeto; crítica también de fórmulas de singularidad.",
+      "matices_y_limites_clave": "Frecuencia y rareza no prueban calidad u originalidad; detectores y prohibiciones de estilos no deciden.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#juicio",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-eleccion"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Segunda genericidad y pertinencia, sin premio automático de novedad.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                63,
+                63
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                96,
+                96
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#juicio-transferencia",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#juicio-y-transferencia"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "La crítica depende de relación forma/objeto y detecta segunda genericidad; conserva aportes S013/S014 aunque no den K numeradas. No prescribe un repertorio de estilos prohibidos.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                71,
+                71
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                106,
+                110
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                56,
+                60
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "EN04",
+      "fuente": {
+        "path": "research/piece-08/35-intellectual-enrichments.md",
+        "lines": [
+          84,
+          104
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b",
+        "sha256_original": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b"
+      },
+      "relacion_intelectual_evaluada": "Componer encuentros exige un juicio de elegibilidad y otro de cualidad sensible.",
+      "matices_y_limites_clave": "Regla cumplida no belleza; apertura temporal no superioridad; libertad temporal no debe reservar valor al final obligatorio.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#retorno",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-retorno"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Dos juicios: posibilidad de encuentro y carácter sensible.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                52,
+                52
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                63,
+                63
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P02",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+            "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+            "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Diferencia elegibilidad y calidad sensible.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+              "lines": [
+                74,
+                74
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+              "lines": [
+                125,
+                125
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P03",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+            "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-sensible",
+            "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-sensible"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Reglas de encuentro no garantizan composición; forma fija legítima.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+              "lines": [
+                46,
+                46
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+              "lines": [
+                89,
+                95
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P04",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+            "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+            "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Posibilidad funcional y cualidad experiencial/sensible reciben juicios distintos.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+              "lines": [
+                70,
+                70
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+              "lines": [
+                93,
+                99
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#tiempo-y-apertura",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#campos-abiertos",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#autoria-abierta"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Distingue candidatos seleccionados y obra variable, autoría de libertades, regla válida y encuentro valioso. Conserva obra fija, contemplación y duración libre. Dos juicios diferentes están explícitos.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                49,
+                51
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                76,
+                76
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                51,
+                61
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                30,
+                38
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "EN05",
+      "fuente": {
+        "path": "research/piece-08/35-intellectual-enrichments.md",
+        "lines": [
+          106,
+          128
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b",
+        "sha256_original": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b"
+      },
+      "relacion_intelectual_evaluada": "Obra singular, nueva operación e instrumento o práctica adoptados son transformaciones diferentes.",
+      "matices_y_limites_clave": "No imponer generalización, adopción, derechos sobre materiales o mantenimiento; conservar singularidad y excepciones.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#autoria",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-autoria"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Separa obra, operación y práctica adoptada.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                41,
+                41
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                68,
+                70
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P02",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#operaciones",
+            "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+            "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Obra/operación/práctica; singularidad no obliga a generalizar.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+              "lines": [
+                47,
+                47
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+              "lines": [
+                65,
+                65
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+              "lines": [
+                127,
+                127
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P03",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+            "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-trabajo",
+            "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-trabajo"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Obra/instrumento, singularidad y generalización no universal.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+              "lines": [
+                52,
+                52
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+              "lines": [
+                55,
+                65
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P04",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-participacion",
+            "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-cooperacion",
+            "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-cooperacion"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva selectiva",
+          "evaluacion": "Participación ocasional, ensayo, adopción y mantenimiento no son equivalentes.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+              "lines": [
+                62,
+                62
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+              "lines": [
+                79,
+                81
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P05",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#consecuencia",
+            "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#construccion",
+            "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#construir",
+            "layers": "A/B"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "incorporación selectiva próxima",
+          "evaluacion": "Construcción→operación exige entradas/dependencias; singularidad puede merecer conservarse. La parte de práctica comunitaria está menos desarrollada que la creación del instrumento y depende de otros accesos.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+              "lines": [
+                37,
+                37
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+              "lines": [
+                43,
+                47
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+              "lines": [
+                76,
+                76
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+              "lines": [
+                24,
+                26
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        },
+        {
+          "specialization": "P06",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+            "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#construcciones-y-libertades",
+            "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#construccion-editable"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima según responsabilidad",
+          "evaluacion": "La construcción editable permite nueva operación sin confundir plantilla; herramienta local no impone adopción, derechos ni mantenimiento. El medio puede hacer visibles esas decisiones.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+              "lines": [
+                65,
+                67
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+              "lines": [
+                62,
+                72
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+              "lines": [
+                77,
+                85
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+              "lines": [
+                34,
+                39
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#desarrollo-compartido",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#campos-abiertos",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#autoria-abierta"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Una obra puede ampliar instrumento, conservando singularidad, excepciones y posibles pérdidas. La comunidad no es etapa obligatoria ni apropiación de derechos.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                78,
+                80
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                51,
+                61
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                30,
+                38
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "EN07",
+      "fuente": {
+        "path": "research/piece-08/35-intellectual-enrichments.md",
+        "lines": [
+          154,
+          176
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b",
+        "sha256_original": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b"
+      },
+      "relacion_intelectual_evaluada": "Una relación de una alternativa descartada puede enriquecer otra si se comprenden sus dependencias.",
+      "matices_y_limites_clave": "No sumar mejores rasgos de conjuntos incompatibles; puede haber virtudes inseparables y pérdida aceptada.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#juicio",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-eleccion"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Transferir virtud relacional sin mezclar direcciones.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                65,
+                65
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                94,
+                94
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P02",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+            "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+            "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "breve en núcleo; desarrollo cercano",
+          "evaluacion": "Núcleo genérico de crítica/conservación; constitución sí desarrolla transferencia relacional.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+              "lines": [
+                74,
+                74
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+              "lines": [
+                131,
+                131
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P03",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-concepcion",
+            "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-juicio",
+            "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-juicio"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Transferir relación sólo con dependencias y pérdida aceptada.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+              "lines": [
+                64,
+                64
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+              "lines": [
+                105,
+                105
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P04",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+            "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-criterio",
+            "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-criterio"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Transferir relación experiencial con condiciones; aceptar pérdida.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+              "lines": [
+                86,
+                86
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+              "lines": [
+                121,
+                121
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P05",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#suficiencia",
+            "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#juicio",
+            "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#juzgar",
+            "layers": "B"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "incorporación breve con dependencia de profundización",
+          "evaluacion": "Aprender de otra alternativa sin sumar controles y conservar la decisión vigente está cerca. El examen específico de separabilidad/dependencias de la virtud reside sobre todo en la fuente; no equiparar con P06/P07.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+              "lines": [
+                70,
+                74
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+              "lines": [
+                72,
+                76
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+              "lines": [
+                39,
+                41
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        },
+        {
+          "specialization": "P06",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#concepcion-y-juicio",
+            "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#juicio-y-continuidad-creativa",
+            "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#juicio-y-virtudes"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Transferir virtud exige comprender dependencias, no mezclar para evitar elegir; la constitución desarrolla pérdida aceptada y condiciones de conjunto.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+              "lines": [
+                74,
+                76
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+              "lines": [
+                90,
+                98
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+              "lines": [
+                54,
+                60
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#juicio-transferencia",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#juicio-y-transferencia"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "sustantiva próxima",
+          "evaluacion": "Distingue relación transferible y rasgo superficial; no mezcla obligatoria y acepta pérdida de virtud inseparable. La crítica puede incluso cambiar intención.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                69,
+                69
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                100,
+                110
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                56,
+                60
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    },
+    {
+      "id": "ATLAS",
+      "fuente": {
+        "path": "research/piece-08/consolidated/creative/atlas-materiales.md",
+        "lines": [
+          1,
+          180
+        ],
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+      },
+      "conservacion_canonica": {
+        "identidad_binaria_con_base": true,
+        "original_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "sha256_actual": "adbbbd2087d7ff9b87ea8a45919424dd61a7c18fd416157e21eec8c615f86c4c",
+        "sha256_original": "adbbbd2087d7ff9b87ea8a45919424dd61a7c18fd416157e21eec8c615f86c4c"
+      },
+      "relacion_intelectual_evaluada": "Acceso a materiales y observaciones históricas con propiedades, decisiones, procedencia y límites de observación.",
+      "matices_y_limites_clave": "Leer síntesis no es nueva inspección; S011 sin original/V1; S015 cambia dimensiones/contenido; S023 uso personal no comercial; C003 sin escucha; C007 parcial.",
+      "dictamen_de_conservacion": "La fuente canónica permanece íntegra; esa conservación no acredita por sí sola incorporación al comportamiento.",
+      "destinos": [
+        {
+          "specialization": "P01",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+            "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+            "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "acceso en núcleo; síntesis cercana",
+          "evaluacion": "Núcleo disciplina observación; constitución desarrolla Matisse/LeWitt y límites, sin incorporar atlas completo.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+              "lines": [
+                50,
+                50
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+              "lines": [
+                79,
+                83
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-concepto-creativo/references/questions.md",
+              "lines": [
+                66,
+                66
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P02",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+            "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+            "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces"
+          },
+          "evaluador": "/root/audit_p01_p02",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "acceso en núcleo; síntesis cercana breve",
+          "evaluacion": "No casos concretos en núcleo; constitución Matisse/LeWitt y límites, preguntas como acceso.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+              "lines": [
+                74,
+                74
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+              "lines": [
+                135,
+                135
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+              "lines": [
+                87,
+                87
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P03",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+            "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-sensible",
+            "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-sensible"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "síntesis cercana y acceso profundo",
+          "evaluacion": "Kentridge operación, Matisse conjunto cambiado, LeWitt obras distintas/reglas no calidad; límites materiales explícitos.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+              "lines": [
+                89,
+                95
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+              "lines": [
+                53,
+                53
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P04",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+            "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+            "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo"
+          },
+          "evaluador": "/root/audit_p03_p04",
+          "base_de_evaluacion": "corroboración comunicada por analista que leyó íntegro el paquete; no lectura propia de este analista",
+          "grado_de_incorporacion": "síntesis cercana y acceso profundo",
+          "evaluacion": "Relaciones temporales de C007 y afecto distinto de S023; no observación nueva.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+              "lines": [
+                97,
+                99
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+              "lines": [
+                111,
+                113
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+              "lines": [
+                53,
+                53
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+              "lines": [
+                61,
+                61
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no atribuida; sin inspección material nueva en esta corroboración"
+        },
+        {
+          "specialization": "P05",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#generacion",
+            "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+            "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+            "layers": "B/D"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "acceso material distante",
+          "evaluacion": "No hay análisis próximo de Matisse/Kentridge/LeWitt en núcleo o constitución. Se abre profundización y se preserva el límite entre lectura histórica y muestra observada. Disponibilidad útil, no incorporación completa del atlas.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+              "lines": [
+                63,
+                65
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+              "lines": [
+                63,
+                67
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+              "lines": [
+                36,
+                36
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        },
+        {
+          "specialization": "P07",
+          "declaracion_constructor": {
+            "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+            "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#referencias-materiales",
+            "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#mirar-y-atribuir"
+          },
+          "evaluador": "/root/audit_p05_p06_p07",
+          "base_de_evaluacion": "lectura íntegra propia de núcleo, constitución y preguntas",
+          "grado_de_incorporacion": "síntesis relacional próxima más acceso profundo",
+          "evaluacion": "El núcleo nombra tres relaciones artísticas y la constitución despliega casos S011/S015/S023/C003/C007 con límites. Es aprendizaje de observaciones anteriores; no nueva inspección, reproducción o escucha.",
+          "localizadores": [
+            {
+              "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+              "lines": [
+                65,
+                67
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+              "lines": [
+                79,
+                95
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            },
+            {
+              "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+              "lines": [
+                48,
+                53
+              ],
+              "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+            }
+          ],
+          "eficacia_en_ejecucion": "no observada por este analista"
+        }
+      ],
+      "perdida_demostrada": "Ninguna pérdida textual del canon. La condensación y distancia operativa se describen por destino; no se equiparan a pérdida automática.",
+      "potencial_generador": "Reconocible en los mecanismos próximos descritos; no se deduce eficacia por contar enlaces o filas de correspondencia.",
+      "contraste_material": "Lectura de fuente y registros históricos. No nueva observación visual, sonora, temporal, física o de recepción por este analista."
+    }
+  ]
+}

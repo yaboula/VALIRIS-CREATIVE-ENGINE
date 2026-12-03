@@ -1,0 +1,13 @@
+{
+  "id": "checkout-f9",
+  "command": [
+    "git",
+    "checkout",
+    "--detach",
+    "f9a5406748bad880c566748ef107b8a462698e54"
+  ],
+  "cwd": "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/source-f9",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "HEAD is now at f9a5406 Deliver VALIRIS Creative Engine 0.1.0-rc.1 for independent audit\n"
+}

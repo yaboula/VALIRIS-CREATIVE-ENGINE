@@ -1,0 +1,176 @@
+[
+  {
+    "id": "IP12-R01",
+    "title": "Menor saliencia del destinatario y su situación en P01",
+    "type": "riesgo fundamentado",
+    "severity": "baja",
+    "blocking": false,
+    "locations": [
+      {
+        "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          12,
+          25
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-concepto-creativo/SKILL.md#L12-L25"
+      },
+      {
+        "path": "collection/skills/valiris-concepto-creativo/references/questions.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          19,
+          23
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-concepto-creativo/references/questions.md#L19-L23"
+      },
+      {
+        "path": "research/piece-01/11-p01-operational-closure.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          12,
+          21
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-01/11-p01-operational-closure.md#L12-L21"
+      },
+      {
+        "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          8,
+          16
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L8-L16"
+      }
+    ],
+    "evidence": "El contrato original nombra necesidades, usuarios y contexto. La entrada candidata nombra intención del usuario, material, decisiones y condiciones de intervención; las preguntas próximas priorizan relación generadora y mecanismo.",
+    "explanation": "Puede hacerse menos disponible la pregunta para quién importa la diferencia al recomendar una concepción global. Contexto pertinente, actividad, coste y agencia mitigan el riesgo; no se demuestra ausencia de consideración humana.",
+    "consequence": "Riesgo de pertinencia menos desarrollada que ingenio relacional, sin fallo observado.",
+    "scope": [
+      "P01"
+    ],
+    "reproduction": "Contraste textual reproducible en commits fijados; conducta sólo contrastable con un nuevo encargo que no prescriba audiencia ni respuesta.",
+    "orientation": "Mantener próxima la distinción solicitante/destinatarios y situación cuando cambie el valor de una recomendación; no exigir brief ni audiencia definida antes de un germen artístico.",
+    "necessary_correction": false
+  },
+  {
+    "id": "IP12-E01",
+    "title": "La capacidad generadora de situaciones conjuntas queda condensada en P02",
+    "type": "posibilidad de enriquecimiento",
+    "severity": "baja",
+    "blocking": false,
+    "locations": [
+      {
+        "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          54,
+          56
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-soluciones-funcionales/SKILL.md#L54-L56"
+      },
+      {
+        "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          99,
+          101
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-soluciones-funcionales/references/constitution.md#L99-L101"
+      },
+      {
+        "path": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          65,
+          69
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-soluciones-funcionales/references/questions.md#L65-L69"
+      },
+      {
+        "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          49,
+          61
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#L49-L61"
+      }
+    ],
+    "evidence": "La fuente F32 propone explorar situaciones conjuntas y preguntas condicionadas. La adaptación cercana centra la contribución en dependencia de variables y contraejemplo de marginales.",
+    "explanation": "La precisión matemática se conserva, pero el agente recibe con más claridad lo que no debe inferir que la capacidad de producto que podría inventar. La fuente sigue accesible y la propia matriz declara esa adaptación limitada.",
+    "consequence": "Aprovechamiento generador parcial de F32 desde el núcleo/constitución; no pérdida de patrimonio ni error matemático.",
+    "scope": [
+      "P02",
+      "CE-F32"
+    ],
+    "reproduction": "Comparación textual de los pasajes; no se afirma fallo de comportamiento.",
+    "orientation": "Considerar acercar una operación breve de construir/examinar situaciones conjuntas con preguntas condicionadas, sin convertirlo en simulador obligatorio ni aumentar cautelas.",
+    "necessary_correction": false
+  },
+  {
+    "id": "IP12-R02",
+    "title": "Repertorio próximo concentrado y repetido entre capas",
+    "type": "riesgo fundamentado",
+    "severity": "baja a media según alcance",
+    "blocking": false,
+    "locations": [
+      {
+        "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          30,
+          54
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-concepto-creativo/SKILL.md#L30-L54"
+      },
+      {
+        "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          29,
+          39
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-concepto-creativo/references/constitution.md#L29-L39"
+      },
+      {
+        "path": "collection/skills/valiris-concepto-creativo/references/questions.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          28,
+          32
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-concepto-creativo/references/questions.md#L28-L32"
+      },
+      {
+        "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          30,
+          65
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-soluciones-funcionales/SKILL.md#L30-L65"
+      },
+      {
+        "path": "collection/shared/interdisciplinary.md",
+        "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+        "lines": [
+          7,
+          57
+        ],
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/shared/interdisciplinary.md#L7-L57"
+      }
+    ],
+    "evidence": "Reaparecen exploración/compromiso, clave breve, custodia, receta, archivo/testimonio e instrumento editable; la orientación declara expresamente que no tienen prioridad.",
+    "explanation": "La repetición puede apoyar lectura selectiva y conservar precisión, pero una lectura acumulativa no amplía proporcionalmente los dominios. La disponibilidad de contraejemplos no demuestra transferencia fuera del corpus.",
+    "consequence": "Posible anclaje y respuestas administradas ante encargos lúdicos, inmediatos o mínimos; no constatado por esta lectura.",
+    "scope": [
+      "P01",
+      "P02",
+      "transversal"
+    ],
+    "reproduction": "Repetición documental verificable. Efecto conductual requiere contracasos alejados y no inducidos.",
+    "orientation": "Valorar diversidad de transferencias y lectura proporcionada mediante ejercicios; conservar ejemplos que enseñan condiciones, sin añadir cuotas de registros ni prescribir originalidad.",
+    "necessary_correction": false
+  }
+]

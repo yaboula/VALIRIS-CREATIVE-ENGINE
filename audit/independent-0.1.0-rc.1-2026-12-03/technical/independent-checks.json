@@ -1,0 +1,76 @@
+{
+  "date_utc": "2026-12-03T10:19:10.829405+00:00",
+  "checks": [
+    {
+      "id": "T01-historical-independent",
+      "passed": true,
+      "count": 417,
+      "missing_in_manifest": []
+    },
+    {
+      "id": "T02-final-versus-distributed",
+      "passed": true,
+      "changed": [
+        "collection/evidence/distribution-verification.json",
+        "collection/evidence/publication-03.json",
+        "collection/evidence/refinements.json",
+        "collection/evidence/tested-distribution-manifest.json"
+      ],
+      "operative_files": 47,
+      "operative_changed": []
+    },
+    {
+      "id": "T03-correspondence-regeneration",
+      "passed": true
+    },
+    {
+      "id": "T04-portable-f9-a",
+      "passed": true,
+      "files": 576,
+      "actual_files": 577,
+      "bytes": 33108232,
+      "issues": [],
+      "missing": [],
+      "unregistered": [],
+      "symlinks": [],
+      "manifest_sha256": "a1f726c3a6a1b2d6f95a7a15af754c56171d4c53132639d6cc86f4aab66d3c14"
+    },
+    {
+      "id": "T04-portable-f9-b",
+      "passed": true,
+      "files": 576,
+      "actual_files": 577,
+      "bytes": 33108232,
+      "issues": [],
+      "missing": [],
+      "unregistered": [],
+      "symlinks": [],
+      "manifest_sha256": "a1f726c3a6a1b2d6f95a7a15af754c56171d4c53132639d6cc86f4aab66d3c14"
+    },
+    {
+      "id": "T04-portable-final",
+      "passed": true,
+      "files": 578,
+      "actual_files": 579,
+      "bytes": 33255194,
+      "issues": [],
+      "missing": [],
+      "unregistered": [],
+      "symlinks": [],
+      "manifest_sha256": "d90bfb8c36435bc5586a017839eb01d4b431d31eb1a820ee3ea9be8f95d73e69"
+    },
+    {
+      "id": "T05-reproducible-f9",
+      "passed": true,
+      "byte_identical_manifests": true,
+      "recorded_manifest_byte_identical": true,
+      "computed_sha256": "a1f726c3a6a1b2d6f95a7a15af754c56171d4c53132639d6cc86f4aab66d3c14",
+      "recorded_sha256": "a1f726c3a6a1b2d6f95a7a15af754c56171d4c53132639d6cc86f4aab66d3c14"
+    },
+    {
+      "id": "T06-source-clean",
+      "passed": true,
+      "git_status": ""
+    }
+  ]
+}

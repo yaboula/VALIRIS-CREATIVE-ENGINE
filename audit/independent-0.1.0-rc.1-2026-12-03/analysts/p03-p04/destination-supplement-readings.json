@@ -1,0 +1,199 @@
+{
+  "actor": "audit_p03_p04",
+  "task": "Cierre individual de los 41 destinos antes corroborados por grupos",
+  "candidate_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "prior_complete_destination_coverage": "analysts/p03-p04/coverage.json",
+  "new_original_source_reads": [],
+  "source_assessment_reads": [
+    {
+      "path": "evidence/knowledge-normalized.json",
+      "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+      "status": "parcial por campos y selectores",
+      "ids": [
+        "CE-F01",
+        "CE-F02",
+        "CE-F03",
+        "CE-F04",
+        "CE-F05",
+        "CE-F06",
+        "CE-F07",
+        "CE-F08",
+        "CE-F09",
+        "CE-F10",
+        "CE-F11",
+        "CE-F12",
+        "CE-F13",
+        "CE-F23",
+        "CE-F27",
+        "CE-F28",
+        "CE-F29",
+        "CE-F30",
+        "CE-F31",
+        "CE-F33",
+        "CE-F34",
+        "CE-F35",
+        "CE-F36",
+        "CE-F37",
+        "CE-F38",
+        "CE-J01",
+        "CE-J02",
+        "CE-J03",
+        "CE-J04",
+        "CE-J05"
+      ],
+      "fields": [
+        "id",
+        "title",
+        "judgment",
+        "nuances_limits",
+        "source"
+      ],
+      "additional_full_destination_record_read": "/items[id=CE-F07]/destinations[specialization=P03]",
+      "meaning": "Lectura de evaluaciones individuales del analista de fuente; no lectura nueva de las unidades originales ni adopción del mapeo declarado."
+    }
+  ],
+  "destination_passages_reread": [
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "ranges": [
+        [
+          32,
+          32
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          54,
+          54
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          62,
+          68
+        ]
+      ],
+      "status": "relectura parcial de un archivo ya leído completo",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "ranges": [
+        [
+          23,
+          23
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          71,
+          71
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          79,
+          79
+        ],
+        [
+          101,
+          109
+        ]
+      ],
+      "status": "relectura parcial de un archivo ya leído completo",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "ranges": [
+        [
+          84,
+          90
+        ]
+      ],
+      "status": "relectura parcial de un archivo ya leído completo",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "ranges": [
+        [
+          55,
+          55
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          79,
+          79
+        ],
+        [
+          119,
+          129
+        ]
+      ],
+      "status": "relectura parcial de un archivo ya leído completo",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+    }
+  ],
+  "metadata_and_identity_only": [
+    {
+      "path": "analysts/p01-p02/knowledge-assessment.json",
+      "scope": "estructura, inicio del primer registro y comparación mecánica de assessment/nuances_and_limits; no lectura completa nueva"
+    },
+    {
+      "path": "analysts/p03-p04/coverage.json",
+      "scope": "estructura, primer registro y comprobación mecánica de estados, rangos y hashes; no nueva lectura semántica de los archivos que enumera"
+    }
+  ]
+}

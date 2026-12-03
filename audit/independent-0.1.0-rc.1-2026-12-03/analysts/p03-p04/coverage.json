@@ -1,0 +1,775 @@
+{
+  "actor": "audit_p03_p04",
+  "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "files": [
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          72
+        ]
+      ],
+      "sha256": "81b5575d2de4b6efac5bfe1de5f81b77050db69b60d78ac610fff513c57974ed",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          109
+        ]
+      ],
+      "sha256": "7467d1932320b44f47a6f9bfcf2c2d522c1e73b555e884fc8aae6f5d8577a577",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          59
+        ]
+      ],
+      "sha256": "a2df012bb36f970ffa67bd1325abe0178013c85cf2f87e453f0c0b6a7e639f8c",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          94
+        ]
+      ],
+      "sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "sha256": "63f9f3cf759f1404f80807540b45e01f6c447987ef9044f0defc5d6bb4828623",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          69
+        ]
+      ],
+      "sha256": "4765928a81f09a1492a60ddf073b3e06b81da80e69212dff52b0a60e43b68bc9",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/docs/design-p03.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          61
+        ]
+      ],
+      "sha256": "4b8571a4c0f083850fc092e0b77b2fb74be90fba39b42d02313df78c28328e97",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/docs/design-p04.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          62
+        ]
+      ],
+      "sha256": "4232827ff6f3981cb388a9d0b85c75f543ccd43d25c3d616182c84fc83f18335",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/shared/orientation.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          47
+        ]
+      ],
+      "sha256": "bca69323c5aa61cd964e93e6f9fbce93dc4fd681cfc58c3819e6bc970f3b9c92",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/shared/context.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/shared/interdisciplinary.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "sha256": "815e83c25d00ba7c08f1410050322e91d8c142f5ed75a90912d97001291e9bdd",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "architecture/12-owner-architecture-approval.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "sha256": "9950dbdc25a11982d2340ffacda5350a8aa1d794cdeaa17977dfa00c4ad5b65b",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "research/piece-03/06-p03-operational-closure.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "sha256": "7e084cdde72ffff34484ce883c9b399676f58b8345dcacfb9956406b03b8eca7",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "research/piece-04/06-p04-operational-closure.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "sha256": "46d7a489f0ccea141f5fc6b2df25fdfd1460d4fd6712a071d316dd1f86ae0334",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/tiempo-memoria.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          37
+        ]
+      ],
+      "sha256": "b061a1ac1891a98f59b3d1fb12363d38e53f8abd544df9821989bcf1de4b36f7",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          79
+        ]
+      ],
+      "sha256": "80656b16355636caf4dde48f473d163ba029f6b48de39fb4ddeedf44a52519cf",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "research/piece-08/analyses/S022-storylet-system.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          120
+        ]
+      ],
+      "sha256": "ce3ff8b6859222eb390b07627a9bcd9c1f08c7e62c077df7026f9a89cdb4d0ac",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/first-seven-run-manifest.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          300
+        ]
+      ],
+      "sha256": "4ce54be3b24f125d9943707c58f91c06361469431f43682d924928bcec581e90",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E05-resources.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          100
+        ]
+      ],
+      "sha256": "362de33cf54be0b4639d6ed77e75ae212f10b8ceafa74086b24efa5d9c375f79",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E01-artistic-origin-prompt.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "sha256": "208c4df0048431619306eaffada6271a915668df6da06069c3997a3e6c343262",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E03-local-interaction-prompt.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "sha256": "50e36d94b936c9993d9f4e63bd137a84cbb9a064ac4d7569d58afba2770b1ef6",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/README.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          34
+        ]
+      ],
+      "sha256": "6a11161bdab304b47bc8727ccae92b1e07ea08e43687c933c6da68daaf791f49",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E08-resources.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          76
+        ]
+      ],
+      "sha256": "4840e70f165d6634468373461c55b0ed7182a7f544438decd381f69aacfb38fa",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E01-resources.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "sha256": "931475b8b341acdc627a2f2358fc57c49916202b6eb40e8df67f183c918de6d3",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E02-resources.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          102
+        ]
+      ],
+      "sha256": "a3df12e8d10d794e5d88b96cf4192f896c3aab7328ac67a38e281a95f0c3ea68",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E06-resources.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          128
+        ]
+      ],
+      "sha256": "ab1cb857008c810242a3f43d26b3684eff6f4b84bd0698413b50bdf3aa52ed17",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E06-computation-media-response.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          69
+        ]
+      ],
+      "sha256": "4129334f297c0bf1cf9621893e6295df8956b8b3b02d13e1d4db1a1c41c54207",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E08-delegated-decision-response.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          40
+        ]
+      ],
+      "sha256": "a01d76687f96372cf9fed7f5cdd3eea2a3139c4d4427e878cbb35f03afacc9b6",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E08-run-manifest.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          161
+        ]
+      ],
+      "sha256": "e5e9e43f381b646e52555ba5c4c0a7eadcbf4555503ccfbb3b64ad6daa6cd89b",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E02-representation-response.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          163
+        ]
+      ],
+      "sha256": "dfaa657bf023a0d6054f06a85b572c6bf7a9db0d27a9d4416b8643613043aedb",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E07-resources.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          60
+        ]
+      ],
+      "sha256": "220383e22e46e350174e777e1a6eabe59ff90ebf874ec99db55840e7ae36a048",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E07-partial-art-response.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "sha256": "2f9b731e82453d990505aab21d0732e3b441526c9af07a9b4e28885b3ed03fe9",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E05-continuity-prompt.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "sha256": "1c9529fd929e55eb7da3bc17a6461ad24f42d3511f6bde8bcd5626027b1c5663",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E05-continuity-context.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "sha256": "ad0f188f25ffc6a4c89570742d46c44ae96175992d7f67a0fba6362898f13af0",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E04-resources.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          146
+        ]
+      ],
+      "sha256": "8398ed8e9b0fab1acceb879c9dc5abd1dc0bfb7e7f87896071b20247c17ccc80",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E08-delegated-decision-prompt.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "sha256": "1f8216aea8b016ac333c1c45050e353d72cc9a360ccfc53005aa415ae27bb5ff",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E07-partial-art-prompt.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "sha256": "42b0e10fcf4ec3736308a36c46029d501c94fcdffdc931e01543cdcfa6d5124a",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E05-continuity-response.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          58
+        ]
+      ],
+      "sha256": "1e1672e4c73375427b5aa6196b1c7144ab2114603606f1a075b6a7cb0bc2d45e",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E01-artistic-origin-response.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          79
+        ]
+      ],
+      "sha256": "8694708efafebf33088840922de1c886d9faf9567a815df694a967dcc746851b",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E03-resources.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          47
+        ]
+      ],
+      "sha256": "4c5eb477ecab2ae6946bd9323fd925aa877dfbd23320940d25b69104745e8ea9",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E06-computation-media-prompt.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "sha256": "0e9b2d4e40993c5bc3aba9fd95581bebc4299e2e60a355e979d328fa2c878262",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E04-shared-agency-prompt.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "sha256": "3173bda36c28c26525447ac935153a60f6b130777c1d28ec778fa3ff2851e48b",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E03-local-interaction-response.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "sha256": "41eccfd2fff1875f414e69d7ac949a5b2fd1ad662b59afc6955aff57acd441fe",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E02-representation-prompt.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "sha256": "391d7733bcb57e6322288e2bf6010732ace6d2d643ee5345ea458ff8b27bfe18",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "collection/evidence/exercises/E04-shared-agency-response.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura completa",
+      "ranges": [
+        [
+          1,
+          58
+        ]
+      ],
+      "sha256": "0127f6e4089fdef61b14c99094e1c8a8463f412d36d4d65e04ba4de30f3efc32",
+      "actor": "audit_p03_p04",
+      "method": "lectura de texto devuelto por herramientas; salidas truncadas recuperadas donde corresponde"
+    },
+    {
+      "path": "research/29-creative-engine-master-transfer.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "status": "lectura parcial delimitada",
+      "ranges": [
+        [
+          293,
+          308
+        ]
+      ],
+      "sha256_candidate": "90ad111ea96f6ad9dca5cbfdf8053ce2cffd32590bcd34e0a323e010a4ce0f3f",
+      "actor": "audit_p03_p04"
+    },
+    {
+      "path": "research/piece-08/35-intellectual-enrichments.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura parcial delimitada",
+      "ranges": [
+        [
+          1,
+          83
+        ],
+        [
+          130,
+          153
+        ],
+        [
+          178,
+          206
+        ]
+      ],
+      "sha256_candidate": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b",
+      "actor": "audit_p03_p04"
+    },
+    {
+      "path": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "commit": "f94815f133608bb05af476658692150eac5bdd0a",
+      "status": "lectura parcial delimitada",
+      "ranges": [
+        [
+          1,
+          60
+        ],
+        [
+          86,
+          105
+        ],
+        [
+          166,
+          192
+        ]
+      ],
+      "sha256_candidate": "8e9ef8ba45f33388e743b073bc23a138cc83513c242906d068d133bfb2071e60",
+      "actor": "audit_p03_p04"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura parcial delimitada",
+      "ranges": [
+        [
+          24,
+          50
+        ]
+      ],
+      "sha256_candidate": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+      "actor": "audit_p03_p04"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura parcial delimitada",
+      "ranges": [
+        [
+          5,
+          43
+        ]
+      ],
+      "sha256_candidate": "fc3831e6c4922d83590e802287fe642af3cb515431a6a0e29bb2062d043de119",
+      "actor": "audit_p03_p04"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "lectura parcial delimitada",
+      "ranges": [
+        [
+          5,
+          25
+        ]
+      ],
+      "sha256_candidate": "12ca9066f23f9a4a2cf17bd1cd4747c233cc2af3ccda369d7f224f13ab21c260",
+      "actor": "audit_p03_p04"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "inspección JSON selectiva",
+      "selector": "contracts[P03,P04] completos; otros sólo estructura",
+      "sha256": "5214e645078a89136de6e962af742a2e229660d2223bc114a1a50c14213e8e89",
+      "actor": "audit_p03_p04"
+    },
+    {
+      "path": "collection/evidence/coverage-p03.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "inspección JSON selectiva",
+      "selector": "contracts y units completos; estructura/read_sources parcialmente",
+      "sha256": "61f067896c60c80655dc203a085c4a3afa05fb798237a691edace58dbaea9a6c",
+      "actor": "audit_p03_p04"
+    },
+    {
+      "path": "collection/evidence/coverage-p04.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "inspección JSON selectiva",
+      "selector": "contracts y units completos; estructura/read_sources parcialmente",
+      "sha256": "9ca80a769bb37edcb47ce71d74ae801399ed02fc00f0b634093b25e61ebd8aa4",
+      "actor": "audit_p03_p04"
+    },
+    {
+      "path": "collection/evidence/operative-correspondence.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "status": "inspección JSON selectiva",
+      "selector": "knowledge[CE-F17–CE-F22,EN01,EN02,EN03,EN06,EN08] completo; resto no leído íntegro",
+      "sha256": "cd3d41c02008bb68e0ed1ec15e1afbc33e6e5d43dfc4f1b9e839875819c0b7dc",
+      "actor": "audit_p03_p04"
+    }
+  ],
+  "other_context": [
+    {
+      "path": "sources/owner-audit-mandate.txt",
+      "status": "lectura íntegra en salida heredada del padre, idéntico mandato adjunto",
+      "note": "No se cuenta como lectura de un archivo del repositorio."
+    }
+  ],
+  "identity_checks": "source-identity.json",
+  "scope_limits": [
+    "No se observaron materiales visuales, sonoros ni interfaces de los ejercicios.",
+    "Los inventarios de lectura históricos son declaraciones conservadas, no telemetría auditada.",
+    "Los capítulos no asignados se valoran en destinos P03/P04; la auditoría de sus fuentes corresponde a otros analistas."
+  ]
+}

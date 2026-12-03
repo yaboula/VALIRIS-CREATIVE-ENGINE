@@ -1,0 +1,228 @@
+{
+  "distribution": {
+    "COLLECTION.md": {
+      "files": 1,
+      "bytes": 1071
+    },
+    "README.md": {
+      "files": 1,
+      "bytes": 23955
+    },
+    "architecture": {
+      "files": 89,
+      "bytes": 2453790
+    },
+    "collection": {
+      "files": 125,
+      "bytes": 2263672
+    },
+    "creative-engine": {
+      "files": 1,
+      "bytes": 6242
+    },
+    "research": {
+      "files": 326,
+      "bytes": 27986372
+    },
+    ".agents": {
+      "files": 32,
+      "bytes": 364818
+    },
+    "AGENTS.md": {
+      "files": 1,
+      "bytes": 8312
+    }
+  },
+  "top_15_files": [
+    {
+      "path": "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Evidencias_Auditoria.json",
+      "bytes": 5671072
+    },
+    {
+      "path": "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Registro_Completo.html",
+      "bytes": 4335671
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/images/general-overview-after.png",
+      "bytes": 1480795
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/images/general-before-overview.png",
+      "bytes": 1475898
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/images/atlas-overview-after.png",
+      "bytes": 1344379
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/images/atlas-before-overview.png",
+      "bytes": 1343759
+    },
+    {
+      "path": "research/piece-08/evidence/37-non-k-coverage.json",
+      "bytes": 1271896
+    },
+    {
+      "path": "research/piece-08/evidence/37-non-k-coverage.csv",
+      "bytes": 647592
+    },
+    {
+      "path": "research/piece-08/analyses/S014-taste-skill-file-coverage.csv",
+      "bytes": 488249
+    },
+    {
+      "path": "research/piece-08/evidence/37-origin-traceability.json",
+      "bytes": 461818
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/images/general-p08-after.png",
+      "bytes": 410437
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/images/general-p08-before.png",
+      "bytes": 405285
+    },
+    {
+      "path": "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Auditoria_Independiente_Etapa06.pdf",
+      "bytes": 335411
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/images/atlas-creative-after.png",
+      "bytes": 305110
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/images/atlas-creative-before.png",
+      "bytes": 305110
+    }
+  ],
+  "skill_sizes": [
+    {
+      "id": "P01",
+      "SKILL.md": {
+        "words_whitespace": 1792,
+        "bytes": 13351,
+        "lines": 81
+      },
+      "references/constitution.md": {
+        "words_whitespace": 2344,
+        "bytes": 20281,
+        "lines": 98
+      },
+      "references/questions.md": {
+        "words_whitespace": 1292,
+        "bytes": 13673,
+        "lines": 84
+      }
+    },
+    {
+      "id": "P02",
+      "SKILL.md": {
+        "words_whitespace": 1897,
+        "bytes": 14558,
+        "lines": 88
+      },
+      "references/constitution.md": {
+        "words_whitespace": 3852,
+        "bytes": 33340,
+        "lines": 148
+      },
+      "references/questions.md": {
+        "words_whitespace": 1607,
+        "bytes": 14664,
+        "lines": 96
+      }
+    },
+    {
+      "id": "P03",
+      "SKILL.md": {
+        "words_whitespace": 1325,
+        "bytes": 10171,
+        "lines": 72
+      },
+      "references/constitution.md": {
+        "words_whitespace": 2762,
+        "bytes": 22209,
+        "lines": 109
+      },
+      "references/questions.md": {
+        "words_whitespace": 741,
+        "bytes": 8917,
+        "lines": 59
+      }
+    },
+    {
+      "id": "P04",
+      "SKILL.md": {
+        "words_whitespace": 1588,
+        "bytes": 12057,
+        "lines": 94
+      },
+      "references/constitution.md": {
+        "words_whitespace": 3108,
+        "bytes": 25072,
+        "lines": 129
+      },
+      "references/questions.md": {
+        "words_whitespace": 809,
+        "bytes": 9883,
+        "lines": 69
+      }
+    },
+    {
+      "id": "P05",
+      "SKILL.md": {
+        "words_whitespace": 1556,
+        "bytes": 12685,
+        "lines": 74
+      },
+      "references/constitution.md": {
+        "words_whitespace": 1677,
+        "bytes": 13579,
+        "lines": 76
+      },
+      "references/questions.md": {
+        "words_whitespace": 616,
+        "bytes": 6747,
+        "lines": 41
+      }
+    },
+    {
+      "id": "P06",
+      "SKILL.md": {
+        "words_whitespace": 1797,
+        "bytes": 13041,
+        "lines": 84
+      },
+      "references/constitution.md": {
+        "words_whitespace": 2567,
+        "bytes": 19853,
+        "lines": 99
+      },
+      "references/questions.md": {
+        "words_whitespace": 1044,
+        "bytes": 11301,
+        "lines": 60
+      }
+    },
+    {
+      "id": "P07",
+      "SKILL.md": {
+        "words_whitespace": 1869,
+        "bytes": 13591,
+        "lines": 90
+      },
+      "references/constitution.md": {
+        "words_whitespace": 3194,
+        "bytes": 24964,
+        "lines": 124
+      },
+      "references/questions.md": {
+        "words_whitespace": 1107,
+        "bytes": 11646,
+        "lines": 67
+      }
+    }
+  ],
+  "orientation_bytes": 8312,
+  "no_automatic_full_repository_loading_inferred": true
+}

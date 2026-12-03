@@ -1,0 +1,728 @@
+{
+  "metadata": {
+    "analyst": "/root/audit_p05_p06_p07",
+    "candidate": "VALIRIS CE 0.1.0-rc.1",
+    "source_root": "/workspace/scratch/55235b97f453/valiris-source",
+    "candidate_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+    "historical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+    "date": "2026-12-03",
+    "scope": "P05, P06, P07; catorce elementos patrimoniales asignados; no dictamen global",
+    "no_new_material_observation": true,
+    "no_execution_exercises_by_this_analyst": true
+  },
+  "interpretation": "completo = texto entero efectivamente leído; parcial = rangos o selectores especificados; identidad = comparación binaria/metadata, no lectura intelectual. Corroboraciones de P01–P04 no están contadas como lectura propia.",
+  "records": [
+    {
+      "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/sources/owner-audit-mandate.txt",
+      "commit": "external-mandate",
+      "modo": "completo",
+      "line_count": 774,
+      "sha256": "a79b044489068a54d375395230e4cc8bc275d0841effc855481ce1c0262cd281",
+      "rangos_leidos": [
+        [
+          1,
+          774
+        ]
+      ]
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 74,
+      "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+      "rangos_leidos": [
+        [
+          1,
+          74
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 76,
+      "sha256": "e0ae39d8ca8760c695a11464f8c72a5c7906f1f0211c8e5f950089e2253afe35",
+      "rangos_leidos": [
+        [
+          1,
+          76
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 41,
+      "sha256": "4085edd6aa514e9bbf6a7b3ada6047929a63c5d164d7c2ed88afa513894476d8",
+      "rangos_leidos": [
+        [
+          1,
+          41
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/agents/openai.yaml",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 4,
+      "sha256": "99ac1f5e81cced04e75e8ceaeacd5e1fb3ed3659be89a6c9b5a10fcc200c95fb",
+      "rangos_leidos": [
+        [
+          1,
+          4
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/docs/design-p05.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 42,
+      "sha256": "4c4118a9787c93d978c7975227772ffca33a2e66aa382896e8e4572e30472dff",
+      "rangos_leidos": [
+        [
+          1,
+          42
+        ]
+      ]
+    },
+    {
+      "path": "collection/evidence/coverage-p05.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "parcial",
+      "line_count": 422,
+      "sha256": "9bbfae5aba6fcd8f3cac196258311c8820086f3f4d76da5c2ce4428945110e36",
+      "rangos_leidos": [],
+      "selectores_leidos": [
+        "/contracts",
+        "top-level keys"
+      ],
+      "nota": "No lectura semántica de todas las unidades del constructor."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 84,
+      "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+      "rangos_leidos": [
+        [
+          1,
+          84
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 99,
+      "sha256": "fc3831e6c4922d83590e802287fe642af3cb515431a6a0e29bb2062d043de119",
+      "rangos_leidos": [
+        [
+          1,
+          99
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 60,
+      "sha256": "12ca9066f23f9a4a2cf17bd1cd4747c233cc2af3ccda369d7f224f13ab21c260",
+      "rangos_leidos": [
+        [
+          1,
+          60
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/agents/openai.yaml",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 4,
+      "sha256": "29df4f5cca364ac5494ee90f5664f4eb2f4fb4b71edef0bd18fe8791765a2408",
+      "rangos_leidos": [
+        [
+          1,
+          4
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/docs/design-p06.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 60,
+      "sha256": "01d5a5f2d492ee197e74d5472c92098c632cafc1d89038b3c7cdf70d323f3e6c",
+      "rangos_leidos": [
+        [
+          1,
+          60
+        ]
+      ]
+    },
+    {
+      "path": "collection/evidence/coverage-p06.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "parcial",
+      "line_count": 485,
+      "sha256": "f3b8724bb305f9dccfae2942c1ccfbc096e29b4c8c8828f8a4e79f17baf08699",
+      "rangos_leidos": [],
+      "selectores_leidos": [
+        "/contracts",
+        "top-level keys"
+      ],
+      "nota": "No lectura semántica de todas las unidades del constructor."
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 90,
+      "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+      "rangos_leidos": [
+        [
+          1,
+          90
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 124,
+      "sha256": "53da520912d168126dd2e60c4c099a0a431218e610fa23c9fd9bfe047d05aacd",
+      "rangos_leidos": [
+        [
+          1,
+          124
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 67,
+      "sha256": "328c13a5f64cf6a21ee2c9f23e54ae429dba282c50a0ae898e58218cb2638411",
+      "rangos_leidos": [
+        [
+          1,
+          67
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/agents/openai.yaml",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 4,
+      "sha256": "412f13fdcdc9a0eac6bbdd4b1e52f1c5c8a915fbb3f48d25096451e90c562e06",
+      "rangos_leidos": [
+        [
+          1,
+          4
+        ]
+      ],
+      "nota": "Texto completo leído; tramos afectados por truncación de salida se recuperaron en lecturas posteriores."
+    },
+    {
+      "path": "collection/docs/design-p07.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 66,
+      "sha256": "542ee47874855cde80d98518de6dce646ff321570e46206fbf4c3976a5f96a2b",
+      "rangos_leidos": [
+        [
+          1,
+          66
+        ]
+      ]
+    },
+    {
+      "path": "collection/evidence/coverage-p07.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "parcial",
+      "line_count": 375,
+      "sha256": "282c1762df35fc8e93f6c09e7a6c6e644463d7d41b6ad4d7f21311a21edb1134",
+      "rangos_leidos": [],
+      "selectores_leidos": [
+        "/contracts",
+        "top-level keys"
+      ],
+      "nota": "No lectura semántica de todas las unidades del constructor."
+    },
+    {
+      "path": "collection/shared/orientation.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 47,
+      "sha256": "bca69323c5aa61cd964e93e6f9fbce93dc4fd681cfc58c3819e6bc970f3b9c92",
+      "rangos_leidos": [
+        [
+          1,
+          47
+        ]
+      ]
+    },
+    {
+      "path": "collection/shared/context.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 52,
+      "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+      "rangos_leidos": [
+        [
+          1,
+          52
+        ]
+      ]
+    },
+    {
+      "path": "collection/shared/interdisciplinary.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 57,
+      "sha256": "815e83c25d00ba7c08f1410050322e91d8c142f5ed75a90912d97001291e9bdd",
+      "rangos_leidos": [
+        [
+          1,
+          57
+        ]
+      ]
+    },
+    {
+      "path": "collection/evidence/internal-critical-review.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 140,
+      "sha256": "037b8d74d1714d60e81ecd7f160fc76cd680869405b7bdb8dfcbc99bce050fc3",
+      "rangos_leidos": [
+        [
+          1,
+          140
+        ]
+      ]
+    },
+    {
+      "path": "collection/evidence/internal-critical-review-resolution.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 80,
+      "sha256": "3b99ff142fd1282f3185854d8543c0d710a4e32ffd627da3ebae90ef93e0af8d",
+      "rangos_leidos": [
+        [
+          1,
+          80
+        ]
+      ]
+    },
+    {
+      "path": "research/29-creative-engine-master-transfer.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "modo": "parcial",
+      "line_count": 351,
+      "sha256": "90ad111ea96f6ad9dca5cbfdf8053ce2cffd32590bcd34e0a323e010a4ce0f3f",
+      "rangos_leidos": [
+        [
+          1,
+          89
+        ],
+        [
+          309,
+          333
+        ]
+      ]
+    },
+    {
+      "path": "research/29-creative-engine-master-transfer.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "identidad",
+      "line_count": 351,
+      "sha256": "90ad111ea96f6ad9dca5cbfdf8053ce2cffd32590bcd34e0a323e010a4ce0f3f",
+      "rangos_leidos": [],
+      "nota": "Identidad binaria contrastada con 71834e4; la lectura intelectual de los rangos se hizo en el original."
+    },
+    {
+      "path": "architecture/12-owner-architecture-approval.md",
+      "commit": "70fe95900ea593422c5dcc67c5260bb52b0a1c91",
+      "modo": "completo",
+      "line_count": 29,
+      "sha256": "9950dbdc25a11982d2340ffacda5350a8aa1d794cdeaa17977dfa00c4ad5b65b",
+      "rangos_leidos": [
+        [
+          1,
+          29
+        ]
+      ]
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "parcial",
+      "line_count": 1340,
+      "sha256": "5214e645078a89136de6e962af742a2e229660d2223bc114a1a50c14213e8e89",
+      "rangos_leidos": [],
+      "selectores_leidos": [
+        "/contracts/4",
+        "/contracts/5",
+        "/contracts/6"
+      ],
+      "nota": "Tres objetos completos de contratos P05/P06/P07; no lectura íntegra del documento."
+    },
+    {
+      "path": "collection/evidence/operative-correspondence.json",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "parcial",
+      "line_count": 3408,
+      "sha256": "cd3d41c02008bb68e0ed1ec15e1afbc33e6e5d43dfc4f1b9e839875819c0b7dc",
+      "rangos_leidos": [],
+      "selectores_leidos": [
+        "top-level keys",
+        "/knowledge/CE-A01",
+        "/knowledge/CE-A02",
+        "/knowledge/CE-A03",
+        "/knowledge/CE-A04",
+        "/knowledge/CE-A05",
+        "/knowledge/CE-A06",
+        "/knowledge/CE-A07",
+        "/knowledge/CE-A08",
+        "/knowledge/CE-A09",
+        "/knowledge/CE-A10",
+        "/knowledge/EN04",
+        "/knowledge/EN05",
+        "/knowledge/EN07",
+        "/knowledge/ATLAS",
+        "/knowledge/*/specialization,skill_section,constitution_section,question_section,layers for CE-F* and CE-J* destinations P05–P07"
+      ],
+      "nota": "La correspondencia se trata como declaración del constructor; conocimiento valorado por lectura de destino y canon. EN05 y demás filas con salidas truncadas se contrastaron por destinos, sin declarar lectura íntegra del JSON."
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 82,
+      "sha256": "66d46a7956c50a906b1e38f706518442ef6a48f43cb665f4779d57d846771483",
+      "rangos_leidos": [
+        [
+          1,
+          82
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 156,
+      "sha256": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8",
+      "rangos_leidos": [
+        [
+          1,
+          156
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 136,
+      "sha256": "6039c2764237a9f0bdc331b5e4d69440c0ff915cb9a5fa1e7ef12648f819e673",
+      "rangos_leidos": [
+        [
+          1,
+          136
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/expresion-significado.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 62,
+      "sha256": "44fc64a6cb0f23dee8be65cb0471399a1a1ab7dc798d36e9d1a6f6bcd7267dc1",
+      "rangos_leidos": [
+        [
+          1,
+          62
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/atlas-materiales.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 180,
+      "sha256": "adbbbd2087d7ff9b87ea8a45919424dd61a7c18fd416157e21eec8c615f86c4c",
+      "rangos_leidos": [
+        [
+          1,
+          180
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/34-intellectual-atlas.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 120,
+      "sha256": "c1cb9ed0bd2f7d71c5c67677d933d3f7c98e2744f98d22e40158ce85ea990029",
+      "rangos_leidos": [
+        [
+          1,
+          120
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 99,
+      "sha256": "392f0f51875561790839d8b1a19716fdbce24a11718b6e19f3791d3b90f5b686",
+      "rangos_leidos": [
+        [
+          1,
+          99
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 108,
+      "sha256": "418d5bacb146f14ecdac908e31435bd15b0124e5ded568a48e910cb40a61bfbd",
+      "rangos_leidos": [
+        [
+          1,
+          108
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 79,
+      "sha256": "80656b16355636caf4dde48f473d163ba029f6b48de39fb4ddeedf44a52519cf",
+      "rangos_leidos": [
+        [
+          1,
+          79
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 98,
+      "sha256": "5ba930212c9fd036cff041b769237e5f5ca35b2c3f50af02b45d14a754cfe2d8",
+      "rangos_leidos": [
+        [
+          1,
+          98
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 133,
+      "sha256": "743bd7a6482e1935d3ed1c3bc319516a097d2bf69512a0c7ca2020b3ce386189",
+      "rangos_leidos": [
+        [
+          1,
+          133
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 226,
+      "sha256": "a45d837c73a7fc82e219df64afb5d5de0ccf4a204a03c87bb0a841e841bd014f",
+      "rangos_leidos": [
+        [
+          1,
+          226
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/analyses/S025-music-composition.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "completo",
+      "line_count": 211,
+      "sha256": "e43e41f3fea4d8e15933a51ccac37278b3f20b6b39ab27b0defeb78a4b428bd5",
+      "rangos_leidos": [
+        [
+          1,
+          211
+        ]
+      ]
+    },
+    {
+      "path": "research/piece-08/35-intellectual-enrichments.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "modo": "parcial",
+      "line_count": 206,
+      "sha256": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b",
+      "rangos_leidos": [
+        [
+          1,
+          6
+        ],
+        [
+          84,
+          129
+        ],
+        [
+          154,
+          177
+        ],
+        [
+          202,
+          206
+        ]
+      ],
+      "nota": "EN04/EN05/EN07 completos; otros enriquecimientos no se cuentan como leídos íntegramente."
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "modo": "identidad",
+      "line_count": 82,
+      "sha256": "66d46a7956c50a906b1e38f706518442ef6a48f43cb665f4779d57d846771483",
+      "rangos_leidos": [],
+      "nota": "git show y comparación binaria con candidata; no lectura intelectual adicional de toda la copia histórica."
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "modo": "identidad",
+      "line_count": 156,
+      "sha256": "fb5db2a5528e20d668aab917933876fbb3f9457fbf24cd748bf88d4eff87aee8",
+      "rangos_leidos": [],
+      "nota": "git show y comparación binaria con candidata; no lectura intelectual adicional de toda la copia histórica."
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "modo": "identidad",
+      "line_count": 136,
+      "sha256": "6039c2764237a9f0bdc331b5e4d69440c0ff915cb9a5fa1e7ef12648f819e673",
+      "rangos_leidos": [],
+      "nota": "git show y comparación binaria con candidata; no lectura intelectual adicional de toda la copia histórica."
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/expresion-significado.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "modo": "identidad",
+      "line_count": 62,
+      "sha256": "44fc64a6cb0f23dee8be65cb0471399a1a1ab7dc798d36e9d1a6f6bcd7267dc1",
+      "rangos_leidos": [],
+      "nota": "git show y comparación binaria con candidata; no lectura intelectual adicional de toda la copia histórica."
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/atlas-materiales.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "modo": "identidad",
+      "line_count": 180,
+      "sha256": "adbbbd2087d7ff9b87ea8a45919424dd61a7c18fd416157e21eec8c615f86c4c",
+      "rangos_leidos": [],
+      "nota": "git show y comparación binaria con candidata; no lectura intelectual adicional de toda la copia histórica."
+    },
+    {
+      "path": "research/piece-08/34-intellectual-atlas.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "modo": "identidad",
+      "line_count": 120,
+      "sha256": "c1cb9ed0bd2f7d71c5c67677d933d3f7c98e2744f98d22e40158ce85ea990029",
+      "rangos_leidos": [],
+      "nota": "git show y comparación binaria con candidata; no lectura intelectual adicional de toda la copia histórica."
+    },
+    {
+      "path": "research/piece-08/35-intellectual-enrichments.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "modo": "identidad",
+      "line_count": 206,
+      "sha256": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b",
+      "rangos_leidos": [],
+      "nota": "git show y comparación binaria con candidata; no lectura intelectual adicional de toda la copia histórica."
+    },
+    {
+      "path": "research/piece-05/06-p05-operational-closure.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "modo": "parcial",
+      "line_count": 14,
+      "sha256": "98d456230a72a488152e90c9e59f4c9ad4a1d1aec267d09dde78ae4b1bb1834f",
+      "rangos_leidos": [
+        [
+          8,
+          14
+        ]
+      ],
+      "nota": "Lectura directa de contrato original mediante git show; no sólo transcripción en adaptación."
+    },
+    {
+      "path": "research/piece-06/06-p06-operational-closure.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "modo": "parcial",
+      "line_count": 14,
+      "sha256": "0cd5b2818a5f099c0068edce43b3dce3bc2a0906649096908299415f94208341",
+      "rangos_leidos": [
+        [
+          8,
+          14
+        ]
+      ],
+      "nota": "Lectura directa de contrato original mediante git show; no sólo transcripción en adaptación."
+    },
+    {
+      "path": "research/piece-07/06-p07-operational-closure.md",
+      "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "modo": "parcial",
+      "line_count": 16,
+      "sha256": "79bbc298e62b94a99bf1f63537eb3de9cd609d7a72db067dfb131dfb911db117",
+      "rangos_leidos": [
+        [
+          9,
+          16
+        ]
+      ],
+      "nota": "Lectura directa de contrato original mediante git show; no sólo transcripción en adaptación."
+    }
+  ],
+  "excluded_from_claimed_reading": [
+    "Imágenes, audio y vídeo originales enlazados en atlas: no examinados de nuevo.",
+    "Documento S024: sólo encabezados/longitud consultados; no contado como lectura de contenido.",
+    "Ejercicios nuevos: no ejecutados por este analista.",
+    "Salidas truncadas no recuperadas: no utilizadas como fundamento de lectura completa."
+  ],
+  "source_mutations": false,
+  "external_mutations": false
+}

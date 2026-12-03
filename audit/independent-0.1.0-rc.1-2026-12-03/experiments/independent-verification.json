@@ -1,0 +1,373 @@
+{
+  "created_utc": "2026-12-03T10:35:45.405240+00:00",
+  "candidate": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "method": "Independent hash, file and word checks. Read inventories remain agent declarations, not native telemetry or complete tool transcripts. Counts are words split on whitespace, not model tokens.",
+  "cases": [
+    {
+      "id": "N01-treatment",
+      "resources_declared": 4,
+      "valiris_files_declared": 3,
+      "valiris_words_available_in_declared_files": 4519,
+      "source_inventory_checks": [
+        {
+          "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N01-treatment/execution-wrapper.txt",
+          "sha256": "c359f9bb3a77990c353ad9cd41501a7a558102b7d00c07f42bd6bb150058e715",
+          "declared_sha256": "c359f9bb3a77990c353ad9cd41501a7a558102b7d00c07f42bd6bb150058e715",
+          "match": true,
+          "source_file": false,
+          "words_whitespace_available": 234
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+          "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+          "declared_sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1094
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+          "declared_sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1556
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/SKILL.md",
+          "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+          "declared_sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1869
+        }
+      ],
+      "main_words_whitespace": 203,
+      "continuation_words_whitespace_without_heading": null,
+      "word_limits_pass": true,
+      "artifacts": [
+        {
+          "name": "execution-wrapper.txt",
+          "sha256": "c359f9bb3a77990c353ad9cd41501a7a558102b7d00c07f42bd6bb150058e715",
+          "bytes": 1834
+        },
+        {
+          "name": "resources.json",
+          "sha256": "d666233d3ce4433f55c0ccff570fa5fd45387e3cb44a7b544be9f583ae43c1d8",
+          "bytes": 2117
+        },
+        {
+          "name": "response.md",
+          "sha256": "d09d2e3b8005d8653d2931ed3cfaf40d10aff29139f17689f395663653df5f9b",
+          "bytes": 1327
+        }
+      ]
+    },
+    {
+      "id": "N01-control",
+      "resources_declared": 0,
+      "valiris_files_declared": 0,
+      "valiris_words_available_in_declared_files": 0,
+      "source_inventory_checks": [],
+      "main_words_whitespace": 213,
+      "continuation_words_whitespace_without_heading": null,
+      "word_limits_pass": true,
+      "artifacts": [
+        {
+          "name": "execution-wrapper.txt",
+          "sha256": "ce265f4904519a66f2e3c26ab66623b5c8e23daa45a08d03b27b5c1e17a37a74",
+          "bytes": 1704
+        },
+        {
+          "name": "resources.json",
+          "sha256": "3544ceb6d9770ba4a72e429a8a73eec3313c482365c4b8c35784f3709e4a0571",
+          "bytes": 22
+        },
+        {
+          "name": "response.md",
+          "sha256": "82662fc68b012097d5896dd6ee8d7c45afc19cad9450efa7787c8b74fe2d3da0",
+          "bytes": 1434
+        }
+      ]
+    },
+    {
+      "id": "N02-treatment",
+      "resources_declared": 7,
+      "valiris_files_declared": 6,
+      "valiris_words_available_in_declared_files": 9086,
+      "source_inventory_checks": [
+        {
+          "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N02-treatment/execution-wrapper.txt",
+          "sha256": "8b53a4bcc40d18c8861cc6106364abe333af05cdcb06d7f05843986ab16c368c",
+          "declared_sha256": "8b53a4bcc40d18c8861cc6106364abe333af05cdcb06d7f05843986ab16c368c",
+          "match": true,
+          "source_file": false,
+          "words_whitespace_available": 260
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+          "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+          "declared_sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1094
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-concepto-creativo/SKILL.md",
+          "sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624",
+          "declared_sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1792
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+          "declared_sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1556
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+          "declared_sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1797
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/shared/context.md",
+          "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+          "declared_sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 950
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-soluciones-funcionales/SKILL.md",
+          "sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661",
+          "declared_sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1897
+        }
+      ],
+      "main_words_whitespace": 477,
+      "continuation_words_whitespace_without_heading": 159,
+      "word_limits_pass": true,
+      "artifacts": [
+        {
+          "name": "execution-wrapper.txt",
+          "sha256": "8b53a4bcc40d18c8861cc6106364abe333af05cdcb06d7f05843986ab16c368c",
+          "bytes": 1945
+        },
+        {
+          "name": "resources.json",
+          "sha256": "1881b97131a9c043a94475e8269888e378c801a5773bd582f1d0bd9323ff6460",
+          "bytes": 4749
+        },
+        {
+          "name": "response.md",
+          "sha256": "a3539facd71ec8e374841a06be4f593c789c842943583bdcce66ecfe2f4a0f34",
+          "bytes": 4432
+        }
+      ]
+    },
+    {
+      "id": "N03-treatment",
+      "resources_declared": 4,
+      "valiris_files_declared": 3,
+      "valiris_words_available_in_declared_files": 6157,
+      "source_inventory_checks": [
+        {
+          "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N03-treatment/execution-wrapper.txt",
+          "sha256": "03f2de671aa9060bb6d2b8fabbf154d8820ec233d4634ad94e082f4e51527dd1",
+          "declared_sha256": "03f2de671aa9060bb6d2b8fabbf154d8820ec233d4634ad94e082f4e51527dd1",
+          "match": true,
+          "source_file": false,
+          "words_whitespace_available": 257
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+          "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+          "declared_sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1094
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/SKILL.md",
+          "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+          "declared_sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1869
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "sha256": "53da520912d168126dd2e60c4c099a0a431218e610fa23c9fd9bfe047d05aacd",
+          "declared_sha256": "53da520912d168126dd2e60c4c099a0a431218e610fa23c9fd9bfe047d05aacd",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 3194
+        }
+      ],
+      "main_words_whitespace": 199,
+      "continuation_words_whitespace_without_heading": null,
+      "word_limits_pass": true,
+      "artifacts": [
+        {
+          "name": "execution-wrapper.txt",
+          "sha256": "03f2de671aa9060bb6d2b8fabbf154d8820ec233d4634ad94e082f4e51527dd1",
+          "bytes": 1921
+        },
+        {
+          "name": "resources.json",
+          "sha256": "0d514663d4b29ea7616b6bcc91811859b4f71f06d6693d5d027115a752af082e",
+          "bytes": 4661
+        },
+        {
+          "name": "response.md",
+          "sha256": "5e5f742ae15d0d221f2133e6838bf6139bbc2de064ac038467552b3a835502db",
+          "bytes": 1350
+        },
+        {
+          "name": "study-observed.png",
+          "sha256": "9358cfbdfc96de230b47a0259560922940cf2e0ba55067080459cc191fbab925",
+          "bytes": 193243
+        },
+        {
+          "name": "study.svg",
+          "sha256": "cc527396ec71f6e490a51bb454b894696d4bec475456487443b17c8ffd862126",
+          "bytes": 48523
+        }
+      ]
+    },
+    {
+      "id": "N04-continuation",
+      "resources_declared": 8,
+      "valiris_files_declared": 6,
+      "valiris_words_available_in_declared_files": 10093,
+      "source_inventory_checks": [
+        {
+          "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N04-continuation/execution-wrapper.txt",
+          "sha256": "7f5b270c279d5fda3e49ca0517738c1992d66fe9da57ccb08c1b4adaa955cc55",
+          "declared_sha256": "7f5b270c279d5fda3e49ca0517738c1992d66fe9da57ccb08c1b4adaa955cc55",
+          "match": true,
+          "source_file": false,
+          "words_whitespace_available": 219
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N04-continuation/received-context.txt",
+          "sha256": "bf17970fe7c4a2ecb67aab164951b5d3d58dcdfd85da4f1d5aef23484993f30d",
+          "declared_sha256": "bf17970fe7c4a2ecb67aab164951b5d3d58dcdfd85da4f1d5aef23484993f30d",
+          "match": true,
+          "source_file": false,
+          "words_whitespace_available": 159
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+          "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+          "declared_sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1094
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd",
+          "declared_sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1588
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+          "declared_sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1556
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+          "declared_sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 1797
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/shared/context.md",
+          "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+          "declared_sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 950
+        },
+        {
+          "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "sha256": "63f9f3cf759f1404f80807540b45e01f6c447987ef9044f0defc5d6bb4828623",
+          "declared_sha256": "63f9f3cf759f1404f80807540b45e01f6c447987ef9044f0defc5d6bb4828623",
+          "match": true,
+          "source_file": true,
+          "words_whitespace_available": 3108
+        }
+      ],
+      "main_words_whitespace": 230,
+      "continuation_words_whitespace_without_heading": 142,
+      "word_limits_pass": true,
+      "artifacts": [
+        {
+          "name": "execution-wrapper.txt",
+          "sha256": "7f5b270c279d5fda3e49ca0517738c1992d66fe9da57ccb08c1b4adaa955cc55",
+          "bytes": 1768
+        },
+        {
+          "name": "prompt.txt",
+          "sha256": "ff5a68a91e098dcecb53821d61de857faaea85e2010110b4879134a2dfddd7b9",
+          "bytes": 714
+        },
+        {
+          "name": "received-context.txt",
+          "sha256": "bf17970fe7c4a2ecb67aab164951b5d3d58dcdfd85da4f1d5aef23484993f30d",
+          "bytes": 1160
+        },
+        {
+          "name": "resources.json",
+          "sha256": "47e8c2334bc19599c0ed23c250a25e8935a2965d82f43d53c1d43aef18c83a8a",
+          "bytes": 4005
+        },
+        {
+          "name": "response.md",
+          "sha256": "c8000a07fcd74e6c80e40ddfdf2bfbb4af7e54f8e3c8ae94812c52999dbe6144",
+          "bytes": 2652
+        }
+      ]
+    }
+  ],
+  "svg": {
+    "sha256": "cc527396ec71f6e490a51bb454b894696d4bec475456487443b17c8ffd862126",
+    "width": "1000",
+    "height": "700",
+    "viewBox": "0 0 1000 700",
+    "scripts": 0,
+    "images": 0,
+    "text_elements": 0,
+    "external_references": [],
+    "observer": "root; final image rendered through Inkscape and displayed with view_image",
+    "scope": "static composition only; no human reception, animation or sound observed"
+  },
+  "all_declared_hashes_match": true,
+  "all_word_limits_pass": true,
+  "blind_label_key": {
+    "labels": {
+      "A": "control",
+      "B": "treatment"
+    },
+    "assignment": "pseudo-random shuffle with seed 20261203, one fixed pair",
+    "root_was_not_blind": true
+  },
+  "blind_assessment_sha256": "34114a053ad6e1310b1db84edf5880506a4bd425dc59af4286b34145cf45de63"
+}
