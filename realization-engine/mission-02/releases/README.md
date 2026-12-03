@@ -11,6 +11,7 @@ Distribución candidata para auditoría. Este directorio conserva las partes dur
 | SHA-256 | `681c361590591d786b89bc17b73041e7206bc5b0dac7cada3452b6fe219e7217` |
 | Índice de transporte | [VALIRIS_Realization_Engine_0.1.0_rc1.parts.json](VALIRIS_Realization_Engine_0.1.0_rc1.parts.json) |
 | Resultado de verificación | [verification.json](verification.json) |
+| Publicación y cotejo de bytes recuperados de Git | [publication.json](publication.json) |
 | Manifiesto de contenido del ZIP | [distribution-manifest.json](distribution-manifest.json) |
 
 El índice contiene el orden, tamaño y SHA-256 de las nueve partes. Ocho tienen 8 MiB y la última tiene 5.847.005 bytes. Cada carga base64 queda por debajo del límite de transporte de 16 MiB observado en el conector GitHub. La división conserva exactamente el ZIP; no vuelve a comprimirlo.

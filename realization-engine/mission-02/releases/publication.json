@@ -1,0 +1,745 @@
+{
+  "kind": "post-publication-receipt",
+  "refs_after_candidate_publication": [
+    {
+      "branch": "main",
+      "expected": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "observed": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "match": true
+    },
+    {
+      "branch": "realization/mission-01",
+      "expected": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+      "observed": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+      "match": true
+    },
+    {
+      "branch": "audit/independent-rc1-2026-12-03",
+      "expected": "0b480053e4c03fd69d428c2c364fccea16ea0686",
+      "observed": "0b480053e4c03fd69d428c2c364fccea16ea0686",
+      "match": true
+    },
+    {
+      "branch": "realization/mission-02",
+      "expected": "5a284ddbf619bbf07b0d356ce3b3b899ad35c6aa",
+      "observed": "5a284ddbf619bbf07b0d356ce3b3b899ad35c6aa",
+      "match": true
+    }
+  ],
+  "status": "PASS",
+  "date": "2026-12-03T17:25:35.760398+00:00",
+  "version": "0.1.0-rc.1",
+  "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+  "branch": "realization/mission-02",
+  "candidate_commit": "5a284ddbf619bbf07b0d356ce3b3b899ad35c6aa",
+  "parent": "ed2ca36ffb225669de9ad55ddbb179bab7571b61",
+  "candidate_tree": "891a6c4c02d0bef72dcd620ba1f3d7efcb4067a7",
+  "base_commit": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+  "authorized_prefix": "realization-engine/mission-02/",
+  "remote_tree_matched_frozen_local_index": true,
+  "fetched_candidate_tree_verified": true,
+  "protected_baseline_files": 582,
+  "protected_blobs_and_modes_match": true,
+  "changes_outside_authorized_prefix": [],
+  "changed_paths_in_candidate_checkpoint": 131,
+  "new_binary_paths_fetched_and_sha256_verified": 112,
+  "binary_verification": [
+    {
+      "path": "realization-engine/mission-02/evidence/claros/main-journey-trace.zip.part-01",
+      "sha": "55b499b81974ac07a8def151965fd4b9362517e9",
+      "bytes": 8388608,
+      "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/main-journey-trace.zip.part-02",
+      "sha": "5dc289c6be5242685ee20dd48395785a9d5be9b0",
+      "bytes": 5546586,
+      "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-changed-comparison.png",
+      "sha": "65cb630cdb31a947a531fea668152c5803b36672",
+      "bytes": 157198,
+      "sha256": "b83b6ff49f6cb95a4d96c90b21c24209b90a1724a086fc2b006cc2bec39d6a9f"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-changed-essay.png",
+      "sha": "63014c4e75e75763a8f6da38abf710a8e5137b6c",
+      "bytes": 129323,
+      "sha256": "bfb3492be9fcca648e37f90117160fb25f9c2f3041e450871cb0ef7efbd410fd"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-corrupt-storage.png",
+      "sha": "67a09dae8dade5acd0635c214aaaa16a1d1c6b02",
+      "bytes": 50439,
+      "sha256": "2ddbabab0068761d53d18aed5e50d1a45406706778b9f7ea268f6a802af6551e"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-desktop-comparison.png",
+      "sha": "cd3f690de0308f63401617fe95c3ef8773827abd",
+      "bytes": 238816,
+      "sha256": "02fb1e5948f87f5cf5ee02a80de892471bf2d59d4a15438b3f90c8dc7eafcc24"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-desktop.png",
+      "sha": "54483900afabbfd012d202341031d32bdf99a443",
+      "bytes": 270778,
+      "sha256": "ce9c1e52956ac1f3b0873c6e6ea53a1efb33328b1d72b4f3cc010a636424f3ab"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-mobile-changed-essay.png",
+      "sha": "7a2c05a271fabf5f85141e730a20c43157ee5b1c",
+      "bytes": 122751,
+      "sha256": "b14c57daeb594a1da790c23704ba70c4154efff89d124ffe6b123824bb4de0c5"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-mobile-comparison-bottom.png",
+      "sha": "60dc7e424678489b710c11db1b8d5bd0af3c7850",
+      "bytes": 50029,
+      "sha256": "86fe61a0b9041d69942f969782fe4c2ae05d502ec5a43286d9eacbbdbd2cf51f"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-mobile-comparison-top.png",
+      "sha": "3ccfaa996445b79ba4d25d91ddbbc6e20e690cb7",
+      "bytes": 54766,
+      "sha256": "8de3afb33dbe539d851b91b1687a8f4ff1f915d535d79fc28ced0f19f0f20cfe"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-mobile.png",
+      "sha": "17f738bd0ba0534161aac7b9ca7951b9408c3005",
+      "bytes": 226141,
+      "sha256": "6fe67652f061faebc7fcd65537f956fd7c9e3ef4e8384340690c48ffa700769f"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-narrow-comparison.png",
+      "sha": "4d6288ae2c4d9f92e847b7f4c31e32262ec6f00d",
+      "bytes": 40286,
+      "sha256": "f6425bef3d0ff982784c5788fb0d40e69dac961a5d9047d2f96da2e0b2f873b0"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-narrow-page.png",
+      "sha": "db05047388571ccaeea78b5b5fafcea2584f3846",
+      "bytes": 335103,
+      "sha256": "fe20cbb577b6acdac15c6e95bd2ddfe3123bbbb75ce2436815ed908b84bfe2ac"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-unavailable-comparison.png",
+      "sha": "734be55cefa6dbc04fd71894c636c0f5e7fc8412",
+      "bytes": 140228,
+      "sha256": "9dec68b1f09adad843acfeabc0778c746c28541ebb9ce2fa05ef7be89477c721"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-withdrawn-comparison.png",
+      "sha": "5722efe969462b935819e1b930390b25702c2fad",
+      "bytes": 206142,
+      "sha256": "aad31521966829babd7fc782d441a0d0ef1caccd6d4df44c3bd11951ed67d136"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-withdrawn-landscape.png",
+      "sha": "8396f367136041132478c644d0ad277d88b6d880",
+      "bytes": 150685,
+      "sha256": "41ddd1e426c8ed02e998873f334b9c5d61c549e62c22999e1f1ec06fe9b14e54"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/recovered-journey-trace.zip",
+      "sha": "82a5b78e29355b97600dc3db2523e599a6aa4888",
+      "bytes": 1019594,
+      "sha256": "87d0901667a75d28a0f7dc0cc2042aa9b41b085cdd2d6c960f2f03b1cd6adb99"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-changed-comparison.png",
+      "sha": "614c38e925fb3b37d882ad4b54b02a789ad06cea",
+      "bytes": 153198,
+      "sha256": "38d66dbc5d737323528924fbe0150c80a8ff96e864935c0aae113781da6370b3"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-changed-essay.png",
+      "sha": "63014c4e75e75763a8f6da38abf710a8e5137b6c",
+      "bytes": 129323,
+      "sha256": "bfb3492be9fcca648e37f90117160fb25f9c2f3041e450871cb0ef7efbd410fd"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-corrupt-storage.png",
+      "sha": "67a09dae8dade5acd0635c214aaaa16a1d1c6b02",
+      "bytes": 50439,
+      "sha256": "2ddbabab0068761d53d18aed5e50d1a45406706778b9f7ea268f6a802af6551e"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-desktop-comparison.png",
+      "sha": "2f346fc462a17893104c447bb1e77776bfee6a26",
+      "bytes": 206835,
+      "sha256": "d4c39fd886cc305de2fb0ae0de3c5dc22245969f4e3eeec18e299a469de0d0eb"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-desktop.png",
+      "sha": "54483900afabbfd012d202341031d32bdf99a443",
+      "bytes": 270778,
+      "sha256": "ce9c1e52956ac1f3b0873c6e6ea53a1efb33328b1d72b4f3cc010a636424f3ab"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile-changed-essay.png",
+      "sha": "7a2c05a271fabf5f85141e730a20c43157ee5b1c",
+      "bytes": 122751,
+      "sha256": "b14c57daeb594a1da790c23704ba70c4154efff89d124ffe6b123824bb4de0c5"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile-comparison-bottom.png",
+      "sha": "36fb00236aafa937ca2187d5027653c3274bd778",
+      "bytes": 50059,
+      "sha256": "b60c0192dc2983ba4ee5cd67421d9ed587c552a011e6e8d4ccd6e961bcaf5f24"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile-comparison-top.png",
+      "sha": "cec6d736f39cb390cac3563b4d2a8f0438f134b5",
+      "bytes": 54889,
+      "sha256": "977bf0e26bbf3ea9df0ecc1b5af135dfe9c19f6737b3fbb3fc7068f33abf2c55"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile.png",
+      "sha": "17f738bd0ba0534161aac7b9ca7951b9408c3005",
+      "bytes": 226141,
+      "sha256": "6fe67652f061faebc7fcd65537f956fd7c9e3ef4e8384340690c48ffa700769f"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-narrow-comparison.png",
+      "sha": "4d6288ae2c4d9f92e847b7f4c31e32262ec6f00d",
+      "bytes": 40286,
+      "sha256": "f6425bef3d0ff982784c5788fb0d40e69dac961a5d9047d2f96da2e0b2f873b0"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-narrow-page.png",
+      "sha": "db05047388571ccaeea78b5b5fafcea2584f3846",
+      "bytes": 335103,
+      "sha256": "fe20cbb577b6acdac15c6e95bd2ddfe3123bbbb75ce2436815ed908b84bfe2ac"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-unavailable-comparison.png",
+      "sha": "68094e418f10b028a458358e41692a6b66bd857e",
+      "bytes": 153417,
+      "sha256": "89727673cac69495c96e2b05d6779418ab5c2615f5e73b371c1ffdabe8a8404b"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-withdrawn-comparison.png",
+      "sha": "c343a63b9f4730f99edce8af7b9bbd71d83a0b86",
+      "bytes": 214506,
+      "sha256": "6abdeecc1aba138bde5e89969d063c3256bede3262a740b0cb11c23470c1f5d2"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-withdrawn-landscape.png",
+      "sha": "8396f367136041132478c644d0ad277d88b6d880",
+      "bytes": 150685,
+      "sha256": "41ddd1e426c8ed02e998873f334b9c5d61c549e62c22999e1f1ec06fe9b14e54"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/recovered-journey-trace.zip",
+      "sha": "0987ac4f70a417a65669ef8b83dfe1c6b3b67cea",
+      "bytes": 1022412,
+      "sha256": "a2e5b11bf2f70ea546de5599e1c226e3d9618b934d142044fcabdc66012d3cc9"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/focus-after/timeline-1440.png",
+      "sha": "98492dc344ce4cf93648000b11e41a20e678d7a3",
+      "bytes": 84590,
+      "sha256": "2d180ae65dfbd54c25a91536dc7fc9adac55a37fc8a58a86b9e760be4ac47cdf"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/focus-after/timeline-320.png",
+      "sha": "30d3c000bd5e14ad0084dc957aab2bae0cc17883",
+      "bytes": 58905,
+      "sha256": "9a95942ec599b1d74f904619a661e6841f9d1899bc92058a66dc2dc2d96fabb4"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/gesture-before/after-release.png",
+      "sha": "244a8a794c2cae61e98538ed0b4ac223295c68dd",
+      "bytes": 228932,
+      "sha256": "d31d3867bee46ca301dd778124c3b9586f60c2c536fb5ea2761091fbd34bc625"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/gesture-escape-after/after-release.png",
+      "sha": "1bb7897d3df59471d1796b4617a39cff594b79d2",
+      "bytes": 229956,
+      "sha256": "d4bad5a881462542e749a6a9b75266a086a522d351bd5943e4c7569747530412"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/gesture-escape-before/after-release.png",
+      "sha": "4992c2814047f39ca2028731214d07eab6cf3ee8",
+      "bytes": 229032,
+      "sha256": "d46cbd7edd391a6eea74f38fc53deddd71087f7d520336af18470360d1c27b74"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-01/desktop.png",
+      "sha": "259dc0fcbd7d9136f794c4b55b0602939c964fa5",
+      "bytes": 230102,
+      "sha256": "66335ec0c76a8a98863b473d043412de3585c3d946c7d27c6cd9c0fdef97ed5f"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-01/mobile.png",
+      "sha": "00aa6841cc06f26a868540432935cb1b1b8462d5",
+      "bytes": 156971,
+      "sha256": "5cd168f481de63eda2ea74f1b49e13e2f1abe88844216e49c6109838ca824f48"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-01/narrow.png",
+      "sha": "fb2ee20d006b76f18e599bffe2513622f8d701f9",
+      "bytes": 149762,
+      "sha256": "445586cfedfeaeb64703d430ce6f778097da2260d45944d9b2558f71e5ccad33"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-02/desktop.png",
+      "sha": "c3346fe1d6da3c7ac087d34160609efcef9689b8",
+      "bytes": 230295,
+      "sha256": "4164fdc9488bef061e5d3779cff79e8dbcb21e7b1f0289111ae4ae11c164e3a8"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-02/mobile.png",
+      "sha": "c285769def9de7b23f3885b3b770841306e02caa",
+      "bytes": 156568,
+      "sha256": "df065b20ad2dd5dd3db10e4cf7b24eb531e0ffdd2ba63825deec70bd86b2b6e7"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-02/narrow.png",
+      "sha": "3b37c832a51e5703e79d3e4aacd0db0873cfd835",
+      "bytes": 149170,
+      "sha256": "8a6ef3eb329400a913214b80ae8098f7b65c8a15cfe430f30ce6f8767f49d2a0"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-final/desktop.png",
+      "sha": "32711b5ccc03ede0dfa28d0633c7e0d19c26f73f",
+      "bytes": 229687,
+      "sha256": "c7a622d10a6b7f486388877931383f18da4cce0d567979e7cecb49b82721ac95"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-final/mobile.png",
+      "sha": "ea6d53478f3838a1479b269f8807dae20d964676",
+      "bytes": 155728,
+      "sha256": "98868f9f9a9b9a677c6636029bedd3a089c67feab1033018c3d7a57cc8a9533d"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-after/spacing-320.png",
+      "sha": "be4cb0c8e8fbc810d104e789302a2256ff6510b9",
+      "bytes": 158074,
+      "sha256": "f3d00a2bb317f9ac3717547561cc444d0b893337d7a45d053f10fe552698b547"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-after/spacing-390.png",
+      "sha": "2ed623546a4ce4755874262797bd7934ed692edf",
+      "bytes": 162615,
+      "sha256": "34f507beb33bb776a150184b07793dbe8c803824511ba12907d1ba821c7cf597"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-before/spacing-320.png",
+      "sha": "5653af26bbfd6b2a120687fada5fc6a7035b0a85",
+      "bytes": 162567,
+      "sha256": "f351a129dbf7f6cb81b1d0b7963fe6296fa5f95291de03c98d4522eef5862a42"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-before/spacing-390.png",
+      "sha": "1b8818f0fb043cd8c93186842e18f8f6a8f6121a",
+      "bytes": 164830,
+      "sha256": "c12951bd6c3173d56de5ac0ae80c4b84a96e127ea4908807663d22e1e69cfd3d"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-current-clean/spacing-320.png",
+      "sha": "be4cb0c8e8fbc810d104e789302a2256ff6510b9",
+      "bytes": 158074,
+      "sha256": "f3d00a2bb317f9ac3717547561cc444d0b893337d7a45d053f10fe552698b547"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-current-clean/spacing-390.png",
+      "sha": "2ed623546a4ce4755874262797bd7934ed692edf",
+      "bytes": 162615,
+      "sha256": "34f507beb33bb776a150184b07793dbe8c803824511ba12907d1ba821c7cf597"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-paint-probe/after-150ms.png",
+      "sha": "b760ecd45c256e5bf0b2e0d56fecccfeaad71c64",
+      "bytes": 163377,
+      "sha256": "3ce37549fbfbabdd78f1f6da37db5023deec42d2f537cdb0c81e66e5e0b77746"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-paint-probe/immediate.png",
+      "sha": "80a49d99b5e106a346a68d53cd5c2f75bcfe9db3",
+      "bytes": 163403,
+      "sha256": "d7cb71db1f50ce0baa01384d1aa67d4b80474dffb4a3a04ee38f1b134bdb0ae7"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-paint-probe/two-frames.png",
+      "sha": "b760ecd45c256e5bf0b2e0d56fecccfeaad71c64",
+      "bytes": 163377,
+      "sha256": "3ce37549fbfbabdd78f1f6da37db5023deec42d2f537cdb0c81e66e5e0b77746"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-01/failure.png",
+      "sha": "08e4ca33b56c238e3840c3aa27deac3a5da7dcbb",
+      "bytes": 230531,
+      "sha256": "39b27bbc39e9e34cb1e84a51de00c8c2d655d700e3076b2a80213cbe56f428e6"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-01/incompatible-cause.png",
+      "sha": "53d70302907d6579629036eea2bccbb56c270d20",
+      "bytes": 236865,
+      "sha256": "8726791a3ac5db6f2abb976f25a4fa32018afd067dcc5cf706c8543d83a6f3bb"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-01/interaction-trace.zip",
+      "sha": "212f91cd89de2431140897d9dffe0e3a12f12783",
+      "bytes": 1397253,
+      "sha256": "da0e769930aa4220c7640a377755cf6902f190b6a75e32ed496c2a7c08caa57a"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-01/preview-w.png",
+      "sha": "44bfe8564e9bafe93d357c8dbb55c813af1737b3",
+      "bytes": 229704,
+      "sha256": "08f5c869878af318ed9272a548ef1d01c8e500d4ec5ac75aff0c7d8a673d1d76"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-02/failure.png",
+      "sha": "079bd105ea4ddb8b85bf97e7c97c9c9e30a03a63",
+      "bytes": 229424,
+      "sha256": "5358dac796cc05090040f34a3a99aa1e2b5afa1d9d9122768c8f57571eeb5852"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-02/incompatible-cause.png",
+      "sha": "4878164513b6f41b097baede255c8e9bae9178e2",
+      "bytes": 236274,
+      "sha256": "1d99104438a8a924232c321f6bfdc456d9cf61d9d39647a585023e7aa9adf91d"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-02/interaction-trace.zip",
+      "sha": "8d908edf83a29b18d132a2ced917371baf1b25c8",
+      "bytes": 2230409,
+      "sha256": "1050813b2a8c7fc8594410281c212d2ecd771f17fede1ac7315b0cb70528ccd8"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-02/preview-w.png",
+      "sha": "d33ca8a77b687e0f21d915642e9ec4263f5398c9",
+      "bytes": 229110,
+      "sha256": "c7e932ea1f06ec0b0b9640957a4f077d8f9c14ab6f0f2c5a771c3a067daa2cfd"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-03/corrupt-json.png",
+      "sha": "1c0e4851754217ca18a9936aa692035c6982b9dd",
+      "bytes": 232318,
+      "sha256": "189acc07a5e801690684738e28b58b051e72770c3f1529a5ecca86f8a8cdf7e2"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-03/failure.png",
+      "sha": "59d0494cab214613dff7f8ed8d5d446db7da9c05",
+      "bytes": 231292,
+      "sha256": "24cd1ec37d344c154c298ec9e8dd5275c38ace1d6b1c94828856f94eb1812b0a"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-03/future-schema.png",
+      "sha": "1c0e4851754217ca18a9936aa692035c6982b9dd",
+      "bytes": 232318,
+      "sha256": "189acc07a5e801690684738e28b58b051e72770c3f1529a5ecca86f8a8cdf7e2"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-03/incompatible-cause.png",
+      "sha": "4878164513b6f41b097baede255c8e9bae9178e2",
+      "bytes": 236274,
+      "sha256": "1d99104438a8a924232c321f6bfdc456d9cf61d9d39647a585023e7aa9adf91d"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-03/preview-w.png",
+      "sha": "d33ca8a77b687e0f21d915642e9ec4263f5398c9",
+      "bytes": 229110,
+      "sha256": "c7e932ea1f06ec0b0b9640957a4f077d8f9c14ab6f0f2c5a771c3a067daa2cfd"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-03/score-00.png",
+      "sha": "3ac688f5d90ec03316ad58b04ca35026c1051a81",
+      "bytes": 84316,
+      "sha256": "748c1c5f8f0488df3bce26e9f4adf422749004529432dff0fba253fd64150945"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-03/score-02.png",
+      "sha": "33981874c1258d6fafe36ca0185657b31e7cf950",
+      "bytes": 84704,
+      "sha256": "dd2a950e65bf35e79e21fb86c4b8d7a1be7774ab35e7cd48acf22330343dfaca"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-03/score-04.png",
+      "sha": "aaa41ad1ba63ba63347462dd761865164e614344",
+      "bytes": 81835,
+      "sha256": "268c2fe0e63b96229f5a3f0ac4b2a2aa493edc2f030321aa45cf246e5695a058"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-03/score-06.png",
+      "sha": "ba881a7b3efd2811987052f999fdb70fb0ba98df",
+      "bytes": 84353,
+      "sha256": "47a838951005892b49ee065d54e9c0f7d9d0bbad31f4416f73ea6075311c5056"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-03/score-reduced.png",
+      "sha": "5a2bd42842ecef4fdc7a1d42660d3b2a11000aa0",
+      "bytes": 85370,
+      "sha256": "b09823d9d18bbf6475a7cc2f8941a627a777da49324fa770226fa341df12cb12"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-03/storage-denied.png",
+      "sha": "45364384fe1337e94022541b00bea190acb1f5af",
+      "bytes": 232627,
+      "sha256": "586bf37da61a7273daadae909fc5dd20640618560fd01b517f9dede8d694e053"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/corrupt-json.png",
+      "sha": "1c0e4851754217ca18a9936aa692035c6982b9dd",
+      "bytes": 232318,
+      "sha256": "189acc07a5e801690684738e28b58b051e72770c3f1529a5ecca86f8a8cdf7e2"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/future-schema.png",
+      "sha": "1c0e4851754217ca18a9936aa692035c6982b9dd",
+      "bytes": 232318,
+      "sha256": "189acc07a5e801690684738e28b58b051e72770c3f1529a5ecca86f8a8cdf7e2"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/incompatible-cause.png",
+      "sha": "4878164513b6f41b097baede255c8e9bae9178e2",
+      "bytes": 236274,
+      "sha256": "1d99104438a8a924232c321f6bfdc456d9cf61d9d39647a585023e7aa9adf91d"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/mobile-320.png",
+      "sha": "225574aa482e63f02972ca34522a4bcfd2ad4546",
+      "bytes": 149335,
+      "sha256": "aea3458dd0aea2fb123a8825382cedd5bfdc46d1416498730ec31499d4d10f3f"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/mobile-390.png",
+      "sha": "30d87e4094af8f0ec5d81fbd00d5551160aa39a5",
+      "bytes": 156964,
+      "sha256": "2f720d668bb32263e4df7df3d4884a9c1d9a4242e7377d06e61ca84e070ff589"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/mobile-timeline-focus.png",
+      "sha": "06d68a5cd3e92976c93146bc9b4402e96b309441",
+      "bytes": 58716,
+      "sha256": "4fdaf1c000646582d35d8d72f7a894ab04ecfb6f14f35107e6d5798518b07fa6"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/preview-w.png",
+      "sha": "d33ca8a77b687e0f21d915642e9ec4263f5398c9",
+      "bytes": 229110,
+      "sha256": "c7e932ea1f06ec0b0b9640957a4f077d8f9c14ab6f0f2c5a771c3a067daa2cfd"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/score-00.png",
+      "sha": "3ac688f5d90ec03316ad58b04ca35026c1051a81",
+      "bytes": 84316,
+      "sha256": "748c1c5f8f0488df3bce26e9f4adf422749004529432dff0fba253fd64150945"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/score-02.png",
+      "sha": "33981874c1258d6fafe36ca0185657b31e7cf950",
+      "bytes": 84704,
+      "sha256": "dd2a950e65bf35e79e21fb86c4b8d7a1be7774ab35e7cd48acf22330343dfaca"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/score-04.png",
+      "sha": "aaa41ad1ba63ba63347462dd761865164e614344",
+      "bytes": 81835,
+      "sha256": "268c2fe0e63b96229f5a3f0ac4b2a2aa493edc2f030321aa45cf246e5695a058"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/score-06.png",
+      "sha": "ba881a7b3efd2811987052f999fdb70fb0ba98df",
+      "bytes": 84353,
+      "sha256": "47a838951005892b49ee065d54e9c0f7d9d0bbad31f4416f73ea6075311c5056"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/score-reduced.png",
+      "sha": "5a2bd42842ecef4fdc7a1d42660d3b2a11000aa0",
+      "bytes": 85370,
+      "sha256": "b09823d9d18bbf6475a7cc2f8941a627a777da49324fa770226fa341df12cb12"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/storage-denied.png",
+      "sha": "45364384fe1337e94022541b00bea190acb1f5af",
+      "bytes": 232627,
+      "sha256": "586bf37da61a7273daadae909fc5dd20640618560fd01b517f9dede8d694e053"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-04/text-spacing.png",
+      "sha": "04ff74ddc192e9429944403a54e1f0f969836429",
+      "bytes": 165604,
+      "sha256": "b7771b322e24c7ecbeaf9293b784cd73beb87d532038492f16f9baf1ba1913ac"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/corrupt-json.png",
+      "sha": "1c0e4851754217ca18a9936aa692035c6982b9dd",
+      "bytes": 232318,
+      "sha256": "189acc07a5e801690684738e28b58b051e72770c3f1529a5ecca86f8a8cdf7e2"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/future-schema.png",
+      "sha": "1c0e4851754217ca18a9936aa692035c6982b9dd",
+      "bytes": 232318,
+      "sha256": "189acc07a5e801690684738e28b58b051e72770c3f1529a5ecca86f8a8cdf7e2"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/incompatible-cause.png",
+      "sha": "4878164513b6f41b097baede255c8e9bae9178e2",
+      "bytes": 236274,
+      "sha256": "1d99104438a8a924232c321f6bfdc456d9cf61d9d39647a585023e7aa9adf91d"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/interaction-trace.zip",
+      "sha": "39d10ad0b7cf2368d0f6c9643c921eb4bbc839a5",
+      "bytes": 12218009,
+      "sha256": "9ae27c2cd8a3aa15f6501a408a007e710ac8592c6a0e0e10faa35adf7fefcd7c"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/mobile-320.png",
+      "sha": "e198fb8dcd6c16bfc1cb24b406bc37ee99863c58",
+      "bytes": 149546,
+      "sha256": "75095bb4779ec752c3b5d5d3557643b60bdf9caea4ac0b21d7c94bd38200bca1"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/mobile-390.png",
+      "sha": "30d87e4094af8f0ec5d81fbd00d5551160aa39a5",
+      "bytes": 156964,
+      "sha256": "2f720d668bb32263e4df7df3d4884a9c1d9a4242e7377d06e61ca84e070ff589"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/mobile-timeline-focus.png",
+      "sha": "4fcd4c3f02347aee147939e5b4e3f23784a8f782",
+      "bytes": 58913,
+      "sha256": "d0db0297d5249ab39df6ed21353437c592115391bcf3ecea6979cf5d887c92b6"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/preview-w.png",
+      "sha": "d33ca8a77b687e0f21d915642e9ec4263f5398c9",
+      "bytes": 229110,
+      "sha256": "c7e932ea1f06ec0b0b9640957a4f077d8f9c14ab6f0f2c5a771c3a067daa2cfd"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/score-00.png",
+      "sha": "3ac688f5d90ec03316ad58b04ca35026c1051a81",
+      "bytes": 84316,
+      "sha256": "748c1c5f8f0488df3bce26e9f4adf422749004529432dff0fba253fd64150945"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/score-02.png",
+      "sha": "33981874c1258d6fafe36ca0185657b31e7cf950",
+      "bytes": 84704,
+      "sha256": "dd2a950e65bf35e79e21fb86c4b8d7a1be7774ab35e7cd48acf22330343dfaca"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/score-04.png",
+      "sha": "aaa41ad1ba63ba63347462dd761865164e614344",
+      "bytes": 81835,
+      "sha256": "268c2fe0e63b96229f5a3f0ac4b2a2aa493edc2f030321aa45cf246e5695a058"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/score-06.png",
+      "sha": "ba881a7b3efd2811987052f999fdb70fb0ba98df",
+      "bytes": 84353,
+      "sha256": "47a838951005892b49ee065d54e9c0f7d9d0bbad31f4416f73ea6075311c5056"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/score-reduced.png",
+      "sha": "5a2bd42842ecef4fdc7a1d42660d3b2a11000aa0",
+      "bytes": 85370,
+      "sha256": "b09823d9d18bbf6475a7cc2f8941a627a777da49324fa770226fa341df12cb12"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/storage-denied.png",
+      "sha": "45364384fe1337e94022541b00bea190acb1f5af",
+      "bytes": 232627,
+      "sha256": "586bf37da61a7273daadae909fc5dd20640618560fd01b517f9dede8d694e053"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/text-spacing-320.png",
+      "sha": "2ff994c8e36fcdc92a85375b0d7be259bf291e77",
+      "bytes": 159362,
+      "sha256": "ac5fd16d38ee89f0b9eb070e4099b5efd83c500499f678c5ebf3b9aec6539d4c"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/text-spacing-390.png",
+      "sha": "99bc61d39f7cd6685327068bbfbb0b3de1b12482",
+      "bytes": 142286,
+      "sha256": "f231826c62fe9e31f4f7098ef90c0dacbd0cd3b7a005e2ed20e6457ec12b7987"
+    },
+    {
+      "path": "realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-01",
+      "sha": "a5c223453f11e39726f54208eccdb06e2a2aea78",
+      "bytes": 8388608,
+      "sha256": "7845e74655a9e1b863406ad9412d37ed7218a0bae7fdeac6148232deb4844998"
+    },
+    {
+      "path": "realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-02",
+      "sha": "b95e11bfdb593371c37cef48d6bad806d9acd344",
+      "bytes": 8388608,
+      "sha256": "7f8db276a1816ac699c64606cb81dab462b067376676665b31f22ffb0e830263"
+    },
+    {
+      "path": "realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-03",
+      "sha": "84b68ab1f72ff10fe1700e8ac1c28b5f1e84fccc",
+      "bytes": 8388608,
+      "sha256": "08516fd49abac66d39928d8f7aa970e8ab3896f254b6a4cec982a4683324a92d"
+    },
+    {
+      "path": "realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-04",
+      "sha": "0e92cbc11570b10e66c3520555610da3e9e4d6e7",
+      "bytes": 8388608,
+      "sha256": "090c67c1136bcfae5f142e780697ce8a2e0d0fbe412fd0c6df33dc85322ac030"
+    },
+    {
+      "path": "realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-05",
+      "sha": "ebf0aa8b480bae3ad3e65f84f13f52101651a0d4",
+      "bytes": 8388608,
+      "sha256": "e4a3c78250dc88da97f822890a11ef42df68ca00789baddd3cdd69ba536923eb"
+    },
+    {
+      "path": "realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-06",
+      "sha": "985130326e54d9c6e3785518b8cd71becd0bea6e",
+      "bytes": 8388608,
+      "sha256": "5cff2cd948061ed3ce79e36e7e57f0954aa09ae4282246c7c16a49c7f5d9ee59"
+    },
+    {
+      "path": "realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-07",
+      "sha": "894e7eba2338c7cdd8a0fc728a03299b2b55b4d4",
+      "bytes": 8388608,
+      "sha256": "346802e21439ee3d5f482675ecfd18565a2bc3730c130ce41210e844e3f93b80"
+    },
+    {
+      "path": "realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-08",
+      "sha": "dcb0e262d3f92878d5b1d61485965547a8b20bd0",
+      "bytes": 8388608,
+      "sha256": "8f67f59d50b374daebb79424a6d111232ae6cec3eb2ec1d8feaae6969a2b061a"
+    },
+    {
+      "path": "realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-09",
+      "sha": "925d22ea76336f31dab887ecc7f33d593976bd84",
+      "bytes": 5847005,
+      "sha256": "570b656a5b90cf198bbf6641201f93b753b8582c19459f80aac1fe43db9ff181"
+    }
+  ],
+  "portable_package_canonical_sources_match_published_candidate": 363,
+  "archive": {
+    "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip",
+    "bytes": 72955869,
+    "sha256": "681c361590591d786b89bc17b73041e7206bc5b0dac7cada3452b6fe219e7217",
+    "parts": 9,
+    "each_part_read_from_fetched_git_objects": true,
+    "concatenated_original_bytes_verified": true
+  },
+  "source_structure": {
+    "status": "PASS",
+    "counts": {
+      "skills": 5,
+      "local_links": 448,
+      "protected_files": 582,
+      "heritage_units": 42
+    },
+    "errors": [],
+    "scope": "Authored metadata, resource paths, anchors, correspondence destinations and byte/mode preservation. Does not assess artistic excellence, runtime behaviour or human accessibility."
+  },
+  "package_verification": "verification.json",
+  "distribution_manifest": "distribution-manifest.json",
+  "native_discovery": "Not observed: host initialization blocked; explicit file loading supported. See source evidence/native-discovery/status.json.",
+  "scope": "Published candidate content, fetched blobs, immutable baseline, source/package correspondence and lossless archive identity. The receipt is appended after publication and is not included inside the frozen ZIP.",
+  "tool_continuity": "Some delegated binary requests were interrupted without a response, not rejected. Read-only lookups distinguished existing binary objects from 404. Subsequent confirmed writes and this fetched-blob verification resolved every candidate path. No approval denial was bypassed; the unavailable original Claros after-trace capture remains absent as recorded in recovery evidence."
+}
