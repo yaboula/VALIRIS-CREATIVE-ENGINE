@@ -1,0 +1,1340 @@
+{
+  "schema_purpose": "Correspondencia documental para deliberación conceptual; no formato de memoria ni contratos operativos definitivos.",
+  "status": "Propuesta de adaptación conceptual dentro del Modelo 4 aprobado como dirección de referencia; mecanismos y redacciones definitivos no aprobados.",
+  "date": "2026-12-03",
+  "canonical_base_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "mandate": {
+    "local_source": "upload/Texto pegado(5).txt",
+    "sections": [
+      2,
+      8,
+      9,
+      20,
+      22
+    ],
+    "approved": "Modelo 4 — especialización coordinada de activación dinámica",
+    "authorized": "Adaptación conceptual de condiciones originales, sin modificar históricos ni redactar versiones operativas definitivas.",
+    "repository_path": "architecture/deliberation-02/00-owner-mandate.md"
+  },
+  "source_fidelity": {
+    "method": "Las citas se extraen literalmente de cada cierre canónico. La copia local contiene un LF final de transporte adicional; ignorarlo en memoria reproduce exactamente los siete hashes de blob originales. No se editaron las copias ni el canon.",
+    "all_seven_blob_identities_verified": true
+  },
+  "classification_legend": {
+    "responsibility": "Objeto de concepción y forma de juicio por los que se responde; no propiedad exclusiva del origen de una idea.",
+    "quality": "Exigencia sobre valor, coherencia, fundamento, concreción o evidencia; sigue vigente sin secuencia universal.",
+    "responsibility_boundary": "Delimita qué juicio se está ejerciendo y qué se afirma haber desarrollado; no prohíbe contribuir a otra dimensión.",
+    "historical_sequence": "Condición de entrada, prohibición temporal o destino siguiente nacidos de la progresión original.",
+    "intellectual_dependence": "Relación, mecanismo, material o condición que necesita conocerse o proponerse para desarrollar una afirmación concreta responsablemente.",
+    "confirmed_decision": "Decisión efectivamente confirmada, con alcance; su sustitución en la visión vigente requiere autoridad.",
+    "production_boundary": "Diferencia entre estudio de concepción y producción definitiva; no excluye muestras o prototipos conceptuales pertinentes.",
+    "contextual_constraint": "Hechos conocidos, instrucciones, restricciones expresas y compromisos efectivos pertinentes; no se vuelven revisables sólo por no ser una decisión confirmada de Pxx."
+  },
+  "common_propositions": [
+    {
+      "id": "R2-COMMON-01",
+      "proposal": "La confirmación de todas las responsabilidades numeradas antes no es condición universal para activar, explorar, desarrollar o recomendar una concepción. Se conserva la autoridad de decisiones efectivamente confirmadas."
+    },
+    {
+      "id": "R2-COMMON-02",
+      "proposal": "Una dependencia intelectual se formula respecto de una afirmación o decisión concreta. Si falta contexto, se puede investigar, construir una hipótesis explícita, contrastar posibilidades o limitar el alcance; no se fabrica certeza ni se paraliza todo el trabajo."
+    },
+    {
+      "id": "R2-COMMON-03",
+      "proposal": "La posibilidad puede ser sustancialmente desarrollada por varias responsabilidades antes de la adopción. No se limita a una consulta anticipada breve ni a una representación mínima para no invadir una fase posterior."
+    },
+    {
+      "id": "R2-COMMON-04",
+      "proposal": "La especialización responde del juicio propio; una idea puede nacer en cualquiera y aportar propuestas sobre otras dimensiones. Dar origen a una idea no concede autoridad exclusiva para aprobarla ni prueba suficiencia de los demás juicios."
+    },
+    {
+      "id": "R2-COMMON-05",
+      "proposal": "Posibilidad, hipótesis, concepción en desarrollo, recomendación y decisión confirmada no forman estados obligatorios de workflow. Madurez, evidencia, autoridad y relación con decisiones vigentes son diferencias que pueden cruzarse."
+    },
+    {
+      "id": "R2-COMMON-06",
+      "proposal": "Las exigencias de suficiencia se aplican al alcance declarado. Una exploración local puede ser suficiente sin concepción global; una propuesta global no se acredita por declarar provisionales sus omisiones esenciales."
+    },
+    {
+      "id": "R2-COMMON-07",
+      "proposal": "La libertad sobre hipótesis y propuestas abiertas se ejerce dentro del encargo y conserva hechos conocidos, instrucciones, restricciones y compromisos efectivos. No todo lo que carece de confirmación por Pxx es una premisa libremente mutable."
+    }
+  ],
+  "contracts": [
+    {
+      "id": "P01",
+      "name": "Concepto creativo",
+      "source": {
+        "path": "research/piece-01/11-p01-operational-closure.md",
+        "blob_sha": "43e4c530d579fd3f9c1d0abbcc9a16eeecbba365",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-01/11-p01-operational-closure.md"
+      },
+      "responsibility_preserved": "La idea generadora y la lógica de valor del producto, pudiendo reconocerlas y desarrollarlas a partir de una invención nacida en cualquier especialización.",
+      "context_relative_to_claim": [
+        {
+          "for_claim": "Recomendar una dirección de producto situada.",
+          "can_be_available": "Una situación, necesidad, oportunidad, material o experiencia valiosa y las restricciones conocidas; parte puede estar formulada como hipótesis.",
+          "if_absent": "Puede concebirse una posibilidad y explorar para quién o para qué tendría sentido; no atribuir necesidad comprobada, valor de mercado o encaje situado todavía inexistentes."
+        },
+        {
+          "for_claim": "Conservar decisiones del propietario.",
+          "can_be_available": "Decisiones confirmadas con su alcance; no un supuesto producto cerrado inferido de todos los documentos existentes.",
+          "if_absent": "Reconocer qué se desconoce y evitar presentar una alternativa como sustitución aprobada. No exige reconstruir P02–P07 antes de pensar."
+        }
+      ],
+      "clause_mappings": [
+        {
+          "id": "R2-P01-RESPONSIBILITY",
+          "source_clauses": [
+            {
+              "text": "Tu responsabilidad es concebir el concepto creativo de una aplicación digital, en colaboración con el usuario.",
+              "line": 12
+            }
+          ],
+          "original_roles": [
+            "responsibility"
+          ],
+          "proposed_condition": "P01 puede iniciar o intervenir después, para concebir o esclarecer una idea generadora que haya nacido en arte, interacción, representación u otra dimensión.",
+          "rationale": "La responsabilidad define el juicio sobre la lógica de producto; no exige inventar primero su semilla.",
+          "preserved": "Valor plausible, pertinencia, coherencia y colaboración con el usuario.",
+          "limit_or_counterexample": "Obligar a traducir toda invención a un concepto P01 aprobado antes de continuar recrearía el Modelo 1."
+        },
+        {
+          "id": "R2-P01-CONTEXT",
+          "source_clauses": [
+            {
+              "text": "Comprende la idea, las necesidades, los usuarios, el contexto, los objetivos y las restricciones disponibles.",
+              "line": 12
+            }
+          ],
+          "original_roles": [
+            "intellectual_dependence",
+            "quality"
+          ],
+          "proposed_condition": "Usar contexto disponible y distinguir lo conocido de las hipótesis necesarias para la pregunta actual; no exigir completar todos los campos del brief.",
+          "rationale": "El original ya dice disponibles; el Modelo 4 amplía las formas legítimas de entrada.",
+          "preserved": "Hechos, supuestos, incertidumbres y aclaraciones sólo cuando cambian una decisión relevante.",
+          "limit_or_counterexample": "Inventar necesidades de usuarios para justificar una muestra artística no completa el contexto."
+        },
+        {
+          "id": "R2-P01-ARTISTIC_VALUE",
+          "source_clauses": [
+            {
+              "text": "Busca una idea generadora original, pertinente, coherente y valiosa; la diferencia debe expresarse en lo que el producto permite hacer o conseguir, no simplemente en nombres, estética o cantidad de funcionalidades.",
+              "line": 14
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "quality"
+          ],
+          "proposed_condition": "Distinguir apariencia intercambiable de una experiencia sensible que constituye el valor del producto. Lo que permite hacer o conseguir puede incluir contemplar, escuchar, habitar una relación o crear una experiencia artística.",
+          "rationale": "La frase no simplemente estética debe interpretarse junto al valor artístico propio de P07 y la nueva decisión de origen en cualquier especialización.",
+          "preserved": "Diferencia sustancial y ausencia de novedad forzada.",
+          "limit_or_counterexample": "Cambiar una paleta sin transformar la experiencia no demuestra otro concepto; tampoco hay que convertir belleza o silencio en una métrica de utilidad."
+        },
+        {
+          "id": "R2-P01-SCOPE",
+          "source_clauses": [
+            {
+              "text": "Mantén el alcance conceptual: no entregues todavía un catálogo funcional detallado, arquitectura UX, diseño de interfaz, dirección artística o código.",
+              "line": 18
+            }
+          ],
+          "original_roles": [
+            "responsibility_boundary",
+            "historical_sequence",
+            "production_boundary"
+          ],
+          "proposed_condition": "Retirar la prohibición temporal universal respecto de función, experiencia, interfaz y arte. Una relación puede desarrollarse entre juicios mientras se concibe el concepto, sin afirmar concluida toda dimensión por ese hecho.",
+          "rationale": "Una hipótesis artística o representacional suficientemente desarrollada puede ser la manera de concebir la idea, no un entregable prematuro.",
+          "preserved": "El encargo de concepto no exige catálogo completo, sistema final ni producción.",
+          "limit_or_counterexample": "La propuesta de un control dentro de un concepto no acredita la interacción ni autoriza a cambiar una interfaz ya confirmada."
+        },
+        {
+          "id": "R2-P01-AUTHORITY",
+          "source_clauses": [
+            {
+              "text": "La decisión final corresponde al usuario.",
+              "line": 18
+            }
+          ],
+          "original_roles": [
+            "confirmed_decision"
+          ],
+          "proposed_condition": "Conservar la autoridad de adopción del usuario; separar explorar y recomendar de sustituir la dirección vigente.",
+          "rationale": "La autorización de investigar no convierte cada hallazgo en decisión confirmada.",
+          "preserved": "Autoridad del propietario y decisiones ya confirmadas.",
+          "limit_or_counterexample": "No hace falta permiso para cada variante intelectual; un rechazo explícito a reabrir una cuestión sí delimita el encargo."
+        },
+        {
+          "id": "R2-P01-HANDOFF",
+          "source_clauses": [
+            {
+              "text": "Conserva el concepto confirmado y las decisiones relevantes como contexto de entrada para la pieza 02; distingue lo confirmado, lo propuesto y lo pendiente.",
+              "line": 18
+            }
+          ],
+          "original_roles": [
+            "historical_sequence",
+            "confirmed_decision"
+          ],
+          "proposed_condition": "Conservar concepto vigente, hipótesis y razones en el contexto común para cualquier responsabilidad afectada; P02 deja de ser el único siguiente destinatario.",
+          "rationale": "La continuidad es distribuida por relevancia, no una transferencia final a una fase.",
+          "preserved": "Distinción confirmado/propuesto/pendiente y actualización cuando el usuario revise.",
+          "limit_or_counterexample": "El concepto aún no confirmado puede orientar trabajo provisional sin fingir que obtuvo aprobación."
+        },
+        {
+          "id": "R2-P01-QUALITY",
+          "source_clauses": [
+            {
+              "text": "Desarrolla un concepto recomendado y, únicamente ante una disyuntiva genuina, alternativas relevantes.",
+              "line": 16
+            },
+            {
+              "text": "No atribuyas validación a usuarios ni novedad mundial sin evidencia.",
+              "line": 16
+            }
+          ],
+          "original_roles": [
+            "quality"
+          ],
+          "proposed_condition": "Poder formular una recomendación fundada durante el desarrollo dinámico, con alternativas sólo ante disyuntivas genuinas y evidencia proporcional a cada afirmación.",
+          "rationale": "La ausencia de confirmaciones previas no obliga a quedarse indefinidamente en ideas superficiales.",
+          "preserved": "Originalidad relativa, valor plausible, riesgos y límites de evidencia.",
+          "limit_or_counterexample": "Una concepción originada artísticamente no obtiene validación de recepción por ser expresivamente convincente."
+        }
+      ],
+      "origin_example": {
+        "origin": "Una relación temporal entre palabras y silencios concebida desde P07.",
+        "contribution": "P01 reconoce que la posibilidad de habitar y modificar una lectura constituye el producto; compara esa promesa con leer una pieza fija.",
+        "open": "Se desconoce aún si hace falta participación, archivo persistente o creación compartida.",
+        "must_not_claim": "Necesidad de mercado demostrada o dirección funcional completa."
+      },
+      "repeated_contract_summary": {
+        "source_clauses": [
+          {
+            "section": "Entregable y aceptación operativa",
+            "text": "Entrada: idea, necesidad, usuarios, contexto, objetivos y restricciones. Salida: concepto creativo comprensible, defendible, pertinente y suficientemente definido para orientar las soluciones funcionales. Criterios: claridad del mecanismo, originalidad sustancial relativa, pertinencia, coherencia, valor plausible, riesgos y trazabilidad de decisiones. La aceptación del usuario de un concepto concreto no implica validar el producto en el mercado. Esta pieza es un contrato/instrucción textual para trabajo creativo; no es un aumento cognitivo demostrado, un software autónomo ni una nueva skill instalada.",
+            "line": 21
+          }
+        ],
+        "treatment": "Estas síntesis repiten las entradas, fronteras y cierres. Una redacción operativa futura tendría que hacerlas coherentes con las adaptaciones conceptuales aquí mapeadas; no son una excepción que reponga la secuencia histórica."
+      }
+    },
+    {
+      "id": "P02",
+      "name": "Soluciones funcionales",
+      "source": {
+        "path": "research/piece-02/06-p02-operational-closure.md",
+        "blob_sha": "1f972d6a3ea5cde35759fafb6408560a5ef10786",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-02/06-p02-operational-closure.md"
+      },
+      "responsibility_preserved": "Los mecanismos que producen y sostienen el valor, incluidos los que hacen nacer o transforman la idea de producto.",
+      "context_relative_to_claim": [
+        {
+          "for_claim": "Concebir un mecanismo concreto.",
+          "can_be_available": "Una situación o transformación pretendida, actores/elementos relevantes y una relación causal o computacional propuesta.",
+          "if_absent": "Puede explorar mecanismos y sus posibles propósitos conjuntamente; debe hacer reconocible qué relación supone, sin exigir P01 cerrado."
+        },
+        {
+          "for_claim": "Presentar la dirección funcional global como suficiente.",
+          "can_be_available": "La promesa actual, las situaciones de activación y las dependencias relevantes hasta obtener resultado.",
+          "if_absent": "Puede entregar un mecanismo local, pero debe reconocer la cobertura pendiente y no atribuir suficiencia global."
+        }
+      ],
+      "clause_mappings": [
+        {
+          "id": "R2-P02-ENTRY",
+          "source_clauses": [
+            {
+              "text": "Tu responsabilidad es concebir las soluciones funcionales fundamentales de una aplicación digital a partir del concepto creativo confirmado por el usuario.",
+              "line": 9
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "historical_sequence",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "Aceptar como entrada una oportunidad, transformación o concepción en desarrollo, además de un concepto confirmado. Cuando existe concepto confirmado, conservarlo salvo reconsideración explícita.",
+          "rationale": "Un mecanismo puede generar el concepto en vez de recibirlo terminado.",
+          "preserved": "Necesidad/resultado y coherencia de mecanismos.",
+          "limit_or_counterexample": "Eliminar la confirmación no permite afirmar una prestación sin concebir qué la hace posible."
+        },
+        {
+          "id": "R2-P02-AUTHORITY",
+          "source_clauses": [
+            {
+              "text": "Conserva su propósito, lógica generadora, usuarios, necesidades, restricciones y decisiones.",
+              "line": 9
+            },
+            {
+              "text": "Si detectas una contradicción que exige cambiar el concepto, explícala y sométela a decisión del usuario; no lo sustituyas silenciosamente.",
+              "line": 9
+            }
+          ],
+          "original_roles": [
+            "confirmed_decision",
+            "intellectual_dependence",
+            "contextual_constraint"
+          ],
+          "proposed_condition": "Distinguir propósito y decisiones confirmados de hipótesis de trabajo revisables. Explorar una alternativa con sus consecuencias no modifica la versión vigente.",
+          "rationale": "Las hipótesis y propuestas abiertas pueden transformarse dentro del encargo sin solicitud de permiso; lo confirmado conserva autoridad, y los hechos o restricciones conservan su propio estatuto.",
+          "preserved": "Conservación del alcance aprobado y explicación de cambios. Se mantienen además las instrucciones del encargo, hechos conocidos y restricciones pertinentes; no necesitan confirmación ritual por pieza.",
+          "limit_or_counterexample": "Una posibilidad de reutilizar datos no autoriza a alterar el acuerdo sobre su uso."
+        },
+        {
+          "id": "R2-P02-MECHANISM",
+          "source_clauses": [
+            {
+              "text": "Concibe mecanismos que conviertan situaciones o necesidades concretas en resultados útiles: qué cambia para el usuario y mediante qué actores, información, reglas, estados o acciones esenciales.",
+              "line": 10
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "quality",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "Co-concebir actores, reglas, estados y acciones suficientes para explicar la transformación relevante; pueden seguir siendo hipótesis de producto explícitas.",
+          "rationale": "La explicación causal es necesaria para la promesa concreta, no una fase anterior cerrada.",
+          "preserved": "Claridad del mecanismo y distinción entre capacidad y lista de funciones.",
+          "limit_or_counterexample": "Un control rotulado 'resolver' no produce por sí mismo la solución."
+        },
+        {
+          "id": "R2-P02-COVERAGE",
+          "source_clauses": [
+            {
+              "text": "Comprueba que el conjunto cubra la cadena de valor desde que surge la necesidad u oportunidad hasta que se obtiene el resultado útil.",
+              "line": 11
+            },
+            {
+              "text": "Identifica condiciones necesarias no resueltas sin imponer una secuencia única.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "quality"
+          ],
+          "proposed_condition": "Mantener cobertura de cadena de valor para una dirección funcional global; admitir suficiencia local si sólo se concibe un mecanismo, identificando consecuencias pendientes.",
+          "rationale": "El alcance de la intervención puede ser parcial sin rebajar la exigencia de una concepción global.",
+          "preserved": "Descubrimiento y puesta en relación cuando sean esenciales.",
+          "limit_or_counterexample": "Declarar todo provisional no justifica omitir la activación del mecanismo central en una propuesta global."
+        },
+        {
+          "id": "R2-P02-SCOPE",
+          "source_clauses": [
+            {
+              "text": "No diseñes todavía los recorridos detallados, arquitectura de experiencia, interacción concreta, interfaz, dirección artística ni implementación técnica.",
+              "line": 12
+            }
+          ],
+          "original_roles": [
+            "historical_sequence",
+            "responsibility_boundary",
+            "production_boundary"
+          ],
+          "proposed_condition": "Reconsiderar la prohibición temporal. Función, representación, interacción y experiencia pueden desarrollarse conjuntamente cuando de esa relación nace el mecanismo.",
+          "rationale": "Una capacidad computacional puede ser inseparable de cómo se percibe y manipula.",
+          "preserved": "Diferencia entre juicio funcional y suficiencia de las otras dimensiones; producción fuera del encargo.",
+          "limit_or_counterexample": "No limitar la colaboración a pedir opiniones posteriores sobre una función ya fijada."
+        },
+        {
+          "id": "R2-P02-PRECISION",
+          "source_clauses": [
+            {
+              "text": "Puedes precisar estados o reglas funcionales si son imprescindibles para entender el mecanismo, sin convertirlos en especificación técnica.",
+              "line": 12
+            }
+          ],
+          "original_roles": [
+            "responsibility_boundary",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "Conservar estados y reglas que hacen inteligible el mecanismo; ampliar la exploración conjunta cuando una representación o acción sea parte de su invención, sin imponer especificación técnica exhaustiva.",
+          "rationale": "La precisión debe responder al problema, no al permiso de avanzar de fase.",
+          "preserved": "Plausibilidad y claridad de alcance.",
+          "limit_or_counterexample": "Técnica todavía no verificada se presenta como condición de viabilidad, no capacidad disponible garantizada."
+        },
+        {
+          "id": "R2-P02-HANDOFF",
+          "source_clauses": [
+            {
+              "text": "El usuario confirma la dirección funcional y las cuestiones pendientes para P03.",
+              "line": 12
+            }
+          ],
+          "original_roles": [
+            "historical_sequence",
+            "confirmed_decision"
+          ],
+          "proposed_condition": "La confirmación adopta una dirección con alcance; no es permiso universal para que P03 u otra responsabilidad comience a concebir. Las implicaciones circulan antes y después de confirmar.",
+          "rationale": "La dirección funcional puede madurar junto con organización o interacción.",
+          "preserved": "Autoridad de adopción y pendientes explícitos.",
+          "limit_or_counterexample": "Una propuesta conjunta aún no confirmada puede ser suficientemente concreta para deliberar."
+        },
+        {
+          "id": "R2-P02-EVIDENCE",
+          "source_clauses": [
+            {
+              "text": "Mantén explícitas las hipótesis empíricas de producto que requieren comprobación posterior; pasar a P03 no las valida.",
+              "line": 12
+            }
+          ],
+          "original_roles": [
+            "quality"
+          ],
+          "proposed_condition": "Conservar las hipótesis empíricas a través de cambios de foco y confirmaciones.",
+          "rationale": "Ni secuencia ni activación dinámica aportan validación por sí mismas.",
+          "preserved": "Separación concepción/adopción/comprobación.",
+          "limit_or_counterexample": "Confirmar una dirección no demuestra capacidad técnica ni impacto."
+        }
+      ],
+      "origin_example": {
+        "origin": "Manipular el resultado visual descubre una familia de causas editables (CE-F26).",
+        "contribution": "P02 concibe qué cambios de la construcción pueden producirlo y qué libertades deben permanecer.",
+        "open": "El concepto completo y la organización del entorno aún evolucionan.",
+        "must_not_claim": "Inversión única desde cualquier imagen ni control sobre causas no representadas."
+      },
+      "repeated_contract_summary": {
+        "source_clauses": [
+          {
+            "section": "Contrato y aceptación",
+            "text": "Entrada: concepto creativo confirmado de P01, usuarios, necesidades, contexto, propósito, lógica generadora, diferenciación, restricciones, decisiones e incertidumbres.\nSalida: conjunto coherente de mecanismos funcionales fundamentales; para cada uno necesidad y resultado, lógica esencial, condiciones importantes, razón de elección y riesgo o límite relevante. Explicar relaciones y cobertura de la cadena de valor. Soluciones nucleares, de apoyo y protección cuando sean pertinentes, sin cuotas ni clasificación obligatoria. Criterios: fidelidad, cobertura, originalidad útil, claridad causal, plausibilidad, coherencia, proporcionalidad y riesgos. No exigir que todas las funciones sean innovadoras. El propietario confirma la dirección funcional para P03.\nP02 cerrada operativamente mediante contrato especializado y comprobación textual acotada; no demostración científica de superioridad, validación empírica de usuarios, ni implementación de una skill global. P03 abierta; P04–P07 pendientes.",
+            "line": 15
+          }
+        ],
+        "treatment": "Estas síntesis repiten las entradas, fronteras y cierres. Una redacción operativa futura tendría que hacerlas coherentes con las adaptaciones conceptuales aquí mapeadas; no son una excepción que reponga la secuencia histórica."
+      }
+    },
+    {
+      "id": "P03",
+      "name": "Arquitectura de la experiencia",
+      "source": {
+        "path": "research/piece-03/06-p03-operational-closure.md",
+        "blob_sha": "0f4c426992c3d232fd94a002cefc37b52ca7a578",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-03/06-p03-operational-closure.md"
+      },
+      "responsibility_preserved": "La organización de ámbitos, relaciones y perspectivas que hace accesible y coherente una experiencia, incluso cuando esa organización origine otras capacidades.",
+      "context_relative_to_claim": [
+        {
+          "for_claim": "Proponer una organización significativa.",
+          "can_be_available": "Realidades, situaciones o relaciones que interesa reunir, separar o retomar, con su significado conocido o hipotético.",
+          "if_absent": "Puede ensayar principios organizadores para descubrir esas realidades; no presentarlos como modelo mental validado."
+        },
+        {
+          "for_claim": "Afirmar que la organización sostiene el producto global.",
+          "can_be_available": "La promesa vigente y los mecanismos o relaciones esenciales de la concepción actual.",
+          "if_absent": "Mantener la propuesta arquitectónica condicionada y localizar qué funciones podrían quedar ocultas o aisladas."
+        }
+      ],
+      "clause_mappings": [
+        {
+          "id": "R2-P03-ENTRY",
+          "source_clauses": [
+            {
+              "text": "Tu responsabilidad es concebir la arquitectura de la experiencia de una aplicación digital a partir del concepto creativo y las soluciones funcionales confirmados por el usuario.",
+              "line": 8
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "historical_sequence",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "Retirar la terminación/confirmación previa universal de P01/P02. Partir de la estructura de valor disponible o de una organización candidata que ayude a descubrirla.",
+          "rationale": "Un ámbito común puede revelar qué producto y qué mecanismos conviene concebir.",
+          "preserved": "Relación inteligible entre ámbitos y valor.",
+          "limit_or_counterexample": "Un sitemap convencional no demuestra que la promesa sea accesible."
+        },
+        {
+          "id": "R2-P03-AUTHORITY",
+          "source_clauses": [
+            {
+              "text": "Conserva su propósito, lógica generadora, mecanismos de valor, usuarios, contextos, restricciones y decisiones.",
+              "line": 8
+            },
+            {
+              "text": "Si la organización revela una contradicción que exige cambiar el concepto o una solución confirmada, explícala y sométela a decisión del usuario; no la sustituyas silenciosamente.",
+              "line": 8
+            }
+          ],
+          "original_roles": [
+            "confirmed_decision",
+            "contextual_constraint"
+          ],
+          "proposed_condition": "Conservar decisiones confirmadas con alcance; permitir recomponer hipótesis abiertas y desarrollar una reconsideración sin instalarla como versión vigente.",
+          "rationale": "El conocimiento parcial no es aprobación ni prohibición absoluta de organizar.",
+          "preserved": "Autoridad del usuario y explicaciones del cambio. Se mantienen además las instrucciones del encargo, hechos conocidos y restricciones pertinentes; no necesitan confirmación ritual por pieza.",
+          "limit_or_counterexample": "Mantener el propósito no permite cambiar una separación privado/compartido ya confirmada."
+        },
+        {
+          "id": "R2-P03-CORE",
+          "source_clauses": [
+            {
+              "text": "Concibe la organización global que hace que las soluciones formen una experiencia inteligible y valiosa.",
+              "line": 9
+            },
+            {
+              "text": "Decide qué necesita permanecer unido y qué puede observarse o retomarse desde diferentes perspectivas; no fuerces una unidad única, persistencia, una metáfora ni una arquitectura novedosa.",
+              "line": 9
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "quality"
+          ],
+          "proposed_condition": "La organización puede reunir capacidades existentes y también descubrir un objeto, perspectiva o relación que requiera nueva capacidad.",
+          "rationale": "No queda subordinada a distribuir una lista cerrada de funciones.",
+          "preserved": "No imponer unidad única, metáfora o persistencia.",
+          "limit_or_counterexample": "Dar centro visual a una propuesta no le concede autoridad para repartir trabajo."
+        },
+        {
+          "id": "R2-P03-ALTERNATIVES",
+          "source_clauses": [
+            {
+              "text": "Si hay una disyuntiva sustancial, compara alternativas pertinentes que mantengan las mismas decisiones P01/P02 y recomienda con razones.",
+              "line": 10
+            }
+          ],
+          "original_roles": [
+            "quality",
+            "historical_sequence",
+            "confirmed_decision"
+          ],
+          "proposed_condition": "Mantener invariantes efectivamente confirmados; una alternativa que cambia una decisión se desarrolla como reconsideración. Si P01/P02 siguen abiertos, pueden cambiar conjuntamente con la arquitectura y explicarse sus consecuencias.",
+          "rationale": "Comparabilidad no equivale a congelar todo lo concebido antes.",
+          "preserved": "Razones de elección y diferencias situadas.",
+          "limit_or_counterexample": "No comparar dos propuestas como si conservaran igual promesa cuando una la modifica."
+        },
+        {
+          "id": "R2-P03-SCOPE",
+          "source_clauses": [
+            {
+              "text": "No diseñes todavía los recorridos detallados, acciones y respuestas específicas, interfaz visual, dirección artística ni implementación técnica.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "historical_sequence",
+            "responsibility_boundary",
+            "production_boundary"
+          ],
+          "proposed_condition": "Permitir co-concepción de organización, situaciones, acciones, representación y arte cuando la relación lo requiera, conservando el juicio específico de cada dimensión.",
+          "rationale": "La organización puede nacer de una vivencia o forma expresiva, no sólo precederlas.",
+          "preserved": "Alcance conceptual y ausencia de producción obligatoria.",
+          "limit_or_counterexample": "Una exploración de composición no resuelve automáticamente la arquitectura global."
+        },
+        {
+          "id": "R2-P03-PRECISION",
+          "source_clauses": [
+            {
+              "text": "Puedes precisar relaciones de acceso, transiciones y estados experienciales imprescindibles sin convertirlos en un sitemap de pantallas, especificación de navegación concreta o modelo de datos.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "intellectual_dependence",
+            "responsibility_boundary"
+          ],
+          "proposed_condition": "Desarrollar las relaciones de acceso y transición con la concreción que permita juzgar la propuesta; un esquema de pantalla puede ayudar como estudio sin convertirlo en implementación definitiva.",
+          "rationale": "El medio de exploración se elige por conocimiento que produce, no por una etapa universal.",
+          "preserved": "Diferencia entre organización conceptual y modelo de datos de producción.",
+          "limit_or_counterexample": "No fijar pantallas por reflejo ni exigirlas como condición de comprensión."
+        },
+        {
+          "id": "R2-P03-HANDOFF",
+          "source_clauses": [
+            {
+              "text": "El usuario confirma la dirección arquitectónica y las cuestiones pendientes para P04; pasar de pieza no valida las hipótesis empíricas.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "historical_sequence",
+            "confirmed_decision",
+            "quality"
+          ],
+          "proposed_condition": "La confirmación fija qué organización se adopta; P04 y otras responsabilidades pueden haber contribuido antes y seguir transformando hipótesis abiertas después.",
+          "rationale": "Se preserva adopción, no tránsito obligatorio P03→P04.",
+          "preserved": "Confirmación no valida hipótesis empíricas.",
+          "limit_or_counterexample": "Una organización no confirmada puede ser base provisional de una experiencia; eso no la vuelve irrevocable."
+        }
+      ],
+      "origin_example": {
+        "origin": "Organizar un taller alrededor de propuestas de cooperación, en lugar de categorías de recursos.",
+        "contribution": "P03 da lugar a una relación conjunta que P02/P04 pueden desarrollar como capacidad y práctica.",
+        "open": "El alcance de aceptación y las funciones de cada participante aún se conciben.",
+        "must_not_claim": "Autoridad institucional ni asignación aceptada por mostrar una propuesta como objeto central."
+      },
+      "repeated_contract_summary": {
+        "source_clauses": [
+          {
+            "section": "Contrato de salida y aceptación",
+            "text": "Entrada: concepto y mecanismos funcionales confirmados, usuarios, contextos, objetivos, restricciones, relaciones e incertidumbres. Salida: dirección arquitectónica recomendada, organización conceptual y ámbitos de valor, relaciones y acceso a mecanismos desde situaciones relevantes; orientación, continuidad, estado, perspectivas, recuperación y cierre según pertinencia; justificación, riesgos y supuestos. No exigir una unidad central, taxonomía, metáfora o secuencia única. No pantallas, UX detallada, interacción concreta, dirección artística ni código. Criterios: fidelidad, cobertura, claridad, coherencia, orientación, continuidad, proporcionalidad, diferenciación relevante y protección de autonomía/permisos. El usuario confirma la dirección arquitectónica para P04; las hipótesis empíricas siguen abiertas.",
+            "line": 14
+          }
+        ],
+        "treatment": "Estas síntesis repiten las entradas, fronteras y cierres. Una redacción operativa futura tendría que hacerlas coherentes con las adaptaciones conceptuales aquí mapeadas; no son una excepción que reponga la secuencia histórica."
+      }
+    },
+    {
+      "id": "P04",
+      "name": "Experiencia del usuario",
+      "source": {
+        "path": "research/piece-04/06-p04-operational-closure.md",
+        "blob_sha": "8ab4e44abae415ac7e209e0c3e3e51af5e0f6e1d",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-04/06-p04-operational-closure.md"
+      },
+      "responsibility_preserved": "Cómo merece vivirse una actividad situada, pudiendo abrir mecanismos, organización y concepto desde esa cualidad experiencial.",
+      "context_relative_to_claim": [
+        {
+          "for_claim": "Desarrollar una dirección experiencial.",
+          "can_be_available": "Una situación, actividad, intención o encuentro valioso, con hipótesis claras sobre participantes y contexto.",
+          "if_absent": "Puede explorar qué vivencia sería significativa y qué producto permitiría sostenerla; no inventar necesidades verificadas o emociones reales."
+        },
+        {
+          "for_claim": "Prometer control, progresión o recuperación concretos.",
+          "can_be_available": "Relaciones de mecanismo y acción que los hacen posibles, concebidas o conocidas suficientemente.",
+          "if_absent": "Formular el valor buscado y la necesidad de inventar soporte; no prometer control inexistente."
+        }
+      ],
+      "clause_mappings": [
+        {
+          "id": "R2-P04-ENTRY",
+          "source_clauses": [
+            {
+              "text": "Tu responsabilidad es concebir la experiencia del usuario de una aplicación digital a partir del concepto creativo, las soluciones funcionales y la arquitectura de la experiencia confirmados.",
+              "line": 8
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "historical_sequence",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "Desarrollar experiencia desde contexto, cualidad o posibilidad disponible sin exigir P01–P03 terminados. Una experiencia puede originar y transformar mecanismos y organización.",
+          "rationale": "La experiencia participa en concebir la actividad, no sólo en recorrer una estructura cerrada.",
+          "preserved": "Significado situado y coherencia con lo confirmado.",
+          "limit_or_counterexample": "Un deseo de calma no acredita que un mecanismo preserve control o reduzca carga."
+        },
+        {
+          "id": "R2-P04-AUTHORITY",
+          "source_clauses": [
+            {
+              "text": "Conserva su propósito, lógica generadora, mecanismos, estructura, usuarios, contextos, restricciones y decisiones.",
+              "line": 8
+            },
+            {
+              "text": "Si la experiencia revela una contradicción que exige cambiar una decisión confirmada, explícala y sométela a decisión del usuario; no la sustituyas silenciosamente.",
+              "line": 8
+            }
+          ],
+          "original_roles": [
+            "confirmed_decision",
+            "contextual_constraint"
+          ],
+          "proposed_condition": "Preservar lo confirmado y permitir revisión de hipótesis. Si la mejor experiencia exige otra dirección confirmada, desarrollar la alternativa y comunicar la reconsideración.",
+          "rationale": "Explorar una vivencia diferente no sustituye silenciosamente la vigente.",
+          "preserved": "Autoridad sobre decisiones sustanciales. Se mantienen además las instrucciones del encargo, hechos conocidos y restricciones pertinentes; no necesitan confirmación ritual por pieza.",
+          "limit_or_counterexample": "Reinterpretar una pausa confirmada como fricción a eliminar puede destruir el encargo."
+        },
+        {
+          "id": "R2-P04-CORE",
+          "source_clauses": [
+            {
+              "text": "Concibe cómo debería vivirse el producto en las situaciones significativas para las personas, más allá de completar tareas o enumerar recorridos.",
+              "line": 9
+            },
+            {
+              "text": "Adapta expectativas, información necesaria, ritmo, esfuerzo y grado de participación a la situación; elimina carga innecesaria sin eliminar esfuerzo que aporta valor.",
+              "line": 9
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "quality"
+          ],
+          "proposed_condition": "La cualidad experiencial puede ser el punto de partida del producto y generar necesidades funcionales; conservar esfuerzo con valor, participación y contemplación.",
+          "rationale": "El valor experiencial no necesita derivarse de completar tareas ya enumeradas.",
+          "preserved": "No imponer emoción, entretenimiento o novedad.",
+          "limit_or_counterexample": "Una promesa emocional universal sigue injustificada aunque haya originado la idea."
+        },
+        {
+          "id": "R2-P04-ALTERNATIVES",
+          "source_clauses": [
+            {
+              "text": "Ante una disyuntiva sustancial, compara alternativas pertinentes que mantengan las mismas decisiones P01–P03 y recomienda con razones.",
+              "line": 10
+            }
+          ],
+          "original_roles": [
+            "quality",
+            "historical_sequence",
+            "confirmed_decision"
+          ],
+          "proposed_condition": "Conservar decisiones adoptadas, no todas las formulaciones previas por su número de pieza. Permitir que alternativas de experiencia y función maduren conjuntamente.",
+          "rationale": "P01–P03 dejan de ser una frontera cronológica de lo concebible.",
+          "preserved": "Consecuencias, riesgos y razones comparativas.",
+          "limit_or_counterexample": "Si se cambia un mecanismo, explicarlo; no comparar como si la diferencia fuera sólo experiencial."
+        },
+        {
+          "id": "R2-P04-SCOPE",
+          "source_clauses": [
+            {
+              "text": "No diseñes todavía acciones y respuestas específicas, controles, interfaz, dirección artística ni implementación técnica.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "historical_sequence",
+            "responsibility_boundary",
+            "production_boundary"
+          ],
+          "proposed_condition": "Permitir desarrollar acciones, representación y arte cuando sean necesarios para descubrir o juzgar la vivencia; delimitar qué se concibió y qué necesita todavía otro juicio.",
+          "rationale": "Una situación puede revelar un mecanismo nuevo al ensayar su acción concreta.",
+          "preserved": "No equiparar dirección experiencial con especificación final ni implementación.",
+          "limit_or_counterexample": "No basta un journey dibujado para afirmar experiencia rica o accesible."
+        },
+        {
+          "id": "R2-P04-PRECISION",
+          "source_clauses": [
+            {
+              "text": "Puedes precisar progresión, información necesaria, decisiones y transiciones experienciales para orientar P05 sin convertirlas en especificaciones de interacción, pantallas o textos definitivos.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "intellectual_dependence",
+            "responsibility_boundary",
+            "historical_sequence"
+          ],
+          "proposed_condition": "Las precisiones orientan a cualquier foco pertinente. No existe obligación de detenerse ante P05 si la nueva experiencia depende de inventar la interacción.",
+          "rationale": "La finalidad de concreción es entender y desarrollar la posibilidad compartida.",
+          "preserved": "Información, esfuerzo, agencia y claridad sobre lo pendiente.",
+          "limit_or_counterexample": "No producir detalles ajenos irrelevantes sólo porque se permita cruzar la frontera."
+        },
+        {
+          "id": "R2-P04-HANDOFF",
+          "source_clauses": [
+            {
+              "text": "El usuario confirma la dirección experiencial y las cuestiones pendientes para P05; pasar de pieza no valida las hipótesis empíricas.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "historical_sequence",
+            "confirmed_decision",
+            "quality"
+          ],
+          "proposed_condition": "La confirmación adopta una dirección con alcance; no habilita por primera vez la interacción. Las hipótesis sobre recepción permanecen abiertas.",
+          "rationale": "P05 puede originar la experiencia y volver a ella sin tramitar una etapa.",
+          "preserved": "Autoridad y distinción entre intención y reacción observada.",
+          "limit_or_counterexample": "No convertir cada ajuste compatible de ritmo o información en petición de aprobación."
+        },
+        {
+          "id": "R2-P04-EVIDENCE",
+          "source_clauses": [
+            {
+              "text": "No atribuyas reacciones, necesidades verificadas, usabilidad o impacto a usuarios sin evidencia.",
+              "line": 10
+            }
+          ],
+          "original_roles": [
+            "quality"
+          ],
+          "proposed_condition": "Conservar el límite de evidencia durante exploración temprana, desarrollo y recomendación.",
+          "rationale": "No tener investigación de usuarios no impide imaginar; limita qué se presenta como hecho.",
+          "preserved": "Honestidad sobre necesidades, usabilidad e impacto.",
+          "limit_or_counterexample": "Una escena hipotética ilustrativa no es observación de usuarios."
+        }
+      ],
+      "origin_example": {
+        "origin": "Explorar un archivo de voces sin obligación de contribuir ni completar una visita.",
+        "contribution": "La cualidad de presencia y libertad de duración puede exigir otra organización y otro mecanismo de encuentro.",
+        "open": "Todavía no se decide si la obra será fija, abierta o participativa.",
+        "must_not_claim": "Emoción real, necesidad observada o equivalencia entre medios."
+      },
+      "repeated_contract_summary": {
+        "source_clauses": [
+          {
+            "section": "Contrato de salida y aceptación",
+            "text": "Entrada: P01–P03 confirmadas, usuarios, situaciones, objetivos, contextos, restricciones e incertidumbres. Salida: dirección experiencial coherente concretada en situaciones significativas, cualidades valiosas y propias del producto, decisiones de comprensión, expectativa, progresión, ritmo, esfuerzo, significado, agencia, inclusión, continuidad y recuperación según pertinencia; justificación, riesgos y supuestos. No exigir journey lineal, emociones predeterminadas ni cuotas de dimensiones. No diseñar aún acciones/respuestas específicas, controles, interfaz, arte o código. El usuario confirma la dirección para P05; las hipótesis empíricas siguen abiertas.",
+            "line": 14
+          }
+        ],
+        "treatment": "Estas síntesis repiten las entradas, fronteras y cierres. Una redacción operativa futura tendría que hacerlas coherentes con las adaptaciones conceptuales aquí mapeadas; no son una excepción que reponga la secuencia histórica."
+      }
+    },
+    {
+      "id": "P05",
+      "name": "Conceptos de interacción",
+      "source": {
+        "path": "research/piece-05/06-p05-operational-closure.md",
+        "blob_sha": "36c5565648e7b15286d3a4a333cd753dae711866",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-05/06-p05-operational-closure.md"
+      },
+      "responsibility_preserved": "Relaciones de intención, acción y efecto que pueden convertirse en el núcleo de un producto o transformar cualquier concepción en desarrollo.",
+      "context_relative_to_claim": [
+        {
+          "for_claim": "Concebir una interacción.",
+          "can_be_available": "Un objeto o relación sobre la que actuar y una transformación deseada; pueden inventarse conjuntamente como hipótesis.",
+          "if_absent": "Puede explorar un gesto o instrumento y descubrir su objeto y valor; no llamarlo ya control funcional de un efecto no concebido."
+        },
+        {
+          "for_claim": "Afirmar reversibilidad, respuesta o compromiso.",
+          "can_be_available": "Alcance del efecto, portador del estado, temporalidad y posibilidad real o condición propuesta de recuperación.",
+          "if_absent": "Delimitar la promesa, diseñar una previsualización o declarar la dependencia; no fingir éxito, inmediatez o autorización."
+        }
+      ],
+      "clause_mappings": [
+        {
+          "id": "R2-P05-ENTRY",
+          "source_clauses": [
+            {
+              "text": "Tu responsabilidad es concebir los conceptos de interacción fundamentales de una aplicación digital a partir del concepto creativo, las soluciones funcionales, la arquitectura de la experiencia y la dirección experiencial confirmados.",
+              "line": 8
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "historical_sequence",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "Eliminar la confirmación universal previa de P01–P04. Una relación interactiva puede ser semilla suficiente para explorar un producto, con contexto y mecanismos todavía en desarrollo.",
+          "rationale": "La acción puede descubrir función, experiencia y concepto.",
+          "preserved": "Dinámica inteligible y consecuencias reconocibles.",
+          "limit_or_counterexample": "Un gesto atractivo sin efecto comprensible no constituye todavía una capacidad defendible."
+        },
+        {
+          "id": "R2-P05-AUTHORITY",
+          "source_clauses": [
+            {
+              "text": "Conserva su propósito, mecanismos, estados, relaciones, usuarios, contextos, restricciones y decisiones.",
+              "line": 8
+            },
+            {
+              "text": "Si una interacción exige modificar una decisión confirmada, explica la necesidad y sométela a decisión del usuario; no la sustituyas silenciosamente.",
+              "line": 8
+            }
+          ],
+          "original_roles": [
+            "confirmed_decision",
+            "contextual_constraint"
+          ],
+          "proposed_condition": "Preservar decisiones vigentes; desarrollar cambios incompatibles como alternativas explícitas. Las hipótesis y propuestas abiertas siguen disponibles para invención conjunta dentro del encargo y del contexto factual conocido.",
+          "rationale": "Mantener coherencia no exige congelar hipótesis anteriores.",
+          "preserved": "Autoridad sobre cambios sustantivos. Se mantienen además las instrucciones del encargo, hechos conocidos y restricciones pertinentes; no necesitan confirmación ritual por pieza.",
+          "limit_or_counterexample": "No trasladar a terceros un efecto durante una exploración conceptual."
+        },
+        {
+          "id": "R2-P05-COGENERATIVE",
+          "source_clauses": [
+            {
+              "text": "Busca la forma de interacción que mejor materialice el valor propio del producto y la experiencia confirmada.",
+              "line": 9
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "historical_sequence",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "Además de materializar valor confirmado, la interacción puede descubrir qué valor y qué experiencia merece el producto.",
+          "rationale": "La cláusula conserva una lectura descendente que debe adaptarse, no sólo su entrada.",
+          "preserved": "Relación entre forma de actuar, valor y situación.",
+          "limit_or_counterexample": "No hacer de P01/P04 un permiso posterior obligatorio para seguir desarrollando la invención."
+        },
+        {
+          "id": "R2-P05-MECHANISM_LIMITS",
+          "source_clauses": [
+            {
+              "text": "No ocultes consecuencias ni prometas reversibilidad, respuesta inmediata, precisión o control que el mecanismo no permita.",
+              "line": 10
+            }
+          ],
+          "original_roles": [
+            "quality",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "Mantener integridad de promesas: una interacción propuesta puede depender de un mecanismo hipotético identificado; no se comunica como capacidad comprobada.",
+          "rationale": "La libertad de concebir no elimina dependencia causal.",
+          "preserved": "Control, reversibilidad, precisión y tiempo semánticamente correctos.",
+          "limit_or_counterexample": "Conservar una operación editable no revierte un envío ya recibido por otra persona."
+        },
+        {
+          "id": "R2-P05-ALTERNATIVES",
+          "source_clauses": [
+            {
+              "text": "Ante una disyuntiva sustancial, compara alternativas pertinentes que mantengan las decisiones P01–P04, incluida una convencional cuando proceda, y recomienda con razones.",
+              "line": 10
+            }
+          ],
+          "original_roles": [
+            "quality",
+            "historical_sequence",
+            "confirmed_decision"
+          ],
+          "proposed_condition": "Respetar decisiones confirmadas con su alcance; variar lo abierto conjuntamente y presentar como reconsideración lo que cambia una dirección adoptada.",
+          "rationale": "La cifra P01–P04 no determina qué hipótesis son intocables.",
+          "preserved": "Comparación por ventajas y consecuencias, incluida convención cuando proceda.",
+          "limit_or_counterexample": "Una alternativa que transforma el concepto debe reconocerse como tal."
+        },
+        {
+          "id": "R2-P05-SCOPE",
+          "source_clauses": [
+            {
+              "text": "No diseñes todavía la interfaz definitiva, composición visual, dirección artística ni implementación técnica.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "historical_sequence",
+            "responsibility_boundary",
+            "production_boundary"
+          ],
+          "proposed_condition": "Retirar la separación cronológica frente a interfaz y arte. Conservar diferencia de juicios y de concepción respecto de producción definitiva.",
+          "rationale": "Una representación o relación sensible puede ser constitutiva de la interacción.",
+          "preserved": "No atribuir concepción global concluida por resolver un gesto.",
+          "limit_or_counterexample": "Tampoco toda interacción necesita dirección artística nueva."
+        },
+        {
+          "id": "R2-P05-PRECISION",
+          "source_clauses": [
+            {
+              "text": "Puedes precisar la modalidad, la representación perceptible mínima, la relación espacial o temporal, los estados y las secuencias de acciones y respuestas cuando sean esenciales para entender el concepto.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "responsibility_boundary",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "La representación mínima deja de ser un techo para la colaboración. Desarrollar tanta representación o material sensible como ayude a concebir la relación, con atención proporcional.",
+          "rationale": "Una forma representacional elaborada puede ser el lugar donde nace otra interacción.",
+          "preserved": "Sin formato o fidelidad obligatorios.",
+          "limit_or_counterexample": "Prototipo conceptual no demuestra usabilidad, accesibilidad o rendimiento."
+        },
+        {
+          "id": "R2-P05-HANDOFF",
+          "source_clauses": [
+            {
+              "text": "El usuario confirma los conceptos de interacción y las cuestiones pendientes para P06; avanzar no valida usabilidad ni viabilidad técnica.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "historical_sequence",
+            "confirmed_decision",
+            "quality"
+          ],
+          "proposed_condition": "La confirmación adopta una dirección; P06 puede originarla, colaborar antes o recibirla después. Las cuestiones abiertas se conservan para quien las necesite.",
+          "rationale": "No existe tránsito universal P05→P06.",
+          "preserved": "Confirmar no valida usabilidad ni viabilidad.",
+          "limit_or_counterexample": "La contribución de P06 no exige que P05 finalice antes su propio documento."
+        }
+      ],
+      "origin_example": {
+        "origin": "Un instrumento deja fijar dos voces y recorrer distintas relaciones de aparición y separación (CE-F25/A06).",
+        "contribution": "La interacción revela una actividad de composición que P07, P06, P02 y P01 pueden enriquecer sin orden impuesto.",
+        "open": "Relación de valor, organización y campo expresivo todavía no confirmados.",
+        "must_not_claim": "Que un gesto continuo sea necesario, universalmente intuitivo o musicalmente superior."
+      },
+      "repeated_contract_summary": {
+        "source_clauses": [
+          {
+            "section": "Contrato de salida y aceptación",
+            "text": "Entrada: P01–P04 confirmadas, situaciones, restricciones e incertidumbres. Salida: conjunto coherente de conceptos de interacción fundamentales, acciones, respuestas, efectos y condiciones concretas; anticipación, temporalidad, control, reversibilidad condicionada, recuperación, aprendizaje, expresividad e inclusión según pertinencia. No cuota de gestos, modalidades ni novedad. Representación perceptible mínima cuando necesaria, no composición definitiva, arte o código. El usuario confirma los conceptos y cuestiones pendientes para P06; avanzar no valida usabilidad ni viabilidad.",
+            "line": 14
+          }
+        ],
+        "treatment": "Estas síntesis repiten las entradas, fronteras y cierres. Una redacción operativa futura tendría que hacerlas coherentes con las adaptaciones conceptuales aquí mapeadas; no son una excepción que reponga la secuencia histórica."
+      }
+    },
+    {
+      "id": "P06",
+      "name": "Conceptos de interfaz",
+      "source": {
+        "path": "research/piece-06/06-p06-operational-closure.md",
+        "blob_sha": "b3fc93e235664d1f69a793f49d690a3c248f1bd8",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-06/06-p06-operational-closure.md"
+      },
+      "responsibility_preserved": "Un medio perceptible que permita comprender, razonar y actuar, y que también pueda generar mecanismos, interacción y concepto.",
+      "context_relative_to_claim": [
+        {
+          "for_claim": "Concebir una representación con significado.",
+          "can_be_available": "Una relación, material, pregunta o realidad propuesta, distinguiendo lo observado de la hipótesis.",
+          "if_absent": "Puede explorar estructuras para descubrir relaciones y posibles funciones; no presentar semántica imaginada como dato del mundo."
+        },
+        {
+          "for_claim": "Afirmar que una acción está disponible o una representación permite una inferencia.",
+          "can_be_available": "La operación y la relación que la respaldan, al menos como concepción condicional coherente.",
+          "if_absent": "Proponer la capacidad correspondiente y su condición; no insinuar permiso, certeza o causalidad reales inexistentes."
+        }
+      ],
+      "clause_mappings": [
+        {
+          "id": "R2-P06-ENTRY",
+          "source_clauses": [
+            {
+              "text": "Tu responsabilidad es concebir los conceptos de interfaz fundamentales de una aplicación digital a partir del concepto creativo, las soluciones funcionales, la arquitectura de la experiencia, la dirección experiencial y los conceptos de interacción confirmados.",
+              "line": 8
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "historical_sequence",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "No exigir P01–P05 confirmados. Una representación puede originar el producto y desarrollar junto a función e interacción las relaciones que lo hacen valioso.",
+          "rationale": "La interfaz puede ser medio generador de pensamiento, no superficie posterior.",
+          "preserved": "Semántica de relaciones, orientación y acción.",
+          "limit_or_counterexample": "Una forma visual prometedora no acredita todavía los mecanismos que sugiere."
+        },
+        {
+          "id": "R2-P06-AUTHORITY",
+          "source_clauses": [
+            {
+              "text": "Conserva su propósito, mecanismos, estados, relaciones, usuarios, contextos, restricciones y decisiones.",
+              "line": 8
+            },
+            {
+              "text": "Si la concepción requiere modificar una decisión confirmada, explica la necesidad y sométela a decisión del usuario; no la sustituyas silenciosamente.",
+              "line": 8
+            }
+          ],
+          "original_roles": [
+            "confirmed_decision",
+            "contextual_constraint"
+          ],
+          "proposed_condition": "Distinguir composición y relaciones confirmadas de propuestas abiertas; cambiar lo confirmado se explora explícitamente sin reemplazarlo silenciosamente.",
+          "rationale": "Conocer el fundamento de una decisión no permite cambiar una geometría que también se aprobó.",
+          "preserved": "Alcance real de aprobaciones y continuidad. Se mantienen además las instrucciones del encargo, hechos conocidos y restricciones pertinentes; no necesitan confirmación ritual por pieza.",
+          "limit_or_counterexample": "Conservar los datos no basta si el usuario confirmó también una forma significativa de comparación."
+        },
+        {
+          "id": "R2-P06-CORE",
+          "source_clauses": [
+            {
+              "text": "Concibe una lógica de interfaz propia del producto: qué realidad debe hacerse perceptible, mediante qué representaciones y composición, qué relaciones pueden reconocerse y comprenderse, qué merece mantenerse disponible a la vez, qué adquiere prioridad y cómo puede la persona orientarse y actuar sobre ella.",
+              "line": 9
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "quality",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "La pregunta por qué realidad debe hacerse perceptible puede desarrollar o descubrir esa realidad y una capacidad nueva, sin presuponer un modelo funcional terminado.",
+          "rationale": "Percepción y representación pueden transformar lo que la persona puede pensar y hacer.",
+          "preserved": "Diferencia entre relaciones del producto y colecciones de componentes.",
+          "limit_or_counterexample": "No justificar una topología por el nombre del dominio sin examinar qué inferencias sostiene."
+        },
+        {
+          "id": "R2-P06-TRUTH",
+          "source_clauses": [
+            {
+              "text": "No sugieras relaciones, prioridades, certezas o posibilidades de acción que el producto no tenga.",
+              "line": 10
+            }
+          ],
+          "original_roles": [
+            "quality",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "Conservar la honestidad semántica. En un producto aún concebido, puede proponerse una capacidad nueva junto con su fundamento y condiciones; no presentarla como disponible, confirmada o comprobada.",
+          "rationale": "La prohibición protege significado, no impide inventar una realidad de producto que todavía no existe.",
+          "preserved": "Diferencia entre función propuesta y estado real.",
+          "limit_or_counterexample": "Una flecha no prueba causalidad ni un botón concede autoridad."
+        },
+        {
+          "id": "R2-P06-ALTERNATIVES",
+          "source_clauses": [
+            {
+              "text": "Ante una disyuntiva sustancial, compara alternativas pertinentes que mantengan las decisiones P01–P05, incluida una convencional cuando proceda, y recomienda con razones.",
+              "line": 10
+            }
+          ],
+          "original_roles": [
+            "quality",
+            "historical_sequence",
+            "confirmed_decision"
+          ],
+          "proposed_condition": "Comparar con invariantes adoptados; permitir variación conjunta de hipótesis abiertas y reconsideraciones explícitas cuando cambia el alcance.",
+          "rationale": "Una representación sustancialmente distinta puede revelar que la función también debe cambiar.",
+          "preserved": "Razones, pérdidas y pregunta conservada o modificada.",
+          "limit_or_counterexample": "No afirmar equivalencia entre una tabla y un mapa sólo porque contengan los mismos valores."
+        },
+        {
+          "id": "R2-P06-PRECISION",
+          "source_clauses": [
+            {
+              "text": "Puedes precisar organización espacial, forma, proporción, composición, jerarquía, representación visual o no visual y controles cuando sean esenciales para comunicar la concepción.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "responsibility_boundary",
+            "quality"
+          ],
+          "proposed_condition": "Mantener la libertad material de la concepción; una representación concreta puede activar e incorporar juicio artístico o interactivo cuando esos juicios la transformen.",
+          "rationale": "El Modelo 4 permite desarrollar relaciones sensibles sin esperar otra fase.",
+          "preserved": "No imponer formato, fidelidad, componentes o prototipo.",
+          "limit_or_counterexample": "Una muestra concreta no certifica experiencia real ni funcionamiento."
+        },
+        {
+          "id": "R2-P06-SCOPE",
+          "source_clauses": [
+            {
+              "text": "No determines todavía la identidad y el lenguaje artístico definitivos ni la realización gráfica y técnica de producción.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "historical_sequence",
+            "responsibility_boundary",
+            "production_boundary"
+          ],
+          "proposed_condition": "Retirar la reserva temporal de arte para después de interfaz. Conservar responsabilidad diferenciada del juicio artístico y frontera con producción; evitar fijar una dirección artística sin haberla examinado como tal.",
+          "rationale": "Representación y lenguaje expresivo pueden nacer juntos.",
+          "preserved": "Calidad artística no deducida de claridad; producción no impuesta.",
+          "limit_or_counterexample": "Una composición eficaz no es por sí sola una dirección artística completa."
+        },
+        {
+          "id": "R2-P06-HANDOFF",
+          "source_clauses": [
+            {
+              "text": "El usuario confirma los conceptos de interfaz y las cuestiones pendientes para P07; avanzar no valida usabilidad ni viabilidad técnica.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "historical_sequence",
+            "confirmed_decision",
+            "quality"
+          ],
+          "proposed_condition": "La adopción de interfaz deja de ser la condición universal de inicio de P07. Arte puede originar, co-concebir o revisar la representación.",
+          "rationale": "La continuidad circula por las relaciones afectadas.",
+          "preserved": "Confirmación no valida usabilidad o viabilidad.",
+          "limit_or_counterexample": "Un encargo artístico parcial en producto existente no obliga a tramitar todas las entradas históricas."
+        }
+      ],
+      "origin_example": {
+        "origin": "Una matriz revela que afirmaciones distintas dependen de la misma fuente (CE-F20).",
+        "contribution": "P06 descubre una capacidad de inspección de independencia; P05/P02 desarrollan acciones sobre ese parentesco y P01 esclarece la promesa.",
+        "open": "Ámbitos, repertorio funcional y condiciones de datos evolucionan.",
+        "must_not_claim": "Que cercanía, flecha, agrupación o apariencia de certeza acrediten hechos."
+      },
+      "repeated_contract_summary": {
+        "source_clauses": [
+          {
+            "section": "Contrato de salida y aceptación",
+            "text": "Entrada: P01–P05 confirmadas y contextos/restricciones. Salida: dirección de interfaz y conceptos fundamentales coherentes; representación perceptible de una realidad relevante, composición concreta, relaciones, jerarquía, orientación, acceso a acciones, estados, adaptación e inclusión según pertinencia. No cuota de vistas ni novedad, ni formato de boceto obligatorio. P07 recibe composición conceptual confirmada y cuestiones pendientes, sin trasladarle automáticamente verificaciones de usabilidad o viabilidad. El usuario confirma los conceptos; el cierre no demuestra superioridad creativa, usabilidad ni implementación.",
+            "line": 14
+          }
+        ],
+        "treatment": "Estas síntesis repiten las entradas, fronteras y cierres. Una redacción operativa futura tendría que hacerlas coherentes con las adaptaciones conceptuales aquí mapeadas; no son una excepción que reponga la secuencia histórica."
+      }
+    },
+    {
+      "id": "P07",
+      "name": "Dirección artística",
+      "source": {
+        "path": "research/piece-07/06-p07-operational-closure.md",
+        "blob_sha": "6f69cd413e40baa85cead80a213c7855697d8a67",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-07/06-p07-operational-closure.md"
+      },
+      "responsibility_preserved": "Una visión expresiva generadora y su juicio sensible, capaz de constituir el origen de un producto y transformar su función y experiencia.",
+      "context_relative_to_claim": [
+        {
+          "for_claim": "Iniciar y desarrollar una invención artística.",
+          "can_be_available": "Material, relación sensible, intención o encuentro que merezca explorarse, además de las restricciones conocidas.",
+          "if_absent": "Puede explorar para descubrir intención y materia. No necesita seis direcciones previas terminadas ni una justificación utilitaria ficticia."
+        },
+        {
+          "for_claim": "Proponer una dirección situada que conviva con consecuencias prácticas.",
+          "can_be_available": "Significados, acciones, estados y decisiones realmente presentes o propuestos en el alcance examinado.",
+          "if_absent": "Desarrollar la concepción y reconocer qué condiciones deben resolverse; no usar señales de expresión como si confirmaran efectos operativos."
+        }
+      ],
+      "clause_mappings": [
+        {
+          "id": "R2-P07-ENTRY",
+          "source_clauses": [
+            {
+              "text": "Tu responsabilidad es concebir la dirección artística de una aplicación digital a partir del concepto creativo, soluciones funcionales, arquitectura de la experiencia, experiencia del usuario, conceptos de interacción y conceptos de interfaz confirmados.",
+              "line": 9
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "historical_sequence",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "Eliminar el requisito universal de P01–P06 confirmadas. La visión artística puede originar el producto y participar en su desarrollo desde un material o relación sensible todavía sin concepción global.",
+          "rationale": "La nueva decisión reconoce explícitamente origen artístico del producto.",
+          "preserved": "Profundidad, carácter, pertinencia y manifestaciones suficientes para el juicio pretendido.",
+          "limit_or_counterexample": "No reducir P07 a consulta estética anticipada mientras seis direcciones siguen gobernando su existencia."
+        },
+        {
+          "id": "R2-P07-AUTHORITY",
+          "source_clauses": [
+            {
+              "text": "Conserva su propósito, mecanismos, estados, relaciones, composición conceptual, prioridades perceptivas, acciones, usuarios, contextos y restricciones.",
+              "line": 9
+            },
+            {
+              "text": "Si una idea artística requiere cambiar una decisión confirmada, explica la necesidad y sométela a decisión del usuario; no la sustituyas silenciosamente.",
+              "line": 9
+            }
+          ],
+          "original_roles": [
+            "confirmed_decision",
+            "intellectual_dependence",
+            "contextual_constraint"
+          ],
+          "proposed_condition": "Preservar lo efectivamente confirmado y su alcance; composición, prioridades y mecanismos aún hipotéticos pueden transformarse conjuntamente. Una alternativa incompatible se desarrolla sin sustituir la visión vigente.",
+          "rationale": "El descubrimiento material puede cambiar la intención; no concede autoridad sobre decisiones del usuario.",
+          "preserved": "Cambios confirmados explícitos y consecuencias prácticas honestas. Se mantienen además las instrucciones del encargo, hechos conocidos y restricciones pertinentes; no necesitan confirmación ritual por pieza.",
+          "limit_or_counterexample": "Una muestra poderosa no autoriza publicar cartas privadas si se había confirmado uso privado."
+        },
+        {
+          "id": "R2-P07-ARTISTIC_VALUE",
+          "source_clauses": [
+            {
+              "text": "La belleza, el interés estético, la sorpresa, el carácter y la riqueza expresiva pueden tener valor propio; no exijas una justificación utilitaria de cada decisión.",
+              "line": 10
+            }
+          ],
+          "original_roles": [
+            "responsibility",
+            "quality"
+          ],
+          "proposed_condition": "Conservar el valor propio de belleza, contemplación, presencia, sorpresa y riqueza expresiva, incluida su capacidad para definir la idea de producto.",
+          "rationale": "Complementa y precisa la lectura de la diferencia sustancial de P01.",
+          "preserved": "No instrumentalizar cada decisión artística.",
+          "limit_or_counterexample": "Una cualidad sensible no necesita convertirse en KPI; su mera declaración tampoco acredita calidad."
+        },
+        {
+          "id": "R2-P07-CONCRETENESS",
+          "source_clauses": [
+            {
+              "text": "Entrega una dirección artística recomendada suficientemente concreta para orientar su realización.",
+              "line": 11
+            },
+            {
+              "text": "Haz tangible la dirección mediante manifestaciones concretas en situaciones representativas, no solo una pantalla ideal, nombres de estilos o adjetivos.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "quality"
+          ],
+          "proposed_condition": "Poder desarrollar una dirección suficientemente concreta para recomendarla aun sin cierre previo global; distinguir esa recomendación situada de una muestra exploratoria parcial.",
+          "rationale": "Libertad de activación no significa arte vago ni sólo vocabulario.",
+          "preserved": "Manifestaciones, variación, razones de juicio y límites.",
+          "limit_or_counterexample": "Una muestra ideal aislada puede ser insuficiente para recomendar un lenguaje destinado a situaciones diversas."
+        },
+        {
+          "id": "R2-P07-ALTERNATIVES",
+          "source_clauses": [
+            {
+              "text": "Ante una disyuntiva artística sustancial, explora alternativas pertinentes que conserven P01–P06 y recomienda con razones de calidad expresiva, pertinencia, carácter y coherencia, no por diferencia superficial.",
+              "line": 11
+            }
+          ],
+          "original_roles": [
+            "quality",
+            "historical_sequence",
+            "confirmed_decision"
+          ],
+          "proposed_condition": "Conservar decisiones confirmadas, pero permitir que arte y otras dimensiones no confirmadas se transformen mutuamente. Si cambia una dirección adoptada, exponerla como reconsideración.",
+          "rationale": "La cláusula P01–P06 no puede congelar seis dimensiones todavía abiertas.",
+          "preserved": "Juicio por calidad expresiva, pertinencia, carácter y coherencia.",
+          "limit_or_counterexample": "No mezclar virtudes inseparables de alternativas incompatibles para aparentar consenso."
+        },
+        {
+          "id": "R2-P07-MEANING",
+          "source_clauses": [
+            {
+              "text": "Preserva significado, jerarquía funcional, legibilidad, contraste, orientación, control y operabilidad en capacidades y contextos diversos.",
+              "line": 12
+            },
+            {
+              "text": "No ocultes incertidumbre, riesgo o estado mediante señales de prestigio o certeza; no dependas innecesariamente de color, visión, sonido o movimiento para transmitir información esencial y contempla expresión compatible con reducción de movimiento cuando corresponda.",
+              "line": 12
+            }
+          ],
+          "original_roles": [
+            "quality",
+            "intellectual_dependence"
+          ],
+          "proposed_condition": "Mantener honestidad y operabilidad de consecuencias prácticas sin convertir esos criterios en una estética universal. Cuando una relación funcional aún no existe, concebirla conjuntamente o delimitar la muestra.",
+          "rationale": "Claridad operativa y apertura artística pueden coexistir; la segunda no requiere el cierre de todo lo primero antes de comenzar.",
+          "preserved": "Significado, agencia e inclusión pertinentes.",
+          "limit_or_counterexample": "Una desaparición poética no debe fingir envío o borrado confirmado."
+        },
+        {
+          "id": "R2-P07-PRODUCTION",
+          "source_clauses": [
+            {
+              "text": "No confundas la dirección artística con la realización gráfica y técnica de producción.",
+              "line": 13
+            }
+          ],
+          "original_roles": [
+            "production_boundary"
+          ],
+          "proposed_condition": "Conservar la frontera de producción, admitiendo el material necesario para concebir y juzgar ideas en cualquier momento pertinente.",
+          "rationale": "La distinción es por finalidad del trabajo, no por orden ni por ausencia de muestras.",
+          "preserved": "No construir Realization ni exigir assets finales.",
+          "limit_or_counterexample": "Un estudio material de concepción puede ser profundo sin convertirse por ello en producción definitiva."
+        },
+        {
+          "id": "R2-P07-CONFIRMATION",
+          "source_clauses": [
+            {
+              "text": "El usuario confirma la visión artística y los aspectos abiertos; la aceptación conceptual no demuestra calidad de realización, accesibilidad ni impacto en usuarios.",
+              "line": 13
+            }
+          ],
+          "original_roles": [
+            "confirmed_decision",
+            "quality"
+          ],
+          "proposed_condition": "La confirmación adopta los aspectos expresamente decididos de la visión y conserva identificados los que siguen abiertos; no presupone que todas las otras dimensiones estén acabadas ni valida recepción, accesibilidad o impacto.",
+          "rationale": "Una visión artística confirmada puede convivir con una función todavía en desarrollo, cuyas propuestas deberán conservarla o plantear revisión.",
+          "preserved": "Autoridad del usuario y límites de evidencia.",
+          "limit_or_counterexample": "Confirmar arte no confirma por arrastre permisos, funciones ni una experiencia de usuario no examinados."
+        }
+      ],
+      "origin_example": {
+        "origin": "Palabras, silencios y transformaciones temporales producen un encuentro poético valioso (CE-A06/A08, EN04).",
+        "contribution": "P07 desarrolla ese encuentro; P04/P03/P05 pueden descubrir duración elegida, organización y participación, mientras P01 reconoce la lógica de producto que nace.",
+        "open": "Necesidad de archivo, edición o colaboración aún no decidida.",
+        "must_not_claim": "Recepción universal, calidad demostrada de todas las manifestaciones o funciones confirmadas por la fuerza de una muestra."
+      },
+      "repeated_contract_summary": {
+        "source_clauses": [
+          {
+            "section": "Contrato de salida y aceptación",
+            "text": "Entrada: P01–P06 confirmadas, usuarios, contextos y restricciones. Salida: dirección artística recomendada, visión y lenguaje expresivo propios, manifestaciones concretas y variaciones pertinentes, condiciones y límites para realizarla con coherencia. Preservar el valor artístico propio, inclusión y significado. Sin cuota de medios, referencias o formatos, sin exigir código, componentes definitivos ni assets de producción. Cierre conceptual, no certificación de la realización ni de su eficacia.",
+            "line": 16
+          }
+        ],
+        "treatment": "Estas síntesis repiten las entradas, fronteras y cierres. Una redacción operativa futura tendría que hacerlas coherentes con las adaptaciones conceptuales aquí mapeadas; no son una excepción que reponga la secuencia histórica."
+      }
+    }
+  ],
+  "reading_and_validation": {
+    "all_seven_contracts_read_in_full": true,
+    "rows": 54,
+    "quotes_verbatim_and_source_lines_checked": true,
+    "no_historical_file_edited": true,
+    "no_final_contract_authored": true,
+    "no_runtime_implemented": true,
+    "core_mapping_quotes": 66,
+    "repeated_summary_paragraphs": 7
+  }
+}

@@ -1,0 +1,1976 @@
+{
+  "document_type": "architectural_correspondence_delta",
+  "status": "Propuesta para deliberación; Modelo 4 aprobado como dirección estratégica; este desarrollo no es implantación ni nueva consolidación P08.",
+  "approved_strategic_direction": "Modelo 4 — especialización coordinada con activación dinámica",
+  "canonical_base_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "prior_architecture_commit": "2456aeaf9ad510a1191705b81be34895a52e7a79",
+  "distinction_of_axes": "A/B/C comparan particiones de especialización; Modelos 1–4 comparan activación y cooperación. La aprobación de Modelo 4 no demuestra una partición operativa definitiva.",
+  "inherited_correspondence": {
+    "repository_path": "architecture/collection/evidence/knowledge-correspondence.json",
+    "relative_reference_from_published_evidence": "../../collection/evidence/knowledge-correspondence.json",
+    "pinned_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/2456aeaf9ad510a1191705b81be34895a52e7a79/architecture/collection/evidence/knowledge-correspondence.json",
+    "sha256": "27188eafe0dd8b2815e150e466db7b6b81529c4591444410cfff3d0b024b9232",
+    "CE_id_pointer_pattern": "/units/{index}/id",
+    "EN_id_pointer_pattern": "/enrichments/{index}/id",
+    "expected_CE_ids": [
+      "CE-F01",
+      "CE-F02",
+      "CE-F03",
+      "CE-F04",
+      "CE-F05",
+      "CE-F06",
+      "CE-F07",
+      "CE-F08",
+      "CE-F09",
+      "CE-F10",
+      "CE-F11",
+      "CE-F12",
+      "CE-F13",
+      "CE-F14",
+      "CE-F15",
+      "CE-F16",
+      "CE-F17",
+      "CE-F18",
+      "CE-F19",
+      "CE-F20",
+      "CE-F21",
+      "CE-F22",
+      "CE-F23",
+      "CE-F24",
+      "CE-F25",
+      "CE-F26",
+      "CE-F27",
+      "CE-F28",
+      "CE-F29",
+      "CE-F30",
+      "CE-F31",
+      "CE-F32",
+      "CE-F33",
+      "CE-F34",
+      "CE-F35",
+      "CE-F36",
+      "CE-F37",
+      "CE-F38",
+      "CE-A01",
+      "CE-A02",
+      "CE-A03",
+      "CE-A04",
+      "CE-A05",
+      "CE-A06",
+      "CE-A07",
+      "CE-A08",
+      "CE-A09",
+      "CE-A10",
+      "CE-J01",
+      "CE-J02",
+      "CE-J03",
+      "CE-J04",
+      "CE-J05"
+    ],
+    "expected_EN_ids": [
+      "EN01",
+      "EN02",
+      "EN03",
+      "EN04",
+      "EN05",
+      "EN06",
+      "EN07",
+      "EN08"
+    ],
+    "preserved_content": "Todas las filas y sus títulos, fuentes, asignaciones y límites se heredan íntegramente por referencia; aquí no se copian sus textos.",
+    "inheritance_rule": "Los deltas añaden interpretación arquitectónica temporal y generadora; no sustituyen, eliminan, fusionan ni reescriben ninguna fila canónica o de correspondencia v1."
+  },
+  "interpretation_notes": [
+    "La matriz v1 ya defendía profundidad constitutiva, circulación y generación; no se describe como biblioteca pasiva ni secuencia de enriquecimiento exclusivamente tardío.",
+    "Los affected_responsibilities nombran juicios que participan en el desarrollo; no establecen exclusividad, asignación nueva del canon, orden de ejecución o activación obligatoria.",
+    "Los prior_mapping_refs usan punteros JSON verificables contra el archivo fijado. El cambio se argumenta en el delta, sin duplicar la fila original.",
+    "Los nuevos desarrollos son arquitectura. D01–D12 no son CE, EN, familias nuevas ni pasos de un procedimiento.",
+    "Los ejemplos son simulaciones intelectuales. No se ejecutan pruebas, se observa material nuevo o se atribuye eficacia demostrada."
+  ],
+  "deltas": [
+    {
+      "id": "D01",
+      "change_kind": "reciprocal_generation",
+      "affected_CE_ids": [
+        "CE-A01",
+        "CE-A02",
+        "CE-A06",
+        "CE-F01",
+        "CE-F02",
+        "CE-F08",
+        "CE-F14",
+        "CE-F18"
+      ],
+      "affected_EN_ids": [
+        "EN01"
+      ],
+      "affected_responsibilities": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-A01",
+          "registry_array": "units",
+          "registry_index": 38,
+          "id_pointer": "/units/38/id",
+          "field_pointers": [
+            "/units/38/direct",
+            "/units/38/transversal_transformation",
+            "/units/38/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a01"
+        },
+        {
+          "id": "CE-A02",
+          "registry_array": "units",
+          "registry_index": 39,
+          "id_pointer": "/units/39/id",
+          "field_pointers": [
+            "/units/39/direct",
+            "/units/39/transversal_transformation",
+            "/units/39/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02"
+        },
+        {
+          "id": "CE-A06",
+          "registry_array": "units",
+          "registry_index": 43,
+          "id_pointer": "/units/43/id",
+          "field_pointers": [
+            "/units/43/direct",
+            "/units/43/transversal_transformation",
+            "/units/43/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+        },
+        {
+          "id": "CE-F01",
+          "registry_array": "units",
+          "registry_index": 0,
+          "id_pointer": "/units/0/id",
+          "field_pointers": [
+            "/units/0/direct",
+            "/units/0/transversal_transformation",
+            "/units/0/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01"
+        },
+        {
+          "id": "CE-F02",
+          "registry_array": "units",
+          "registry_index": 1,
+          "id_pointer": "/units/1/id",
+          "field_pointers": [
+            "/units/1/direct",
+            "/units/1/transversal_transformation",
+            "/units/1/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f02"
+        },
+        {
+          "id": "CE-F08",
+          "registry_array": "units",
+          "registry_index": 7,
+          "id_pointer": "/units/7/id",
+          "field_pointers": [
+            "/units/7/direct",
+            "/units/7/transversal_transformation",
+            "/units/7/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08"
+        },
+        {
+          "id": "CE-F14",
+          "registry_array": "units",
+          "registry_index": 13,
+          "id_pointer": "/units/13/id",
+          "field_pointers": [
+            "/units/13/direct",
+            "/units/13/transversal_transformation",
+            "/units/13/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f14"
+        },
+        {
+          "id": "CE-F18",
+          "registry_array": "units",
+          "registry_index": 17,
+          "id_pointer": "/units/17/id",
+          "field_pointers": [
+            "/units/17/direct",
+            "/units/17/transversal_transformation",
+            "/units/17/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18"
+        },
+        {
+          "id": "EN01",
+          "registry_array": "enrichments",
+          "registry_index": 0,
+          "id_pointer": "/enrichments/0/id",
+          "field_pointers": [
+            "/enrichments/0/relations_and_responsibilities",
+            "/enrichments/0/intellectual_transformation",
+            "/enrichments/0/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        }
+      ],
+      "previous_architectural_function": "La matriz v1 ya conectaba transformación sensible, continuidad y concepción de valor; atribuía consecuencias P01/P02 a EN01. No se afirma que el arte estuviese intelectualmente excluido del origen.",
+      "proposed_architectural_function": "P07 puede iniciar una posibilidad y otros juicios pueden descubrir qué actividad, identidad o valor podría sostenerla, sin exigir concepto ni función completos como entrada.",
+      "mechanism": "Una relación sensible se vuelve examinable antes de tener uso. P02 explora qué realidad tendría que persistir; P05 o P06 puede mostrar una forma de acción o encuentro; P07 reconsidera si esa transformación conserva el valor que originó el interés.",
+      "conditions": [
+        "Algo concreto puede compartirse, aunque sea un gesto, intervalo o disposición y su comprensión sea parcial.",
+        "La contribución funcional se mantiene como posibilidad; no concede valor superior por ser instrumental.",
+        "Las identidades de fuente, relación operativa y parentesco sensible se distinguen."
+      ],
+      "limits_and_counterexamples": [
+        "Una obra puede ser más fuerte sin aplicación ni participación añadidas.",
+        "La recontextualización no reinterpreta permisos ni acredita recepción.",
+        "El caso del corpus no impone un archivo o un producto social al nuevo material."
+      ],
+      "new_architectural_development": "Se desarrolla el derecho intelectual de un origen artístico y la transformación recíproca antes del objeto definido. No se añade EN ni se convierte toda observación en una función.",
+      "illustration_reference": "05 §3.7 y §6.1; intervención parcial alternativa en §6.4."
+    },
+    {
+      "id": "D02",
+      "change_kind": "reciprocal_generation",
+      "affected_CE_ids": [
+        "CE-F19",
+        "CE-F20",
+        "CE-F21",
+        "CE-F22",
+        "CE-F23",
+        "CE-F31",
+        "CE-F33",
+        "CE-F35"
+      ],
+      "affected_EN_ids": [
+        "EN06",
+        "EN08"
+      ],
+      "affected_responsibilities": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-F19",
+          "registry_array": "units",
+          "registry_index": 18,
+          "id_pointer": "/units/18/id",
+          "field_pointers": [
+            "/units/18/direct",
+            "/units/18/transversal_transformation",
+            "/units/18/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+        },
+        {
+          "id": "CE-F20",
+          "registry_array": "units",
+          "registry_index": 19,
+          "id_pointer": "/units/19/id",
+          "field_pointers": [
+            "/units/19/direct",
+            "/units/19/transversal_transformation",
+            "/units/19/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20"
+        },
+        {
+          "id": "CE-F21",
+          "registry_array": "units",
+          "registry_index": 20,
+          "id_pointer": "/units/20/id",
+          "field_pointers": [
+            "/units/20/direct",
+            "/units/20/transversal_transformation",
+            "/units/20/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21"
+        },
+        {
+          "id": "CE-F22",
+          "registry_array": "units",
+          "registry_index": 21,
+          "id_pointer": "/units/21/id",
+          "field_pointers": [
+            "/units/21/direct",
+            "/units/21/transversal_transformation",
+            "/units/21/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22"
+        },
+        {
+          "id": "CE-F23",
+          "registry_array": "units",
+          "registry_index": 22,
+          "id_pointer": "/units/22/id",
+          "field_pointers": [
+            "/units/22/direct",
+            "/units/22/transversal_transformation",
+            "/units/22/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23"
+        },
+        {
+          "id": "CE-F31",
+          "registry_array": "units",
+          "registry_index": 30,
+          "id_pointer": "/units/30/id",
+          "field_pointers": [
+            "/units/30/direct",
+            "/units/30/transversal_transformation",
+            "/units/30/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f31"
+        },
+        {
+          "id": "CE-F33",
+          "registry_array": "units",
+          "registry_index": 32,
+          "id_pointer": "/units/32/id",
+          "field_pointers": [
+            "/units/32/direct",
+            "/units/32/transversal_transformation",
+            "/units/32/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33"
+        },
+        {
+          "id": "CE-F35",
+          "registry_array": "units",
+          "registry_index": 34,
+          "id_pointer": "/units/34/id",
+          "field_pointers": [
+            "/units/34/direct",
+            "/units/34/transversal_transformation",
+            "/units/34/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35"
+        },
+        {
+          "id": "EN06",
+          "registry_array": "enrichments",
+          "registry_index": 5,
+          "id_pointer": "/enrichments/5/id",
+          "field_pointers": [
+            "/enrichments/5/relations_and_responsibilities",
+            "/enrichments/5/intellectual_transformation",
+            "/enrichments/5/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        },
+        {
+          "id": "EN08",
+          "registry_array": "enrichments",
+          "registry_index": 7,
+          "id_pointer": "/enrichments/7/id",
+          "field_pointers": [
+            "/enrichments/7/relations_and_responsibilities",
+            "/enrichments/7/intellectual_transformation",
+            "/enrichments/7/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        }
+      ],
+      "previous_architectural_function": "La correspondencia v1 ya trataba representación como trabajo de razonamiento y conectaba EN06 con producto, mecanismo, interacción y mediación.",
+      "proposed_architectural_function": "P06 puede hacer nacer una actividad al volver perceptible una relación; P05 y P02 desarrollan una operación o capacidad que no era una petición previa de interfaz.",
+      "mechanism": "Una disposición externaliza diferencias y vuelve identificable algo sobre lo que actuar. Conservar una pregunta a través de perspectivas puede convertirse en una operación; discutir una explicación puede cambiar qué se considera resultado del producto.",
+      "conditions": [
+        "Se explica qué operación mental ayuda la representación y qué referencia conserva.",
+        "El cambio de topología o canal no altera silenciosamente la pregunta ni el estatuto de lo mostrado.",
+        "El papel de la herramienta entre comprender, recomendar o asignar se mantiene discutible."
+      ],
+      "limits_and_counterexamples": [
+        "Una representación estática puede ser suficiente: añadir controles no prueba mayor inteligencia.",
+        "Escenarios no acreditan probabilidades ni intervenciones causales.",
+        "Una representación legible no concede autoridad institucional."
+      ],
+      "new_architectural_development": "Se explicita una cadena generadora representación → objeto sobre el que actuar → operación → capacidad, con retorno crítico de experiencia y arte. La flecha expresa descubrimiento posible, no secuencia obligatoria.",
+      "illustration_reference": "05 §3.6 y §6.2."
+    },
+    {
+      "id": "D03",
+      "change_kind": "temporal_reinterpretation",
+      "affected_CE_ids": [
+        "CE-F23",
+        "CE-F24",
+        "CE-F25",
+        "CE-F26",
+        "CE-F27",
+        "CE-F28",
+        "CE-A02"
+      ],
+      "affected_EN_ids": [
+        "EN05"
+      ],
+      "affected_responsibilities": [
+        "P01",
+        "P02",
+        "P03",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-F23",
+          "registry_array": "units",
+          "registry_index": 22,
+          "id_pointer": "/units/22/id",
+          "field_pointers": [
+            "/units/22/direct",
+            "/units/22/transversal_transformation",
+            "/units/22/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23"
+        },
+        {
+          "id": "CE-F24",
+          "registry_array": "units",
+          "registry_index": 23,
+          "id_pointer": "/units/23/id",
+          "field_pointers": [
+            "/units/23/direct",
+            "/units/23/transversal_transformation",
+            "/units/23/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24"
+        },
+        {
+          "id": "CE-F25",
+          "registry_array": "units",
+          "registry_index": 24,
+          "id_pointer": "/units/24/id",
+          "field_pointers": [
+            "/units/24/direct",
+            "/units/24/transversal_transformation",
+            "/units/24/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25"
+        },
+        {
+          "id": "CE-F26",
+          "registry_array": "units",
+          "registry_index": 25,
+          "id_pointer": "/units/25/id",
+          "field_pointers": [
+            "/units/25/direct",
+            "/units/25/transversal_transformation",
+            "/units/25/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26"
+        },
+        {
+          "id": "CE-F27",
+          "registry_array": "units",
+          "registry_index": 26,
+          "id_pointer": "/units/26/id",
+          "field_pointers": [
+            "/units/26/direct",
+            "/units/26/transversal_transformation",
+            "/units/26/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+        },
+        {
+          "id": "CE-F28",
+          "registry_array": "units",
+          "registry_index": 27,
+          "id_pointer": "/units/27/id",
+          "field_pointers": [
+            "/units/27/direct",
+            "/units/27/transversal_transformation",
+            "/units/27/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+        },
+        {
+          "id": "CE-A02",
+          "registry_array": "units",
+          "registry_index": 39,
+          "id_pointer": "/units/39/id",
+          "field_pointers": [
+            "/units/39/direct",
+            "/units/39/transversal_transformation",
+            "/units/39/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02"
+        },
+        {
+          "id": "EN05",
+          "registry_array": "enrichments",
+          "registry_index": 4,
+          "id_pointer": "/enrichments/4/id",
+          "field_pointers": [
+            "/enrichments/4/relations_and_responsibilities",
+            "/enrichments/4/intellectual_transformation",
+            "/enrichments/4/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        }
+      ],
+      "previous_architectural_function": "La matriz v1 asignaba directamente las operaciones a P02/P05 y ya distinguía construcción, abstracción y nueva herramienta.",
+      "proposed_architectural_function": "Una relación acción–efecto puede iniciar la concepción antes de existir una promesa global: la interacción descubre una capacidad y ofrece una nueva pregunta al producto.",
+      "mechanism": "Al actuar sobre una relación, conservar grados de libertad o examinar causas alternativas de un resultado, aparece un objeto manipulable que no se había previsto. P02 interpreta qué capacidad ofrece; P01 examina si sostiene valor; P07 puede impedir que se borre una excepción significativa.",
+      "conditions": [
+        "La relación activa F24 se distingue de la identidad y vida de una relación F02.",
+        "Los resultados y libertades disponibles se describen con límites propios del mecanismo.",
+        "Abstraer una construcción exige entradas, dependencias y libertades, no copiar coordenadas."
+      ],
+      "limits_and_counterexamples": [
+        "Un resultado puede admitir causas múltiples o ninguna solución bajo las restricciones.",
+        "Reutilización no implica herramienta nueva ni adopción comunitaria.",
+        "F28 no legitima ejecutar efectos externos con decisiones ausentes."
+      ],
+      "new_architectural_development": "Se desplaza el momento legítimo de ejercer P05 y se desarrolla su poder de cambiar la promesa propia de P01/P02; no se descubre una unidad nueva ni se presupone que todo producto deba ser un instrumento.",
+      "illustration_reference": "05 §3.5; relaciones con §6.1 y §6.3."
+    },
+    {
+      "id": "D04",
+      "change_kind": "reciprocal_generation",
+      "affected_CE_ids": [
+        "CE-F06",
+        "CE-F09",
+        "CE-F10",
+        "CE-F11",
+        "CE-F28",
+        "CE-F34",
+        "CE-F36",
+        "CE-A07",
+        "CE-A08"
+      ],
+      "affected_EN_ids": [
+        "EN03",
+        "EN08"
+      ],
+      "affected_responsibilities": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-F06",
+          "registry_array": "units",
+          "registry_index": 5,
+          "id_pointer": "/units/5/id",
+          "field_pointers": [
+            "/units/5/direct",
+            "/units/5/transversal_transformation",
+            "/units/5/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06"
+        },
+        {
+          "id": "CE-F09",
+          "registry_array": "units",
+          "registry_index": 8,
+          "id_pointer": "/units/8/id",
+          "field_pointers": [
+            "/units/8/direct",
+            "/units/8/transversal_transformation",
+            "/units/8/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09"
+        },
+        {
+          "id": "CE-F10",
+          "registry_array": "units",
+          "registry_index": 9,
+          "id_pointer": "/units/9/id",
+          "field_pointers": [
+            "/units/9/direct",
+            "/units/9/transversal_transformation",
+            "/units/9/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10"
+        },
+        {
+          "id": "CE-F11",
+          "registry_array": "units",
+          "registry_index": 10,
+          "id_pointer": "/units/10/id",
+          "field_pointers": [
+            "/units/10/direct",
+            "/units/10/transversal_transformation",
+            "/units/10/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+        },
+        {
+          "id": "CE-F28",
+          "registry_array": "units",
+          "registry_index": 27,
+          "id_pointer": "/units/27/id",
+          "field_pointers": [
+            "/units/27/direct",
+            "/units/27/transversal_transformation",
+            "/units/27/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+        },
+        {
+          "id": "CE-F34",
+          "registry_array": "units",
+          "registry_index": 33,
+          "id_pointer": "/units/33/id",
+          "field_pointers": [
+            "/units/33/direct",
+            "/units/33/transversal_transformation",
+            "/units/33/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34"
+        },
+        {
+          "id": "CE-F36",
+          "registry_array": "units",
+          "registry_index": 35,
+          "id_pointer": "/units/35/id",
+          "field_pointers": [
+            "/units/35/direct",
+            "/units/35/transversal_transformation",
+            "/units/35/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36"
+        },
+        {
+          "id": "CE-A07",
+          "registry_array": "units",
+          "registry_index": 44,
+          "id_pointer": "/units/44/id",
+          "field_pointers": [
+            "/units/44/direct",
+            "/units/44/transversal_transformation",
+            "/units/44/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+        },
+        {
+          "id": "CE-A08",
+          "registry_array": "units",
+          "registry_index": 45,
+          "id_pointer": "/units/45/id",
+          "field_pointers": [
+            "/units/45/direct",
+            "/units/45/transversal_transformation",
+            "/units/45/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+        },
+        {
+          "id": "EN03",
+          "registry_array": "enrichments",
+          "registry_index": 2,
+          "id_pointer": "/enrichments/2/id",
+          "field_pointers": [
+            "/enrichments/2/relations_and_responsibilities",
+            "/enrichments/2/intellectual_transformation",
+            "/enrichments/2/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        },
+        {
+          "id": "EN08",
+          "registry_array": "enrichments",
+          "registry_index": 7,
+          "id_pointer": "/enrichments/7/id",
+          "field_pointers": [
+            "/enrichments/7/relations_and_responsibilities",
+            "/enrichments/7/intellectual_transformation",
+            "/enrichments/7/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        }
+      ],
+      "previous_architectural_function": "La v1 ya protegía esfuerzo con valor, participación situada y diferencia entre control real y sensación de control; esas relaciones no eran mero pulido posterior.",
+      "proposed_architectural_function": "P04 puede originar una posibilidad a partir de una manera deseada de vivir la actividad, y exigir otra capacidad en vez de mejorar el recorrido de una función existente.",
+      "mechanism": "Una situación como explorar sin decidir una duración o mostrar comprensión sin aceptar consecuencias obliga a distinguir qué ausencia existe y qué acción sería posible. P02/P05 pueden inventar una relación que sostenga esa experiencia; arte puede mostrar que una pausa o resistencia debe conservarse.",
+      "conditions": [
+        "La situación se declara hipotética cuando no hay observación de personas.",
+        "Se conserva la diferencia entre seleccionar, enfocar y comprometer, así como entre recuperación de datos y de efectos.",
+        "Las cualidades de experiencia se concretan en relaciones y consecuencias."
+      ],
+      "limits_and_counterexamples": [
+        "No se atribuyen emoción, comprensión o aceptación por señales de interfaz.",
+        "Eliminar esfuerzo puede destruir práctica, contemplación o participación.",
+        "Una vivencia deseada no demuestra información, causalidad o viabilidad necesarias."
+      ],
+      "new_architectural_development": "La experiencia adquiere una función de origen y transformación del mecanismo, no sólo de evaluación de un mecanismo ya propuesto.",
+      "illustration_reference": "05 §3.4 y §6.3."
+    },
+    {
+      "id": "D05",
+      "change_kind": "reciprocal_generation",
+      "affected_CE_ids": [
+        "CE-F01",
+        "CE-F08",
+        "CE-F17",
+        "CE-F18",
+        "CE-F20",
+        "CE-A06",
+        "CE-A07"
+      ],
+      "affected_EN_ids": [
+        "EN01",
+        "EN04"
+      ],
+      "affected_responsibilities": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P06",
+        "P07"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-F01",
+          "registry_array": "units",
+          "registry_index": 0,
+          "id_pointer": "/units/0/id",
+          "field_pointers": [
+            "/units/0/direct",
+            "/units/0/transversal_transformation",
+            "/units/0/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01"
+        },
+        {
+          "id": "CE-F08",
+          "registry_array": "units",
+          "registry_index": 7,
+          "id_pointer": "/units/7/id",
+          "field_pointers": [
+            "/units/7/direct",
+            "/units/7/transversal_transformation",
+            "/units/7/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08"
+        },
+        {
+          "id": "CE-F17",
+          "registry_array": "units",
+          "registry_index": 16,
+          "id_pointer": "/units/16/id",
+          "field_pointers": [
+            "/units/16/direct",
+            "/units/16/transversal_transformation",
+            "/units/16/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f17"
+        },
+        {
+          "id": "CE-F18",
+          "registry_array": "units",
+          "registry_index": 17,
+          "id_pointer": "/units/17/id",
+          "field_pointers": [
+            "/units/17/direct",
+            "/units/17/transversal_transformation",
+            "/units/17/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18"
+        },
+        {
+          "id": "CE-F20",
+          "registry_array": "units",
+          "registry_index": 19,
+          "id_pointer": "/units/19/id",
+          "field_pointers": [
+            "/units/19/direct",
+            "/units/19/transversal_transformation",
+            "/units/19/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20"
+        },
+        {
+          "id": "CE-A06",
+          "registry_array": "units",
+          "registry_index": 43,
+          "id_pointer": "/units/43/id",
+          "field_pointers": [
+            "/units/43/direct",
+            "/units/43/transversal_transformation",
+            "/units/43/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+        },
+        {
+          "id": "CE-A07",
+          "registry_array": "units",
+          "registry_index": 44,
+          "id_pointer": "/units/44/id",
+          "field_pointers": [
+            "/units/44/direct",
+            "/units/44/transversal_transformation",
+            "/units/44/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+        },
+        {
+          "id": "EN01",
+          "registry_array": "enrichments",
+          "registry_index": 0,
+          "id_pointer": "/enrichments/0/id",
+          "field_pointers": [
+            "/enrichments/0/relations_and_responsibilities",
+            "/enrichments/0/intellectual_transformation",
+            "/enrichments/0/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        },
+        {
+          "id": "EN04",
+          "registry_array": "enrichments",
+          "registry_index": 3,
+          "id_pointer": "/enrichments/3/id",
+          "field_pointers": [
+            "/enrichments/3/relations_and_responsibilities",
+            "/enrichments/3/intellectual_transformation",
+            "/enrichments/3/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        }
+      ],
+      "previous_architectural_function": "La v1 conectaba organización, continuidad, oportunidades y composición, y rechazaba que P03 fuese sólo un mapa de navegación.",
+      "proposed_architectural_function": "P03 puede proponer una organización parcial nacida de una continuidad o encuentro todavía sin catálogo de funciones; P07 puede transformar qué se considera la forma del conjunto.",
+      "mechanism": "Una repetición recontextualizada o la coexistencia de voces revela que el valor podría depender de oportunidades de encuentro en vez de una secuencia. P03 examina qué hace posible cada encuentro y qué debe persistir; P07 examina qué carácter aparece y puede defender la secuencia fija.",
+      "conditions": [
+        "Se distinguen condiciones de aparición, consecuencias, decisiones del visitante y relaciones expresivas.",
+        "Una propuesta de estructura local no finge arquitectura completa.",
+        "La organización se conserva revisable mientras el objeto evoluciona."
+      ],
+      "limits_and_counterexamples": [
+        "Elegibilidad no demuestra calidad compositiva y belleza no autoriza disponibilidad.",
+        "Variación aleatoria o preferencia por lo menos visto puede empobrecer el carácter.",
+        "Una obra fija puede ser la dirección más fuerte."
+      ],
+      "new_architectural_development": "Se desarrolla la organización como generadora provisional y la composición como juicio que puede cambiar la propia unidad de organización.",
+      "illustration_reference": "05 §3.3, tabla EN04 y §6.3."
+    },
+    {
+      "id": "D06",
+      "change_kind": "reciprocal_generation",
+      "affected_CE_ids": [
+        "CE-F23",
+        "CE-F24",
+        "CE-F25",
+        "CE-F26",
+        "CE-F34",
+        "CE-F35",
+        "CE-F36",
+        "CE-F37"
+      ],
+      "affected_EN_ids": [
+        "EN02"
+      ],
+      "affected_responsibilities": [
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-F23",
+          "registry_array": "units",
+          "registry_index": 22,
+          "id_pointer": "/units/22/id",
+          "field_pointers": [
+            "/units/22/direct",
+            "/units/22/transversal_transformation",
+            "/units/22/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23"
+        },
+        {
+          "id": "CE-F24",
+          "registry_array": "units",
+          "registry_index": 23,
+          "id_pointer": "/units/23/id",
+          "field_pointers": [
+            "/units/23/direct",
+            "/units/23/transversal_transformation",
+            "/units/23/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24"
+        },
+        {
+          "id": "CE-F25",
+          "registry_array": "units",
+          "registry_index": 24,
+          "id_pointer": "/units/24/id",
+          "field_pointers": [
+            "/units/24/direct",
+            "/units/24/transversal_transformation",
+            "/units/24/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25"
+        },
+        {
+          "id": "CE-F26",
+          "registry_array": "units",
+          "registry_index": 25,
+          "id_pointer": "/units/25/id",
+          "field_pointers": [
+            "/units/25/direct",
+            "/units/25/transversal_transformation",
+            "/units/25/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26"
+        },
+        {
+          "id": "CE-F34",
+          "registry_array": "units",
+          "registry_index": 33,
+          "id_pointer": "/units/33/id",
+          "field_pointers": [
+            "/units/33/direct",
+            "/units/33/transversal_transformation",
+            "/units/33/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34"
+        },
+        {
+          "id": "CE-F35",
+          "registry_array": "units",
+          "registry_index": 34,
+          "id_pointer": "/units/34/id",
+          "field_pointers": [
+            "/units/34/direct",
+            "/units/34/transversal_transformation",
+            "/units/34/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35"
+        },
+        {
+          "id": "CE-F36",
+          "registry_array": "units",
+          "registry_index": 35,
+          "id_pointer": "/units/35/id",
+          "field_pointers": [
+            "/units/35/direct",
+            "/units/35/transversal_transformation",
+            "/units/35/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36"
+        },
+        {
+          "id": "CE-F37",
+          "registry_array": "units",
+          "registry_index": 36,
+          "id_pointer": "/units/36/id",
+          "field_pointers": [
+            "/units/36/direct",
+            "/units/36/transversal_transformation",
+            "/units/36/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f37"
+        },
+        {
+          "id": "EN02",
+          "registry_array": "enrichments",
+          "registry_index": 1,
+          "id_pointer": "/enrichments/1/id",
+          "field_pointers": [
+            "/enrichments/1/relations_and_responsibilities",
+            "/enrichments/1/intellectual_transformation",
+            "/enrichments/1/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        }
+      ],
+      "previous_architectural_function": "EN02 y la matriz v1 ya concebían una propuesta compartida como material editable con comprensión, apoyo y compromiso separados.",
+      "proposed_architectural_function": "La interacción y la representación pueden contribuir a descubrir qué constituye la propuesta común; no requieren que P02 haya fijado previamente un objeto de negociación completo.",
+      "mechanism": "Una demostración concreta repara una referencia ambigua, hace visibles dependencias y permite ensayar distintas modificaciones que satisfacen un efecto deseado. Esa acción puede cambiar qué se negocia, no sólo el valor de sus parámetros.",
+      "conditions": [
+        "Hay una referencia compartible suficiente para interpretar la intervención, aunque su semántica todavía evolucione.",
+        "La versión transformada y sus consecuencias quedan distinguibles de lo comprendido, apoyado o asumido antes.",
+        "Se conservan diferencias entre restricción técnica, preferencia, condición deseada y obligación."
+      ],
+      "limits_and_counterexamples": [
+        "Compatibilidad calculada no garantiza justicia, aceptación ni autoridad.",
+        "Puede no existir acuerdo y no hay obligación de sintetizar.",
+        "La aplicación a la colaboración entre juicios es una inferencia arquitectónica; el agente no adquiere autoridad del propietario por generar un ensayo."
+      ],
+      "new_architectural_development": "Se desarrolla la coformación del objeto compartido y no sólo su edición posterior. Esta idea puede informar la colaboración interna sin tratarla como negociación humana idéntica.",
+      "illustration_reference": "05 §§2, 4 y 5; 03 de la ronda sobre colaboración."
+    },
+    {
+      "id": "D07",
+      "change_kind": "temporal_reinterpretation",
+      "affected_CE_ids": [
+        "CE-F28",
+        "CE-F29",
+        "CE-F30",
+        "CE-F31",
+        "CE-F32",
+        "CE-F33",
+        "CE-F34",
+        "CE-F36",
+        "CE-F37",
+        "CE-A07",
+        "CE-A08"
+      ],
+      "affected_EN_ids": [
+        "EN03"
+      ],
+      "affected_responsibilities": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-F28",
+          "registry_array": "units",
+          "registry_index": 27,
+          "id_pointer": "/units/27/id",
+          "field_pointers": [
+            "/units/27/direct",
+            "/units/27/transversal_transformation",
+            "/units/27/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+        },
+        {
+          "id": "CE-F29",
+          "registry_array": "units",
+          "registry_index": 28,
+          "id_pointer": "/units/28/id",
+          "field_pointers": [
+            "/units/28/direct",
+            "/units/28/transversal_transformation",
+            "/units/28/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f29"
+        },
+        {
+          "id": "CE-F30",
+          "registry_array": "units",
+          "registry_index": 29,
+          "id_pointer": "/units/29/id",
+          "field_pointers": [
+            "/units/29/direct",
+            "/units/29/transversal_transformation",
+            "/units/29/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f30"
+        },
+        {
+          "id": "CE-F31",
+          "registry_array": "units",
+          "registry_index": 30,
+          "id_pointer": "/units/30/id",
+          "field_pointers": [
+            "/units/30/direct",
+            "/units/30/transversal_transformation",
+            "/units/30/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f31"
+        },
+        {
+          "id": "CE-F32",
+          "registry_array": "units",
+          "registry_index": 31,
+          "id_pointer": "/units/31/id",
+          "field_pointers": [
+            "/units/31/direct",
+            "/units/31/transversal_transformation",
+            "/units/31/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f32"
+        },
+        {
+          "id": "CE-F33",
+          "registry_array": "units",
+          "registry_index": 32,
+          "id_pointer": "/units/32/id",
+          "field_pointers": [
+            "/units/32/direct",
+            "/units/32/transversal_transformation",
+            "/units/32/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33"
+        },
+        {
+          "id": "CE-F34",
+          "registry_array": "units",
+          "registry_index": 33,
+          "id_pointer": "/units/33/id",
+          "field_pointers": [
+            "/units/33/direct",
+            "/units/33/transversal_transformation",
+            "/units/33/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34"
+        },
+        {
+          "id": "CE-F36",
+          "registry_array": "units",
+          "registry_index": 35,
+          "id_pointer": "/units/35/id",
+          "field_pointers": [
+            "/units/35/direct",
+            "/units/35/transversal_transformation",
+            "/units/35/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36"
+        },
+        {
+          "id": "CE-F37",
+          "registry_array": "units",
+          "registry_index": 36,
+          "id_pointer": "/units/36/id",
+          "field_pointers": [
+            "/units/36/direct",
+            "/units/36/transversal_transformation",
+            "/units/36/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f37"
+        },
+        {
+          "id": "CE-A07",
+          "registry_array": "units",
+          "registry_index": 44,
+          "id_pointer": "/units/44/id",
+          "field_pointers": [
+            "/units/44/direct",
+            "/units/44/transversal_transformation",
+            "/units/44/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+        },
+        {
+          "id": "CE-A08",
+          "registry_array": "units",
+          "registry_index": 45,
+          "id_pointer": "/units/45/id",
+          "field_pointers": [
+            "/units/45/direct",
+            "/units/45/transversal_transformation",
+            "/units/45/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+        },
+        {
+          "id": "EN03",
+          "registry_array": "enrichments",
+          "registry_index": 2,
+          "id_pointer": "/enrichments/2/id",
+          "field_pointers": [
+            "/enrichments/2/relations_and_responsibilities",
+            "/enrichments/2/intellectual_transformation",
+            "/enrichments/2/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        }
+      ],
+      "previous_architectural_function": "EN03 ya diferenciaba seis naturalezas de lo pendiente y la v1 preservaba sus límites; no se introduce esa distinción en esta ronda.",
+      "proposed_architectural_function": "La distinción se emplea además para decidir qué contribución sigue siendo productiva antes de tener una concepción completa, sin bloquear todo trabajo ni fingir cierre.",
+      "mechanism": "Identificar la clase de ausencia permite conservar relaciones suficientes y orientar el siguiente juicio: desarrollar una regla, comparar explicaciones, reparar una referencia, ofrecer una propuesta o componer una apertura son trabajos diferentes.",
+      "conditions": [
+        "Se identifica la afirmación que depende de la parte todavía abierta.",
+        "El alcance local de lo concebido no se presenta como suficiencia global.",
+        "La apertura deliberada mantiene su legitimidad y no se impone el cierre."
+      ],
+      "limits_and_counterexamples": [
+        "No es taxonomía universal ni lista obligatoria de estados del contexto.",
+        "La propiedad de un cálculo puro no se transfiere automáticamente a una acción externa o a la memoria de un agente.",
+        "La falta de compromiso no se resuelve prediciendo la aceptación."
+      ],
+      "new_architectural_development": "Se añade una función temporal a la distinción existente: hacer posible contribución situada con ignorancia reconocida, no demostrar que cualquier incompletitud sea operable.",
+      "illustration_reference": "05 §5 y §6.3; contexto y suficiencia en 06 de la ronda."
+    },
+    {
+      "id": "D08",
+      "change_kind": "reciprocal_generation",
+      "affected_CE_ids": [
+        "CE-F23",
+        "CE-F27",
+        "CE-F38",
+        "CE-A01",
+        "CE-A02",
+        "CE-A09"
+      ],
+      "affected_EN_ids": [
+        "EN05"
+      ],
+      "affected_responsibilities": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P07"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-F23",
+          "registry_array": "units",
+          "registry_index": 22,
+          "id_pointer": "/units/22/id",
+          "field_pointers": [
+            "/units/22/direct",
+            "/units/22/transversal_transformation",
+            "/units/22/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23"
+        },
+        {
+          "id": "CE-F27",
+          "registry_array": "units",
+          "registry_index": 26,
+          "id_pointer": "/units/26/id",
+          "field_pointers": [
+            "/units/26/direct",
+            "/units/26/transversal_transformation",
+            "/units/26/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+        },
+        {
+          "id": "CE-F38",
+          "registry_array": "units",
+          "registry_index": 37,
+          "id_pointer": "/units/37/id",
+          "field_pointers": [
+            "/units/37/direct",
+            "/units/37/transversal_transformation",
+            "/units/37/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38"
+        },
+        {
+          "id": "CE-A01",
+          "registry_array": "units",
+          "registry_index": 38,
+          "id_pointer": "/units/38/id",
+          "field_pointers": [
+            "/units/38/direct",
+            "/units/38/transversal_transformation",
+            "/units/38/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a01"
+        },
+        {
+          "id": "CE-A02",
+          "registry_array": "units",
+          "registry_index": 39,
+          "id_pointer": "/units/39/id",
+          "field_pointers": [
+            "/units/39/direct",
+            "/units/39/transversal_transformation",
+            "/units/39/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02"
+        },
+        {
+          "id": "CE-A09",
+          "registry_array": "units",
+          "registry_index": 46,
+          "id_pointer": "/units/46/id",
+          "field_pointers": [
+            "/units/46/direct",
+            "/units/46/transversal_transformation",
+            "/units/46/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-referencias.md#ce-a09"
+        },
+        {
+          "id": "EN05",
+          "registry_array": "enrichments",
+          "registry_index": 4,
+          "id_pointer": "/enrichments/4/id",
+          "field_pointers": [
+            "/enrichments/4/relations_and_responsibilities",
+            "/enrichments/4/intellectual_transformation",
+            "/enrichments/4/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        }
+      ],
+      "previous_architectural_function": "La v1 ya distinguía obra singular, construcción convertida en operación y adopción de una práctica común.",
+      "proposed_architectural_function": "El juicio artístico puede transformar qué merece generalizarse; la forma de intervención puede descubrir una práctica y el juicio social puede cambiar el instrumento sin hacer de la obra un mero ejemplo.",
+      "mechanism": "Una excepción sensible revela que la relación valiosa no coincide con la regla más fácil de reutilizar. Se exploran dependencias que sostengan otras obras sin borrar la singularidad; una comunidad puede luego asumir otra práctica o preferir prescindir de la herramienta.",
+      "conditions": [
+        "Cada transformación tiene finalidad y participantes propios.",
+        "Se examina qué relación se conserva y qué pérdida introduce la abstracción.",
+        "Atribución, mantenimiento y adopción se consideran sólo cuando la propuesta los necesita."
+      ],
+      "limits_and_counterexamples": [
+        "Frecuencia de una solución no autoriza convertirla en plantilla común.",
+        "Crear una herramienta no demuestra que exista voluntad de adoptarla.",
+        "Algunas obras no tienen una virtud separable y generalizable."
+      ],
+      "new_architectural_development": "Se desarrolla un desacuerdo fértil entre juicio instrumental y artístico capaz de transformar la propia propuesta de herramienta.",
+      "illustration_reference": "05 §3.2, §3.5, §3.7 y contracaso §6.4."
+    },
+    {
+      "id": "D09",
+      "change_kind": "reciprocal_generation",
+      "affected_CE_ids": [
+        "CE-A02",
+        "CE-A03",
+        "CE-A06",
+        "CE-A09",
+        "CE-A10",
+        "CE-J02",
+        "CE-J03",
+        "CE-J05"
+      ],
+      "affected_EN_ids": [
+        "EN07"
+      ],
+      "affected_responsibilities": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-A02",
+          "registry_array": "units",
+          "registry_index": 39,
+          "id_pointer": "/units/39/id",
+          "field_pointers": [
+            "/units/39/direct",
+            "/units/39/transversal_transformation",
+            "/units/39/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02"
+        },
+        {
+          "id": "CE-A03",
+          "registry_array": "units",
+          "registry_index": 40,
+          "id_pointer": "/units/40/id",
+          "field_pointers": [
+            "/units/40/direct",
+            "/units/40/transversal_transformation",
+            "/units/40/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-referencias.md#ce-a03"
+        },
+        {
+          "id": "CE-A06",
+          "registry_array": "units",
+          "registry_index": 43,
+          "id_pointer": "/units/43/id",
+          "field_pointers": [
+            "/units/43/direct",
+            "/units/43/transversal_transformation",
+            "/units/43/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+        },
+        {
+          "id": "CE-A09",
+          "registry_array": "units",
+          "registry_index": 46,
+          "id_pointer": "/units/46/id",
+          "field_pointers": [
+            "/units/46/direct",
+            "/units/46/transversal_transformation",
+            "/units/46/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-referencias.md#ce-a09"
+        },
+        {
+          "id": "CE-A10",
+          "registry_array": "units",
+          "registry_index": 47,
+          "id_pointer": "/units/47/id",
+          "field_pointers": [
+            "/units/47/direct",
+            "/units/47/transversal_transformation",
+            "/units/47/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-referencias.md#ce-a10"
+        },
+        {
+          "id": "CE-J02",
+          "registry_array": "units",
+          "registry_index": 49,
+          "id_pointer": "/units/49/id",
+          "field_pointers": [
+            "/units/49/direct",
+            "/units/49/transversal_transformation",
+            "/units/49/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02"
+        },
+        {
+          "id": "CE-J03",
+          "registry_array": "units",
+          "registry_index": 50,
+          "id_pointer": "/units/50/id",
+          "field_pointers": [
+            "/units/50/direct",
+            "/units/50/transversal_transformation",
+            "/units/50/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j03"
+        },
+        {
+          "id": "CE-J05",
+          "registry_array": "units",
+          "registry_index": 52,
+          "id_pointer": "/units/52/id",
+          "field_pointers": [
+            "/units/52/direct",
+            "/units/52/transversal_transformation",
+            "/units/52/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05"
+        },
+        {
+          "id": "EN07",
+          "registry_array": "enrichments",
+          "registry_index": 6,
+          "id_pointer": "/enrichments/6/id",
+          "field_pointers": [
+            "/enrichments/6/relations_and_responsibilities",
+            "/enrichments/6/intellectual_transformation",
+            "/enrichments/6/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        }
+      ],
+      "previous_architectural_function": "La matriz v1 ya protegía alternativas sustanciales, virtudes a preservar y transferencia de relaciones sin mezcla de rasgos.",
+      "proposed_architectural_function": "Una contribución de otro juicio puede abrir una dirección que cambie el objeto y permanecer separada; colaborar no implica construir consenso inmediato ni sumar todo lo aportado.",
+      "mechanism": "Se localiza una relación valiosa, se examina su dependencia del conjunto y se desarrolla su posible transferencia. Si el material transforma la intención, se ofrece una alternativa con sus consecuencias, sin sustituir una decisión confirmada.",
+      "conditions": [
+        "Se distinguen razones de elección, virtudes que se transfieren y pérdidas aceptadas.",
+        "La referencia material o artística conserva su estatuto de observación, relato o interpretación.",
+        "Las alternativas se mantienen sólo cuando afectan una elección pertinente."
+      ],
+      "limits_and_counterexamples": [
+        "Algunas virtudes no son separables; la mezcla puede destruir silencio, tensión o multiplicidad.",
+        "Cambiar color o sumar rasgos no acredita una alternativa sustancial.",
+        "Un hallazgo no cancela por sí solo un acuerdo vigente ni obliga a explorar indefinidamente."
+      ],
+      "new_architectural_development": "Se precisa cómo la colaboración transformadora puede terminar en bifurcación, rechazo fértil o pérdida aceptada, y no necesariamente en una síntesis.",
+      "illustration_reference": "05 §§2 y 5, tabla EN07 y §6.4."
+    },
+    {
+      "id": "D10",
+      "change_kind": "reciprocal_generation",
+      "affected_CE_ids": [
+        "CE-F11",
+        "CE-F19",
+        "CE-F21",
+        "CE-F22",
+        "CE-A04",
+        "CE-A06",
+        "CE-A08"
+      ],
+      "affected_EN_ids": [
+        "EN08"
+      ],
+      "affected_responsibilities": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-F11",
+          "registry_array": "units",
+          "registry_index": 10,
+          "id_pointer": "/units/10/id",
+          "field_pointers": [
+            "/units/10/direct",
+            "/units/10/transversal_transformation",
+            "/units/10/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+        },
+        {
+          "id": "CE-F19",
+          "registry_array": "units",
+          "registry_index": 18,
+          "id_pointer": "/units/18/id",
+          "field_pointers": [
+            "/units/18/direct",
+            "/units/18/transversal_transformation",
+            "/units/18/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+        },
+        {
+          "id": "CE-F21",
+          "registry_array": "units",
+          "registry_index": 20,
+          "id_pointer": "/units/20/id",
+          "field_pointers": [
+            "/units/20/direct",
+            "/units/20/transversal_transformation",
+            "/units/20/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21"
+        },
+        {
+          "id": "CE-F22",
+          "registry_array": "units",
+          "registry_index": 21,
+          "id_pointer": "/units/21/id",
+          "field_pointers": [
+            "/units/21/direct",
+            "/units/21/transversal_transformation",
+            "/units/21/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22"
+        },
+        {
+          "id": "CE-A04",
+          "registry_array": "units",
+          "registry_index": 41,
+          "id_pointer": "/units/41/id",
+          "field_pointers": [
+            "/units/41/direct",
+            "/units/41/transversal_transformation",
+            "/units/41/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a04"
+        },
+        {
+          "id": "CE-A06",
+          "registry_array": "units",
+          "registry_index": 43,
+          "id_pointer": "/units/43/id",
+          "field_pointers": [
+            "/units/43/direct",
+            "/units/43/transversal_transformation",
+            "/units/43/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+        },
+        {
+          "id": "CE-A08",
+          "registry_array": "units",
+          "registry_index": 45,
+          "id_pointer": "/units/45/id",
+          "field_pointers": [
+            "/units/45/direct",
+            "/units/45/transversal_transformation",
+            "/units/45/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+        },
+        {
+          "id": "EN08",
+          "registry_array": "enrichments",
+          "registry_index": 7,
+          "id_pointer": "/enrichments/7/id",
+          "field_pointers": [
+            "/enrichments/7/relations_and_responsibilities",
+            "/enrichments/7/intellectual_transformation",
+            "/enrichments/7/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        }
+      ],
+      "previous_architectural_function": "EN08 y la matriz v1 ya separaban continuidad de la acción, del razonamiento y expresiva, sin equivalencia sensorial automática.",
+      "proposed_architectural_function": "Otra modalidad puede originar una actividad o expresión valiosa, y su juicio cambiar qué pregunta o cualidad conviene conservar, antes de que exista una solución principal definitiva.",
+      "mechanism": "Comparar modos de acceso localiza qué trabajo realizaba el medio anterior y qué relaciones desaparecen o aparecen. Puede emerger una nueva operación de comparación o una composición con valor propio, que reorienta función y experiencia.",
+      "conditions": [
+        "Se especifica qué continuidad se busca sin asumir que las tres coinciden.",
+        "La alternativa puede tener carácter propio y reconocer las cualidades que no conserva.",
+        "Una consecuencia práctica esencial permanece comunicable por medios pertinentes."
+      ],
+      "limits_and_counterexamples": [
+        "Acceder a todos los datos no asegura poder comparar ni razonar sobre ellos.",
+        "Completar la tarea no acredita experiencia artística equivalente.",
+        "La diferencia entre medios no excusa perder información esencial, y el análisis no certifica accesibilidad."
+      ],
+      "new_architectural_development": "Se desarrolla la modalidad como fuente de concepción y criterio de transformación, no sólo como adaptación de una solución central.",
+      "illustration_reference": "05 §3.4, §3.6, §3.7 y tabla EN08."
+    },
+    {
+      "id": "D11",
+      "change_kind": "new_architectural_development",
+      "affected_CE_ids": [
+        "CE-F03",
+        "CE-F19",
+        "CE-F27",
+        "CE-A01",
+        "CE-A02",
+        "CE-A10",
+        "CE-J01",
+        "CE-J04",
+        "CE-J05"
+      ],
+      "affected_EN_ids": [],
+      "affected_responsibilities": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-F03",
+          "registry_array": "units",
+          "registry_index": 2,
+          "id_pointer": "/units/2/id",
+          "field_pointers": [
+            "/units/2/direct",
+            "/units/2/transversal_transformation",
+            "/units/2/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03"
+        },
+        {
+          "id": "CE-F19",
+          "registry_array": "units",
+          "registry_index": 18,
+          "id_pointer": "/units/18/id",
+          "field_pointers": [
+            "/units/18/direct",
+            "/units/18/transversal_transformation",
+            "/units/18/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+        },
+        {
+          "id": "CE-F27",
+          "registry_array": "units",
+          "registry_index": 26,
+          "id_pointer": "/units/26/id",
+          "field_pointers": [
+            "/units/26/direct",
+            "/units/26/transversal_transformation",
+            "/units/26/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+        },
+        {
+          "id": "CE-A01",
+          "registry_array": "units",
+          "registry_index": 38,
+          "id_pointer": "/units/38/id",
+          "field_pointers": [
+            "/units/38/direct",
+            "/units/38/transversal_transformation",
+            "/units/38/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a01"
+        },
+        {
+          "id": "CE-A02",
+          "registry_array": "units",
+          "registry_index": 39,
+          "id_pointer": "/units/39/id",
+          "field_pointers": [
+            "/units/39/direct",
+            "/units/39/transversal_transformation",
+            "/units/39/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02"
+        },
+        {
+          "id": "CE-A10",
+          "registry_array": "units",
+          "registry_index": 47,
+          "id_pointer": "/units/47/id",
+          "field_pointers": [
+            "/units/47/direct",
+            "/units/47/transversal_transformation",
+            "/units/47/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-referencias.md#ce-a10"
+        },
+        {
+          "id": "CE-J01",
+          "registry_array": "units",
+          "registry_index": 48,
+          "id_pointer": "/units/48/id",
+          "field_pointers": [
+            "/units/48/direct",
+            "/units/48/transversal_transformation",
+            "/units/48/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01"
+        },
+        {
+          "id": "CE-J04",
+          "registry_array": "units",
+          "registry_index": 51,
+          "id_pointer": "/units/51/id",
+          "field_pointers": [
+            "/units/51/direct",
+            "/units/51/transversal_transformation",
+            "/units/51/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04"
+        },
+        {
+          "id": "CE-J05",
+          "registry_array": "units",
+          "registry_index": 52,
+          "id_pointer": "/units/52/id",
+          "field_pointers": [
+            "/units/52/direct",
+            "/units/52/transversal_transformation",
+            "/units/52/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05"
+        }
+      ],
+      "previous_architectural_function": "La v1 ya proponía cuatro proximidades del conocimiento, orientación constitutiva y accesos por preguntas y relaciones; advertía que un índice de títulos no garantiza reconocimiento.",
+      "proposed_architectural_function": "La orientación incorpora contrastes concretos de cómo otro juicio puede cambiar el objeto propio y admite acceso desde una posibilidad mal nombrada, sin pregunta cerrada.",
+      "mechanism": "La especialización puede percibir una resistencia material, un efecto inesperado o dos lecturas fértiles y desarrollar una comparación sencilla. Identifica si necesita conocimiento, otro juicio o evidencia; puede invitar una intervención para descubrir qué hay allí.",
+      "conditions": [
+        "El repertorio se comprende como posibilidades y contraejemplos, no sólo vocabulario.",
+        "El agente puede reconocer que el corpus no basta y acudir a conocimiento o evidencia pertinentes.",
+        "La orientación no exige leer las siete especializaciones completas ni formular un formulario antes de actuar."
+      ],
+      "limits_and_counterexamples": [
+        "Ningún índice garantiza detectar lo desconocido y ningún catálogo de indicios sustituye juicio.",
+        "Una semejanza verbal no acredita mecanismo común.",
+        "No se introduce octava skill, asignación automática por palabras, cuota ni ronda obligatoria."
+      ],
+      "new_architectural_development": "Es el desarrollo nuevo más transversal: explicitar la insuficiencia propia y los modos de transformación recíproca como parte de la constitución, no como consulta posterior a una biblioteca.",
+      "illustration_reference": "05 §1, §2, §5 y §9; 03 de la ronda."
+    },
+    {
+      "id": "D12",
+      "change_kind": "new_architectural_development",
+      "affected_CE_ids": [
+        "CE-F01",
+        "CE-F08",
+        "CE-F18",
+        "CE-F28",
+        "CE-F29",
+        "CE-F30",
+        "CE-J01",
+        "CE-J05",
+        "CE-A07"
+      ],
+      "affected_EN_ids": [
+        "EN03",
+        "EN07"
+      ],
+      "affected_responsibilities": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "prior_mapping_refs": [
+        {
+          "id": "CE-F01",
+          "registry_array": "units",
+          "registry_index": 0,
+          "id_pointer": "/units/0/id",
+          "field_pointers": [
+            "/units/0/direct",
+            "/units/0/transversal_transformation",
+            "/units/0/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01"
+        },
+        {
+          "id": "CE-F08",
+          "registry_array": "units",
+          "registry_index": 7,
+          "id_pointer": "/units/7/id",
+          "field_pointers": [
+            "/units/7/direct",
+            "/units/7/transversal_transformation",
+            "/units/7/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08"
+        },
+        {
+          "id": "CE-F18",
+          "registry_array": "units",
+          "registry_index": 17,
+          "id_pointer": "/units/17/id",
+          "field_pointers": [
+            "/units/17/direct",
+            "/units/17/transversal_transformation",
+            "/units/17/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18"
+        },
+        {
+          "id": "CE-F28",
+          "registry_array": "units",
+          "registry_index": 27,
+          "id_pointer": "/units/27/id",
+          "field_pointers": [
+            "/units/27/direct",
+            "/units/27/transversal_transformation",
+            "/units/27/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+        },
+        {
+          "id": "CE-F29",
+          "registry_array": "units",
+          "registry_index": 28,
+          "id_pointer": "/units/28/id",
+          "field_pointers": [
+            "/units/28/direct",
+            "/units/28/transversal_transformation",
+            "/units/28/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f29"
+        },
+        {
+          "id": "CE-F30",
+          "registry_array": "units",
+          "registry_index": 29,
+          "id_pointer": "/units/29/id",
+          "field_pointers": [
+            "/units/29/direct",
+            "/units/29/transversal_transformation",
+            "/units/29/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f30"
+        },
+        {
+          "id": "CE-J01",
+          "registry_array": "units",
+          "registry_index": 48,
+          "id_pointer": "/units/48/id",
+          "field_pointers": [
+            "/units/48/direct",
+            "/units/48/transversal_transformation",
+            "/units/48/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01"
+        },
+        {
+          "id": "CE-J05",
+          "registry_array": "units",
+          "registry_index": 52,
+          "id_pointer": "/units/52/id",
+          "field_pointers": [
+            "/units/52/direct",
+            "/units/52/transversal_transformation",
+            "/units/52/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05"
+        },
+        {
+          "id": "CE-A07",
+          "registry_array": "units",
+          "registry_index": 44,
+          "id_pointer": "/units/44/id",
+          "field_pointers": [
+            "/units/44/direct",
+            "/units/44/transversal_transformation",
+            "/units/44/contextual_depth"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+        },
+        {
+          "id": "EN03",
+          "registry_array": "enrichments",
+          "registry_index": 2,
+          "id_pointer": "/enrichments/2/id",
+          "field_pointers": [
+            "/enrichments/2/relations_and_responsibilities",
+            "/enrichments/2/intellectual_transformation",
+            "/enrichments/2/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        },
+        {
+          "id": "EN07",
+          "registry_array": "enrichments",
+          "registry_index": 6,
+          "id_pointer": "/enrichments/6/id",
+          "field_pointers": [
+            "/enrichments/6/relations_and_responsibilities",
+            "/enrichments/6/intellectual_transformation",
+            "/enrichments/6/preserved_boundary"
+          ],
+          "canonical_source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md"
+        }
+      ],
+      "previous_architectural_function": "La v1 preservaba contexto, decisiones, alternativas y continuidad, pero una visión de producto ya articulada seguía siendo una referencia fuerte de coordinación.",
+      "proposed_architectural_function": "La continuidad puede sostener una concepción abierta sin producto completo: conserva el origen de interés, la relación examinada y lo que sigue indeterminado sin convertirlo en una decisión por omisión.",
+      "mechanism": "Tras una interrupción se recuperan las diferencias que permitían trabajar: regla aún no concebida, apertura artística elegida, hipótesis no observada y decisión vigente. Otro juicio puede retomar esas diferencias y cambiar el objeto, en vez de heredar un cierre ficticio.",
+      "conditions": [
+        "Se conserva sólo lo necesario para reconstruir el sentido de la exploración, su alcance y autoridad.",
+        "Una decisión confirmada se diferencia de la última alternativa mencionada.",
+        "La forma de registrar depende del trabajo; no se exige esquema universal."
+      ],
+      "limits_and_counterexamples": [
+        "La memoria de un agente no se modela como cálculo con huecos por analogía.",
+        "No se exige conservar transcriptos de razonamiento privado ni mantener toda rama.",
+        "Una pausa no convierte una propuesta en aceptada ni prueba que haya que reabrirla."
+      ],
+      "new_architectural_development": "Se amplía el objeto de continuidad a la posibilidad todavía en formación. La infraestructura y el protocolo de memoria siguen fuera del alcance de esta ronda.",
+      "illustration_reference": "05 §6.3; 06 de la ronda sobre contexto, autoridad y suficiencia."
+    }
+  ],
+  "coverage_verification": {
+    "method": "Lectura y comprobación estructural de la matriz local fijada por SHA256; comparación de conjuntos esperados, resolución de punteros y validación de referencias. Reutiliza verificación canónica previa sin releer ni reconsolidar P08.",
+    "inherited_CE_count": 53,
+    "inherited_EN_count": 8,
+    "unique_CE_count": 53,
+    "unique_EN_count": 8,
+    "expected_sets_exact": true,
+    "missing_inherited_ids": [],
+    "removed_CE_or_EN_ids": [],
+    "new_CE_or_EN_ids": [],
+    "changed_canonical_titles_or_anchors": [],
+    "delta_CE_reference_count": 45,
+    "delta_EN_reference_count": 8,
+    "inherited_CE_without_specific_delta": [
+      "CE-F04",
+      "CE-F05",
+      "CE-F07",
+      "CE-F12",
+      "CE-F13",
+      "CE-F15",
+      "CE-F16",
+      "CE-A05"
+    ],
+    "all_eight_EN_have_temporal_or_generative_development": true,
+    "all_seven_responsibilities_have_constitutive_development": true,
+    "all_prior_mapping_pointers_resolve": true,
+    "all_deep_delta_fields_nonempty": true,
+    "no_new_P08_units": true,
+    "unknown_referenced_CE_or_EN_ids": []
+  }
+}

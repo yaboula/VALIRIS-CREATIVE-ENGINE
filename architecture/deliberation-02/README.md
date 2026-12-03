@@ -23,7 +23,9 @@ Los frentes de contratos, conocimiento y crítica de viabilidad trabajan en para
 
 ## Continuidad
 
-Este primer punto conserva el mandato y la identidad de los antecedentes. El estudio sustantivo, la representación y las comprobaciones finales están pendientes. No representa cierre de esta segunda deliberación.
+El primer punto conservó el mandato y la identidad de los antecedentes. Ya se han elaborado evaluación crítica, recomendación, activación y colaboración, adaptación de contratos, constitución intelectual, contexto/autoridad/suficiencia, ocho ejercicios, delta de correspondencia y crítica de viabilidad. Se está cerrando el registro integrado de decisiones, el informe al propietario y la verificación de publicación y del nuevo mapa. Este punto no representa todavía cierre de la segunda deliberación.
+
+Documentos sustantivos disponibles: [01](01-strategic-decision-and-critical-evaluation.md), [02](02-architecture-recommendation.md), [03](03-generative-activation-and-collaboration.md), [04](04-contractual-conceptual-adaptation.md), [05](05-intellectual-constitution-and-knowledge.md), [06](06-context-authority-and-sufficiency.md), [07](07-conceptual-exercises.md), [08](08-source-correspondence-delta.md) y [10](10-technical-feasibility-and-critical-challenge.md).
 
 La misión no construye skills, memoria, coordinación o recuperación; no ejecuta experimentación ni altera el patrimonio Realization. Creative Behavior sigue suspendido.
 

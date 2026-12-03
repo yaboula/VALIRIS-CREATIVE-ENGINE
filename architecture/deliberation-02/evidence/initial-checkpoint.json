@@ -1,0 +1,32 @@
+{
+  "stage": "primer_punto_v2",
+  "commit": "22466f6c5ec03345c2996d4ed5275b2adf15bfa5",
+  "tree": "fd0e1f62e402703e59de2c02289cf0669f51e179",
+  "readback": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/00-owner-mandate.md",
+        "equal": true,
+        "sha": "c31a8e6881fe7dedb998604c83d75518e9b2a6d7"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/README.md",
+        "equal": true,
+        "sha": "73063d179d27701eb8e1a278da0226a063b8663e"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/evidence/baseline-identity.json",
+        "equal": true,
+        "sha": "f059a0994f8b62e692c7a303c47a8666c9ea3917"
+      }
+    }
+  ],
+  "scope": "Mandato, índice inicial e identidad de base. Todas las lecturas coinciden exactamente."
+}
