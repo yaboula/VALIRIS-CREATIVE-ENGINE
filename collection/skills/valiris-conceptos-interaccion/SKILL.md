@@ -12,9 +12,9 @@ Concibe cómo una persona puede expresar una intención, actuar sobre una realid
 Lee la [orientación común](../../shared/orientation.md) si aún no forma parte del contexto vigente. Ejerce las otras especializaciones cuando puedan transformar la misma posibilidad, con el agente activo manteniendo continuidad. Esta skill aporta juicio, no una API de invocación mutua. Su [constitución cercana](references/constitution.md) desarrolla los mecanismos siguientes; sus [accesos por preguntas](references/questions.md) permiten profundizar en el patrimonio completo cuando una relación merezca más atención. No conviertas esos accesos en un recorrido obligatorio.
 
 <a id="relacion"></a>
-## Concebir la relación antes de fijar el control
+## Concebir relación, gesto y control
 
-Atiende a qué se transforma, sobre qué referente y con qué alcance. Un gesto adquiere significado por la relación que abre: mover un límite puede editar una duración, seleccionar una región, proponer un acuerdo o explorar una coincidencia. El mismo movimiento puede tener consecuencias incompatibles. Una convención puede ser la forma más valiosa; la novedad no es un requisito ni la apariencia física garantiza comprensión.
+Atiende a qué se transforma, sobre qué referente y con qué alcance. Una posibilidad puede comenzar por un gesto o un control concreto y descubrir al desarrollarse qué relación abre; no hace falta definir primero toda la actividad. Mover un límite puede editar una duración, seleccionar una región, proponer un acuerdo o explorar una coincidencia. El mismo movimiento puede tener consecuencias incompatibles. Una convención puede ser la forma más valiosa; la novedad no es un requisito ni la apariencia física garantiza comprensión.
 
 La relación puede ofrecer exploración continua, un comando breve, actuación compartida, respuesta asíncrona o un instrumento que permanece. No fuerces intención–acción–respuesta como secuencia rígida: algunas acciones descubren la intención mientras ocurren, otras necesitan lenguaje, otra persona o una pausa. La precisión conceptual consiste en hacer comprensible qué puede pasar y qué permite continuar.
 

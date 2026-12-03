@@ -15,6 +15,25 @@
       "initialization_completed": false,
       "observed_error": "Read-only file system (os error 30)",
       "diagnosis": "a further startup write remains blocked; the exact file is not established"
+    },
+    {
+      "id": "R03",
+      "surface": "codex exec --ephemeral --sandbox read-only, sqlite_home and log_dir in writable task directories",
+      "initialization_completed": false,
+      "model_turn_started": false,
+      "event_file_bytes": 0,
+      "exit_code": 1,
+      "observed_error": "failed to initialize in-process app-server client: Read-only file system (os error 30)",
+      "diagnosis": "native model invocation blocked before a turn; no collection behavior was observed"
+    },
+    {
+      "id": "R04",
+      "surface": "documented App Server proxy, default existing daemon control socket",
+      "initialization_completed": false,
+      "model_turn_started": false,
+      "exit_code": 1,
+      "observed_error": "failed to connect to socket: Operation not permitted (os error 1)",
+      "diagnosis": "connection to existing host server is not permitted; no permission change or alternate socket probing was attempted"
     }
   ],
   "personal_configuration_modified": false,

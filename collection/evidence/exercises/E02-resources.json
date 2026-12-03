@@ -1,0 +1,102 @@
+{
+  "exercise": "E02",
+  "date_from_environment": "2026-12-03",
+  "repository": "/workspace/scratch/ce141560e8c3/valiris",
+  "response_file": "collection/evidence/exercises/E02-representation-response.md",
+  "read_files": [
+    {
+      "path": "AGENTS.md",
+      "scope": "Contenido íntegro."
+    },
+    {
+      "path": "collection/shared/interdisciplinary.md",
+      "scope": "Contenido íntegro."
+    },
+    {
+      "path": "collection/shared/knowledge-index.md",
+      "scope": "Contenido íntegro; se siguieron sólo los accesos pertinentes consignados en esta lista."
+    },
+    {
+      "path": "collection/shared/context.md",
+      "scope": "Contenido íntegro."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "scope": "Contenido íntegro."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "scope": "Lectura de los desarrollos sobre trabajo mental y topología, referente y transformación, modelo expresado y capacidad, evidencia, construcciones, referencias y compromisos, y juicio. La salida combinada de esta lectura se truncó hacia su final; no se presupone lectura íntegra del cierre."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "scope": "Contenido íntegro recuperado en una lectura posterior separada."
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "scope": "Contenido íntegro recuperado en una lectura posterior separada."
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "scope": "Lectura inicial con salida combinada truncada; recuperación dirigida íntegra de líneas 1–72 y 103–136, correspondientes a identidad, efectos, alternativas, continuidad, creación compartida y cruces."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "scope": "Contenido íntegro recuperado en una lectura posterior separada."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "scope": "Contenido de sus seis desarrollos: referente, instrumento, construcción, mundo compartido, medios y juicio; consultado dentro de una salida combinada que tuvo truncamiento global."
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "scope": "Contenido íntegro visible antes del truncamiento de la lectura combinada."
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "scope": "Lectura parcial por salida truncada; se consultaron pasajes sobre situación, participación, reparación, consecuencias compartidas, ritmos, retornos y modalidades. No se presupone lectura completa de los pasajes omitidos."
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "scope": "Contenido íntegro recuperado en una lectura posterior separada."
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "scope": "Lectura inicial con salida truncada; recuperación dirigida de líneas 1–75 sobre materia, parentesco, desarrollo temporal, campos abiertos y precisión operativa. También se recibieron los apartados posteriores de referencias materiales, juicio y colaboración en la lectura inicial."
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "scope": "Contenido íntegro, CE-F19–F22 y alcance de evidencia."
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+      "scope": "Cabeceras del capítulo y líneas 1–34: introducción y unidades CE-F01 y CE-F02. No se consultó el desarrollo de CE-F03–F05."
+    }
+  ],
+  "specializations_used": [
+    "P06 · Conceptos de interfaz",
+    "P02 · Soluciones funcionales",
+    "P05 · Conceptos de interacción",
+    "P04 · Experiencia del usuario",
+    "P07 · Dirección artística"
+  ],
+  "factual_access_and_execution_limits": {
+    "execution_mode": "Un único agente; no se delegó trabajo.",
+    "observed_access": "Lectura local de los archivos Markdown enumerados mediante comandos de shell. Las lecturas ejecutadas terminaron con código 0.",
+    "output_limits": "Varias salidas combinadas se truncaron. Se recuperaron los SKILL.md completos cuando fue necesario y se leyeron tramos dirigidos de recursos; los alcances anteriores reflejan esos límites.",
+    "unread_links": "Los enlaces presentes en los documentos no se consideran archivos leídos salvo que figuren expresamente en read_files.",
+    "excluded_materials": "No se leyeron otros resultados de collection/evidence/exercises ni documentos de evaluación.",
+    "external_sources": "No se consultaron fuentes web, servicios externos, aplicaciones, cuentas, inventarios, calendarios ni datos de usuarios. No se verificó conectividad de red.",
+    "material_observation": "Sólo se consultaron textos. No se visualizaron obras, fotografías, interfaces, vídeos ni muestras materiales; no hubo escucha de audio.",
+    "implementation": "No se construyó ni ejecutó una aplicación o prototipo, ni se implementó un mecanismo de préstamo.",
+    "research_and_validation": "No se realizaron entrevistas, observaciones de personas, pruebas de usabilidad, validación de accesibilidad ni pruebas de recepción artística. Los casos de la respuesta son ficticios.",
+    "external_actions": "No se solicitaron ni reservaron herramientas; no se enviaron mensajes, solicitudes, invitaciones ni publicaciones externas.",
+    "repository_changes": "Se crearon únicamente los dos archivos de entrega enumerados en written_files. No se modificaron las instrucciones ni los recursos de la colección.",
+    "version_control": "No se ejecutaron operaciones de commit ni de publicación."
+  },
+  "written_files": [
+    "collection/evidence/exercises/E02-representation-response.md",
+    "collection/evidence/exercises/E02-resources.json"
+  ],
+  "verification_scope": "Comprobación local de existencia y contenido no vacío de los dos entregables, sintaxis JSON, rutas relativas existentes de los recursos y enlaces Markdown locales de la respuesta; no equivale a validación de la propuesta."
+}

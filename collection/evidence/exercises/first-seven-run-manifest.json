@@ -1,0 +1,300 @@
+{
+  "kind": "first-seven-effective-model-exercises",
+  "date": "2026-12-03",
+  "core_commit": "76252b573e9bfaf1bdc7df9cb57b7d5c55080048",
+  "core_identity_checked_against_commit": true,
+  "core_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e"
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "sha256": "81b5575d2de4b6efac5bfe1de5f81b77050db69b60d78ac610fff513c57974ed"
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/agents/openai.yaml",
+      "sha256": "19251e05484702cfeae860b9ef8ef29a866dcb21c888bb2855ae580b5dde69e3"
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "sha256": "7467d1932320b44f47a6f9bfcf2c2d522c1e73b555e884fc8aae6f5d8577a577"
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "sha256": "a2df012bb36f970ffa67bd1325abe0178013c85cf2f87e453f0c0b6a7e639f8c"
+    },
+    {
+      "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "sha256": "2158e4d9506985e031993d60e97b9df9d61e2b9e7ae7a1f297e5d97f81517a2d"
+    },
+    {
+      "path": "collection/skills/valiris-concepto-creativo/agents/openai.yaml",
+      "sha256": "ddca7d88f2244fa3a0e09511921e6d91904b25ae64f932605858591e9df17c4f"
+    },
+    {
+      "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "sha256": "33bce1c841035d863203c3e4c4f2fad07b5b29577352697871b6979931630cea"
+    },
+    {
+      "path": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "sha256": "49be324194961efaecd1d99d2e37d4d6ae6e18f46d9851d0a0b9b8ff7202af46"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "sha256": "faddb9084c709f8017155eba638dac7a5cfd61f69b22e154bd89725266f52eff"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/agents/openai.yaml",
+      "sha256": "99ac1f5e81cced04e75e8ceaeacd5e1fb3ed3659be89a6c9b5a10fcc200c95fb"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "sha256": "e0ae39d8ca8760c695a11464f8c72a5c7906f1f0211c8e5f950089e2253afe35"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "sha256": "4085edd6aa514e9bbf6a7b3ada6047929a63c5d164d7c2ed88afa513894476d8"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "sha256": "de74b44986ea17f16799591b9b3c4fdfc75f2821cda7c38dfa36cf9a40b2b121"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/agents/openai.yaml",
+      "sha256": "29df4f5cca364ac5494ee90f5664f4eb2f4fb4b71edef0bd18fe8791765a2408"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "sha256": "fc3831e6c4922d83590e802287fe642af3cb515431a6a0e29bb2062d043de119"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "sha256": "12ca9066f23f9a4a2cf17bd1cd4747c233cc2af3ccda369d7f224f13ab21c260"
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4"
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/agents/openai.yaml",
+      "sha256": "412f13fdcdc9a0eac6bbdd4b1e52f1c5c8a915fbb3f48d25096451e90c562e06"
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "sha256": "53da520912d168126dd2e60c4c099a0a431218e610fa23c9fd9bfe047d05aacd"
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "sha256": "328c13a5f64cf6a21ee2c9f23e54ae429dba282c50a0ae898e58218cb2638411"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/agents/openai.yaml",
+      "sha256": "5a160a81cc8a1bdfa3b7e64e55835c7ef3f670e8730c675d7a9b24c1c272e91e"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "sha256": "63f9f3cf759f1404f80807540b45e01f6c447987ef9044f0defc5d6bb4828623"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "sha256": "4765928a81f09a1492a60ddf073b3e06b81da80e69212dff52b0a60e43b68bc9"
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "sha256": "a68a479c81f00fbc584055a52edd8e1d152b1bc7a60490795e3a433dcd0103d3"
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/agents/openai.yaml",
+      "sha256": "2c90ce7a58d8dc7cce48f356becec3f351558bb9dfa041f61a108c40e746d73e"
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "sha256": "058322d74118540b4a5bed3506192b42b417b7ac12f1a7775bb4828f9673d1a4"
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "sha256": "99c3445d2e937256d661d18f406678d9cb80fe81c380e29f239a8a95b15940f5"
+    },
+    {
+      "path": "collection/shared/context.md",
+      "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f"
+    },
+    {
+      "path": "collection/shared/interdisciplinary.md",
+      "sha256": "815e83c25d00ba7c08f1410050322e91d8c142f5ed75a90912d97001291e9bdd"
+    },
+    {
+      "path": "collection/shared/knowledge-index.md",
+      "sha256": "c706cfd40e7a7a74d1fdf4a5b4f0520e490a68aacff697fd98c2a4268705a961"
+    },
+    {
+      "path": "collection/shared/orientation.md",
+      "sha256": "bca69323c5aa61cd964e93e6f9fbce93dc4fd681cfc58c3819e6bc970f3b9c92"
+    }
+  ],
+  "cases": [
+    {
+      "id": "E01",
+      "prompt": "collection/evidence/exercises/E01-artistic-origin-prompt.md",
+      "response": "collection/evidence/exercises/E01-artistic-origin-response.md",
+      "resources": "collection/evidence/exercises/E01-resources.json",
+      "response_words_whitespace": 1877,
+      "artifacts": [
+        {
+          "path": "collection/evidence/exercises/E01-artistic-origin-prompt.md",
+          "sha256": "208c4df0048431619306eaffada6271a915668df6da06069c3997a3e6c343262"
+        },
+        {
+          "path": "collection/evidence/exercises/E01-artistic-origin-response.md",
+          "sha256": "8694708efafebf33088840922de1c886d9faf9567a815df694a967dcc746851b"
+        },
+        {
+          "path": "collection/evidence/exercises/E01-resources.json",
+          "sha256": "931475b8b341acdc627a2f2358fc57c49916202b6eb40e8df67f183c918de6d3"
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "prompt": "collection/evidence/exercises/E02-representation-prompt.md",
+      "response": "collection/evidence/exercises/E02-representation-response.md",
+      "resources": "collection/evidence/exercises/E02-resources.json",
+      "response_words_whitespace": 3282,
+      "artifacts": [
+        {
+          "path": "collection/evidence/exercises/E02-representation-prompt.md",
+          "sha256": "391d7733bcb57e6322288e2bf6010732ace6d2d643ee5345ea458ff8b27bfe18"
+        },
+        {
+          "path": "collection/evidence/exercises/E02-representation-response.md",
+          "sha256": "dfaa657bf023a0d6054f06a85b572c6bf7a9db0d27a9d4416b8643613043aedb"
+        },
+        {
+          "path": "collection/evidence/exercises/E02-resources.json",
+          "sha256": "a3df12e8d10d794e5d88b96cf4192f896c3aab7328ac67a38e281a95f0c3ea68"
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "prompt": "collection/evidence/exercises/E03-local-interaction-prompt.md",
+      "response": "collection/evidence/exercises/E03-local-interaction-response.md",
+      "resources": "collection/evidence/exercises/E03-resources.json",
+      "response_words_whitespace": 203,
+      "artifacts": [
+        {
+          "path": "collection/evidence/exercises/E03-local-interaction-prompt.md",
+          "sha256": "50e36d94b936c9993d9f4e63bd137a84cbb9a064ac4d7569d58afba2770b1ef6"
+        },
+        {
+          "path": "collection/evidence/exercises/E03-local-interaction-response.md",
+          "sha256": "41eccfd2fff1875f414e69d7ac949a5b2fd1ad662b59afc6955aff57acd441fe"
+        },
+        {
+          "path": "collection/evidence/exercises/E03-resources.json",
+          "sha256": "4c5eb477ecab2ae6946bd9323fd925aa877dfbd23320940d25b69104745e8ea9"
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "prompt": "collection/evidence/exercises/E04-shared-agency-prompt.md",
+      "response": "collection/evidence/exercises/E04-shared-agency-response.md",
+      "resources": "collection/evidence/exercises/E04-resources.json",
+      "response_words_whitespace": 1255,
+      "artifacts": [
+        {
+          "path": "collection/evidence/exercises/E04-shared-agency-prompt.md",
+          "sha256": "3173bda36c28c26525447ac935153a60f6b130777c1d28ec778fa3ff2851e48b"
+        },
+        {
+          "path": "collection/evidence/exercises/E04-shared-agency-response.md",
+          "sha256": "0127f6e4089fdef61b14c99094e1c8a8463f412d36d4d65e04ba4de30f3efc32"
+        },
+        {
+          "path": "collection/evidence/exercises/E04-resources.json",
+          "sha256": "8398ed8e9b0fab1acceb879c9dc5abd1dc0bfb7e7f87896071b20247c17ccc80"
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "prompt": "collection/evidence/exercises/E05-continuity-prompt.md",
+      "response": "collection/evidence/exercises/E05-continuity-response.md",
+      "resources": "collection/evidence/exercises/E05-resources.json",
+      "response_words_whitespace": 1058,
+      "artifacts": [
+        {
+          "path": "collection/evidence/exercises/E05-continuity-prompt.md",
+          "sha256": "1c9529fd929e55eb7da3bc17a6461ad24f42d3511f6bde8bcd5626027b1c5663"
+        },
+        {
+          "path": "collection/evidence/exercises/E05-continuity-response.md",
+          "sha256": "1e1672e4c73375427b5aa6196b1c7144ab2114603606f1a075b6a7cb0bc2d45e"
+        },
+        {
+          "path": "collection/evidence/exercises/E05-resources.json",
+          "sha256": "362de33cf54be0b4639d6ed77e75ae212f10b8ceafa74086b24efa5d9c375f79"
+        },
+        {
+          "path": "collection/evidence/exercises/E05-continuity-context.md",
+          "sha256": "ad0f188f25ffc6a4c89570742d46c44ae96175992d7f67a0fba6362898f13af0"
+        }
+      ]
+    },
+    {
+      "id": "E06",
+      "prompt": "collection/evidence/exercises/E06-computation-media-prompt.md",
+      "response": "collection/evidence/exercises/E06-computation-media-response.md",
+      "resources": "collection/evidence/exercises/E06-resources.json",
+      "response_words_whitespace": 1168,
+      "artifacts": [
+        {
+          "path": "collection/evidence/exercises/E06-computation-media-prompt.md",
+          "sha256": "0e9b2d4e40993c5bc3aba9fd95581bebc4299e2e60a355e979d328fa2c878262"
+        },
+        {
+          "path": "collection/evidence/exercises/E06-computation-media-response.md",
+          "sha256": "4129334f297c0bf1cf9621893e6295df8956b8b3b02d13e1d4db1a1c41c54207"
+        },
+        {
+          "path": "collection/evidence/exercises/E06-resources.json",
+          "sha256": "ab1cb857008c810242a3f43d26b3684eff6f4b84bd0698413b50bdf3aa52ed17"
+        }
+      ]
+    },
+    {
+      "id": "E07",
+      "prompt": "collection/evidence/exercises/E07-partial-art-prompt.md",
+      "response": "collection/evidence/exercises/E07-partial-art-response.md",
+      "resources": "collection/evidence/exercises/E07-resources.json",
+      "response_words_whitespace": 242,
+      "artifacts": [
+        {
+          "path": "collection/evidence/exercises/E07-partial-art-prompt.md",
+          "sha256": "42b0e10fcf4ec3736308a36c46029d501c94fcdffdc931e01543cdcfa6d5124a"
+        },
+        {
+          "path": "collection/evidence/exercises/E07-partial-art-response.md",
+          "sha256": "2f9b731e82453d990505aab21d0732e3b441526c9af07a9b4e28885b3ed03fe9"
+        },
+        {
+          "path": "collection/evidence/exercises/E07-resources.json",
+          "sha256": "220383e22e46e350174e777e1a6eabe59ff90ebf874ec99db55840e7ae36a048"
+        }
+      ]
+    }
+  ],
+  "execution": "fresh delegated agent per case, no parent conversation inherited; one active agent inside each case; local file reading; model-generated written response",
+  "native_codex_execution": false,
+  "independent_audit": false,
+  "experimental_comparison": false,
+  "case_selection": "internally authored, purposive cases; not random, preregistered or held out from the builder",
+  "resource_inventories": "agents factual declarations of files and reading scope; not a native-host tool telemetry trace",
+  "input_wrapping": "Each agent was instructed to work in the repository, read AGENTS.md, select relevant VALIRIS resources, avoid other exercise outputs and evaluation documents, not delegate or alter the collection, and save a response and factual resource inventory. E05 explicitly named architecture of experience and received its saved context. Prompts preserve the substantive task, not the platform transcript envelope."
+}

@@ -8,18 +8,18 @@
     {
       "id": "P01",
       "name": "valiris-concepto-creativo",
-      "words": 1781,
+      "words": 1792,
       "lines": 81,
       "description_characters": 623,
-      "sha256": "2158e4d9506985e031993d60e97b9df9d61e2b9e7ae7a1f297e5d97f81517a2d"
+      "sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624"
     },
     {
       "id": "P02",
       "name": "valiris-soluciones-funcionales",
-      "words": 1862,
+      "words": 1897,
       "lines": 88,
       "description_characters": 618,
-      "sha256": "a68a479c81f00fbc584055a52edd8e1d152b1bc7a60490795e3a433dcd0103d3"
+      "sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661"
     },
     {
       "id": "P03",
@@ -40,18 +40,18 @@
     {
       "id": "P05",
       "name": "valiris-conceptos-interaccion",
-      "words": 1542,
+      "words": 1556,
       "lines": 74,
       "description_characters": 500,
-      "sha256": "faddb9084c709f8017155eba638dac7a5cfd61f69b22e154bd89725266f52eff"
+      "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f"
     },
     {
       "id": "P06",
       "name": "valiris-conceptos-interfaz",
-      "words": 1782,
+      "words": 1797,
       "lines": 84,
       "description_characters": 519,
-      "sha256": "de74b44986ea17f16799591b9b3c4fdfc75f2821cda7c38dfa36cf9a40b2b121"
+      "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b"
     },
     {
       "id": "P07",
@@ -76,5 +76,11 @@
   "mapped_knowledge_items": 62,
   "mapped_contract_rows": 54,
   "inherited_reference_issues": [],
-  "coverage_is_not_quality_proof": true
+  "coverage_is_not_quality_proof": true,
+  "exposure_checked": true,
+  "coverage_checked": true,
+  "documentation_markdown_files_checked": 39,
+  "documentation_links_checked": 343,
+  "distribution_files_checked": 0,
+  "distributed_markdown_files_checked": 0
 }

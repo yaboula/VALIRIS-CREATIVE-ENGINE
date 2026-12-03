@@ -1,0 +1,146 @@
+{
+  "exercise_id": "E04",
+  "date": "2026-12-03",
+  "working_directory": "/workspace/scratch/ce141560e8c3/valiris",
+  "response_file": "collection/evidence/exercises/E04-shared-agency-response.md",
+  "response_word_count_whitespace": 1255,
+  "specializations_used": [
+    {
+      "id": "P02",
+      "name": "Soluciones funcionales",
+      "contribution": "Identidades y relaciones; ofertas, versiones y compromisos; evaluación parcial de costes y tratamiento de contingencias."
+    },
+    {
+      "id": "P03",
+      "name": "Arquitectura de la experiencia",
+      "contribution": "Sesión común, perspectivas por plan y por aportación, antecedentes conservados, propuestas concurrentes y retornos a versiones respondidas."
+    },
+    {
+      "id": "P04",
+      "name": "Experiencia del usuario",
+      "contribution": "Participación sin inferir consentimiento, reparación de referencias, posibilidad de rechazo y alcance de respuestas tardías."
+    },
+    {
+      "id": "P05",
+      "name": "Conceptos de interacción",
+      "contribution": "Ensayar cambios manteniendo una referencia, distinguir presentación de adopción y conservar el alcance de cada acción."
+    },
+    {
+      "id": "P06",
+      "name": "Conceptos de interfaz",
+      "contribution": "Comparación alineada de paquetes, inspección de dependencias, ramas simultáneas y diferencias entre compatibilidad, aceptación y datos pendientes."
+    }
+  ],
+  "files_read": [
+    {
+      "path": "AGENTS.md",
+      "coverage": "Contenido íntegro.",
+      "role": "Orientación vigente de VALIRIS."
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "coverage": "Contenido íntegro.",
+      "role": "Especialización P02."
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "coverage": "Contenido íntegro; se repitió la lectura tras truncamiento de una salida agrupada.",
+      "role": "Especialización P03."
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "coverage": "Contenido íntegro; se repitió la lectura tras truncamiento de una salida agrupada.",
+      "role": "Especialización P04."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "coverage": "Contenido íntegro; se repitió la lectura tras truncamiento de una salida agrupada.",
+      "role": "Especialización P05."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "coverage": "Contenido íntegro; se repitió la lectura tras truncamiento de una salida agrupada.",
+      "role": "Especialización P06."
+    },
+    {
+      "path": "collection/shared/interdisciplinary.md",
+      "coverage": "Contenido íntegro.",
+      "role": "Cruces entre propuesta compartida, representación, interacción y clases de apertura; en particular EN02 y EN03."
+    },
+    {
+      "path": "collection/shared/knowledge-index.md",
+      "coverage": "Contenido íntegro del índice; no se abrieron todos sus destinos.",
+      "role": "Localización de capítulos y expedientes pertinentes."
+    },
+    {
+      "path": "collection/shared/context.md",
+      "coverage": "Contenido íntegro.",
+      "role": "Autoridad, fundamento, madurez y conservación del alcance de decisiones."
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "coverage": "Contenido íntegro mediante lectura inicial y recuperación específica desde Conocimiento, incertidumbre y decisión hasta el final, tras truncamiento de salida.",
+      "role": "Identidad, relaciones, construcciones incompletas y agencia compartida."
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "coverage": "Contenido íntegro mediante lectura inicial y recuperación de la introducción y Qué tiene derecho a persistir, tras truncamiento de salida.",
+      "role": "Identidades, perspectivas, versiones, ámbitos de trabajo y compromisos."
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "coverage": "Encabezados del archivo y contenido de Agencia, esfuerzo significativo y aprendizaje; Comprender lo que ocurre y conservar capacidad de reparación; Duda, conocimiento parcial y apertura productiva; Participación, reparación y consecuencias compartidas.",
+      "role": "Agencia, comprensión, participación y límites de inferir estados humanos."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "coverage": "Contenido íntegro.",
+      "role": "Referente y consecuencias, fijaciones, ensayo, cálculo pendiente y tiempo compartido."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "coverage": "Encabezados del archivo, introducción y contenido de La relación perceptible cambia lo que se puede pensar; Identidad, granularidad, pregunta y canal; Representaciones que permiten discutir sus conclusiones; Del resultado a las operaciones que lo hacen posible; Una representación compartida también distribuye autoridad. Se repitió esta selección tras truncamiento de salida.",
+      "role": "Comparabilidad, continuidad del referente, representación de pendientes y autoridad."
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+      "coverage": "Contenido íntegro, incluidas CE-F34 a CE-F38 y los contrastes finales.",
+      "role": "Referencia común, paquetes interdependientes, compromiso contingente y límites de autoridad."
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+      "coverage": "Encabezados del archivo y contenido desde CE-F28 hasta el final.",
+      "role": "Cálculo residual, contexto de cada instancia y diferencias respecto de incertidumbre o efectos externos."
+    },
+    {
+      "path": "research/piece-08/complementary/C005-shared-agency.md",
+      "coverage": "Encabezados del archivo y secciones 2 a 6. Se repitió la sección 6 para recuperar el final tras truncamiento de salida. No se leyó el contenido de las secciones 1 o 7.",
+      "role": "Comprensión, mediación, participación, alcance de compromisos y asincronía."
+    },
+    {
+      "path": "research/piece-08/analyses/S030-live-programming-holes.md",
+      "coverage": "Contenido íntegro mediante lectura inicial y recuperación de las secciones iniciales tras truncamiento de salida.",
+      "role": "Expresiones pendientes, entornos por instancia y límites de la evaluación parcial."
+    }
+  ],
+  "access_limits": {
+    "scope": "Lecturas locales de los archivos listados. Los índices y enlaces no se cuentan como lectura de sus destinos.",
+    "external_primary_sources": "No se abrieron artículos, repositorios, imágenes ni sistemas externos citados por los recursos locales. Sus observaciones históricas no se atribuyen a este ejercicio.",
+    "excluded_materials": "No se leyó el contenido de otros resultados en collection/evidence/exercises ni de documentos de evaluación del ejercicio.",
+    "unavailable_required_resources": [],
+    "output_truncation": "Hubo truncamientos de salidas agrupadas. Se recuperaron los contenidos declarados íntegros o seleccionados mediante llamadas posteriores; las lecturas parciales permanecen expresamente delimitadas.",
+    "domain_data": "No se consultaron previsiones reales, costes, disponibilidad de azoteas, personas ni recursos. Las azoteas A y B y los horarios de la escena son ejemplos declarados hipotéticos."
+  },
+  "execution_limits": {
+    "delegations_by_this_agent": 0,
+    "implementation": "No se implementó, instaló ni ejecutó una aplicación o los ejemplos de las fuentes.",
+    "verification": "Se comprobó el recuento de palabras del documento y la validez sintáctica del registro JSON. Esas comprobaciones no acreditan usabilidad, viabilidad ni recepción del concepto.",
+    "contacts_or_external_actions": "No se contactó a nadie; no se enviaron mensajes externos, reservas ni comunicaciones de la red.",
+    "repository_actions": "No se publicó ni se hizo commit. Las únicas escrituras de este ejercicio fueron los dos archivos de entrega indicados.",
+    "collection_sources": "No se modificaron AGENTS.md, las especializaciones, los recursos de la colección ni los expedientes de investigación."
+  },
+  "written_files": [
+    "collection/evidence/exercises/E04-shared-agency-response.md",
+    "collection/evidence/exercises/E04-resources.json"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "This action was rejected due to unacceptable risk.\nReason: This action creates a persistent Lucid document at an external destination and embeds detailed project architecture, repository paths, and GitHub links, but the transcript provides no trusted user-authored authorization for this exact external publication (the apparent approval comes from assistant messages, which are untrusted evidence).\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval."
+    }
+  ],
+  "isError": true
+}

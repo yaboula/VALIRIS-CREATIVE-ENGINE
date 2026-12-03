@@ -1,33 +1,37 @@
 # Estado de construcción y continuidad
 
-Fecha de inicio: 2026-12-03. Base: `70fe95900ea593422c5dcc67c5260bb52b0a1c91`.
+Fecha de entrega: 2026-12-03. Base aprobada: `70fe95900ea593422c5dcc67c5260bb52b0a1c91`. Candidata: **0.1.0-rc.1**.
 
 ## Mandato y autoridad
 
 Construir la primera colección operativa candidata de siete especializaciones según Modelo 4 perfeccionado y las cinco precisiones aprobadas. La autorización E2E permite diseñar, construir, verificar, corregir y publicar avances sin aprobaciones intermedias. La aceptación definitiva corresponde al propietario tras auditoría. [Mandato íntegro](00-owner-mandate.md); [aprobación](../../architecture/12-owner-architecture-approval.md).
 
-## Estado efectivo de este checkpoint
+## Estado de entrega
 
-Las siete especializaciones están construidas: cada una tiene núcleo operativo, constitución próxima, accesos por preguntas, metadatos, fundamento de diseño y correspondencia documental. También existen orientación común, continuidad, deliberación interdisciplinar, índice del patrimonio, generador de distribución y verificadores. La orientación se expone mediante `AGENTS.md` y los siete paquetes mediante `.agents/skills/`, sin instalar ni modificar el catálogo personal del anfitrión.
+Las siete especializaciones están construidas e integradas: núcleo operativo, constitución próxima, accesos por preguntas, metadatos, fundamento de diseño y correspondencia documental. Existen orientación común, continuidad, deliberación interdisciplinar, índice del patrimonio, generador de distribución, verificadores, representación global local, informe al propietario y expediente de auditoría. La orientación se expone mediante `AGENTS.md` y los paquetes mediante `.agents/skills/`, sin instalar ni modificar el catálogo personal del anfitrión.
 
-La primera comprobación integral pasó sin errores: 417 archivos históricos idénticos a la base, 53 unidades creativas, 8 enriquecimientos y atlas accesibles, 42 unidades de Realization preservadas, 54 filas contractuales con sus 66 citas exactas y correspondencia de las 62 unidades de conocimiento con los paquetes. Los 31 dossiers y los 8 complementarios permanecen accesibles; se preservan las 129 formulaciones, 509 controles adicionales y 1.485 relaciones históricas. Esta comprobación acredita integridad y acceso documental, no calidad creativa. Véase [evidencia estructural](../evidence/structural-verification.json).
+Las comprobaciones conservan 417 archivos históricos idénticos a la base, 53 unidades creativas, 8 enriquecimientos y atlas accesibles, 42 unidades de Realization, 54 filas contractuales con 66 citas exactas y correspondencia de los 62 elementos de conocimiento. Los 31 dossiers y los 8 complementarios permanecen accesibles; se preservan 129 formulaciones, 509 controles adicionales y 1.485 relaciones históricas. La distribución se generó en otra ubicación y se comprobó; se ejercitaron sus límites de escritura. Estos hechos acreditan integridad, acceso y comportamiento de archivos, no calidad creativa. [Informe de verificación](05-verification-report.md).
 
-El descubrimiento nativo está en comprobación. El App Server local no ha completado la inicialización: el estado predeterminado no es escribible; un intento con el directorio SQLite documentado encuentra después otro error de sistema de archivos de solo lectura. No se cuenta como descubrimiento verificado. Están comenzando ejercicios nuevos con agentes sin historia de construcción y lectura efectiva de la colección. No hay todavía informe final, auditoría independiente ni aceptación del propietario.
+Se conservaron ocho ejercicios efectivos con agentes nuevos y lectura explícita, incluidos casos simples, complejos, de origen artístico o representacional, continuidad y decisión delegada. La revisión crítica interna identificó una simplificación documental y dos ambigüedades localizadas; las precisiones están aplicadas y su resolución editorial comprobada. Las entradas y respuestas conservan hashes por versión; no se reescribieron para simular una ejecución posterior. La última precisión de la constitución P02 se comprobó por lectura y estructura y se identifica como posterior a E08.
 
-## Plan de ejecución asumido
+El descubrimiento nativo y el turno CLI siguen bloqueados antes de inicializar: fallos de estado y sistema de archivos de solo lectura; el proxy al servidor existente no permitió conexión. No se cuentan como verificados. La revisión automática rechazó la creación remota del documento Lucid; se entregan tres láminas locales completas y comprobadas, especificación editable y recibo. No se reintentó por otra vía ni se inventó una URL. Auditoría independiente y aceptación definitiva siguen siendo futuras.
 
-1. Recuperar contratos, deliberaciones y unidades P08 completas; fijar adaptación técnica a capacidades observadas.
-2. Constituir cada especialización desde distinciones, mecanismos, ejemplos, condiciones y límites; concebir recursos próximos y relaciones recíprocas.
-3. Construir orientación común, acceso al patrimonio y continuidad proporcionada.
-4. Generar distribución autocontenida desde fuentes editoriales canónicas, con trazabilidad de cualquier copia o transformación de enlaces.
-5. Comprobar estructura, referencias, corpus, descubrimiento y ejercicios efectivos; corregir deficiencias.
-6. Publicar candidata integral y expediente de auditoría con límites precisos.
+## Trabajo desarrollado
 
-La modalidad prioritaria es un agente con siete formas de juicio; la paralelización de esta construcción no constituye una dependencia del producto. Se prepara distribución para uso/instalación en un proyecto Codex; no se presume instalación personal en ChatGPT ni compatibilidad probada con todas las superficies.
+1. Recuperación de contratos, deliberaciones y patrimonio, con base física identificada.
+2. Construcción de siete responsabilidades desde distinciones, mecanismos, ejemplos, condiciones y límites.
+3. Orientación común, acceso íntegro al patrimonio y continuidad proporcionada.
+4. Distribución completa desde fuentes editoriales canónicas, con procedencia de copias y transformación de enlaces.
+5. Comprobaciones, ejercicios, lectura crítica y correcciones; límites del anfitrión registrados.
+6. Documentación, representación y expediente de auditoría, con publicación progresiva en GitHub.
+
+La modalidad prioritaria es un agente con siete formas de juicio; la paralelización de la construcción no es una dependencia del producto. Se prepara distribución para uso por archivos y exposición en un proyecto Codex; no se presume instalación personal en ChatGPT ni compatibilidad probada con todas las superficies.
 
 ## Próximo punto exacto
 
-Ejecutar y conservar los ejercicios; revisar sus fallos y límites, comprobar una distribución en otra ubicación, cerrar la comprobación técnica con su alcance real, crear la representación Lucid de la colección efectiva y completar el expediente de auditoría. Publicar ahora el segundo checkpoint sustantivo de los siete paquetes y su integración. Las futuras publicaciones actualizarán este estado y conservarán recibos verificables.
+La construcción queda disponible para el examen descrito en el [expediente de auditoría](../audit/README.md). El siguiente trabajo es la auditoría crítica independiente y la decisión posterior del propietario; la parte técnica nativa requiere una instalación que pueda iniciar normalmente. La creación remota de Lucid requiere resolver el rechazo de autorización si se desea ese soporte. No hay una decisión estratégica nueva presentada como aprobada ni una petición de aprobación intermedia pendiente.
+
+La publicación inicial fue `08284cb44d88e5beca2a41a932620b4c07dffc17`; la publicación sustantiva de los siete paquetes fue `76252b573e9bfaf1bdc7df9cb57b7d5c55080048`, con identidad remota comprobada. La revisión final se identifica en el historial Git y en la entrega al propietario; el árbol publicado se contrasta con el preparado.
 
 ## Límites preservados
 

@@ -54,6 +54,15 @@ def verify(root: Path, require_exposure=True, require_coverage=True):
             problem = check_target(p, target, root)
             if problem:
                 errors.append({"kind": "operative_reference", **problem})
+    documentation = [p for p in (root / "collection").rglob("*.md") if p not in paths and not any(part in {".build", "__pycache__"} for part in p.parts)]
+    if (root / "COLLECTION.md").is_file():
+        documentation.append(root / "COLLECTION.md")
+    documentation_links = 0
+    for p in documentation:
+        for target in markdown_targets(p.read_text(encoding="utf-8")):
+            documentation_links += 1
+            if problem := check_target(p, target, root):
+                errors.append({"kind": "documentation_reference", **problem})
     inventory = read_json(root / "collection/evidence/knowledge-inventory.json")
     units = {u["id"] for u in inventory["units"]}
     enrichments = {e["id"] for e in inventory["enrichments"]}
@@ -132,6 +141,8 @@ def verify(root: Path, require_exposure=True, require_coverage=True):
             errors.append({"kind": "unmapped_knowledge", "id": missing})
         for missing in sorted(set(clauses) - set(contract_coverage)):
             errors.append({"kind": "unmapped_contract_clause", "id": missing})
+    distribution_files_checked = 0
+    distributed_markdown_checked = 0
     if require_exposure:
         if not (root / "AGENTS.md").is_file() or (root / "AGENTS.md").read_text() != generated_orientation(root):
             errors.append({"kind": "orientation_not_exposed_or_stale"})
@@ -143,10 +154,12 @@ def verify(root: Path, require_exposure=True, require_coverage=True):
         distribution = root / "DISTRIBUTION.json"
         if distribution.exists():
             for item in read_json(distribution)["files"]:
+                distribution_files_checked += 1
                 p = root / item["path"]
                 if not p.is_file() or sha256(p) != item["sha256"]:
                     errors.append({"kind": "distribution_hash", "path": item["path"]})
             for p in (root / ".agents").rglob("*.md"):
+                distributed_markdown_checked += 1
                 for target in markdown_targets(p.read_text()):
                     if problem := check_target(p, target, root):
                         errors.append({"kind": "distributed_reference", **problem})
@@ -157,6 +170,7 @@ def verify(root: Path, require_exposure=True, require_coverage=True):
     historical_controls = read_json(root / "research/piece-08/evidence/37-non-k-coverage.json")["records"]
     historical_relations = sum(len(row.get("destinations", [])) for row in historical_origins + historical_controls)
     report = {"scope": "structural, documentary access and source identity; not creative efficacy", "passed": not errors, "errors": errors, "historical_files_preserved": len(preserved), "historical_files_expected": len(baseline["files"]), "skills": skill_results, "operative_markdown_files_checked": len(paths), "creative_units": len(actual_units), "enrichments": len(enrichments), "realization_units_preserved": len(realization), "source_dossiers": len(list((root / 'research/piece-08/analyses').glob('*.md'))), "complementary_dossiers": len(list((root / 'research/piece-08/complementary').glob('*.md'))), "historical_formulations": trace_count, "historical_additional_controls": len(historical_controls), "historical_traceability_relations": historical_relations, "contract_rows": len(clauses), "exact_contract_quotes": quote_count, "mapped_knowledge_items": len(coverage), "mapped_contract_rows": len(contract_coverage), "inherited_reference_issues": inherited_links, "coverage_is_not_quality_proof": True}
+    report.update({"exposure_checked": require_exposure, "coverage_checked": require_coverage, "documentation_markdown_files_checked": len(documentation), "documentation_links_checked": documentation_links, "distribution_files_checked": distribution_files_checked, "distributed_markdown_files_checked": distributed_markdown_checked})
     correspondence = {"status": "implementation correspondence, internally authored", "source_baseline": baseline["base_commit"], "knowledge": coverage, "contracts": contract_coverage, "scope_note": "Locations and substantive adaptation notes support an independent review; counts do not measure intellectual depth or efficacy."}
     return report, correspondence
 

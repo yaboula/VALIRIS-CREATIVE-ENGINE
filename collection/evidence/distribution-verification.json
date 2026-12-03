@@ -1,0 +1,29 @@
+{
+  "kind": "relocated-complete-workspace-verification",
+  "builds": [
+    {
+      "stage": "initial-portability-check",
+      "files": 540,
+      "bytes": 32887397,
+      "manifest_sha256": "f674fdaa6e059019fb2ae312c317ec4a234349ce1b20f6a450730a242b25fda3",
+      "observed_git_head": "76252b573e9bfaf1bdc7df9cb57b7d5c55080048",
+      "source_worktree_dirty": true,
+      "operative_structure_passed": true,
+      "report": "collection/evidence/portable-verification-initial.json",
+      "scope": "Initial structural and operative-reference check; final documentation check follows after closing the evidence dossier."
+    },
+    {
+      "stage": "complete-candidate-worktree",
+      "files": 576,
+      "bytes": 33106788,
+      "manifest_sha256": "34f136a4f128be8e7b1f77392d3e234565a83e72dda773c04f1416aee9b5a12f",
+      "observed_git_head": "76252b573e9bfaf1bdc7df9cb57b7d5c55080048",
+      "source_worktree_dirty": true,
+      "passed": true,
+      "documentary_links_checked": 343,
+      "distribution_hashes_checked": 576,
+      "distributed_markdown_files_checked": 25,
+      "scope": "Complete relocated workspace and documentation; result report is produced after the copy and stored in source evidence."
+    }
+  ]
+}

@@ -12,8 +12,9 @@ from expose import expose
 
 def build(output: Path, root: Path = ROOT):
     output = output.resolve()
-    if output == root.resolve() or output in root.resolve().parents:
-        raise ValueError("Output cannot be the source repository or its ancestor.")
+    source_root = root.resolve()
+    if output == source_root or output in source_root.parents or source_root in output.parents:
+        raise ValueError("Output must be outside the source repository and cannot be its ancestor.")
     if output.exists() and any(output.iterdir()):
         raise FileExistsError("Output must be absent or empty; no existing work is overwritten.")
     base = read_json(root / "collection/evidence/source-baseline.json")

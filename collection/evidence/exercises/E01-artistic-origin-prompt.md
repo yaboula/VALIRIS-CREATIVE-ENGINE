@@ -1,0 +1,3 @@
+# Encargo
+
+Quiero concebir una obra llamada Intervalo para una sala de espera donde nadie está obligado a mirarla. Parte de sombras que nunca coinciden del todo con unas piezas de papel suspendidas. No tengo decidido si debe ser una instalación, una edición impresa o algo que la gente pueda cambiar. Me interesa una belleza silenciosa y un poco extraña; detesto que todo acabe convertido en una interfaz explicativa. Ayúdame a encontrar una dirección concreta, incluyendo qué experiencia podría aparecer y qué merece aún quedar abierto. No he proporcionado imágenes, planos, presupuesto ni material observado. No programes ni compres nada.

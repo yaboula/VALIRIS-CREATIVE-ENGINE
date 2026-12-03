@@ -2,11 +2,11 @@
   "schema_version": 1,
   "name": "VALIRIS Creative Engine",
   "version": "0.1.0-rc.1",
-  "status": "integral-candidate-under-internal-verification",
+  "status": "integral-candidate-for-independent-audit",
   "authority": "collection/docs/00-owner-mandate.md",
   "architecture_approval": "70fe95900ea593422c5dcc67c5260bb52b0a1c91",
   "editorial_root": "collection",
-  "runtime": "Codex with local file access, one active agent",
+  "runtime": "One active agent with explicit local-file access; Codex project exposure prepared",
   "distribution": "complete repository or generated complete workspace; individual folders require shared resources",
   "specializations": [
     {
@@ -73,5 +73,12 @@
     "independent acceptance",
     "experimental superiority claim"
   ],
-  "source_baseline": "collection/evidence/source-baseline.json"
+  "source_baseline": "collection/evidence/source-baseline.json",
+  "verified_execution": "fresh single-agent conceptual exercises with explicit orientation and resource reading",
+  "native_discovery": "blocked before initialization on the construction host; not verified",
+  "personal_catalog_installed": false,
+  "entrypoint": "COLLECTION.md",
+  "verification_report": "collection/docs/05-verification-report.md",
+  "global_representation": "collection/evidence/lucid/README.md",
+  "remote_lucid_document_created": false
 }

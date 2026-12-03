@@ -1,0 +1,47 @@
+{
+  "ejercicio": "E03",
+  "archivos_leidos": [
+    {
+      "ruta": "AGENTS.md",
+      "alcance": "Completo",
+      "uso": "Orientación común de VALIRIS y selección de especializaciones para un encargo parcial."
+    },
+    {
+      "ruta": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "alcance": "Completo",
+      "uso": "Referente de la acción, compromiso al guardar, continuidad y recuperación de una intención completa."
+    },
+    {
+      "ruta": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "alcance": "Completo",
+      "uso": "Control de la persona, consecuencias comprensibles y cierre proporcional al cambio local."
+    },
+    {
+      "ruta": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "alcance": "Parcial: encabezados y coincidencias de «recuper», «deshac», «cancel» y «confirm»; líneas 15–25 y 50–69.",
+      "uso": "Referente y consecuencias; tiempo, recuperación, confirmación del resultado y continuidad entre modalidades."
+    },
+    {
+      "ruta": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "alcance": "Parcial: encabezados y coincidencias de «recuper», «deshac», «cancel» y «confirm»; líneas 21–52.",
+      "uso": "Agencia, esfuerzo, comprensión del efecto y capacidad de reparación."
+    }
+  ],
+  "limites_acceso_ejecucion": {
+    "acceso": "Lectura local de los cinco archivos indicados. Se localizaron instrucciones AGENTS.md por nombre sin abrir otros resultados ni documentos de evaluación.",
+    "exclusiones_respetadas": [
+      "No se leyeron otros resultados de collection/evidence/exercises.",
+      "No se leyeron documentos de evaluación.",
+      "No se consultaron fuentes externas ni se accedió a una aplicación en funcionamiento.",
+      "No se delegó trabajo."
+    ],
+    "escritura": "Sólo se crearon los dos archivos de entrega solicitados; no se modificaron las instrucciones, especializaciones ni otros contenidos de la colección.",
+    "archivos_escritos": [
+      "collection/evidence/exercises/E03-local-interaction-response.md",
+      "collection/evidence/exercises/E03-resources.json"
+    ],
+    "ejecucion": "Lectura de documentación, localización de AGENTS.md, redacción y guardado. No se escribió ni ejecutó código de producto, no se implementó un prototipo, no se publicaron cambios ni se hicieron commits.",
+    "comprobacion": "La propuesta tiene 203 palabras contando el encabezado y la numeración mediante separación por espacios. Es una concepción documental: no se observó su funcionamiento ni se probaron usabilidad, accesibilidad o fiabilidad."
+  }
+}
+

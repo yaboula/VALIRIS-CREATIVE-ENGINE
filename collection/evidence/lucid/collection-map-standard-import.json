@@ -1,0 +1,1530 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "responsibilities",
+      "title": "Responsabilidades y posibilidad compartida",
+      "shapes": [
+        {
+          "id": "responsibilities-title",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 40,
+            "w": 2370,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:25px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:42px\"><b>VALIRIS · Siete responsabilidades, origen libre</b></span><br>Representación local · Candidata 0.1.0-rc.1 · Un agente</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#FFFFFF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          }
+        },
+        {
+          "id": "responsibilities-possibility",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 900,
+            "y": 820,
+            "w": 600,
+            "h": 240
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#FFFFFF\"><span style=\"font-size:30px\"><b>POSIBILIDAD COMPARTIDA</b></span><br>Una relación todavía en formación<br>puede cambiar por cualquier juicio.<br>El agente mantiene la continuidad.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#263D52"
+            },
+            "stroke": {
+              "color": "#263D52",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "note": "Objeto del trabajo compartido, no rol, router ni autoridad adicional. Las relaciones dibujadas son contribuciones intelectuales, no invocaciones automáticas."
+        },
+        {
+          "id": "responsibilities-p07",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 960.0,
+            "y": 265.0,
+            "w": 480,
+            "h": 190
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>P07 · Dirección artística</b></span><br>Materia, carácter<br>y relaciones sensibles</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F0EAF7"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-direccion-artistica/SKILL.md",
+              "newWindow": true
+            }
+          ],
+          "note": "Paquete editorial construido. Puede iniciar una concepción y contribuir a otra. El identificador conserva la responsabilidad histórica; no expresa orden de ejecución."
+        },
+        {
+          "id": "responsibilities-p05",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1663.65,
+            "y": 483.38,
+            "w": 480,
+            "h": 190
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>P05 · Conceptos de interacción</b></span><br>Intención, acción<br>y posibilidades de continuar</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EAF1F8"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+              "newWindow": true
+            }
+          ],
+          "note": "Paquete editorial construido. Puede iniciar una concepción y contribuir a otra. El identificador conserva la responsabilidad histórica; no expresa orden de ejecución."
+        },
+        {
+          "id": "responsibilities-p02",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1837.44,
+            "y": 974.06,
+            "w": 480,
+            "h": 190
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>P02 · Soluciones funcionales</b></span><br>Transformaciones que<br>producen capacidad</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E6F2EE"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-soluciones-funcionales/SKILL.md",
+              "newWindow": true
+            }
+          ],
+          "note": "Paquete editorial construido. Puede iniciar una concepción y contribuir a otra. El identificador conserva la responsabilidad histórica; no expresa orden de ejecución."
+        },
+        {
+          "id": "responsibilities-p03",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1350.5,
+            "y": 1367.56,
+            "w": 480,
+            "h": 190
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>P03 · Arquitectura de la experiencia</b></span><br>Ámbitos, perspectivas<br>y momentos relacionados</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EAF1F8"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+              "newWindow": true
+            }
+          ],
+          "note": "Paquete editorial construido. Puede iniciar una concepción y contribuir a otra. El identificador conserva la responsabilidad histórica; no expresa orden de ejecución."
+        },
+        {
+          "id": "responsibilities-p04",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 569.5,
+            "y": 1367.56,
+            "w": 480,
+            "h": 190
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>P04 · Experiencia del usuario</b></span><br>Agencia, esfuerzo<br>y significado vivido</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F0EAF7"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-experiencia-usuario/SKILL.md",
+              "newWindow": true
+            }
+          ],
+          "note": "Paquete editorial construido. Puede iniciar una concepción y contribuir a otra. El identificador conserva la responsabilidad histórica; no expresa orden de ejecución."
+        },
+        {
+          "id": "responsibilities-p01",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 82.56,
+            "y": 974.06,
+            "w": 480,
+            "h": 190
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>P01 · Concepto creativo</b></span><br>Qué merece existir<br>y qué sostiene su valor</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E6F2EE"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-concepto-creativo/SKILL.md",
+              "newWindow": true
+            }
+          ],
+          "note": "Paquete editorial construido. Puede iniciar una concepción y contribuir a otra. El identificador conserva la responsabilidad histórica; no expresa orden de ejecución."
+        },
+        {
+          "id": "responsibilities-p06",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 256.35,
+            "y": 483.38,
+            "w": 480,
+            "h": 190
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>P06 · Conceptos de interfaz</b></span><br>Representaciones para<br>percibir y pensar</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EAF1F8"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-conceptos-interfaz/SKILL.md",
+              "newWindow": true
+            }
+          ],
+          "note": "Paquete editorial construido. Puede iniciar una concepción y contribuir a otra. El identificador conserva la responsabilidad histórica; no expresa orden de ejecución."
+        },
+        {
+          "id": "responsibilities-principle",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1760,
+            "w": 1130,
+            "h": 210
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:28px\"><b>Contribuciones recíprocas</b></span><br>La lectura y el juicio son selectivos.<br>No hay secuencia, ronda de siete ni dueño exclusivo del origen.<br>Las líneas representan relaciones; no llamadas automáticas.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F7F9FC"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/orientation.md",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "responsibilities-knowledge-link",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1330,
+            "y": 1760,
+            "w": 480,
+            "h": 210
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>Patrimonio y operación</b></span><br>A/B/C/D · fuentes<br>exposición y entrega</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E6F2EE"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "gotoPage",
+              "pageId": "knowledge"
+            }
+          ]
+        },
+        {
+          "id": "responsibilities-continuity-link",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1930,
+            "y": 1760,
+            "w": 480,
+            "h": 210
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>Continuidad y evidencia</b></span><br>Autoridad · suficiencia<br>frontera y comprobaciones</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EAF1F8"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "gotoPage",
+              "pageId": "continuity"
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "responsibilities-relation-p07",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-possibility",
+            "position": {
+              "x": 0.5,
+              "y": 0.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-p07",
+            "position": {
+              "x": 0.5,
+              "y": 1.0
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "responsibilities-relation-p05",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-possibility",
+            "position": {
+              "x": 0.8891654222664677,
+              "y": 0.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-p05",
+            "position": {
+              "x": 0.11488838421547476,
+              "y": 1.0
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "responsibilities-relation-p02",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-possibility",
+            "position": {
+              "x": 1.0,
+              "y": 0.6838587253829321
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-p02",
+            "position": {
+              "x": 0.0,
+              "y": 0.31420591961303707
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "responsibilities-relation-p03",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-possibility",
+            "position": {
+              "x": 0.6494565217391304,
+              "y": 1.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-p03",
+            "position": {
+              "x": 0.3521003170289855,
+              "y": 0.0
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "responsibilities-relation-p04",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-possibility",
+            "position": {
+              "x": 0.35054347826086957,
+              "y": 1.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-p04",
+            "position": {
+              "x": 0.6478996829710145,
+              "y": 0.0
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "responsibilities-relation-p01",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-possibility",
+            "position": {
+              "x": 0.0,
+              "y": 0.6838587253829321
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-p01",
+            "position": {
+              "x": 1.0,
+              "y": 0.31420591961303707
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "responsibilities-relation-p06",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-possibility",
+            "position": {
+              "x": 0.11083457773353245,
+              "y": 0.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "responsibilities-p06",
+            "position": {
+              "x": 0.8851116157845251,
+              "y": 1.0
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "knowledge",
+      "title": "Patrimonio, exposición y distribución",
+      "shapes": [
+        {
+          "id": "knowledge-title",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 40,
+            "w": 2370,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:25px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:42px\"><b>Patrimonio próximo, fuente única y entrega íntegra</b></span><br>Representación local · Proximidades de lectura y entrega íntegra</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#FFFFFF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          }
+        },
+        {
+          "id": "knowledge-a",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 320,
+            "w": 520,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:30px\"><b>A · Constitución próxima</b></span><br>SKILL.md incorpora mecanismos.<br>constitution.md desarrolla<br>ejemplos, condiciones y límites.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F0EAF7"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/collection/skills",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "knowledge-b",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 720,
+            "y": 320,
+            "w": 520,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:22px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>B · Preguntas y relaciones</b></span><br>questions.md abre posibilidades.<br>interdisciplinary.md relaciona<br>contribuciones entre juicios.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EAF1F8"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/interdisciplinary.md",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "knowledge-c",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 790,
+            "w": 520,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:30px\"><b>C · Patrimonio común</b></span><br>53 unidades Creative · 13 capítulos<br>8 enriquecimientos y atlas.<br>Índice de acceso íntegro.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E6F2EE"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/knowledge-index.md",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "knowledge-d",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 720,
+            "y": 790,
+            "w": 520,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:22px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>D · Profundización contextual</b></span><br>31 expedientes y 8 complementarios.<br>Fuentes y materiales con<br>procedencia y límites de observación.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF6E5"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/research/piece-08",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "knowledge-source",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1630,
+            "y": 320,
+            "w": 700,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#FFFFFF\"><span style=\"font-size:28px\"><b>Fuente editorial canónica</b></span><br>collection/ y patrimonio histórico<br>Fuentes y evidencia versionadas en GitHub.<br>manifest.json identifica la candidata.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#263D52"
+            },
+            "stroke": {
+              "color": "#263D52",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/manifest.json",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "knowledge-exposure",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1370,
+            "y": 870,
+            "w": 480,
+            "h": 280
+          },
+          "text": "<p style=\"font-size:22px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Exposición en el repo</b></span><br>AGENTS.md: orientación común<br>.agents/skills: siete enlaces<br>Adaptación generada por expose.py</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EAF1F8"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/AGENTS.md",
+              "newWindow": true
+            }
+          ],
+          "note": "Se observó AGENTS.md generado y siete enlaces existentes en .agents/skills. Su presencia física no se presenta como descubrimiento nativo validado. Evidencia vigente: https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/evidence/native-discovery.json"
+        },
+        {
+          "id": "knowledge-distribution",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1970,
+            "y": 870,
+            "w": 480,
+            "h": 280
+          },
+          "text": "<p style=\"font-size:22px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Entrega completa</b></span><br>build.py: proyecto íntegro<br>Archivos físicos + DISTRIBUTION.json<br>Correspondencia y hashes</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E6F2EE"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/scripts/build.py",
+              "newWindow": true
+            }
+          ],
+          "note": "El generador está construido. El estado de la generación y comprobación del artefacto corresponde al expediente de verificación. Las carpetas individuales no son paquetes autónomos."
+        },
+        {
+          "id": "knowledge-reading",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1300,
+            "w": 1160,
+            "h": 230
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>Acceso selectivo con profundidad</b></span><br>El agente abre lo que la posibilidad necesita.<br>Leer una fuente no equivale a ejercer su juicio ni a adoptar una decisión.<br>Los enlaces conservan acceso; no cargan recursos por sí solos.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F7F9FC"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/knowledge-index.md",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "knowledge-bundle",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1370,
+            "y": 1370,
+            "w": 1080,
+            "h": 230
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>La colección completa es la unidad de entrega</b></span><br>Repositorio completo o espacio de trabajo generado.<br>Los paquetes aislados requieren recursos comunes y patrimonio.<br>El núcleo intelectual conserva portabilidad.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF6E5"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/docs/02-integration-decisions.md",
+              "newWindow": true
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "knowledge-ab",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "knowledge-a",
+            "position": {
+              "x": 1.0,
+              "y": 0.5
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "knowledge-b",
+            "position": {
+              "x": 0.0,
+              "y": 0.5
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "knowledge-ac",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "knowledge-a",
+            "position": {
+              "x": 0.5,
+              "y": 1.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "knowledge-c",
+            "position": {
+              "x": 0.5,
+              "y": 0.0
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "knowledge-bd",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "knowledge-b",
+            "position": {
+              "x": 0.5,
+              "y": 1.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "knowledge-d",
+            "position": {
+              "x": 0.5,
+              "y": 0.0
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "knowledge-cd",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "knowledge-c",
+            "position": {
+              "x": 1.0,
+              "y": 0.5
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "knowledge-d",
+            "position": {
+              "x": 0.0,
+              "y": 0.5
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "knowledge-source-exposure",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "knowledge-source",
+            "position": {
+              "x": 0.3830594184576485,
+              "y": 1.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "knowledge-exposure",
+            "position": {
+              "x": 0.6910029498525074,
+              "y": 0.0
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "knowledge-source-distribution",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "knowledge-source",
+            "position": {
+              "x": 0.572692793931732,
+              "y": 1.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "arrow",
+            "shapeId": "knowledge-distribution",
+            "position": {
+              "x": 0.3812684365781711,
+              "y": 0.0
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "continuity",
+      "title": "Continuidad, frontera y clases de evidencia",
+      "shapes": [
+        {
+          "id": "continuity-title",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 40,
+            "w": 2370,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:25px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:42px\"><b>Continuar, juzgar y transferir con alcance explícito</b></span><br>Representación local · Estado técnico consultable en el registro enlazado</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#FFFFFF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          }
+        },
+        {
+          "id": "continuity-authority",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 320,
+            "w": 330,
+            "h": 220
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Autoridad</b></span><br>Quién decide, para qué ámbito<br>y con qué libertad de cambio.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F0EAF7"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          }
+        },
+        {
+          "id": "continuity-foundation",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 480,
+            "y": 320,
+            "w": 330,
+            "h": 220
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Fundamento</b></span><br>Qué sostiene una afirmación:<br>fuente, observación o hipótesis.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EAF1F8"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          }
+        },
+        {
+          "id": "continuity-maturity",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 880,
+            "y": 320,
+            "w": 330,
+            "h": 220
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Madurez</b></span><br>Qué desarrollo tiene:<br>exploración, concepción o realización.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E6F2EE"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          }
+        },
+        {
+          "id": "continuity-context",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 760,
+            "w": 1130,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#FFFFFF\"><span style=\"font-size:30px\"><b>Contexto creativo vivo</b></span><br>Visión, relaciones, decisiones, alternativas y materiales.<br>Lectura y actualización explícitas para continuar.<br>La alternativa no sustituye la dirección vigente.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#263D52"
+            },
+            "stroke": {
+              "color": "#263D52",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/context.md",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "continuity-sufficiency",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1200,
+            "w": 520,
+            "h": 300
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Suficiencia situada</b></span><br>Un encargo parcial puede concluir<br>sin activar todas las responsabilidades.<br>Una visión global sostiene<br>las relaciones de su promesa.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EAF1F8"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/orientation.md",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "continuity-boundary",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 690,
+            "y": 1200,
+            "w": 520,
+            "h": 300
+          },
+          "text": "<p style=\"font-size:23px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Frontera de transferencia</b></span><br>Creative concibe y estudia material.<br>Realization recibe la visión y sus límites.<br>42 unidades se conservan aparte.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E6F2EE"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/research/piece-08/consolidated/realization/00-index.md",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "continuity-scope",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1700,
+            "w": 1130,
+            "h": 180
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:29px\"><b>Límites estratégicos conservados</b></span><br>Creative Behavior y la antigua skill monolítica permanecen suspendidos.<br>Sin memoria automática, invocación mutua ni octava autoridad.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF6E5"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/manifest.json",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "continuity-documentary",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1400,
+            "y": 320,
+            "w": 480,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:22px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Documental</b></span><br>Fuentes y adaptaciones localizadas.<br>Cobertura y límites registrados.<br>El recuento no acredita calidad.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E6F2EE"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/collection/evidence",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "continuity-structural",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1980,
+            "y": 320,
+            "w": 480,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:22px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Estructural</b></span><br>Estructura y correspondencia comprobadas.<br>Metadatos, rutas y anclas.<br>Ver evidencia enlazada.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E6F2EE"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/collection/evidence",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "continuity-technical",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1400,
+            "y": 740,
+            "w": 480,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:22px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Técnica · bloqueada</b></span><br>Inicio falla; proxy: Operation not permitted.<br>Sin cambios de permisos.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF6E5"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/evidence/native-discovery.json",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "continuity-conceptual",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1980,
+            "y": 740,
+            "w": 480,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:22px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Ejercicio conceptual</b></span><br>Concepciones hipotéticas.<br>No son observaciones de personas.<br>Consultar condiciones y alcance.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EAF1F8"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/docs/02-integration-decisions.md",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "continuity-execution",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1400,
+            "y": 1160,
+            "w": 480,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:22px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Ejecución efectiva</b></span><br>Ejercicios de lectura y concepción conservados.<br>Acceso explícito; no Codex nativo.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EAF1F8"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/evidence/exercises/README.md",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "continuity-qualitative",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1980,
+            "y": 1160,
+            "w": 480,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:22px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:26px\"><b>Observación cualitativa</b></span><br>Revisión interna documentada.<br>Alcance y límites en el informe.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EAF1F8"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/docs/05-verification-report.md",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "continuity-experimental",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1400,
+            "y": 1600,
+            "w": 1060,
+            "h": 280
+          },
+          "text": "<p style=\"font-size:24px;text-align:center;font-family:Arial;color:#24364A\"><span style=\"font-size:31px\"><b>Evidencia experimental y aceptación</b></span><br>No se declara superioridad creativa demostrada.<br>La revisión propia no es validación independiente.<br>Auditoría crítica y aceptación definitiva permanecen futuras.<br>La reserva H05 de P08 no se da por resuelta.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF6E5"
+            },
+            "stroke": {
+              "color": "#CAD4DF",
+              "width": 2,
+              "style": "solid"
+            },
+            "textColor": "#24364A"
+          },
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/manifest.json",
+              "newWindow": true
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "continuity-authority-context",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "continuity-authority",
+            "position": {
+              "x": 0.7930402930402931,
+              "y": 1.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "continuity-context",
+            "position": {
+              "x": 0.40275211514149567,
+              "y": -1.1102230246251565e-16
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "continuity-foundation-context",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "continuity-foundation",
+            "position": {
+              "x": 0.5,
+              "y": 1.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "continuity-context",
+            "position": {
+              "x": 0.5,
+              "y": -1.1102230246251565e-16
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "continuity-maturity-context",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "continuity-maturity",
+            "position": {
+              "x": 0.20695970695970695,
+              "y": 1.0
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "continuity-context",
+            "position": {
+              "x": 0.5972478848585043,
+              "y": -1.1102230246251565e-16
+            }
+          },
+          "stroke": {
+            "color": "#8293A4",
+            "width": 2,
+            "style": "solid"
+          }
+        }
+      ]
+    }
+  ]
+}
