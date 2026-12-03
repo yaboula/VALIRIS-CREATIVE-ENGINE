@@ -24,6 +24,24 @@
       "distribution_hashes_checked": 576,
       "distributed_markdown_files_checked": 25,
       "scope": "Complete relocated workspace and documentation; result report is produced after the copy and stored in source evidence."
+    },
+    {
+      "stage": "clean-published-candidate",
+      "source_commit": "f9a5406748bad880c566748ef107b8a462698e54",
+      "source_tree": "01eba6c36f82d9e556c5e08748061a8790d2ce79",
+      "files": 576,
+      "bytes": 33108232,
+      "manifest_sha256": "a1f726c3a6a1b2d6f95a7a15af754c56171d4c53132639d6cc86f4aab66d3c14",
+      "source_worktree_dirty": false,
+      "passed": true,
+      "documentary_links_checked": 343,
+      "distribution_hashes_checked": 576,
+      "distributed_markdown_files_checked": 25,
+      "report": "collection/evidence/portable-verification.json",
+      "complete_manifest": "collection/evidence/tested-distribution-manifest.json",
+      "scope": "Complete relocated workspace generated from the clean remotely fetched candidate commit; evidence is recorded afterwards without changing operative sources."
     }
-  ]
+  ],
+  "verified_source_commit": "f9a5406748bad880c566748ef107b8a462698e54",
+  "latest_build": "clean-published-candidate"
 }
