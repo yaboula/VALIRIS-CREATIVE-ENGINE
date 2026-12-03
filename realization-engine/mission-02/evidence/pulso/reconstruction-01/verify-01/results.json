@@ -1,0 +1,37 @@
+{
+  "revision": "reconstruction-01",
+  "startedAt": "2026-12-03T16:43:05.765Z",
+  "checks": [
+    {
+      "name": "Both inverse causes, exact thirds, provisional/adopted separation, cancel focus, adopt/undo and incompatible cause",
+      "result": "passed"
+    }
+  ],
+  "errors": [],
+  "observations": {},
+  "sourceHashes": {
+    "index.html": "9d881d5e6033eb9d7cd2538a0ca5eca72109a1262a1755dc5c009398c2dcd179",
+    "style.css": "4ad591de96902a6a471597b65af4b7270700ec090caf9512daea9d646a7063a9",
+    "app.js": "1d3dde22d730a3944e6e72f20483575414f784a2ca7acb1c76f977eca7047036",
+    "domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+    "initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019"
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "browser": "158.0.8127.0",
+    "playwright": "1.62.1",
+    "axe": "4.14.1",
+    "locale": "es-ES",
+    "transport": "Same-process loopback HTTP, no-store, no CPU throttling",
+    "launch": {
+      "executablePath": "/tmp/chromium",
+      "headless": true
+    }
+  },
+  "status": "failed",
+  "failure": {
+    "message": "Expected values to be strictly equal:\n\n239 !== 240\n",
+    "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n239 !== 240\n\n    at /workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs:56:85"
+  },
+  "finishedAt": "2026-12-03T16:43:07.004Z"
+}

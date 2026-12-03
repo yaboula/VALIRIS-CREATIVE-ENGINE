@@ -19,5 +19,16 @@
   "universal_sequence":false,
   "personal_installation":false,
   "runtime_dependencies_are_capabilities_not_skill_powers":true,
-  "distribution":"Complete portable workspace with generated native discovery copies; individual folders alone are not self-contained."
+  "distribution":"Complete portable workspace with generated native discovery copies; individual folders alone are not self-contained.",
+  "materialized_archives": ["evidence/claros/main-journey-trace.parts.json"],
+  "distribution_policy": {
+    "protected_baseline_packages": ["research/piece-08/", "realization-engine/"],
+    "baseline": "evidence/source-baseline.json",
+    "complete_markdown_closure": true,
+    "preserve_evidence_logs": true,
+    "exclude": ["dist/", "releases/", "node_modules/", "__pycache__/", ".pytest_cache/", "npm-debug.log*"],
+    "verify_integrity_and_resources": "scripts/verify_distribution.py",
+    "validate_structure_separately": "scripts/validate.py --no-preservation",
+    "extraction": "Open the complete package outside the original repository so its Creative ancestor orientation is not inherited."
+  }
 }

@@ -1,0 +1,15 @@
+{
+  "status": "FAIL",
+  "hashed_files": 534,
+  "protected_heritage_files": 279,
+  "native_entries": 5,
+  "checked_markdown_files": 257,
+  "checked_markdown_links": 2119,
+  "checked_discovery_links": 163,
+  "errors": [
+    "Hash mismatch: realization-engine/mission-02/evidence/distribution-recovery/run-01/preserved-observation.log"
+  ],
+  "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+  "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+  "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+}

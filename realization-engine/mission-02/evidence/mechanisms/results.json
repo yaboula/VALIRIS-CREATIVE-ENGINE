@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-03T16:43:10.242483+00:00",
+  "status": "PASS",
+  "revision": "fresh execution after runtime recovery",
+  "results": [
+    {
+      "name": "continuity",
+      "command": [
+        "node",
+        "--test",
+        "adapters/examples/continuity.test.mjs"
+      ],
+      "exit_code": 0,
+      "stdout": "continuity.tap",
+      "stderr": "continuity.stderr.txt"
+    },
+    {
+      "name": "position-motion",
+      "command": [
+        "node",
+        "--test",
+        "adapters/examples/motion-position.test.cjs"
+      ],
+      "exit_code": 0,
+      "stdout": "position-motion.tap",
+      "stderr": "position-motion.stderr.txt"
+    }
+  ],
+  "scope": "Assertions of these mechanisms only; position adapter does not promise velocity continuity or artistic temporal quality."
+}

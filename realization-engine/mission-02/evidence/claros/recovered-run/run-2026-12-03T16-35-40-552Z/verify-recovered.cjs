@@ -1,0 +1,266 @@
+/* New execution after filesystem recovery. Adapted from the exact runner embedded in the preserved trace. The archived original is unchanged; previous result files are not reconstructed. */
+const { observe, missionRoot } = require('../../../scripts/browser.cjs');
+const { expect } = require('playwright/test');
+const fs = require('node:fs');
+const path = require('node:path');
+const crypto = require('node:crypto');
+const out = path.join(__dirname, 'run-' + new Date().toISOString().replaceAll(':', '-').replaceAll('.', '-'));
+fs.mkdirSync(out, { recursive: false });
+console.log(JSON.stringify({ output: out, kind: 'new-execution-after-recovery' }));
+const KEY = 'valiris.claros.essay.v1';
+const report = { status: 'running', checks: [], errors: [], accessibility: [], conditions: {}, provenance: { kind: 'new-execution-after-recovery', recoveredOriginalRunner: 'archive-sources/verify.cjs', recoveredOriginalRunnerSha256: '8870c23d99703cd3f64f90111c73df5a8edb0436571c4dfeca975b4feeff5968', originalResultRecovered: false, traceScreenshots: false, fixtures: ['known schema 1', 'invalid saved JSON', 'induced quota error'] }, consoleErrors: [], failedRequests: [], httpErrors: [], limits: ['Chromium headless; no dispositivo táctil físico, lector de pantalla ni participantes.', 'Datos ficticios y persistencia local: no prueba de servicio remoto.', 'Deshacer de referencias: última operación, durante esta página.'] };
+const hash = file => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+function record(name, detail = {}) { report.checks.push({ name, result: 'passed', ...detail }); fs.writeFileSync(path.join(out, 'verification.json'), JSON.stringify(report, null, 2)); }
+async function stored(page) { return page.evaluate(key => JSON.parse(localStorage.getItem(key)), KEY); }
+async function hasNoOverflow(page, name) {
+  const size = await page.evaluate(() => ({ inner: innerWidth, document: document.documentElement.scrollWidth, client: document.documentElement.clientWidth, dialogs: [...document.querySelectorAll('dialog[open]')].map(d => ({ width: d.clientWidth, scroll: d.scrollWidth })) }));
+  expect(size.document).toBeLessThanOrEqual(size.inner);
+  for (const dialog of size.dialogs) expect(dialog.scroll).toBeLessThanOrEqual(dialog.width + 1);
+  record(name, size);
+}
+async function axe(page, name) {
+  await page.addScriptTag({ path: require.resolve('axe-core', { paths: [missionRoot] }) });
+  const result = await page.evaluate(() => window.axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'] } }));
+  fs.writeFileSync(path.join(out, 'axe-' + name + '.json'), JSON.stringify(result, null, 2));
+  report.accessibility.push({ state: name, version: result.testEngine.version, tags: ['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'], violations: result.violations.map(v => ({ id: v.id, impact: v.impact, nodes: v.nodes.map(n => n.target) })), incomplete: result.incomplete.map(v => v.id), passes: result.passes.length });
+}
+async function exportEssay(page, filename) {
+  const promise = page.waitForEvent('download'); await page.locator('#download-essay').click();
+  const download = await promise; await download.saveAs(path.join(out, filename));
+  return fs.readFileSync(path.join(out, filename), 'utf8');
+}
+
+async function trackedContext(browser, options) {
+  const context = await browser.newContext(options);
+  context.on('page', page => {
+    page.on('pageerror', error => report.errors.push({ url: page.url(), message: error.message }));
+    page.on('console', message => { if (message.type() === 'error') report.consoleErrors.push({ url: page.url(), text: message.text() }); });
+    page.on('requestfailed', request => report.failedRequests.push({ url: request.url(), failure: request.failure() }));
+    page.on('response', response => { if (response.status() >= 400) report.httpErrors.push({ url: response.url(), status: response.status() }); });
+  });
+  return context;
+}
+
+observe(async ({ browser, baseURL, version }) => {
+  report.conditions = { browser: version, node: process.version, playwright: require('playwright/package.json').version, locale: 'es-ES', scale: 1, desktop: [1440, 1100], mobileEmulation: [390, 844], narrow: [320, 740], reducedMotion: 'no-preference', sources: {} };
+  for (const name of ['app.js', 'index.html', 'style.css']) report.conditions.sources[name] = hash(path.join(missionRoot, 'cases/claros', name));
+  const recovery = JSON.parse(fs.readFileSync(path.join(__dirname, 'recovery-manifest.json')));
+  for (const source of recovery.application) expect(hash(path.join(missionRoot, source.path))).toBe(source.sha256);
+  for (const original of recovery.zip_files) expect(hash(path.join(missionRoot, original.path))).toBe(original.sha256);
+  record('Las tres fuentes recuperadas y ambas trazas originales coinciden con sus hashes preservados');
+  const context = await trackedContext(browser, { viewport: { width: 1440, height: 1100 }, locale: 'es-ES', deviceScaleFactor: 1 });
+  await context.tracing.start({ screenshots: false, snapshots: true, sources: true });
+  const page = await context.newPage();
+  try {
+    await page.goto(baseURL + '/cases/claros/');
+    await expect(page.locator('#reference-count')).toHaveText('0');
+    await page.screenshot({ path: path.join(out, 'after-desktop.png'), fullPage: true });
+    await hasNoOverflow(page, 'Paisaje de escritorio sin desbordamiento horizontal');
+    await axe(page, 'desktop-base');
+    await page.keyboard.press('Tab'); await expect(page.locator('.skip')).toBeFocused();
+    await page.keyboard.press('Enter');
+    await page.locator('[data-filter="t04"]').focus(); await page.keyboard.press('Enter');
+    await expect(page.locator('[data-filter="t04"]')).toBeFocused();
+    await expect(page.locator('.clearing.related')).toHaveCount(2);
+    expect(await page.locator('.clearing.dimmed').evaluate(e => getComputedStyle(e).opacity)).toBe('1');
+    await expect(page.locator('#filter-status')).toContainText('El banco que volvió al patio y Las jardineras de la entrada');
+    record('Seguir T-04 conserva dos referentes, foco y legibilidad de la tercera historia');
+    await page.locator('[data-open="bench"]').focus(); await page.keyboard.press('Enter');
+    await expect(page.locator('#story-dialog')).toBeVisible();
+    await expect(page.locator('#story-dialog .close-button')).toBeFocused();
+    await page.keyboard.press('Escape');
+    await expect(page.locator('[data-open="bench"]')).toBeFocused();
+    await expect(page.locator('#reference-count')).toHaveText('0');
+    record('Explorar y salir con teclado no crea referencias; Escape devuelve foco al banco');
+    await page.locator('[data-tool="unknown"]').click();
+    await expect(page.locator('.clearing.related')).toHaveCount(1);
+    await expect(page.locator('#filter-status')).toContainText('No se la equipara con otra aguja');
+    await page.locator('[data-open="curtain"]').click();
+    await expect(page.locator('#story-dialog-content')).toContainText('no sabemos si es la misma');
+    await page.keyboard.press('Escape');
+    record('La aguja genérica no se fusiona con otra herramienta');
+    await page.locator('[data-filter="t04"]').click();
+    await page.locator('#trace-compare').focus(); await page.keyboard.press('Enter');
+    await expect(page.locator('#compare-title')).toHaveText('T-04, en dos trabajos.');
+    await expect(page.locator('#comparison-content')).toContainText('El relato no describe cómo se sujetaron');
+    await expect(page.locator('#comparison-content')).toContainText('Se utilizó un sargento antes de perforar');
+    await page.screenshot({ path: path.join(out, 'after-desktop-comparison.png') });
+    await axe(page, 'desktop-comparison');
+    for (let i = 0; i < 8; i++) { await page.keyboard.press('Tab'); expect(await page.evaluate(() => !!document.activeElement.closest('#compare-dialog'))).toBe(true); }
+    await page.locator('#compare-add').click();
+    await expect(page.locator('#compare-add')).toBeDisabled();
+    await expect(page.locator('#compare-essay')).toBeFocused();
+    expect((await stored(page)).references.map(r => r.id)).toEqual(['bench', 'garden']);
+    await page.locator('#compare-essay').click(); await expect(page.locator('#intention')).toBeFocused();
+    record('Comparación mantiene las diferencias; elección de ambos relatos es explícita e idempotente');
+    const intention = 'Reparar una jardinera';
+    const notes = 'Mis palabras: antes de elegir una herramienta, quiero aclarar el material y cómo sujetar las piezas.\nTodavía puedo cambiar de idea.';
+    await page.locator('#intention').fill(intention); await page.locator('#notes').fill(notes);
+    await expect(page.locator('#save-status')).toHaveText('Guardado en este navegador');
+    await page.locator('#notes').evaluate(e => { e.focus(); e.setSelectionRange(5, 12); });
+    await page.locator('[data-reference-id="bench"] [data-action="review"]').click();
+    await page.locator('#story-essay').click();
+    await expect(page.locator('#notes')).toBeFocused();
+    expect(await page.locator('#notes').evaluate(e => [e.selectionStart, e.selectionEnd])).toEqual([5, 12]);
+    await expect(page.locator('#notes')).toHaveValue(notes);
+    record('Volver a la escritura conserva campo, texto y selección del cursor');
+    await page.reload();
+    await expect(page.locator('#intention')).toHaveValue(intention); await expect(page.locator('#notes')).toHaveValue(notes);
+    await expect(page.locator('#reference-count')).toHaveText('2');
+    await expect(page.locator('[data-filter="t04"]')).toHaveAttribute('aria-pressed', 'true');
+    record('Recarga recupera intención, notas, referencias y huella seguida');
+    await page.locator('.scenario summary').click();
+    await page.locator('#source-state').selectOption('changed');
+    const bench = page.locator('[data-reference-id="bench"]');
+    await expect(bench).toContainText('LO QUE CONSULTÉ · VERSIÓN 1');
+    await expect(bench).toContainText('EL RELATO AHORA · VERSIÓN 2');
+    await expect(page.locator('[data-story-card="bench"] .story-fragment')).toContainText('pino recuperado');
+    await page.locator('#compare-open').click();
+    await expect(page.locator('#comparison-content')).toContainText('Pino recuperado');
+    await page.screenshot({ path: path.join(out, 'after-changed-comparison.png') });
+    await page.keyboard.press('Escape');
+    await page.locator('.essay-section').screenshot({ path: path.join(out, 'after-changed-essay.png') });
+    await axe(page, 'changed-references');
+    expect((await stored(page)).references.find(r => r.id === 'bench').version).toBe(1);
+    await bench.getByRole('button', { name: 'Revisar relato' }).click(); await page.keyboard.press('Escape');
+    await expect(bench.locator('[data-action="review"]')).toBeFocused();
+    expect((await stored(page)).references.find(r => r.id === 'bench').version).toBe(1);
+    record('Corregir la fuente actualiza las proyecciones sin actualizar por lectura la consulta elegida');
+    await bench.getByRole('button', { name: 'Vincular a la versión 2' }).click();
+    expect((await stored(page)).references.find(r => r.id === 'bench').version).toBe(2);
+    await page.locator('#undo-reference').click();
+    expect((await stored(page)).references.find(r => r.id === 'bench').version).toBe(1);
+    await bench.getByRole('button', { name: 'Mantener mi consulta anterior' }).click();
+    expect((await stored(page)).references.find(r => r.id === 'bench').reviewedVersion).toBe(2);
+    await expect(page.locator('#notes')).toHaveValue(notes);
+    await page.reload(); await expect(bench).toContainText('Relación revisada frente a la versión 2');
+    record('Vincular, deshacer y mantener la consulta tienen efectos locales precisos y persistentes');
+    await page.locator('.scenario summary').click(); await page.locator('#source-state').selectOption('unavailable');
+    await expect(bench).toContainText('Sin comprobar'); await expect(bench).toContainText('Las piezas estaban bien');
+    await expect(page.locator('[data-story-card="bench"]')).not.toContainText('Las piezas estaban bien');
+    await page.locator('#compare-open').click(); await expect(page.locator('#comparison-content')).toContainText('No se ha podido comprobar');
+    await expect(page.locator('#comparison-content')).not.toContainText('Pino recuperado');
+    await page.screenshot({ path: path.join(out, 'after-unavailable-comparison.png') }); await page.keyboard.press('Escape');
+    expect((await stored(page)).sourceVersion).toBe(2);
+    record('No comprobado conserva consulta histórica sin declarar retirada ni datos actuales');
+    await page.locator('#source-state').selectOption('changed');
+    await bench.getByRole('button', { name: 'Quitar referencia: El banco que volvió al patio' }).click();
+    await expect(page.locator('#undo-reference')).toBeFocused();
+    await page.locator('#source-state').selectOption('withdrawn');
+    await page.locator('#undo-reference').click();
+    expect((await stored(page)).references.find(r => r.id === 'bench').excerpt).toBe('');
+    await expect(bench).toContainText('Extracto retirado');
+    await expect(page.locator('[data-story-card="bench"] .footprints')).toBeHidden();
+    await expect(page.locator('[data-story-card="bench"] .drawing')).toBeHidden();
+    await expect(page.locator('[data-story-card="bench"]')).not.toContainText('Las piezas estaban bien');
+    await expect(page.locator('[data-story-card="garden"] .footprints')).toBeVisible();
+    await page.locator('#compare-open').click(); await expect(page.locator('#comparison-content')).toContainText('Contenido retirado');
+    await expect(page.locator('#comparison-content')).not.toContainText('Reunir piezas que aún podían servir');
+    await page.screenshot({ path: path.join(out, 'after-withdrawn-comparison.png') }); await page.keyboard.press('Escape');
+    await page.locator('#paisaje').screenshot({ path: path.join(out, 'after-withdrawn-landscape.png') });
+    await expect(page.locator('#notes')).toHaveValue(notes);
+    const exported = await exportEssay(page, 'export-withdrawn.txt');
+    expect(exported).toContain(notes); expect(exported).toContain('Extracto retirado'); expect(exported).not.toContain('Las piezas estaban bien');
+    await page.reload(); expect((await stored(page)).references.find(r => r.id === 'bench').excerpt).toBe('');
+    record('Retirada retira citas de todas las superficies; deshacer, exportar y recargar no las restauran');
+    await page.locator('.scenario summary').click(); await page.locator('#source-state').selectOption('original');
+    await expect(bench).toContainText('Tu extracto anterior no se ha restaurado');
+    await bench.getByRole('button', { name: 'Vincular a la versión 1' }).click();
+    expect((await stored(page)).references.find(r => r.id === 'bench').excerpt).toContain('Las piezas estaban bien');
+    await expect(page.locator('#notes')).toHaveValue(notes);
+    const finalCopy = await exportEssay(page, 'export-consultable.txt'); expect(finalCopy).toContain('Consulta: versión 1');
+    record('Reapertura de la muestra requiere una consulta nueva para recuperar un extracto');
+    // Continuación tras cambio de página, en el mismo origen.
+    await page.goto(baseURL + '/cases/'); await page.goto(baseURL + '/cases/claros/#ensayo');
+    await expect(page.locator('#notes')).toHaveValue(notes);
+    record('Regreso desde otra página del mismo origen conserva la escritura');
+    await context.tracing.stop({ path: path.join(out, 'recovered-journey-trace.zip') });
+    await context.close();
+
+    const mobile = await trackedContext(browser, { viewport: { width: 390, height: 844 }, locale: 'es-ES', isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
+    const phone = await mobile.newPage();
+    await phone.goto(baseURL + '/cases/claros/');
+    await phone.screenshot({ path: path.join(out, 'after-mobile.png'), fullPage: true });
+    await hasNoOverflow(phone, 'Paisaje a 390 CSS px sin desbordamiento horizontal');
+    await phone.locator('[data-filter="s02"]').tap();
+    await phone.locator('#trace-compare').tap(); await expect(phone.locator('#compare-title')).toHaveText('S-02, en dos trabajos.');
+    await hasNoOverflow(phone, 'Comparación a 390 CSS px mantiene los dos términos');
+    await phone.screenshot({ path: path.join(out, 'after-mobile-comparison-top.png') });
+    await phone.locator('#compare-dialog').evaluate(e => e.scrollTop = e.scrollHeight);
+    await phone.screenshot({ path: path.join(out, 'after-mobile-comparison-bottom.png') });
+    await axe(phone, 'mobile-comparison');
+    await phone.locator('#compare-add').tap(); await phone.locator('#compare-essay').tap();
+    await phone.locator('#notes').fill('Mi pregunta sobre madera y sujeción sigue abierta. '.repeat(24));
+    await expect(phone.locator('#save-status')).toHaveText('Guardado en este navegador');
+    await phone.locator('.scenario summary').tap(); await phone.locator('#source-state').selectOption('changed');
+    await phone.locator('.essay-section').screenshot({ path: path.join(out, 'after-mobile-changed-essay.png') });
+    await phone.setViewportSize({ width: 320, height: 740 });
+    await hasNoOverflow(phone, 'Ensayo largo a 320 CSS px sin pérdida lateral');
+    await phone.screenshot({ path: path.join(out, 'after-narrow-page.png'), fullPage: true });
+    await phone.locator('#compare-open').click();
+    await hasNoOverflow(phone, 'Comparación a 320 CSS px sin pérdida lateral');
+    await phone.screenshot({ path: path.join(out, 'after-narrow-comparison.png') });
+    await phone.keyboard.press('Escape');
+    record('Recorrido móvil emulado: seguir S-02, comparar, elegir, escribir y revisar fuente');
+    await mobile.close();
+
+    // Fallos inducidos del soporte local. No son fallos de un servicio remoto.
+    const corrupt = await trackedContext(browser, { viewport: { width: 1024, height: 900 } });
+    await corrupt.addInitScript(key => { if (!localStorage.getItem(key)) localStorage.setItem(key, '{guardado no legible'); }, KEY);
+    const broken = await corrupt.newPage(); await broken.goto(baseURL + '/cases/claros/');
+    await expect(broken.locator('#storage-warning')).toBeVisible();
+    await broken.locator('#notes').fill('Nueva escritura conservada en la página.');
+    await broken.waitForTimeout(220);
+    expect(await broken.evaluate(key => localStorage.getItem(key), KEY)).toBe('{guardado no legible');
+    expect(await exportEssay(broken, 'export-storage-error.txt')).toContain('Nueva escritura conservada');
+    await broken.locator('.essay-sheet').screenshot({ path: path.join(out, 'after-corrupt-storage.png') });
+    record('Guardado inválido no se sobrescribe y la escritura nueva puede exportarse');
+    await corrupt.close();
+    const quotaContext = await trackedContext(browser, );
+    const quota = await quotaContext.newPage(); await quota.goto(baseURL + '/cases/claros/');
+    await quota.evaluate(() => { Storage.prototype.setItem = function () { throw new DOMException('Cuota de prueba', 'QuotaExceededError'); }; });
+    await quota.locator('#notes').fill('La cuota falló, pero estas palabras siguen aquí.');
+    await expect(quota.locator('#save-status')).toHaveText('Sin guardado disponible');
+    await expect(quota.locator('#notes')).toHaveValue('La cuota falló, pero estas palabras siguen aquí.');
+    expect(await exportEssay(quota, 'export-quota-error.txt')).toContain('La cuota falló');
+    record('Fallo inducido de escritura no anuncia guardado y permite exportar');
+    await quotaContext.close();
+    const old = await trackedContext(browser, );
+    const fixture = { schema: 1, intention: 'Ensayo anterior', notes: 'Mi escritura anterior', references: [{ id: 'bench', version: 1, excerpt: 'Las piezas estaban bien.', consultedAt: '2026-11-30' }], sourceState: 'original' };
+    await old.addInitScript(({ key, value }) => { if (!localStorage.getItem(key)) localStorage.setItem(key, JSON.stringify(value)); }, { key: KEY, value: fixture });
+    const legacy = await old.newPage(); await legacy.goto(baseURL + '/cases/claros/');
+    await expect(legacy.locator('#notes')).toHaveValue(fixture.notes); await expect(legacy.locator('#reference-count')).toHaveText('1');
+    await legacy.locator('[data-filter="t04"]').click();
+    expect((await stored(legacy)).schema).toBe(2);
+    expect((await stored(legacy)).references[0].excerpt).toBe(fixture.references[0].excerpt);
+    record('Guardado v1 migra sin perder escritura, fecha ni fragmento');
+    await old.close();
+    const blankContext = await trackedContext(browser, );
+    const blank = await blankContext.newPage(); await blank.goto(baseURL + '/cases/claros/');
+    await blank.locator('#notes').fill('Esta nota se va a vaciar'); await expect(blank.locator('#save-status')).toHaveText('Guardado en este navegador');
+    await blank.locator('#notes').fill(''); await blank.reload(); await expect(blank.locator('#notes')).toHaveValue('');
+    record('Vaciar la última nota y recargar inmediatamente también persiste el cambio');
+    await blank.locator('.scenario summary').click(); await blank.locator('#source-state').selectOption('withdrawn');
+    await blank.locator('#compare-open').click();
+    await expect(blank.locator('#compare-add')).toContainText('Las jardineras');
+    await blank.locator('#compare-add').click();
+    expect((await stored(blank)).references.map(r => r.id)).toEqual(['garden']);
+    await expect(blank.locator('#compare-status')).toContainText('Las jardineras de la entrada');
+    record('Con una fuente retirada, comparar sólo permite añadir el relato consultable y lo nombra');
+    await blankContext.close();
+    report.conditions.sourcesAfter = {};
+    for (const name of ['app.js', 'index.html', 'style.css']) { report.conditions.sourcesAfter[name] = hash(path.join(missionRoot, 'cases/claros', name)); expect(report.conditions.sourcesAfter[name]).toBe(report.conditions.sources[name]); }
+    expect(report.errors).toEqual([]);
+    expect(report.consoleErrors).toEqual([]);
+    expect(report.failedRequests).toEqual([]);
+    expect(report.httpErrors).toEqual([]);
+    record('Fuentes sin cambios; sin errores JS, de consola o de red registrados en todos los contextos');
+    report.status = report.accessibility.some(x => x.violations.length) ? 'functional-passed-accessibility-findings' : 'passed';
+  } catch (error) {
+    report.status = 'failed'; report.failure = error.stack;
+    try { await page.screenshot({ path: path.join(out, 'verification-failure.png') }); } catch {}
+    try { await context.tracing.stop({ path: path.join(out, 'failed-journey-trace.zip') }); } catch {}
+    throw error;
+  } finally { fs.writeFileSync(path.join(out, 'verification.json'), JSON.stringify(report, null, 2)); }
+  console.log(JSON.stringify({ status: report.status, checks: report.checks.length, accessibility: report.accessibility.map(x => ({ state: x.state, violations: x.violations, incomplete: x.incomplete })), errors: report.errors }));
+}).catch(error => { console.error(error); process.exitCode = 1; });

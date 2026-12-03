@@ -1,0 +1,60 @@
+{
+  "source": "original main-journey-trace.zip preserved before filesystem loss",
+  "recovered_runner_is_original_source_not_recreated_report": true,
+  "zip_files": [
+    {
+      "path": "evidence/claros/attempt-01-trace.zip",
+      "bytes": 3641443,
+      "git_blob_sha": "c60c81f2defa7ecde37fcd8d5e590b106709e039",
+      "sha256": "70f35a5e4dcb7fddbbd4ce6e45934d89e30a6eb6e32b9fa27ae086b287905454"
+    },
+    {
+      "path": "evidence/claros/main-journey-trace.zip",
+      "bytes": 13935194,
+      "git_blob_sha": "d633a8deba4b1a982e450c274ae29ef074b14588",
+      "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e"
+    }
+  ],
+  "sources": [
+    {
+      "archive_entry": "resources/src@18097ad4482c5a00fd1946a435bad3742c0f4c0e.txt",
+      "restored_to": "evidence/claros/recovered-run/archive-sources/verify.cjs",
+      "original_paths_in_stacks": [
+        "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/evidence/claros/verify.cjs"
+      ],
+      "bytes": 21140,
+      "sha256": "8870c23d99703cd3f64f90111c73df5a8edb0436571c4dfeca975b4feeff5968",
+      "git_blob_sha": "e59ba6ae2fffc3b04d96b7466e546663a1be97f0"
+    },
+    {
+      "archive_entry": "resources/src@91a73313c2c6349771dcddd9b33d7d2726afeee6.txt",
+      "restored_to": "evidence/claros/recovered-run/archive-sources/browser.cjs",
+      "original_paths_in_stacks": [
+        "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/scripts/browser.cjs"
+      ],
+      "bytes": 1893,
+      "sha256": "e014841bddb7b63efa8017f09c9434d5a6771117e12e88cc6e35e93f629247e1",
+      "git_blob_sha": "feb200319de13c2552146f8c1be93440ac48a74f"
+    }
+  ],
+  "application": [
+    {
+      "path": "cases/claros/app.js",
+      "bytes": 26428,
+      "sha256": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d",
+      "git_blob_sha": "c1194affa3a3bab8b6d4ecc9ae5a4c6f9f8ab890"
+    },
+    {
+      "path": "cases/claros/index.html",
+      "bytes": 11106,
+      "sha256": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb",
+      "git_blob_sha": "3ccdbb16833903a85c387f52463db71f3019c063"
+    },
+    {
+      "path": "cases/claros/style.css",
+      "bytes": 19110,
+      "sha256": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85",
+      "git_blob_sha": "a9543b884b479dbdefadb40cf7991e7520c5ed1d"
+    }
+  ]
+}

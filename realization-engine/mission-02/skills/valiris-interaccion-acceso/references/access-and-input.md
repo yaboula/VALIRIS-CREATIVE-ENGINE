@@ -119,6 +119,8 @@ Permitir pegar y usar gestores en autenticación cuando el mecanismo lo admita. 
 
 ## Control continuo y representaciones singulares
 
+Un gesto de un solo puntero necesita propiedad explícita durante toda su vida. Al comenzar, rechazar otra entrada si ya existe un propietario; en `pointermove`, `pointerup`, `pointercancel` y `lostpointercapture`, cotejar el ID antes de modificar el trabajo. Una cancelación ajena no debe abortar el arrastre vigente. `isPrimary` filtra un tipo de entrada, pero no garantiza exclusión entre tipos: así lo delimita [Pointer Events, puntero primario](https://www.w3.org/TR/pointerevents3/#the-primary-pointer). Para gestos de varios punteros, sustituir esta regla por un registro y una política de combinación deliberados. El [adaptador nativo](../../../adapters/native-web.md) muestra la receta concreta.
+
 Usar un range nativo cuando representa una magnitud y su comportamiento sirve; conservar etiqueta, extremos y unidad comprensible. Un valor accesible «0.37» puede necesitar expresarse como «37%, mezcla hacia B» cuando eso describe mejor la operación. No introducir redondeo que oculte precisión importante. Una magnitud logarítmica requiere correspondencia de dominio clara; la posición a mitad del recorrido no tiene por qué representar la media aritmética.
 
 Si el control es propio, definir teclado, límites, paso, foco y anuncio según el patrón aplicable. Decidir qué significa vertical u horizontal para esa actividad y dirección de lectura. Mantener el punto y el texto sincronizados con el valor que realmente se edita. Evitar anunciar cada muestra del puntero; dar una vía para consultar el valor actual y comunicar el compromiso pertinente sin saturación.

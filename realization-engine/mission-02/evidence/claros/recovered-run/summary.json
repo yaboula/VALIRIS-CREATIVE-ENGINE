@@ -1,0 +1,194 @@
+{
+  "kind": "new-verification-after-filesystem-recovery",
+  "status": "passed",
+  "selected_run": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z",
+  "checks_passed": 26,
+  "application_unchanged": true,
+  "application_sources": [
+    {
+      "path": "cases/claros/app.js",
+      "bytes": 26428,
+      "sha256": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d",
+      "git_blob_sha": "c1194affa3a3bab8b6d4ecc9ae5a4c6f9f8ab890"
+    },
+    {
+      "path": "cases/claros/index.html",
+      "bytes": 11106,
+      "sha256": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb",
+      "git_blob_sha": "3ccdbb16833903a85c387f52463db71f3019c063"
+    },
+    {
+      "path": "cases/claros/style.css",
+      "bytes": 19110,
+      "sha256": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85",
+      "git_blob_sha": "a9543b884b479dbdefadb40cf7991e7520c5ed1d"
+    }
+  ],
+  "original_zips": [
+    {
+      "path": "evidence/claros/attempt-01-trace.zip",
+      "bytes": 3641443,
+      "git_blob_sha": "c60c81f2defa7ecde37fcd8d5e590b106709e039",
+      "sha256": "70f35a5e4dcb7fddbbd4ce6e45934d89e30a6eb6e32b9fa27ae086b287905454"
+    },
+    {
+      "path": "evidence/claros/main-journey-trace.zip",
+      "bytes": 13935194,
+      "git_blob_sha": "d633a8deba4b1a982e450c274ae29ef074b14588",
+      "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e"
+    }
+  ],
+  "original_runner_exactly_recovered": {
+    "archive_entry": "resources/src@18097ad4482c5a00fd1946a435bad3742c0f4c0e.txt",
+    "restored_to": "evidence/claros/recovered-run/archive-sources/verify.cjs",
+    "original_paths_in_stacks": [
+      "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/evidence/claros/verify.cjs"
+    ],
+    "bytes": 21140,
+    "sha256": "8870c23d99703cd3f64f90111c73df5a8edb0436571c4dfeca975b4feeff5968",
+    "git_blob_sha": "e59ba6ae2fffc3b04d96b7466e546663a1be97f0"
+  },
+  "original_result_json_recovered": false,
+  "first_new_attempt": {
+    "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z",
+    "status": "failed",
+    "causes": [
+      "Fixture localStorage setup ran in about:blank before app navigation",
+      "Common /cases/ index was not recovered yet, returned 404"
+    ],
+    "application_change": false
+  },
+  "new_runner_adjustments": [
+    "Fixture scope constrained to HTTP and /cases/claros/",
+    "Exit and return goes through about:blank; common index integration not claimed",
+    "Undo tested after later note writing",
+    "Unknown schema downloaded unchanged before explicit replacement",
+    "All contexts record page, console and network errors"
+  ],
+  "accessibility": [
+    {
+      "state": "desktop-base",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    },
+    {
+      "state": "desktop-comparison",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [],
+      "passes": 13
+    },
+    {
+      "state": "changed-references",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 26
+    },
+    {
+      "state": "mobile-comparison",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 14
+    }
+  ],
+  "inspected_images": [
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-desktop.png",
+      "bytes": 270778,
+      "sha256": "ce9c1e52956ac1f3b0873c6e6ea53a1efb33328b1d72b4f3cc010a636424f3ab",
+      "observed_with": "view_image",
+      "observation": "static original capture, not continuous experience"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile.png",
+      "bytes": 226141,
+      "sha256": "6fe67652f061faebc7fcd65537f956fd7c9e3ef4e8384340690c48ffa700769f",
+      "observed_with": "view_image",
+      "observation": "static original capture, not continuous experience"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-narrow-page.png",
+      "bytes": 335103,
+      "sha256": "fe20cbb577b6acdac15c6e95bd2ddfe3123bbbb75ce2436815ed908b84bfe2ac",
+      "observed_with": "view_image",
+      "observation": "static original capture, not continuous experience"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-changed-essay.png",
+      "bytes": 129323,
+      "sha256": "bfb3492be9fcca648e37f90117160fb25f9c2f3041e450871cb0ef7efbd410fd",
+      "observed_with": "view_image",
+      "observation": "static original capture, not continuous experience"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile-comparison-top.png",
+      "bytes": 54889,
+      "sha256": "977bf0e26bbf3ea9df0ecc1b5af135dfe9c19f6737b3fbb3fc7068f33abf2c55",
+      "observed_with": "view_image",
+      "observation": "static original capture, not continuous experience"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile-comparison-bottom.png",
+      "bytes": 50059,
+      "sha256": "b60c0192dc2983ba4ee5cd67421d9ed587c552a011e6e8d4ccd6e961bcaf5f24",
+      "observed_with": "view_image",
+      "observation": "static original capture, not continuous experience"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-narrow-comparison.png",
+      "bytes": 40286,
+      "sha256": "f6425bef3d0ff982784c5788fb0d40e69dac961a5d9047d2f96da2e0b2f873b0",
+      "observed_with": "view_image",
+      "observation": "static original capture, not continuous experience"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-withdrawn-landscape.png",
+      "bytes": 150685,
+      "sha256": "41ddd1e426c8ed02e998873f334b9c5d61c549e62c22999e1f1ec06fe9b14e54",
+      "observed_with": "view_image",
+      "observation": "static original capture, not continuous experience"
+    }
+  ],
+  "limits": [
+    "Internal team review, not independent audit",
+    "Chromium headless; mobile emulation, no physical devices or actual assistive technology",
+    "Four axe states; incomplete results retained, not full accessibility certification",
+    "Source withdrawal and persistence are local simulations",
+    "New trace contains main desktop journey; later isolated fixtures are evidenced by runner and JSON"
+  ],
+  "publication_performed_by_this_task": false
+}

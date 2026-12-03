@@ -1,0 +1,51 @@
+{
+  "revision": "reconstruction-01",
+  "startedAt": "2026-12-03T16:40:51.178Z",
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1100,
+      "viewport": 1440,
+      "document": 1440,
+      "total": "960",
+      "ready": "true"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "viewport": 390,
+      "document": 390,
+      "total": "960",
+      "ready": "true"
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "viewport": 320,
+      "document": 320,
+      "total": "960",
+      "ready": "true"
+    }
+  ],
+  "sourceHashes": {
+    "index.html": "9d881d5e6033eb9d7cd2538a0ca5eca72109a1262a1755dc5c009398c2dcd179",
+    "style.css": "4ad591de96902a6a471597b65af4b7270700ec090caf9512daea9d646a7063a9",
+    "app.js": "1d3dde22d730a3944e6e72f20483575414f784a2ca7acb1c76f977eca7047036",
+    "domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+    "initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019"
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "browser": "158.0.8127.0",
+    "playwright": "1.62.1",
+    "server": "Same Node process; ephemeral loopback port",
+    "launch": {
+      "executablePath": "/tmp/chromium",
+      "headless": true
+    }
+  },
+  "smoke": "Preview +12, adopt and undo passed through UI.",
+  "status": "passed",
+  "finishedAt": "2026-12-03T16:40:52.104Z"
+}

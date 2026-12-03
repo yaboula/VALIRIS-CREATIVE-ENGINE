@@ -1,0 +1,23 @@
+✔ guardar localmente permite recuperar identidad y selección (1.62648ms)
+✔ formato desconocido e inválido se conservan y no se vuelven ausencia (0.200681ms)
+✔ rechazar identidades duplicadas y selecciones huérfanas (0.545038ms)
+✔ fallo de almacenamiento conserva borrador sin declarar guardado (0.262895ms)
+✔ consulta antigua no reaparece aunque ignore cancelación (0.283996ms)
+✔ un resultado resuelto deja de ser vigente antes de una aplicación diferida (0.186059ms)
+✔ cancelación y error vigente no se confunden con resultado (0.344687ms)
+✔ un error conserva su generación y no desplaza una consulta posterior con igual entrada (0.228002ms)
+✔ cancelar invalida también un error ya resuelto antes de presentarlo (0.189754ms)
+✔ deshacer A conserva una modificación posterior de B (0.451458ms)
+✔ deshacer detecta cambio posterior del mismo objeto y recibo de otro documento (0.254612ms)
+✔ residual conserva término conocido y operación pendiente (0.577206ms)
+✔ una regla resuelta conserva contexto diferente de cada instancia (0.44047ms)
+✔ cálculo no convierte ausencia, negativos ni lenguaje no admitido en duración (0.268934ms)
+✔ regla nueva conserva excepción y detecta origen cambiado (0.174482ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 90.392651

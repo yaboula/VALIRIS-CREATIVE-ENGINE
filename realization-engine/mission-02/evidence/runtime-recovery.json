@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "status": "original-executor-replaced-runtime-reestablished",
+  "node": "24.22.3",
+  "playwright": "1.62.1",
+  "axe_core": "4.14.1",
+  "browser": "Chromium 158.0.8127.0",
+  "path": "/tmp/chromium",
+  "source": "@sparticuz/chromium 158.0.0, installed via pinned npm ci --ignore-scripts; launch without additional browser flags",
+  "defect": {
+    "file": "scripts/prepare-browser.cjs",
+    "observed_before": "chromium.executablePath is not a function",
+    "cause": "The installed module exposes its Chromium class as the ESM default. require() returns a module namespace.",
+    "intervention": "Use dynamic import and bind its default export.",
+    "after": "Extraction returned /tmp/chromium; observe() launched Chromium 158.0.8127.0 successfully."
+  },
+  "temporary_fallback": {
+    "provider": "Firecrawl",
+    "executed": "Python runtime and public repository read capability probe only",
+    "stopped": true,
+    "role": "No application, skill or evidence was published there; the probe was closed when local execution became available."
+  },
+  "artifact_scope": "Only fresh executions and explicitly hash-recovered originals support current delivery claims."
+}
+

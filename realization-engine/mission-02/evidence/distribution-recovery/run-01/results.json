@@ -1,0 +1,215 @@
+{
+  "status": "PASS",
+  "kind": "new-execution-after-runtime-recovery",
+  "started_at": "2026-12-03T16:38:17.586453+00:00",
+  "checks": [
+    {
+      "name": "Ordinary evidence log retained; npm-debug.log*, dist, releases and node_modules fixtures excluded",
+      "status": "PASS"
+    },
+    {
+      "name": "Extracted outside source repository without Git; all 279 protected blobs and all distributed Markdown verified",
+      "status": "PASS",
+      "hashed_files": 534,
+      "checked_markdown_files": 257,
+      "checked_markdown_links": 2119,
+      "native_entries": 5
+    },
+    {
+      "name": "Structural validation runs separately from distribution integrity on the extracted package",
+      "status": "PASS"
+    },
+    {
+      "name": "Removing an implicit historical JSON plus its manifest entry is rejected against the independent baseline",
+      "status": "PASS",
+      "file": "research/piece-08/audit/stage06-independent/manifest.json",
+      "observed_errors": [
+        "Protected baseline file absent from distribution manifest: research/piece-08/audit/stage06-independent/manifest.json",
+        "Missing or unsafe protected file: research/piece-08/audit/stage06-independent/manifest.json",
+        "Broken Markdown link: research/piece-08/audit/stage06-independent/README.md -> manifest.json"
+      ]
+    },
+    {
+      "name": "A broken canonical deep Markdown link is rejected even when its manifest hash is updated",
+      "status": "PASS",
+      "observed_errors": [
+        "Broken Markdown link: realization-engine/mission-02/skills/valiris-realizacion-visual/references/composition-and-type.md -> does-not-exist-recovery-fixture.md"
+      ]
+    },
+    {
+      "name": "Changed file content is rejected by SHA256",
+      "status": "PASS",
+      "observed_errors": [
+        "Hash mismatch: realization-engine/mission-02/evidence/distribution-recovery/run-01/preserved-observation.log"
+      ]
+    },
+    {
+      "name": "Test mutations restored and the extracted package passes again; implementation sources unchanged",
+      "status": "PASS"
+    }
+  ],
+  "temporary_workspace": "/tmp/valiris-distribution-recovery-tsb7ctge",
+  "source_root": "/workspace/scratch/241672c755b4/valiris",
+  "source_head": "aa1faa888eb71ccddbdbf3684efc1d92acae2da2",
+  "source_sha256": {
+    "scripts/build.py": "b42f5c0129a16a9dead891e7f08c55f617ee0c62370b8a321274c3552f07ee0c",
+    "scripts/verify_distribution.py": "0f0c35a75564005f802eeea0f32ca45005d02d66368d9aa911da96ed580d47cc",
+    "manifest.json": "05f527a911f2d214cbe8da744e9976ff507312e99089209148714bb90065cd6c",
+    ".gitignore": "0de96366eb6dad31d83fc420319b9df70c7350033999e7ae39371cadcb23ff29",
+    "evidence/distribution-recovery/test_package.py": "078e2da33f861794200c39cb83ae61c6436e640efccfb442e22fdd26da6f7d4a"
+  },
+  "commands": [
+    {
+      "label": "build",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/build.py",
+        "--out",
+        "/tmp/valiris-distribution-recovery-tsb7ctge/built",
+        "--zip",
+        "/tmp/valiris-distribution-recovery-tsb7ctge/package.zip"
+      ],
+      "cwd": "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02",
+      "exit_code": 0
+    },
+    {
+      "label": "verify-extracted",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/verify_distribution.py",
+        "."
+      ],
+      "cwd": "/tmp/valiris-distribution-recovery-tsb7ctge/extracted",
+      "exit_code": 0
+    },
+    {
+      "label": "validate-structure",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/validate.py",
+        "--no-preservation"
+      ],
+      "cwd": "/tmp/valiris-distribution-recovery-tsb7ctge/extracted",
+      "exit_code": 0
+    },
+    {
+      "label": "reject-missing-protected",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/verify_distribution.py",
+        "."
+      ],
+      "cwd": "/tmp/valiris-distribution-recovery-tsb7ctge/extracted",
+      "exit_code": 1
+    },
+    {
+      "label": "reject-deep-markdown-link",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/verify_distribution.py",
+        "."
+      ],
+      "cwd": "/tmp/valiris-distribution-recovery-tsb7ctge/extracted",
+      "exit_code": 1
+    },
+    {
+      "label": "reject-altered-content",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/verify_distribution.py",
+        "."
+      ],
+      "cwd": "/tmp/valiris-distribution-recovery-tsb7ctge/extracted",
+      "exit_code": 1
+    },
+    {
+      "label": "verify-restored",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/verify_distribution.py",
+        "."
+      ],
+      "cwd": "/tmp/valiris-distribution-recovery-tsb7ctge/extracted",
+      "exit_code": 0
+    }
+  ],
+  "build": {
+    "output": "/tmp/valiris-distribution-recovery-tsb7ctge/built",
+    "files": 534,
+    "native_entries": 5,
+    "protected_heritage_files": 279,
+    "historical_files_copied": 342,
+    "bytes": 59929301,
+    "verification": {
+      "status": "PASS",
+      "hashed_files": 534,
+      "protected_heritage_files": 279,
+      "native_entries": 5,
+      "checked_markdown_files": 257,
+      "checked_markdown_links": 2119,
+      "checked_discovery_links": 163,
+      "errors": [],
+      "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+      "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+      "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+    },
+    "archive": "/tmp/valiris-distribution-recovery-tsb7ctge/package.zip",
+    "archive_sha256": "b756378ff5b2550e68873300bef0f5f5bda5c3bafe66a30573c08c61f919421b"
+  },
+  "extracted_verification": {
+    "status": "PASS",
+    "hashed_files": 534,
+    "protected_heritage_files": 279,
+    "native_entries": 5,
+    "checked_markdown_files": 257,
+    "checked_markdown_links": 2119,
+    "checked_discovery_links": 163,
+    "errors": [],
+    "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+    "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+    "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+  },
+  "extraction_ancestor_instruction_files": [],
+  "structural_validation": {
+    "status": "PASS",
+    "counts": {
+      "skills": 5,
+      "local_links": 299,
+      "protected_files": 0,
+      "heritage_units": 42
+    },
+    "errors": [],
+    "scope": "Authored metadata, resource paths, anchors, correspondence destinations and byte/mode preservation. Does not assess artistic excellence, runtime behaviour or human accessibility."
+  },
+  "restored_verification": {
+    "status": "PASS",
+    "hashed_files": 534,
+    "protected_heritage_files": 279,
+    "native_entries": 5,
+    "checked_markdown_files": 257,
+    "checked_markdown_links": 2119,
+    "checked_discovery_links": 163,
+    "errors": [],
+    "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+    "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+    "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+  },
+  "completed_at": "2026-12-03T16:38:23.728252+00:00",
+  "archive": {
+    "path": "/tmp/valiris-distribution-recovery-tsb7ctge/package.zip",
+    "sha256": "b756378ff5b2550e68873300bef0f5f5bda5c3bafe66a30573c08c61f919421b",
+    "bytes": 40032994
+  },
+  "evidence_sha256": {
+    "build.log": "2b9794eef06b19d787271bf42d2d432ec56a935bc9c2bcae63b2e300a085b9ed",
+    "reject-altered-content.log": "4699ef7ea1a8dc4e4de6596aa34b009505dc923018074188cb9b836d064977b4",
+    "preserved-observation.log": "fae6fe8ec2c7f268b958b288f0cc804fadc902c1dc000f666a41f0693290a4aa",
+    "validate-structure.log": "e9c4df32ce341e7bb12557b8dda46115e350b3943c3d8fd7751231b211e5ee7c",
+    "verify-extracted.log": "ce209643e6c96ec26431bb7ca182582793009d9801b2603b7278b84bca5213c0",
+    "built-manifest.json": "f4ef508ca569e7a84530569145e5df4a8b368ecdbc02275a47bbaab805096778",
+    "reject-deep-markdown-link.log": "79fcdac44268b2ad7115c25c7bb40ba1b82e04651fa5cd4e4cc1e7a8ca9a5ec7",
+    "reject-missing-protected.log": "f259207cc1fa12501724d9b79eec827c6d67da672e846d33d4f33272a06733f7",
+    "verify-restored.log": "ce209643e6c96ec26431bb7ca182582793009d9801b2603b7278b84bca5213c0",
+    "npm-debug.log-fixture": "56c8c16250f26db0ab03c02185f5332c91cf199a5340e218d4864b836ee32ce3"
+  }
+}

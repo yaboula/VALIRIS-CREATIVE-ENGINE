@@ -1,0 +1,14 @@
+PASS Both inverse causes, exact thirds, provisional/adopted separation, cancel focus, adopt/undo and incompatible cause
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+239 !== 240
+
+    at /workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs:56:85 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 239,
+  expected: 240,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+RESULT failed /workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-01

@@ -1,0 +1,23 @@
+{
+  "output": "/tmp/valiris-distribution-recovery-tsb7ctge/built",
+  "files": 534,
+  "native_entries": 5,
+  "protected_heritage_files": 279,
+  "historical_files_copied": 342,
+  "bytes": 59929301,
+  "verification": {
+    "status": "PASS",
+    "hashed_files": 534,
+    "protected_heritage_files": 279,
+    "native_entries": 5,
+    "checked_markdown_files": 257,
+    "checked_markdown_links": 2119,
+    "checked_discovery_links": 163,
+    "errors": [],
+    "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+    "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+    "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+  },
+  "archive": "/tmp/valiris-distribution-recovery-tsb7ctge/package.zip",
+  "archive_sha256": "b756378ff5b2550e68873300bef0f5f5bda5c3bafe66a30573c08c61f919421b"
+}

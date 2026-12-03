@@ -1,0 +1,15 @@
+PASS Both inverse causes, exact thirds, provisional/adopted separation, cancel focus, adopt/undo and incompatible cause
+PASS Keyboard and pointer without dragging share exact candidates; Home/End obey cause; ruler click operates result
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+'1043' !== '972'
+
+    at /workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs:75:156 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '1043',
+  expected: '972',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+RESULT failed /workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-02

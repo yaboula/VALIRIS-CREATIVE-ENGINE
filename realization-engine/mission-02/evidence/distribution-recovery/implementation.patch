@@ -1,0 +1,509 @@
+diff --git a/realization-engine/mission-02/.gitignore b/realization-engine/mission-02/.gitignore
+index 074eebe..058225f 100644
+--- a/realization-engine/mission-02/.gitignore
++++ b/realization-engine/mission-02/.gitignore
+@@ -2,4 +2,5 @@ node_modules/
+ __pycache__/
+ .pytest_cache/
+ dist/
+-*.log
++releases/
++npm-debug.log*
+diff --git a/realization-engine/mission-02/manifest.json b/realization-engine/mission-02/manifest.json
+index 852d1fa..bc7c887 100644
+--- a/realization-engine/mission-02/manifest.json
++++ b/realization-engine/mission-02/manifest.json
+@@ -19,5 +19,15 @@
+   "universal_sequence":false,
+   "personal_installation":false,
+   "runtime_dependencies_are_capabilities_not_skill_powers":true,
+-  "distribution":"Complete portable workspace with generated native discovery copies; individual folders alone are not self-contained."
++  "distribution":"Complete portable workspace with generated native discovery copies; individual folders alone are not self-contained.",
++  "distribution_policy": {
++    "protected_baseline_packages": ["research/piece-08/", "realization-engine/"],
++    "baseline": "evidence/source-baseline.json",
++    "complete_markdown_closure": true,
++    "preserve_evidence_logs": true,
++    "exclude": ["dist/", "releases/", "node_modules/", "__pycache__/", ".pytest_cache/", "npm-debug.log*"],
++    "verify_integrity_and_resources": "scripts/verify_distribution.py",
++    "validate_structure_separately": "scripts/validate.py --no-preservation",
++    "extraction": "Open the complete package outside the original repository so its Creative ancestor orientation is not inherited."
++  }
+ }
+diff --git a/realization-engine/mission-02/scripts/build.py b/realization-engine/mission-02/scripts/build.py
+index ee97376..2876cef 100644
+--- a/realization-engine/mission-02/scripts/build.py
++++ b/realization-engine/mission-02/scripts/build.py
+@@ -1,83 +1,233 @@
+ #!/usr/bin/env python3
+-"""Build a complete portable workspace, with preserved deep resources and native discovery copies."""
++"""Build a portable Realization workspace with complete protected heritage."""
+ from __future__ import annotations
+-import argparse, os, re, shutil, subprocess, zipfile
++
++import argparse
++import hashlib
++import json
++import os
++import re
++import stat
++import subprocess
++import sys
++import zipfile
+ from pathlib import Path
++
++sys.dont_write_bytecode = True
+ from common import MISSION, ROOT, LINK, links, read_json, sha256, write_json
+ 
+-EXCLUDE={'dist','node_modules','__pycache__','.pytest_cache','releases'}
+-
+-def local_dependencies(path):
+-    if path.suffix not in ('.md','.html'):return []
+-    found=[]
+-    for file,_,_ in links(path.read_text(encoding='utf-8')):
+-        if not file:continue
+-        candidate=(path.parent/file).resolve()
+-        try:candidate.relative_to(ROOT)
+-        except ValueError:continue
+-        if candidate.is_file():found.append(candidate)
++EXCLUDE = {'dist', 'releases', 'node_modules', '__pycache__', '.pytest_cache', '.git'}
++PROTECTED_PREFIXES = ('research/piece-08/', 'realization-engine/')
++BASELINE = Path('realization-engine/mission-02/evidence/source-baseline.json')
++
++
++def excluded(path):
++    """Evidence logs remain sources; only npm diagnostic logs are excluded."""
++    relative = path.relative_to(ROOT)
++    return (any(part in EXCLUDE for part in relative.parts)
++            or path.suffix in ('.pyc', '.pyo')
++            or path.name.startswith('npm-debug.log'))
++
++
++def file_mode(path):
++    return '120000' if path.is_symlink() else ('100755' if path.stat().st_mode & stat.S_IXUSR else '100644')
++
++
++def blob_sha(data):
++    return hashlib.sha1(b'blob ' + str(len(data)).encode() + b'\0' + data).hexdigest()
++
++
++def local_dependencies(path, data):
++    """Close actual Markdown links; historical HTML snapshots stay byte-identical."""
++    if path.suffix.lower() != '.md':
++        return []
++    found = []
++    for filename, _, target in links(data.decode('utf-8')):
++        if not filename:
++            continue
++        candidate = (path.parent / filename).resolve()
++        if not candidate.is_relative_to(ROOT):
++            raise ValueError(f'Markdown dependency escapes source root: {path.relative_to(ROOT)} -> {target}')
++        if not candidate.exists():
++            raise FileNotFoundError(f'Missing Markdown dependency: {path.relative_to(ROOT)} -> {target}')
++        if excluded(candidate):
++            raise ValueError(f'Markdown dependency points into excluded runtime/output: {target}')
++        if candidate.is_file():
++            found.append(candidate)
+         elif candidate.is_dir():
+-            for name in ('README.md','00-index.md','index.html'):
+-                if (candidate/name).is_file():found.append(candidate/name)
++            found.extend(p.resolve() for p in candidate.rglob('*') if p.is_file() and not excluded(p))
+     return found
+ 
+-def rebase(text,source,dest,skill_source=None,skill_dest=None):
++
++def rebase(text, source, dest, skill_source=None, skill_dest=None):
+     def replace(match):
+-        raw=match.group(1) or match.group(2)
+-        if re.match(r'[a-zA-Z][\w+.-]*:',raw) or raw.startswith(('#','//')):return match.group()
+-        target,sep,anchor=raw.partition('#')
+-        absolute=(ROOT/source.parent/target).resolve()
+-        try:relative=absolute.relative_to(ROOT)
+-        except ValueError:return match.group()
+-        if skill_source and relative.is_relative_to(skill_source):relative=skill_dest/relative.relative_to(skill_source)
+-        changed=os.path.relpath(relative,dest.parent).replace(os.sep,'/')+(sep+anchor if sep else '')
+-        return match.group().replace('('+raw+')','('+changed+')')
+-    return LINK.sub(replace,text)
+-
+-def build(output,archive=None):
+-    output=Path(output).resolve()
+-    if output==ROOT or output in ROOT.parents or output==MISSION:raise ValueError('Unsafe output directory')
+-    if output.exists() and any(output.iterdir()):raise FileExistsError('Output must be absent or empty; existing work is not overwritten')
+-    seeds={p.resolve() for p in MISSION.rglob('*') if p.is_file() and not any(part in EXCLUDE for part in p.relative_to(MISSION).parts) and p.suffix not in ('.pyc','.log')}
+-    pending=list(seeds);selected=set()
++        raw = match.group(1) or match.group(2)
++        if re.match(r'[a-zA-Z][\w+.-]*:', raw) or raw.startswith(('#', '//')):
++            return match.group()
++        target, separator, anchor = raw.partition('#')
++        absolute = (ROOT / source.parent / target).resolve()
++        if not absolute.is_relative_to(ROOT):
++            return match.group()
++        relative = absolute.relative_to(ROOT)
++        if skill_source and relative.is_relative_to(skill_source):
++            relative = skill_dest / relative.relative_to(skill_source)
++        changed = os.path.relpath(relative, dest.parent).replace(os.sep, '/')
++        changed += separator + anchor if separator else ''
++        return match.group().replace('(' + raw + ')', '(' + changed + ')')
++    return LINK.sub(replace, text)
++
++
++def build(output, archive=None):
++    output = Path(output).resolve()
++    archive = Path(archive).resolve() if archive else None
++    if output == ROOT or output in ROOT.parents or output == MISSION:
++        raise ValueError('Unsafe output directory')
++    if output.exists() and (not output.is_dir() or any(output.iterdir())):
++        raise FileExistsError('Output must be absent or empty; existing work is not overwritten')
++    if archive and (archive.exists() or archive.is_relative_to(output)):
++        raise FileExistsError('Archive must be new and outside its source output directory')
++
++    baseline = read_json(ROOT / BASELINE)
++    protected = {item['path']: item for item in baseline['files']
++                 if item['path'].startswith(PROTECTED_PREFIXES)}
++    if not protected or any(p.startswith('realization-engine/mission-02/') for p in protected):
++        raise ValueError('Baseline must identify the complete protected heritage before Mission 2')
++
++    seeds = {p.resolve() for p in MISSION.rglob('*') if p.is_file() and not excluded(p)}
++    # These complete baseline inventories include implicit code/data dependencies.
++    seeds.update(ROOT / relative for relative in protected)
++    pending = list(seeds)
++    snapshots = {}
++    modes = {}
+     while pending:
+-        p=pending.pop()
+-        if p in selected:continue
+-        selected.add(p)
+-        pending.extend(x for x in local_dependencies(p) if x not in selected)
+-    files=[]
+-    for p in sorted(selected):
+-        relative=p.relative_to(ROOT);dest=output/relative;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,dest)
+-        files.append({'path':relative.as_posix(),'source':relative.as_posix(),'sha256':sha256(dest),'kind':'byte-identical-source'})
+-    manifest=read_json(MISSION/'manifest.json')
++        source = pending.pop()
++        if source in snapshots:
++            continue
++        if not source.is_relative_to(ROOT) or source.is_symlink() or not source.is_file():
++            raise ValueError(f'Unsupported or unavailable source: {source}')
++        snapshots[source] = source.read_bytes()
++        modes[source] = file_mode(source)
++        pending.extend(p for p in local_dependencies(source, snapshots[source]) if p not in snapshots)
++
++    for relative, expected in protected.items():
++        source = ROOT / relative
++        if blob_sha(snapshots[source]) != expected['sha'] or modes[source] != expected['mode']:
++            raise ValueError(f'Protected baseline blob or mode changed: {relative}')
++    changed = [str(p.relative_to(ROOT)) for p, data in snapshots.items()
++               if not p.is_file() or p.read_bytes() != data or file_mode(p) != modes[p]]
++    if changed:
++        raise RuntimeError('Sources changed while selecting distribution: ' + ', '.join(changed))
++
++    manifest = json.loads(snapshots[MISSION / 'manifest.json'])
++    files = []
++    occupied = set()
++
++    def write(relative, data, kind, source=None, mode='100644', extra=None):
++        name = relative.as_posix()
++        if name in occupied:
++            raise ValueError(f'Distribution path collision: {name}')
++        occupied.add(name)
++        destination = output / relative
++        destination.parent.mkdir(parents=True, exist_ok=True)
++        destination.write_bytes(data)
++        destination.chmod(0o755 if mode == '100755' else 0o644)
++        entry = {'path': name, 'sha256': sha256(destination), 'bytes': len(data), 'mode': mode, 'kind': kind}
++        if source:
++            entry['source'] = source.as_posix()
++        if extra:
++            entry.update(extra)
++        files.append(entry)
++
++    for source in sorted(snapshots):
++        relative = source.relative_to(ROOT)
++        if relative.as_posix() in ('AGENTS.md', 'START.md', 'DISTRIBUTION.json') or relative.parts[:2] == ('.agents', 'skills'):
++            raise ValueError(f'Historical source would collide with Realization entry points: {relative}')
++        extra = {'baseline_git_blob': protected[relative.as_posix()]['sha']} if relative.as_posix() in protected else None
++        write(relative, snapshots[source], 'byte-identical-source', relative, modes[source], extra)
++
+     for spec in manifest['specializations']:
+-        canonical=(MISSION/spec['path']).relative_to(ROOT);exposed=Path('.agents/skills')/spec['name']
+-        for src in (ROOT/canonical).rglob('*'):
+-            if not src.is_file():continue
+-            original=src.relative_to(ROOT);relative=exposed/src.relative_to(ROOT/canonical);dest=output/relative;dest.parent.mkdir(parents=True,exist_ok=True)
+-            if src.suffix=='.md':dest.write_text(rebase(src.read_text(),original,relative,canonical,exposed),encoding='utf-8')
+-            else:shutil.copy2(src,dest)
+-            files.append({'path':relative.as_posix(),'source':original.as_posix(),'sha256':sha256(dest),'kind':'native-discovery-copy-rebased-links'})
+-    source=(MISSION/'shared/orientation.md').relative_to(ROOT)
+-    (output/'AGENTS.md').write_text('<!-- Generated Realization orientation; historical instruction files are source material, not reactivated workflows. -->\n\n'+rebase((ROOT/source).read_text(),source,Path('AGENTS.md')),encoding='utf-8')
+-    files.append({'path':'AGENTS.md','source':source.as_posix(),'sha256':sha256(output/'AGENTS.md'),'kind':'orientation-rebased-links'})
+-    entry='realization-engine/mission-02/README.md'
+-    (output/'START.md').write_text(f'# VALIRIS Realization Engine\n\nLeer [{entry}]({entry}) y la orientación AGENTS.md. Las cinco entradas nativas están en `.agents/skills/`; son copias generadas con enlaces rebasados al soporte completo. Conservar este espacio completo. No se ha instalado nada en una cuenta personal.\n\nPara catálogo explícito: `python3 realization-engine/mission-02/scripts/catalog.py`. Para comprobar integridad: `python3 realization-engine/mission-02/scripts/validate.py --no-preservation`.\n',encoding='utf-8')
+-    files.append({'path':'START.md','sha256':sha256(output/'START.md'),'kind':'generated-start'})
+-    try:head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
+-    except Exception:head=None
+-    result={'kind':'complete-portable-workspace','version':manifest['version'],'source_base':manifest['base_commit'],'source_git_head_at_build':head,'content_authority':'individual SHA256 entries, including uncommitted source state if present','no_personal_installation':True,'native_discovery_is_not_execution_or_quality':True,'historical_files_copied':sum(not x['path'].startswith('realization-engine/mission-02/') and x['kind']=='byte-identical-source' for x in files),'files':files}
+-    write_json(output/'DISTRIBUTION.json',result)
++        canonical = (MISSION / spec['path']).relative_to(ROOT)
++        exposed = Path('.agents/skills') / spec['name']
++        for source in sorted(p for p in snapshots if p.is_relative_to(ROOT / canonical)):
++            original = source.relative_to(ROOT)
++            relative = exposed / source.relative_to(ROOT / canonical)
++            data = snapshots[source]
++            if source.suffix == '.md':
++                data = rebase(data.decode('utf-8'), original, relative, canonical, exposed).encode('utf-8')
++            write(relative, data, 'native-discovery-copy-rebased-links', original, modes[source])
++
++    orientation = (MISSION / 'shared/orientation.md').relative_to(ROOT)
++    text = '<!-- Generated Realization orientation; historical instruction files are source material, not reactivated workflows. -->\n\n'
++    text += rebase(snapshots[ROOT / orientation].decode('utf-8'), orientation, Path('AGENTS.md'))
++    write(Path('AGENTS.md'), text.encode('utf-8'), 'orientation-rebased-links', orientation)
++    start = '''# VALIRIS Realization Engine
++
++Extraer este paquete en una carpeta nueva **fuera del repositorio VALIRIS original** y abrir esa carpeta como raíz de trabajo. Así se evita heredar la orientación Creative del repositorio padre. Si el anfitrión aplica instrucciones desde carpetas antecesoras, escoger también una ubicación sin instrucciones ajenas en esos antecesores.
++
++Leer [la orientación Realization](AGENTS.md) y [la entrada de la colección](realization-engine/mission-02/README.md). Conservar este espacio completo: las cinco entradas de `.agents/skills/` son copias generadas cuyos enlaces apuntan al soporte incluido. Una carpeta de skill aislada no es el paquete. No se ha instalado nada en una cuenta personal ni se ha probado la selección automática por un anfitrión.
++
++## Comprobaciones distintas
++
++Desde la raíz extraída, verificar hashes, los paquetes históricos completos y **todos los enlaces y anclas Markdown distribuidos**:
++
++```bash
++python3 realization-engine/mission-02/scripts/verify_distribution.py .
++```
++
++Comprobar por separado la estructura editorial, metadatos y correspondencias de las especializaciones:
++
++```bash
++python3 realization-engine/mission-02/scripts/validate.py --no-preservation
++```
++
++`--no-preservation` omite el baseline completo de 582 archivos del repositorio original. La verificación de distribución sí coteja los blobs del patrimonio P08 y Realization anterior incluidos en el paquete. Ninguna de estas comprobaciones acredita ejecución de aplicaciones, calidad artística, descubrimiento nativo ni recepción con personas.
++
++Catálogo explícito: `python3 realization-engine/mission-02/scripts/catalog.py`. Los HTML, datos y scripts históricos se conservan; la verificación Markdown no afirma resolver dependencias arbitrarias de código ni reparar enlaces internos de capturas HTML históricas.
++'''
++    write(Path('START.md'), start.encode('utf-8'), 'generated-start')
++
++    try:
++        head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
++    except (OSError, subprocess.SubprocessError):
++        head = None
++    files.sort(key=lambda item: item['path'])
++    distribution = {
++        'kind': 'complete-portable-workspace', 'version': manifest['version'], 'status': manifest['status'],
++        'source_base': manifest['base_commit'], 'source_git_head_at_build': head,
++        'content_authority': 'Individual SHA256 entries, including uncommitted source state if present; not a signature.',
++        'no_personal_installation': True, 'native_discovery_is_not_execution_or_quality': True,
++        'historical_files_copied': sum(not x['path'].startswith('realization-engine/mission-02/') and x['kind'] == 'byte-identical-source' for x in files),
++        'protected_heritage': {'baseline': BASELINE.as_posix(), 'prefixes': list(PROTECTED_PREFIXES),
++                              'required_files': len(protected), 'verified_git_blobs_and_modes': len(protected)},
++        'markdown_scope': 'Every distributed .md file, including canonical, historical and generated discovery resources.',
++        'excluded_runtime_or_output_directories': sorted(EXCLUDE),
++        'evidence_logs_included': True, 'excluded_diagnostic_log_pattern': 'npm-debug.log*',
++        'files': files,
++    }
++    write_json(output / 'DISTRIBUTION.json', distribution)
++    from verify_distribution import verify
++    verification = verify(output)
++    if verification['status'] != 'PASS':
++        raise ValueError('Built distribution failed integrity/resource verification: ' + json.dumps(verification['errors'], ensure_ascii=False))
+     if archive:
+-        archive=Path(archive).resolve();archive.parent.mkdir(parents=True,exist_ok=True)
+-        if archive.exists():raise FileExistsError('Archive already exists')
+-        with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+-            for p in sorted(output.rglob('*')):
+-                if not p.is_file():continue
+-                info=zipfile.ZipInfo(p.relative_to(output).as_posix(),date_time=(2026,12,3,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=(p.stat().st_mode & 0xFFFF)<<16
+-                z.writestr(info,p.read_bytes())
+-    return {'output':str(output),'files':len(files),'native_entries':len(manifest['specializations']),'historical_files_copied':result['historical_files_copied'],'bytes':sum((output/f['path']).stat().st_size for f in files),'archive':str(archive) if archive else None,'archive_sha256':sha256(archive) if archive else None}
+-
+-if __name__=='__main__':
+-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--out',type=Path,required=True);ap.add_argument('--zip',type=Path);args=ap.parse_args()
+-    import json;print(json.dumps(build(args.out,args.zip),ensure_ascii=False,indent=2))
++        archive.parent.mkdir(parents=True, exist_ok=True)
++        with zipfile.ZipFile(archive, 'x', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as bundle:
++            for source in sorted(output.rglob('*')):
++                if not source.is_file():
++                    continue
++                info = zipfile.ZipInfo(source.relative_to(output).as_posix(), date_time=(2026, 12, 3, 0, 0, 0))
++                info.compress_type = zipfile.ZIP_DEFLATED
++                info.external_attr = (source.stat().st_mode & 0xFFFF) << 16
++                bundle.writestr(info, source.read_bytes())
++    return {'output': str(output), 'files': len(files), 'native_entries': len(manifest['specializations']),
++            'protected_heritage_files': len(protected), 'historical_files_copied': distribution['historical_files_copied'],
++            'bytes': sum(item['bytes'] for item in files), 'verification': verification,
++            'archive': str(archive) if archive else None, 'archive_sha256': sha256(archive) if archive else None}
++
++
++if __name__ == '__main__':
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('--out', type=Path, required=True)
++    parser.add_argument('--zip', type=Path)
++    args = parser.parse_args()
++    print(json.dumps(build(args.out, args.zip), ensure_ascii=False, indent=2))
+diff --git a/realization-engine/mission-02/scripts/verify_distribution.py b/realization-engine/mission-02/scripts/verify_distribution.py
+index 79b1905..bb89b05 100644
+--- a/realization-engine/mission-02/scripts/verify_distribution.py
++++ b/realization-engine/mission-02/scripts/verify_distribution.py
+@@ -1,30 +1,137 @@
+ #!/usr/bin/env python3
+-"""Verify archive contents and generated discovery resources, without invoking an agent."""
+-import argparse,json
+-from pathlib import Path
+-from common import anchors,frontmatter,links,read_json,sha256,write_json
++"""Verify a portable package independently of its source Git checkout."""
++from __future__ import annotations
++
++import argparse
++import json
++import stat
++import sys
++from pathlib import Path, PurePosixPath
++
++sys.dont_write_bytecode = True
++from common import anchors, frontmatter, git_blob, links, read_json, sha256, write_json
++
++PROTECTED_PREFIXES = ('research/piece-08/', 'realization-engine/')
++BASELINE = 'realization-engine/mission-02/evidence/source-baseline.json'
++COLLECTION = 'realization-engine/mission-02/manifest.json'
++
+ 
+ def verify(root):
+-    root=Path(root).resolve();manifest=read_json(root/'DISTRIBUTION.json');errors=[];checked=0
++    root = Path(root).resolve()
++    errors = []
++    checked_links = discovery_links = markdown_files = protected_count = 0
++    manifest = read_json(root / 'DISTRIBUTION.json')
++    indexed = {}
+     for entry in manifest['files']:
+-        p=root/entry['path']
+-        if not p.is_file():errors.append(f'Missing file: {entry["path"]}')
+-        elif sha256(p)!=entry['sha256']:errors.append(f'Hash mismatch: {entry["path"]}')
+-    entries=list((root/'.agents/skills').glob('*/SKILL.md'))
+-    if len(entries)!=5:errors.append(f'Expected five discovery entries; found {len(entries)}')
+-    resources=[root/'AGENTS.md']+list((root/'.agents/skills').rglob('*.md'))
+-    for p in resources:
+-        if p.name=='SKILL.md':
+-            try:frontmatter(p)
+-            except Exception as exc:errors.append(str(exc))
+-        for file,anchor,target in links(p.read_text()):
+-            dest=(p.parent/file).resolve() if file else p;checked+=1
+-            if not dest.is_relative_to(root):errors.append(f'Resource escapes bundle: {p.relative_to(root)} -> {target}')
+-            elif not dest.exists():errors.append(f'Broken discovery link: {p.relative_to(root)} -> {target}')
+-            elif anchor and dest.is_file() and dest.suffix=='.md' and anchor not in anchors(dest.read_text()):errors.append(f'Broken anchor: {p.relative_to(root)} -> {target}')
+-    return {'status':'PASS' if not errors else 'FAIL','hashed_files':len(manifest['files']),'native_entries':len(entries),'checked_discovery_links':checked,'errors':errors,'scope':'File integrity and complete local resource resolution. Does not demonstrate native host discovery or intellectual contribution.'}
+-
+-if __name__=='__main__':
+-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('root',type=Path);ap.add_argument('--report',type=Path);args=ap.parse_args();result=verify(args.root)
+-    if args.report:write_json(args.report,result)
+-    print(json.dumps(result,ensure_ascii=False,indent=2));raise SystemExit(0 if result['status']=='PASS' else 1)
++        name = entry.get('path', '')
++        relative = PurePosixPath(name)
++        if not name or relative.is_absolute() or '..' in relative.parts or '\\' in name:
++            errors.append(f'Unsafe manifest path: {name}')
++            continue
++        if name in indexed:
++            errors.append(f'Duplicate manifest path: {name}')
++        indexed[name] = entry
++        source = root / name
++        if source.is_symlink() or not source.resolve().is_relative_to(root):
++            errors.append(f'File escapes bundle or is a symlink: {name}')
++        elif not source.is_file():
++            errors.append(f'Missing file: {name}')
++        elif sha256(source) != entry['sha256']:
++            errors.append(f'Hash mismatch: {name}')
++
++    # The separately invoked validator can produce bytecode; other unlisted
++    # files remain visible to the integrity gate.
++    for source in root.rglob('*'):
++        if not source.is_file() and not source.is_symlink():
++            continue
++        relative = source.relative_to(root)
++        if '__pycache__' in relative.parts or source.suffix in ('.pyc', '.pyo'):
++            continue
++        if relative.as_posix() != 'DISTRIBUTION.json' and relative.as_posix() not in indexed:
++            errors.append(f'Unlisted file: {relative.as_posix()}')
++
++    try:
++        baseline = read_json(root / BASELINE)
++        required = [item for item in baseline['files'] if item['path'].startswith(PROTECTED_PREFIXES)]
++        if not required or any(item['path'].startswith('realization-engine/mission-02/') for item in required):
++            errors.append('Invalid pre-Mission-2 heritage baseline')
++        for item in required:
++            source = root / item['path']
++            if item['path'] not in indexed:
++                errors.append(f'Protected baseline file absent from distribution manifest: {item["path"]}')
++            if not source.is_file() or source.is_symlink() or not source.resolve().is_relative_to(root):
++                errors.append(f'Missing or unsafe protected file: {item["path"]}')
++                continue
++            protected_count += 1
++            if git_blob(source) != item['sha']:
++                errors.append(f'Protected Git blob mismatch: {item["path"]}')
++            mode = '100755' if source.stat().st_mode & stat.S_IXUSR else '100644'
++            if mode != item['mode']:
++                errors.append(f'Protected mode mismatch: {item["path"]}')
++        metadata = manifest.get('protected_heritage', {})
++        if metadata.get('required_files') != len(required) or metadata.get('verified_git_blobs_and_modes') != len(required):
++            errors.append('Protected heritage counts do not match baseline inventory')
++    except (OSError, ValueError, KeyError) as exc:
++        errors.append(f'Cannot verify protected baseline: {exc}')
++
++    entries = list((root / '.agents/skills').glob('*/SKILL.md'))
++    try:
++        specs = read_json(root / COLLECTION)['specializations']
++        expected_names = {spec['name'] for spec in specs}
++        if len(specs) != 5 or {p.parent.name for p in entries} != expected_names:
++            errors.append('Discovery entries do not match the five declared specializations')
++    except (OSError, ValueError, KeyError) as exc:
++        errors.append(f'Cannot verify discovery declaration: {exc}')
++    if len(entries) != 5:
++        errors.append(f'Expected five discovery entries; found {len(entries)}')
++    for source in entries:
++        try:
++            metadata, _ = frontmatter(source)
++            if metadata['name'] != source.parent.name:
++                errors.append(f'Discovery metadata name mismatch: {source.relative_to(root)}')
++        except Exception as exc:
++            errors.append(str(exc))
++
++    # Canonical, historical and generated Markdown are all checked.
++    for source in sorted(root.rglob('*.md')):
++        if source.is_symlink() or not source.resolve().is_relative_to(root):
++            errors.append(f'Unsafe Markdown source: {source.relative_to(root)}')
++            continue
++        markdown_files += 1
++        text = source.read_text(encoding='utf-8')
++        for filename, anchor, target in links(text):
++            checked_links += 1
++            if source == root / 'AGENTS.md' or source.is_relative_to(root / '.agents/skills'):
++                discovery_links += 1
++            destination = (source.parent / filename).resolve() if filename else source
++            if not destination.is_relative_to(root):
++                errors.append(f'Markdown resource escapes bundle: {source.relative_to(root)} -> {target}')
++            elif not destination.exists():
++                errors.append(f'Broken Markdown link: {source.relative_to(root)} -> {target}')
++            elif anchor and destination.is_file() and destination.suffix == '.md' and anchor not in anchors(destination.read_text(encoding='utf-8')):
++                errors.append(f'Broken Markdown anchor: {source.relative_to(root)} -> {target}')
++
++    return {
++        'status': 'PASS' if not errors else 'FAIL', 'hashed_files': len(indexed),
++        'protected_heritage_files': protected_count, 'native_entries': len(entries),
++        'checked_markdown_files': markdown_files, 'checked_markdown_links': checked_links,
++        'checked_discovery_links': discovery_links, 'errors': errors,
++        'scope': 'Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.',
++        'separate_structural_command': 'python3 realization-engine/mission-02/scripts/validate.py --no-preservation',
++        'limits': 'Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver.',
++    }
++
++
++if __name__ == '__main__':
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('root', type=Path)
++    parser.add_argument('--report', type=Path)
++    args = parser.parse_args()
++    try:
++        result = verify(args.root)
++    except (OSError, ValueError, KeyError, TypeError) as exc:
++        result = {'status': 'FAIL', 'errors': [f'Unreadable or invalid distribution: {exc}']}
++    if args.report:
++        write_json(args.report, result)
++    print(json.dumps(result, ensure_ascii=False, indent=2))
++    raise SystemExit(0 if result['status'] == 'PASS' else 1)

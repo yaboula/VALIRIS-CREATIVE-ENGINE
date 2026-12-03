@@ -1,0 +1,353 @@
+{
+  "scope": "recovered-run files before this inventory, excludes itself",
+  "files": [
+    {
+      "path": "evidence/claros/recovered-run/archive-sources/browser.cjs",
+      "bytes": 1893,
+      "sha256": "e014841bddb7b63efa8017f09c9434d5a6771117e12e88cc6e35e93f629247e1",
+      "git_blob_sha": "feb200319de13c2552146f8c1be93440ac48a74f"
+    },
+    {
+      "path": "evidence/claros/recovered-run/archive-sources/verify.cjs",
+      "bytes": 21140,
+      "sha256": "8870c23d99703cd3f64f90111c73df5a8edb0436571c4dfeca975b4feeff5968",
+      "git_blob_sha": "e59ba6ae2fffc3b04d96b7466e546663a1be97f0"
+    },
+    {
+      "path": "evidence/claros/recovered-run/execution-01.log",
+      "bytes": 2088,
+      "sha256": "15cf40d56d27cb9869cd8a6a7a31d388a42ff86b0b0beb3f840d0dd80361646c",
+      "git_blob_sha": "2b3c1f99ae0e88de6e1a72ddabf020cf3966e617"
+    },
+    {
+      "path": "evidence/claros/recovered-run/execution-02.log",
+      "bytes": 535,
+      "sha256": "64c247e0dd6b24543f494ac079224b28ea522c67ef465c192e8c193488a6fac0",
+      "git_blob_sha": "ebfc32916b15a4307664839528dc9588cc3db994"
+    },
+    {
+      "path": "evidence/claros/recovered-run/recovery-manifest.json",
+      "bytes": 2364,
+      "sha256": "5be44f89f2a8680becbda9c67edd7a9a07bd29927a6b0302ccc21a5816d5e516",
+      "git_blob_sha": "a3226392683b26b7ea36902927fc70b2e4b6c7a9"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-changed-comparison.png",
+      "bytes": 157198,
+      "sha256": "b83b6ff49f6cb95a4d96c90b21c24209b90a1724a086fc2b006cc2bec39d6a9f",
+      "git_blob_sha": "65cb630cdb31a947a531fea668152c5803b36672"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-changed-essay.png",
+      "bytes": 129323,
+      "sha256": "bfb3492be9fcca648e37f90117160fb25f9c2f3041e450871cb0ef7efbd410fd",
+      "git_blob_sha": "63014c4e75e75763a8f6da38abf710a8e5137b6c"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-corrupt-storage.png",
+      "bytes": 50439,
+      "sha256": "2ddbabab0068761d53d18aed5e50d1a45406706778b9f7ea268f6a802af6551e",
+      "git_blob_sha": "67a09dae8dade5acd0635c214aaaa16a1d1c6b02"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-desktop-comparison.png",
+      "bytes": 238816,
+      "sha256": "02fb1e5948f87f5cf5ee02a80de892471bf2d59d4a15438b3f90c8dc7eafcc24",
+      "git_blob_sha": "cd3f690de0308f63401617fe95c3ef8773827abd"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-desktop.png",
+      "bytes": 270778,
+      "sha256": "ce9c1e52956ac1f3b0873c6e6ea53a1efb33328b1d72b4f3cc010a636424f3ab",
+      "git_blob_sha": "54483900afabbfd012d202341031d32bdf99a443"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-mobile-changed-essay.png",
+      "bytes": 122751,
+      "sha256": "b14c57daeb594a1da790c23704ba70c4154efff89d124ffe6b123824bb4de0c5",
+      "git_blob_sha": "7a2c05a271fabf5f85141e730a20c43157ee5b1c"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-mobile-comparison-bottom.png",
+      "bytes": 50029,
+      "sha256": "86fe61a0b9041d69942f969782fe4c2ae05d502ec5a43286d9eacbbdbd2cf51f",
+      "git_blob_sha": "60dc7e424678489b710c11db1b8d5bd0af3c7850"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-mobile-comparison-top.png",
+      "bytes": 54766,
+      "sha256": "8de3afb33dbe539d851b91b1687a8f4ff1f915d535d79fc28ced0f19f0f20cfe",
+      "git_blob_sha": "3ccfaa996445b79ba4d25d91ddbbc6e20e690cb7"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-mobile.png",
+      "bytes": 226141,
+      "sha256": "6fe67652f061faebc7fcd65537f956fd7c9e3ef4e8384340690c48ffa700769f",
+      "git_blob_sha": "17f738bd0ba0534161aac7b9ca7951b9408c3005"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-narrow-comparison.png",
+      "bytes": 40286,
+      "sha256": "f6425bef3d0ff982784c5788fb0d40e69dac961a5d9047d2f96da2e0b2f873b0",
+      "git_blob_sha": "4d6288ae2c4d9f92e847b7f4c31e32262ec6f00d"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-narrow-page.png",
+      "bytes": 335103,
+      "sha256": "fe20cbb577b6acdac15c6e95bd2ddfe3123bbbb75ce2436815ed908b84bfe2ac",
+      "git_blob_sha": "db05047388571ccaeea78b5b5fafcea2584f3846"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-unavailable-comparison.png",
+      "bytes": 140228,
+      "sha256": "9dec68b1f09adad843acfeabc0778c746c28541ebb9ce2fa05ef7be89477c721",
+      "git_blob_sha": "734be55cefa6dbc04fd71894c636c0f5e7fc8412"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-withdrawn-comparison.png",
+      "bytes": 206142,
+      "sha256": "aad31521966829babd7fc782d441a0d0ef1caccd6d4df44c3bd11951ed67d136",
+      "git_blob_sha": "5722efe969462b935819e1b930390b25702c2fad"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/after-withdrawn-landscape.png",
+      "bytes": 150685,
+      "sha256": "41ddd1e426c8ed02e998873f334b9c5d61c549e62c22999e1f1ec06fe9b14e54",
+      "git_blob_sha": "8396f367136041132478c644d0ad277d88b6d880"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/axe-changed-references.json",
+      "bytes": 316684,
+      "sha256": "d79f1deb3691fc1e4b545244614ed556b21a7a86c6e16536233dfbd632c14af9",
+      "git_blob_sha": "e0657c1663797a94c248e6d6779338d77d97a44d"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/axe-desktop-base.json",
+      "bytes": 262408,
+      "sha256": "08573d58a86717808fe65264de22307eb156395250bd7a5adeaf7c89de07eabc",
+      "git_blob_sha": "a6fd4647ed348b776dd92c14bcea8bc32dc3921c"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/axe-desktop-comparison.json",
+      "bytes": 93233,
+      "sha256": "741b917bdfd6a1628a7fd4777bc1d3b72f70b8c50d78002a7ca455ed63eec106",
+      "git_blob_sha": "05f1ca867ae9cb7a9359ef9558a57f236e2adfc0"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/axe-mobile-comparison.json",
+      "bytes": 103684,
+      "sha256": "926a4aca5deed87069134b448e2413b9d2ac3ccd336760834b3d4f02f06bff9c",
+      "git_blob_sha": "0abfd71f569b96937dbb5d8ff4a3da4cef9b5f09"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/export-consultable.txt",
+      "bytes": 1055,
+      "sha256": "a7a09f66c342cbcee18bcb2d1ae2bfc63bfbdde71640a021d3d0d7bef7bc5f01",
+      "git_blob_sha": "add116bbeb437226509cb770cd34d54f6a97767f"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/export-quota-error.txt",
+      "bytes": 365,
+      "sha256": "10974455ff213e0740cd860cb5d14a7fac6d9da5778b31504f01baf61fba36f5",
+      "git_blob_sha": "22664b7e57d6c6b1a435feedb8244ba87c8eefb6"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/export-storage-error.txt",
+      "bytes": 356,
+      "sha256": "88afb7a47efc4aa051d46a636001324500224fa9cf979079bf8ff3f8ab4903ad",
+      "git_blob_sha": "1c8dadf90101bfe9ceb448069e7bbc8d5771e340"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/export-withdrawn.txt",
+      "bytes": 938,
+      "sha256": "8e5caf62292860716466287949125b88fd5081413de35647c799819c7af1ee08",
+      "git_blob_sha": "ed3e0b1ede6854dc77d12ac79b23cb61eaddfa41"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/recovered-journey-trace.zip",
+      "bytes": 1019594,
+      "sha256": "87d0901667a75d28a0f7dc0cc2042aa9b41b085cdd2d6c960f2f03b1cd6adb99",
+      "git_blob_sha": "82a5b78e29355b97600dc3db2523e599a6aa4888"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/verification.json",
+      "bytes": 8169,
+      "sha256": "d9a35951c0acd752efb474173bda41375723ad04360a8fb9d5c0b175f948c6f0",
+      "git_blob_sha": "2bb88da7953f2d64634475bdd28cc196d8f8a24c"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/verify-recovered.cjs",
+      "bytes": 23055,
+      "sha256": "9d040f5e6a98a9f3c133c3156655479da89a42b0a0ac6cbd3796d257614188e8",
+      "git_blob_sha": "afac8808d03f795b396531374806362ee03a98e8"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-changed-comparison.png",
+      "bytes": 153198,
+      "sha256": "38d66dbc5d737323528924fbe0150c80a8ff96e864935c0aae113781da6370b3",
+      "git_blob_sha": "614c38e925fb3b37d882ad4b54b02a789ad06cea"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-changed-essay.png",
+      "bytes": 129323,
+      "sha256": "bfb3492be9fcca648e37f90117160fb25f9c2f3041e450871cb0ef7efbd410fd",
+      "git_blob_sha": "63014c4e75e75763a8f6da38abf710a8e5137b6c"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-corrupt-storage.png",
+      "bytes": 50439,
+      "sha256": "2ddbabab0068761d53d18aed5e50d1a45406706778b9f7ea268f6a802af6551e",
+      "git_blob_sha": "67a09dae8dade5acd0635c214aaaa16a1d1c6b02"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-desktop-comparison.png",
+      "bytes": 206835,
+      "sha256": "d4c39fd886cc305de2fb0ae0de3c5dc22245969f4e3eeec18e299a469de0d0eb",
+      "git_blob_sha": "2f346fc462a17893104c447bb1e77776bfee6a26"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-desktop.png",
+      "bytes": 270778,
+      "sha256": "ce9c1e52956ac1f3b0873c6e6ea53a1efb33328b1d72b4f3cc010a636424f3ab",
+      "git_blob_sha": "54483900afabbfd012d202341031d32bdf99a443"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile-changed-essay.png",
+      "bytes": 122751,
+      "sha256": "b14c57daeb594a1da790c23704ba70c4154efff89d124ffe6b123824bb4de0c5",
+      "git_blob_sha": "7a2c05a271fabf5f85141e730a20c43157ee5b1c"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile-comparison-bottom.png",
+      "bytes": 50059,
+      "sha256": "b60c0192dc2983ba4ee5cd67421d9ed587c552a011e6e8d4ccd6e961bcaf5f24",
+      "git_blob_sha": "36fb00236aafa937ca2187d5027653c3274bd778"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile-comparison-top.png",
+      "bytes": 54889,
+      "sha256": "977bf0e26bbf3ea9df0ecc1b5af135dfe9c19f6737b3fbb3fc7068f33abf2c55",
+      "git_blob_sha": "cec6d736f39cb390cac3563b4d2a8f0438f134b5"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile.png",
+      "bytes": 226141,
+      "sha256": "6fe67652f061faebc7fcd65537f956fd7c9e3ef4e8384340690c48ffa700769f",
+      "git_blob_sha": "17f738bd0ba0534161aac7b9ca7951b9408c3005"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-narrow-comparison.png",
+      "bytes": 40286,
+      "sha256": "f6425bef3d0ff982784c5788fb0d40e69dac961a5d9047d2f96da2e0b2f873b0",
+      "git_blob_sha": "4d6288ae2c4d9f92e847b7f4c31e32262ec6f00d"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-narrow-page.png",
+      "bytes": 335103,
+      "sha256": "fe20cbb577b6acdac15c6e95bd2ddfe3123bbbb75ce2436815ed908b84bfe2ac",
+      "git_blob_sha": "db05047388571ccaeea78b5b5fafcea2584f3846"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-unavailable-comparison.png",
+      "bytes": 153417,
+      "sha256": "89727673cac69495c96e2b05d6779418ab5c2615f5e73b371c1ffdabe8a8404b",
+      "git_blob_sha": "68094e418f10b028a458358e41692a6b66bd857e"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-withdrawn-comparison.png",
+      "bytes": 214506,
+      "sha256": "6abdeecc1aba138bde5e89969d063c3256bede3262a740b0cb11c23470c1f5d2",
+      "git_blob_sha": "c343a63b9f4730f99edce8af7b9bbd71d83a0b86"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-withdrawn-landscape.png",
+      "bytes": 150685,
+      "sha256": "41ddd1e426c8ed02e998873f334b9c5d61c549e62c22999e1f1ec06fe9b14e54",
+      "git_blob_sha": "8396f367136041132478c644d0ad277d88b6d880"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/axe-changed-references.json",
+      "bytes": 316684,
+      "sha256": "c728108981f57f5c520c2da1caf996adaa170d444a18ba4fd490ebfc9e6606e9",
+      "git_blob_sha": "7b921c0fed732dab2522ce484dd494678d54e6b1"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/axe-desktop-base.json",
+      "bytes": 262408,
+      "sha256": "53a1f03fbe25f848a91a078e1f2b2f5d1f8e981457758f3b8ed3a1f312ad88e2",
+      "git_blob_sha": "e87e5a47246943df76866646f019dcd02577a182"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/axe-desktop-comparison.json",
+      "bytes": 93233,
+      "sha256": "32beecf9a3c5f2f65b75a374f06026d6a0bfd585b225d520d01c24cca89a79e1",
+      "git_blob_sha": "2a8fc4c463e8c2a9b238ddc30a68f234b4a35fe3"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/axe-mobile-comparison.json",
+      "bytes": 103684,
+      "sha256": "b8045036ab37f472b6de9f129a07d830395a8a94e0db8770a6ea3584a1f04ce9",
+      "git_blob_sha": "279a90ff0f3967dcd4259f504c1d20ec0401b2ba"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/export-consultable.txt",
+      "bytes": 1126,
+      "sha256": "cc7779fca8ddb26866e9bf487f31dc8e1e2c2083d44c88850a6bc96625f9ec58",
+      "git_blob_sha": "acf6b53a3aeb4c14f2b90da7dccca849d71651e3"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/export-quota-error.txt",
+      "bytes": 365,
+      "sha256": "10974455ff213e0740cd860cb5d14a7fac6d9da5778b31504f01baf61fba36f5",
+      "git_blob_sha": "22664b7e57d6c6b1a435feedb8244ba87c8eefb6"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/export-storage-error.txt",
+      "bytes": 356,
+      "sha256": "88afb7a47efc4aa051d46a636001324500224fa9cf979079bf8ff3f8ab4903ad",
+      "git_blob_sha": "1c8dadf90101bfe9ceb448069e7bbc8d5771e340"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/export-withdrawn.txt",
+      "bytes": 1009,
+      "sha256": "a1a3a8297fcff872dbd288f92d1a43af1dadf9c7a1ef28b5d1d784e1285aa1ba",
+      "git_blob_sha": "4c1875d22d683dc71143c9ee03739b1725b07e19"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/recovered-journey-trace.zip",
+      "bytes": 1022412,
+      "sha256": "a2e5b11bf2f70ea546de5599e1c226e3d9618b934d142044fcabdc66012d3cc9",
+      "git_blob_sha": "0987ac4f70a417a65669ef8b83dfe1c6b3b67cea"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/unknown-format-original.txt",
+      "bytes": 84,
+      "sha256": "ce0a45d2b76c72b337815786aa756a3798b87bbe88656ef56326eee0c7dd5fab",
+      "git_blob_sha": "8fc346c7972f952da8d060c1a6f7ff3f5b50030d"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/verification.json",
+      "bytes": 6787,
+      "sha256": "232f8533eb68562dbcfed9ffd3b8a90a31a3280e32aba65f65d60e72e1efb158",
+      "git_blob_sha": "80048735d05869a784c05aee65cb127faa1b2a99"
+    },
+    {
+      "path": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/verify-recovered.cjs",
+      "bytes": 25701,
+      "sha256": "df27a297499a76a084a6df00fb342c8a42caf3393a028f3926a2d0973c982e9d",
+      "git_blob_sha": "522598f989dfe515589480c2234ead6daa6451ad"
+    },
+    {
+      "path": "evidence/claros/recovered-run/summary.json",
+      "bytes": 6918,
+      "sha256": "3ba912ee64ff2b89661129af9a52e1d9f3ac55a2e67f03b3d6c42a5822388594",
+      "git_blob_sha": "bea13a86d51fea391a951f7cd08734433cc28360"
+    },
+    {
+      "path": "evidence/claros/recovered-run/verify-recovered.cjs",
+      "bytes": 25701,
+      "sha256": "df27a297499a76a084a6df00fb342c8a42caf3393a028f3926a2d0973c982e9d",
+      "git_blob_sha": "522598f989dfe515589480c2234ead6daa6451ad"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "object": "original Claros main-journey-trace.zip",
+  "bytes": 13935194,
+  "base64_bytes": 18580260,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "tool call error: tool call failed for `codex_apps/github.create_blob`\n\nCaused by:\n    Transport send error: Transport [codex_rmcp_client::tool_list_changes::ToolListChanges<codex_rmcp_client::rmcp_client::session_expiry_transport::SessionExpiryTransport<codex_rmcp_client::event_notification_transport::EventNotificationTransport<rmcp::transport::worker::WorkerTransport<rmcp::transport::streamable_http_client::StreamableHttpClientWorker<codex_rmcp_client::http_client_adapter::StreamableHttpClientAdapter>>>>>] error: unexpected server response: HTTP 400: {\"detail\":\"MCP request body is invalid or exceeds the 16 MiB limit\"}"
+      }
+    ],
+    "isError": true
+  },
+  "classification": "transport capacity limit, not authorization rejection",
+  "solution": "Lossless parts under the same authorized repository/branch, per-part and total hashes, explicit materialization script; exact original remains identified by SHA256 and Git blob hash."
+}
+

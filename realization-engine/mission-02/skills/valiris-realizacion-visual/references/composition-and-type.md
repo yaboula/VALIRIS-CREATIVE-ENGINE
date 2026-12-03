@@ -89,6 +89,8 @@ La relación `.9fr/1.1fr` es una composición de prueba, no una recomendación p
 
 ### Separar geometrías
 
+Antes de afinar un icono tipográfico, comprobar que el glifo existe en la fuente realmente aplicada. Un cuadrado de sustitución no se corrige con interletraje; un emoji puede cambiar dibujo, color y caja entre entornos. Cuando la silueta constituye una decisión de dirección artística, realizarla con SVG o CSS y conservar su nombre en el control semántico. Esta solución es adecuada para un dibujo propio; no convertir el texto de lectura en contornos ni perder copia, traducción o selección. Observar después el contorno efectivo y el foco al tamaño de uso. La cobertura de fuentes forma parte de la realización, aunque una máquina de desarrollo mostrara el signo esperado.
+
 Un botón puede tener una región de acción amplia y un dibujo pequeño. Centrar primero el contenedor. Examinar después la masa visible del icono y ajustar únicamente su dibujo si lo requiere. Mantener la indicación de foco alrededor del referente operable.
 
 ```css

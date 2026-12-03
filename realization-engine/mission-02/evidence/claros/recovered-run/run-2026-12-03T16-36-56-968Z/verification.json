@@ -1,0 +1,251 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Las tres fuentes recuperadas y ambas trazas originales coinciden con sus hashes preservados",
+      "result": "passed"
+    },
+    {
+      "name": "Paisaje de escritorio sin desbordamiento horizontal",
+      "result": "passed",
+      "inner": 1440,
+      "document": 1440,
+      "client": 1440,
+      "dialogs": []
+    },
+    {
+      "name": "Seguir T-04 conserva dos referentes, foco y legibilidad de la tercera historia",
+      "result": "passed"
+    },
+    {
+      "name": "Explorar y salir con teclado no crea referencias; Escape devuelve foco al banco",
+      "result": "passed"
+    },
+    {
+      "name": "La aguja genérica no se fusiona con otra herramienta",
+      "result": "passed"
+    },
+    {
+      "name": "Comparación mantiene las diferencias; elección de ambos relatos es explícita e idempotente",
+      "result": "passed"
+    },
+    {
+      "name": "Volver a la escritura conserva campo, texto y selección del cursor",
+      "result": "passed"
+    },
+    {
+      "name": "Recarga recupera intención, notas, referencias y huella seguida",
+      "result": "passed"
+    },
+    {
+      "name": "Corregir la fuente actualiza las proyecciones sin actualizar por lectura la consulta elegida",
+      "result": "passed"
+    },
+    {
+      "name": "Vincular, deshacer y mantener la consulta tienen efectos locales precisos y persistentes",
+      "result": "passed"
+    },
+    {
+      "name": "No comprobado conserva consulta histórica sin declarar retirada ni datos actuales",
+      "result": "passed"
+    },
+    {
+      "name": "Retirada retira citas de todas las superficies; deshacer, exportar y recargar no las restauran",
+      "result": "passed"
+    },
+    {
+      "name": "Reapertura de la muestra requiere una consulta nueva para recuperar un extracto",
+      "result": "passed"
+    },
+    {
+      "name": "Volver tras salir a about:blank recupera la escritura en el mismo perfil y origen de aplicación",
+      "result": "passed"
+    },
+    {
+      "name": "Paisaje a 390 CSS px sin desbordamiento horizontal",
+      "result": "passed",
+      "inner": 390,
+      "document": 390,
+      "client": 390,
+      "dialogs": []
+    },
+    {
+      "name": "Comparación a 390 CSS px mantiene los dos términos",
+      "result": "passed",
+      "inner": 390,
+      "document": 390,
+      "client": 390,
+      "dialogs": [
+        {
+          "width": 356,
+          "scroll": 356
+        }
+      ]
+    },
+    {
+      "name": "Ensayo largo a 320 CSS px sin pérdida lateral",
+      "result": "passed",
+      "inner": 320,
+      "document": 320,
+      "client": 320,
+      "dialogs": []
+    },
+    {
+      "name": "Comparación a 320 CSS px sin pérdida lateral",
+      "result": "passed",
+      "inner": 320,
+      "document": 320,
+      "client": 320,
+      "dialogs": [
+        {
+          "width": 286,
+          "scroll": 286
+        }
+      ]
+    },
+    {
+      "name": "Recorrido móvil emulado: seguir S-02, comparar, elegir, escribir y revisar fuente",
+      "result": "passed"
+    },
+    {
+      "name": "Guardado inválido no se sobrescribe y la escritura nueva puede exportarse",
+      "result": "passed"
+    },
+    {
+      "name": "Fallo inducido de escritura no anuncia guardado y permite exportar",
+      "result": "passed"
+    },
+    {
+      "name": "Guardado v1 migra sin perder escritura, fecha ni fragmento",
+      "result": "passed"
+    },
+    {
+      "name": "Formato desconocido conserva bytes, permite descargarlos y sólo se reemplaza mediante elección explícita",
+      "result": "passed"
+    },
+    {
+      "name": "Vaciar la última nota y recargar inmediatamente también persiste el cambio",
+      "result": "passed"
+    },
+    {
+      "name": "Con una fuente retirada, comparar sólo permite añadir el relato consultable y lo nombra",
+      "result": "passed"
+    },
+    {
+      "name": "Fuentes sin cambios; sin errores JS, de consola o de red registrados en todos los contextos",
+      "result": "passed"
+    }
+  ],
+  "errors": [],
+  "accessibility": [
+    {
+      "state": "desktop-base",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    },
+    {
+      "state": "desktop-comparison",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [],
+      "passes": 13
+    },
+    {
+      "state": "changed-references",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 26
+    },
+    {
+      "state": "mobile-comparison",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 14
+    }
+  ],
+  "conditions": {
+    "browser": "158.0.8127.0",
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "locale": "es-ES",
+    "scale": 1,
+    "desktop": [
+      1440,
+      1100
+    ],
+    "mobileEmulation": [
+      390,
+      844
+    ],
+    "narrow": [
+      320,
+      740
+    ],
+    "reducedMotion": "no-preference",
+    "sources": {
+      "app.js": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d",
+      "index.html": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb",
+      "style.css": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85"
+    },
+    "sourcesAfter": {
+      "app.js": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d",
+      "index.html": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb",
+      "style.css": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85"
+    }
+  },
+  "provenance": {
+    "kind": "new-execution-after-recovery",
+    "recoveredOriginalRunner": "archive-sources/verify.cjs",
+    "recoveredOriginalRunnerSha256": "8870c23d99703cd3f64f90111c73df5a8edb0436571c4dfeca975b4feeff5968",
+    "originalResultRecovered": false,
+    "traceScreenshots": false,
+    "fixtures": [
+      "known schema 1",
+      "unknown schema 99",
+      "invalid saved JSON",
+      "induced quota error"
+    ]
+  },
+  "consoleErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "limits": [
+    "Chromium headless; no dispositivo táctil físico, lector de pantalla ni participantes.",
+    "Datos ficticios y persistencia local: no prueba de servicio remoto.",
+    "Deshacer de referencias: última operación, durante esta página."
+  ]
+}

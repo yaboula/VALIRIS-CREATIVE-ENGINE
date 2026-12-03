@@ -1,0 +1,45 @@
+{"output":"/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z","kind":"new-execution-after-recovery"}
+ExpectError: expect(received).toEqual(expected) // deep equality
+
+- Expected  -  1
++ Received  + 10
+
+- Array []
++ Array [
++   Object {
++     "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
++     "url": "about:blank",
++   },
++   Object {
++     "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
++     "url": "about:blank",
++   },
++ ]
+    at captureRawStack (/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/node_modules/playwright-core/lib/coreBundle.js:9681:17)
+    at callMatcherAsStep (/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/node_modules/playwright/lib/matchers/expect.js:13310:57)
+    at Object.toEqual (/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/node_modules/playwright/lib/matchers/expect.js:13300:23)
+    at /workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/evidence/claros/recovered-run/verify-recovered.cjs:253:27
+    at async observe (/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/scripts/browser.cjs:20:12) {
+  matcherResult: {
+    actual: [ [Object], [Object] ],
+    expected: [],
+    message: 'expect(received).toEqual(expected) // deep equality\n' +
+      '\n' +
+      '- Expected  -  1\n' +
+      '+ Received  + 10\n' +
+      '\n' +
+      '- Array []\n' +
+      '+ Array [\n' +
+      '+   Object {\n' +
+      `+     "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",\n` +
+      '+     "url": "about:blank",\n' +
+      '+   },\n' +
+      '+   Object {\n' +
+      `+     "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",\n` +
+      '+     "url": "about:blank",\n' +
+      '+   },\n' +
+      '+ ]',
+    name: 'toEqual',
+    pass: false
+  }
+}
