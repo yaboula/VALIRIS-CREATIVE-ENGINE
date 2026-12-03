@@ -1,0 +1,16 @@
+{
+  "status": "INCONCLUSIVE_ENVIRONMENT_BLOCKED",
+  "date": "2026-12-03",
+  "host": "codex-cli 0.172.0-alpha.2",
+  "candidate": "Initial portable workspace containing .agents/skills with five generated entries",
+  "mode": "ephemeral, read-only, skip-git-repo-check, JSON output; working directory was the portable root",
+  "exit_code": 1,
+  "stdout": "stdout.jsonl",
+  "stderr": "stderr.txt",
+  "prompt": "prompt.txt",
+  "observed": "The CLI failed before agent initialization: state database could not open and in-process app-server initialization returned Read-only file system (os error 30).",
+  "discovery_observed": false,
+  "skill_load_observed_in_this_probe": false,
+  "configuration_workaround_attempted": false,
+  "consequence": "File paths and portable copies can be verified; native automatic discovery and selection cannot be certified in this host. Explicit file loading and subsequent case execution are evidenced separately."
+}

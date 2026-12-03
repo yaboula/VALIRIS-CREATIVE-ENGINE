@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "node": "v24.22.3",
+  "python": "3.12.16",
+  "playwright_node": "1.62.1",
+  "playwright_python_available": "1.62.0",
+  "axe_core": "4.14.1",
+  "browser_package": "@sparticuz/chromium@158.0.0",
+  "browser_executed": "Chromium 158.0.8127.0",
+  "browser_path_in_session": "/tmp/chromium",
+  "launch": "chromium.launch({executablePath:'/tmp/chromium',headless:true})",
+  "extra_security_relaxing_args": [],
+  "dependency_reproduction": "Pinned package.json/package-lock.json; npm ci --ignore-scripts; node scripts/prepare-browser.cjs when an existing browser is unavailable and Linux runtime permits this package.",
+  "server": "scripts/browser.cjs starts authored local HTTP and Playwright in the same process, then closes both.",
+  "observed_blocks": [
+    {"route":"system Chromium wrapper", "result":"/usr/bin/chromium existed but /usr/lib/chromium/chromium was missing"},
+    {"route":"Playwright browser download", "result":"HTTP 403 network denial; no mirror retry or control change"},
+    {"route":"connected browser plugin", "result":"no originating extension context"},
+    {"route":"cloud browser to local server", "result":"separate machine could not reach local HTTP; browser activity closed"},
+    {"route":"Codex native discovery", "result":"initialization failed in read-only state filesystem; see native-discovery/status.json"}
+  ],
+  "verified_capabilities": ["local authored application execution", "DOM and computed-style inspection", "pointer and keyboard automation", "viewport and preference emulation", "original screenshots", "technical temporal sampling"],
+  "not_inferred": ["physical-device behavior", "human artistic reception", "screen-reader conformance", "continuous perceptual quality from screenshots", "personal installation or native automatic skill discovery", "execution of every documented technology"]
+}

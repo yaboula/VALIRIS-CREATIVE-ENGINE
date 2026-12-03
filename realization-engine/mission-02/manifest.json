@@ -1,0 +1,23 @@
+{
+  "name": "VALIRIS Realization Engine",
+  "version": "0.1.0-rc.1",
+  "status": "audit-candidate-in-construction",
+  "base_commit": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+  "canonical_realization_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "branch": "realization/mission-02",
+  "orientation": "shared/orientation.md",
+  "continuity": "shared/continuity.md",
+  "heritage": "shared/heritage-index.md",
+  "specializations": [
+    {"name":"valiris-realizacion-visual", "path":"skills/valiris-realizacion-visual", "craft":"Realización visual y material"},
+    {"name":"valiris-interaccion-acceso", "path":"skills/valiris-interaccion-acceso", "craft":"Interacción y acceso"},
+    {"name":"valiris-movimiento-medios", "path":"skills/valiris-movimiento-medios", "craft":"Movimiento y medios temporales"},
+    {"name":"valiris-ingenieria-realizacion", "path":"skills/valiris-ingenieria-realizacion", "craft":"Ingeniería de realización"},
+    {"name":"valiris-diagnostico-perfeccionamiento", "path":"skills/valiris-diagnostico-perfeccionamiento", "craft":"Diagnóstico y perfeccionamiento"}
+  ],
+  "execution_model":"active-agent-continuity",
+  "universal_sequence":false,
+  "personal_installation":false,
+  "runtime_dependencies_are_capabilities_not_skill_powers":true,
+  "distribution":"Complete portable workspace with generated native discovery copies; individual folders alone are not self-contained."
+}
