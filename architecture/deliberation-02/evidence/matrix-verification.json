@@ -1,0 +1,333 @@
+{
+  "status": "PASS",
+  "scope": "Verificación documental local y reproducible; lectura de JSON, resolución de punteros, cotejo literal de citas/líneas, hashes Git y referencias de 04/05/08. No modifica entregables ni fuentes.",
+  "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "prior_architecture_commit": "2456aeaf9ad510a1191705b81be34895a52e7a79",
+  "coverage_and_pointers": {
+    "inherited_CE_count": 53,
+    "inherited_EN_count": 8,
+    "unique_CE_count": 53,
+    "unique_EN_count": 8,
+    "exact_CE_set": true,
+    "exact_EN_set": true,
+    "baseline_sha256": "27188eafe0dd8b2815e150e466db7b6b81529c4591444410cfff3d0b024b9232",
+    "baseline_hash_matches": true,
+    "baseline_relative_path_resolves": true,
+    "deltas": 12,
+    "unique_deltas": 12,
+    "explicit_CE_count": 45,
+    "explicit_EN_count": 8,
+    "inherited_without_specific_delta_count": 8,
+    "inherited_without_specific_delta_ids": [
+      "CE-F04",
+      "CE-F05",
+      "CE-F07",
+      "CE-F12",
+      "CE-F13",
+      "CE-F15",
+      "CE-F16",
+      "CE-A05"
+    ],
+    "mapping_reference_occurrences": 112,
+    "json_pointers_checked": 448,
+    "deep_delta_fields_checked": 84,
+    "all_pointers_resolve": true,
+    "all_deep_fields_nonempty": true,
+    "canonical_titles_checked": 61,
+    "explicit_CE_anchors_checked": 53,
+    "EN_document_references_checked": 8
+  },
+  "contracts": {
+    "contracts": 7,
+    "mapping_rows": 54,
+    "unique_row_ids": 54,
+    "core_quotes": 66,
+    "summary_quotes": 7,
+    "literal_quote_and_line_matches": 73,
+    "per_contract": [
+      {
+        "id": "P01",
+        "name_matches_canonical_heading": true,
+        "mapping_rows": 7,
+        "core_quotes": 8,
+        "summary_quotes": 1,
+        "source_path": "research/piece-01/11-p01-operational-closure.md",
+        "canonical_blob_sha": "43e4c530d579fd3f9c1d0abbcc9a16eeecbba365",
+        "source_tree_sha_matches": true,
+        "local_blob_matches_after_removing_one_transport_LF": true,
+        "local_raw_blob_matches": false
+      },
+      {
+        "id": "P02",
+        "name_matches_canonical_heading": true,
+        "mapping_rows": 8,
+        "core_quotes": 10,
+        "summary_quotes": 1,
+        "source_path": "research/piece-02/06-p02-operational-closure.md",
+        "canonical_blob_sha": "1f972d6a3ea5cde35759fafb6408560a5ef10786",
+        "source_tree_sha_matches": true,
+        "local_blob_matches_after_removing_one_transport_LF": true,
+        "local_raw_blob_matches": false
+      },
+      {
+        "id": "P03",
+        "name_matches_canonical_heading": true,
+        "mapping_rows": 7,
+        "core_quotes": 9,
+        "summary_quotes": 1,
+        "source_path": "research/piece-03/06-p03-operational-closure.md",
+        "canonical_blob_sha": "0f4c426992c3d232fd94a002cefc37b52ca7a578",
+        "source_tree_sha_matches": true,
+        "local_blob_matches_after_removing_one_transport_LF": true,
+        "local_raw_blob_matches": false
+      },
+      {
+        "id": "P04",
+        "name_matches_canonical_heading": true,
+        "mapping_rows": 8,
+        "core_quotes": 10,
+        "summary_quotes": 1,
+        "source_path": "research/piece-04/06-p04-operational-closure.md",
+        "canonical_blob_sha": "8ab4e44abae415ac7e209e0c3e3e51af5e0f6e1d",
+        "source_tree_sha_matches": true,
+        "local_blob_matches_after_removing_one_transport_LF": true,
+        "local_raw_blob_matches": false
+      },
+      {
+        "id": "P05",
+        "name_matches_canonical_heading": true,
+        "mapping_rows": 8,
+        "core_quotes": 9,
+        "summary_quotes": 1,
+        "source_path": "research/piece-05/06-p05-operational-closure.md",
+        "canonical_blob_sha": "36c5565648e7b15286d3a4a333cd753dae711866",
+        "source_tree_sha_matches": true,
+        "local_blob_matches_after_removing_one_transport_LF": true,
+        "local_raw_blob_matches": false
+      },
+      {
+        "id": "P06",
+        "name_matches_canonical_heading": true,
+        "mapping_rows": 8,
+        "core_quotes": 9,
+        "summary_quotes": 1,
+        "source_path": "research/piece-06/06-p06-operational-closure.md",
+        "canonical_blob_sha": "b3fc93e235664d1f69a793f49d690a3c248f1bd8",
+        "source_tree_sha_matches": true,
+        "local_blob_matches_after_removing_one_transport_LF": true,
+        "local_raw_blob_matches": false
+      },
+      {
+        "id": "P07",
+        "name_matches_canonical_heading": true,
+        "mapping_rows": 8,
+        "core_quotes": 11,
+        "summary_quotes": 1,
+        "source_path": "research/piece-07/06-p07-operational-closure.md",
+        "canonical_blob_sha": "6f69cd413e40baa85cead80a213c7855697d8a67",
+        "source_tree_sha_matches": true,
+        "local_blob_matches_after_removing_one_transport_LF": true,
+        "local_raw_blob_matches": false
+      }
+    ]
+  },
+  "links_and_internal_references": {
+    "markdown_documents": [
+      {
+        "file": "04-contractual-conceptual-adaptation.md",
+        "inline_links": 2,
+        "reference_definitions": 12,
+        "full_reference_usages": 62,
+        "undefined_references": []
+      },
+      {
+        "file": "05-intellectual-constitution-and-knowledge.md",
+        "inline_links": 11,
+        "reference_definitions": 0,
+        "full_reference_usages": 0,
+        "undefined_references": []
+      },
+      {
+        "file": "08-source-correspondence-delta.md",
+        "inline_links": 6,
+        "reference_definitions": 0,
+        "full_reference_usages": 0,
+        "undefined_references": []
+      }
+    ],
+    "target_checks": 86,
+    "missing_paths": [],
+    "missing_anchors": [],
+    "explicit_fragment_checks": 49,
+    "human_JSON_document_section_references": [
+      {
+        "delta": "D01",
+        "doc05_sections": [
+          "3.7",
+          "6.1",
+          "6.4"
+        ],
+        "sections_exist": true,
+        "additional_documents": [],
+        "EN_table_rows": []
+      },
+      {
+        "delta": "D02",
+        "doc05_sections": [
+          "3.6",
+          "6.2"
+        ],
+        "sections_exist": true,
+        "additional_documents": [],
+        "EN_table_rows": []
+      },
+      {
+        "delta": "D03",
+        "doc05_sections": [
+          "3.5",
+          "6.1",
+          "6.3"
+        ],
+        "sections_exist": true,
+        "additional_documents": [],
+        "EN_table_rows": []
+      },
+      {
+        "delta": "D04",
+        "doc05_sections": [
+          "3.4",
+          "6.3"
+        ],
+        "sections_exist": true,
+        "additional_documents": [],
+        "EN_table_rows": []
+      },
+      {
+        "delta": "D05",
+        "doc05_sections": [
+          "3.3",
+          "6.3"
+        ],
+        "sections_exist": true,
+        "additional_documents": [],
+        "EN_table_rows": [
+          "EN04"
+        ]
+      },
+      {
+        "delta": "D06",
+        "doc05_sections": [
+          "2",
+          "4",
+          "5"
+        ],
+        "sections_exist": true,
+        "additional_documents": [
+          "03-generative-activation-and-collaboration.md"
+        ],
+        "EN_table_rows": []
+      },
+      {
+        "delta": "D07",
+        "doc05_sections": [
+          "5",
+          "6.3"
+        ],
+        "sections_exist": true,
+        "additional_documents": [
+          "06-context-authority-and-sufficiency.md"
+        ],
+        "EN_table_rows": []
+      },
+      {
+        "delta": "D08",
+        "doc05_sections": [
+          "3.2",
+          "3.5",
+          "3.7",
+          "6.4"
+        ],
+        "sections_exist": true,
+        "additional_documents": [],
+        "EN_table_rows": []
+      },
+      {
+        "delta": "D09",
+        "doc05_sections": [
+          "2",
+          "5",
+          "6.4"
+        ],
+        "sections_exist": true,
+        "additional_documents": [],
+        "EN_table_rows": [
+          "EN07"
+        ]
+      },
+      {
+        "delta": "D10",
+        "doc05_sections": [
+          "3.4",
+          "3.6",
+          "3.7"
+        ],
+        "sections_exist": true,
+        "additional_documents": [],
+        "EN_table_rows": [
+          "EN08"
+        ]
+      },
+      {
+        "delta": "D11",
+        "doc05_sections": [
+          "1",
+          "2",
+          "5",
+          "9"
+        ],
+        "sections_exist": true,
+        "additional_documents": [
+          "03-generative-activation-and-collaboration.md"
+        ],
+        "EN_table_rows": []
+      },
+      {
+        "delta": "D12",
+        "doc05_sections": [
+          "6.3"
+        ],
+        "sections_exist": true,
+        "additional_documents": [
+          "06-context-authority-and-sufficiency.md"
+        ],
+        "EN_table_rows": []
+      }
+    ],
+    "unvalidated_external_targets": [],
+    "note": "Los enlaces GitHub se contrastan con sus copias locales fijadas; no se comprueba respuesta HTTP ni render del sitio. Referencias humanas §§ se resuelven por numeración, no se presentan como URI."
+  },
+  "issues": [],
+  "files_changed_during_verification": [],
+  "examined_file_sha256": {
+    "deliverables/architecture/deliberation-02/evidence/source-correspondence-delta.json": "18fb46022274ec04c1b4794654828d6d8ce7dbb3955468bbac16004815bc531a",
+    "deliverables/architecture/deliberation-02/evidence/contracts-adaptation.json": "5214e645078a89136de6e962af742a2e229660d2223bc114a1a50c14213e8e89",
+    "deliverables/architecture/collection/evidence/knowledge-correspondence.json": "27188eafe0dd8b2815e150e466db7b6b81529c4591444410cfff3d0b024b9232",
+    "source-tree.json": "862564155b5c1057f0b7c9a35d9bf92196b87f9e93c7d75f651ec56416f72659",
+    "deliverables/architecture/deliberation-02/04-contractual-conceptual-adaptation.md": "8e9ef8ba45f33388e743b073bc23a138cc83513c242906d068d133bfb2071e60",
+    "deliverables/architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md": "bce34e7b7b6fcd6ebdda0b71dc545762417bfe1231de4aeeeeb95559c34ebbad",
+    "deliverables/architecture/deliberation-02/08-source-correspondence-delta.md": "b3f7713dcce358a1b78bdba6c4d6abd322b18a791adbcd6eae8d2ffcc48e26d3",
+    "canonical/research/piece-01/11-p01-operational-closure.md": "4c006f3d83a3d6d2ff7ede26f8db97f053fd4c4e8be0778d8c0286bfd90b8b33",
+    "canonical/research/piece-02/06-p02-operational-closure.md": "0ca5de9134f971af7c1dece114f8bfb2f544e3f05c90d3438fac6d8e8c34fb21",
+    "canonical/research/piece-03/06-p03-operational-closure.md": "4d6f1e71c989c2d9dc558ddc5cc878f19dbc6c3e591d47921c618f63e9f12118",
+    "canonical/research/piece-04/06-p04-operational-closure.md": "f5c081ad577776335737403a376e33a08e6bcf0152bc1d2b0df6dcf964b91c89",
+    "canonical/research/piece-05/06-p05-operational-closure.md": "d5ec2be5353d0710d351ac00fb54379fe5e0bc180c1d02ed101b153370b502a2",
+    "canonical/research/piece-06/06-p06-operational-closure.md": "6220e9cfb4e50a96c8ee9a545549a29b4707a2ad2667452aec81b596a3598673",
+    "canonical/research/piece-07/06-p07-operational-closure.md": "d0780a02fe5b5a23cd49b34b3d6b4eacb46316e2983936ff6e892d569a06e066"
+  },
+  "limitations": [
+    "No se repite una auditoría semántica de las 54 adaptaciones: se comprueban todos sus textos citados, líneas y fuentes, más la presencia de campos profundos.",
+    "No se prueba eficacia de activación, memoria, cooperación, suficiencia o recepción artística.",
+    "Los anchors de Markdown se comprueban estructuralmente con headings e IDs explícitos; no se ha abierto un render remoto.",
+    "La identidad de los contratos se reproduce usando el árbol canónico local; se elimina un único LF final sólo en memoria, sin editar ninguna fuente."
+  ]
+}

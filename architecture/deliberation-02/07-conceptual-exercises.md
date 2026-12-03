@@ -34,7 +34,7 @@ La partición B podría sostener con menos fricción la relación entre percepci
 
 El contracaso inverso también importa: mantener durante todo el encargo una «tensión expresiva» sin relación examinable ni decisión nueva sería una exploración vacía. La arquitectura debe permitir desarrollarla o abandonarla.
 
-Fuentes: [operaciones y construcciones](../../research/piece-08/consolidated/creative/operaciones-construcciones.md), [acción y continuidad](../../research/piece-08/consolidated/creative/accion-continuidad.md), [composición](../../research/piece-08/consolidated/creative/lenguaje-composicion.md), [EN02/EN05](../../research/piece-08/35-intellectual-enrichments.md).
+Fuentes: [operaciones y construcciones](../../research/piece-08/consolidated/creative/operaciones-construcciones.md), [acción y continuidad](../../research/piece-08/consolidated/creative/accion-continuidad.md), [composición](../../research/piece-08/consolidated/creative/lenguaje-composicion.md), [EN05](../../research/piece-08/35-intellectual-enrichments.md).
 
 ## 2. Un archivo cuyo valor nace de una visión artística
 
@@ -144,7 +144,7 @@ F34 y F36 permiten comprender por qué compartir referencia o encontrar compatib
 
 Una dirección compatible hace inequívoca la aceptación de la versión original mientras permite explorar variantes. Puede resolver el encargo local con los juicios pertinentes y conservar el resto del producto.
 
-Otra dirección propone que ciertas aceptaciones tengan alcance condicional: una persona podría aceptar un conjunto de cambios dentro de límites. Eso exige otra concepción funcional, experiencial e interactiva y modifica una decisión confirmada. Puede desarrollarse lo suficiente para explicar qué compromiso sería, qué se ganaría y qué riesgos de interpretación introduciría. La aceptación original sigue vigente mientras el propietario del producto delibera.
+Otra dirección propone que ciertas aceptaciones tengan alcance condicional: una persona podría aceptar un conjunto de cambios dentro de límites. Eso exige otra concepción funcional, experiencial e interactiva y modifica una decisión confirmada. Puede desarrollarse lo suficiente para explicar qué compromiso sería, qué se ganaría y qué riesgos de interpretación introduciría. La regla de producto confirmada de aceptación por versión sigue vigente mientras se delibera la alternativa. Las aceptaciones de participantes conservan su objeto y alcance; adoptar otro régimen de producto no las amplía automáticamente. Las aceptaciones condicionales futuras necesitarían objeto y límites reconocibles, asumidos por quienes tengan autoridad para comprometerse.
 
 No hace falta pedir permiso para pensar la segunda posibilidad ni darla por adoptada. Si el encargo no admite ampliar mucho trabajo, puede conservarse como propuesta breve mientras se termina la mejora compatible.
 
@@ -208,7 +208,7 @@ Un resumen centrado en la última variante podría afirmar «instrumento para gu
 
 La recuperación debe conservar el origen de interés, la relación que se pretendía juzgar, las dos interpretaciones de producto, las razones de su diferencia, las decisiones que realmente delimitan el encargo y lo que no se ha observado. También qué material o desarrollo permitiría avanzar. No necesita guardar razonamientos internos privados ni un transcript completo.
 
-P03 puede ahora reconocer que una construcción persistente necesitaría coexistir con su resultado y ofrecer una manera de retorno. P04 puede descubrir que ese retorno cambia la actividad: interpretar una vez y desarrollar una composición no ofrecen la misma experiencia. P07 puede preferir mantener la fugacidad y P02 puede formular qué conserva realmente cada dirección.
+P03 puede ahora explorar la coexistencia de una construcción persistente con su resultado y otra manera de retorno, sin suponer que la persistencia exija esa organización. P04 puede descubrir que ese retorno cambia la actividad: interpretar una vez y desarrollar una composición no ofrecen la misma experiencia. P07 puede preferir mantener la fugacidad y P02 puede formular qué conserva realmente cada dirección.
 
 Retomar no significa continuar por la siguiente pieza numerada ni repetir todo lo leído. Puede permitir un nuevo foco y una transformación del objeto, siempre que el estado de las decisiones se conserve.
 

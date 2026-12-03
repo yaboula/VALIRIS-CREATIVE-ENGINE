@@ -1,0 +1,48 @@
+{
+  "scope": "Initial complete validation of four pages, supplemented by scoped validation of the only later edited text block. This is canvas verification, not experimental validation of the proposed architecture.",
+  "validatorsInitial": [
+    "blockOverlap",
+    "disconnectedEndpoint",
+    "lineThroughBlock",
+    "textOverflow",
+    "textContrast",
+    "lineTextOverlapsBlock"
+  ],
+  "initialPages": [
+    {
+      "pageId": "componentes",
+      "issues": [],
+      "missingIds": []
+    },
+    {
+      "pageId": "desarrollo",
+      "issues": [],
+      "missingIds": []
+    },
+    {
+      "pageId": "autoridad",
+      "issues": [],
+      "missingIds": []
+    },
+    {
+      "pageId": "evolucion",
+      "issues": [],
+      "missingIds": []
+    }
+  ],
+  "lastChange": {
+    "pageId": "autoridad",
+    "itemId": "autoridad-nota",
+    "validators": [
+      "blockOverlap",
+      "textOverflow",
+      "textContrast",
+      "lineTextOverlapsBlock"
+    ],
+    "validation": {
+      "issues": [],
+      "missingIds": []
+    }
+  },
+  "combinedIssueCount": 0
+}

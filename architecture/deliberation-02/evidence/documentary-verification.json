@@ -1,0 +1,1020 @@
+{
+  "status": "no_broken_checked_links",
+  "scope": {
+    "area": "architecture/deliberation-02",
+    "markdown_files": 15,
+    "recursive": true,
+    "http_requests": 0,
+    "matrix_reaudit": false,
+    "source_files_copied": false,
+    "virtual_repository_map": {
+      "architecture/": "deliverables/architecture/",
+      "research/": "canonical/research/"
+    },
+    "canonical_tree_sha": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+  },
+  "method": "Read-only inventory of Markdown inline links, full/collapsed/shortcut reference links, link definitions and HTML links. Relative paths resolved in the virtual repository. Local Markdown fragments checked against explicit IDs and GitHub-style heading slugs including duplicate suffixes; source-tree fallback records known canonical paths. Inline/fenced code excluded. Remote URLs were not requested; available repository counterparts were checked separately.",
+  "counts": {
+    "markdown_files": 15,
+    "link_occurrences": 223,
+    "relative_link_occurrences": 134,
+    "relative_unique_repository_targets": 43,
+    "relative_fragment_occurrences": 12,
+    "relative_unique_fragment_targets": 11,
+    "defined_reference_labels": 12,
+    "full_or_collapsed_reference_uses": 62,
+    "shortcut_reference_uses": 2,
+    "remote_link_occurrences": 89,
+    "remote_unique_urls": 34,
+    "broken_paths": 0,
+    "broken_anchors": 0,
+    "undefined_reference_labels": 0,
+    "duplicate_reference_definitions": 0,
+    "pending_reference_occurrences": 3,
+    "unavailable_relative_anchor_checks": 0
+  },
+  "broken_paths": [],
+  "broken_anchors": [],
+  "undefined_reference_labels": [],
+  "duplicate_reference_definitions": [],
+  "expected_outputs": [
+    {
+      "repository_path": "architecture/deliberation-02/evidence/reading-and-review-register.json",
+      "creation_policy": "immediate_creation_expected",
+      "exists_at_check": true,
+      "references": [
+        {
+          "source": "architecture/deliberation-02/12-continuity-and-verification.md",
+          "line": 43,
+          "href": "evidence/reading-and-review-register.json"
+        }
+      ]
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence/documentary-verification.json",
+      "creation_policy": "immediate_creation_expected",
+      "exists_at_check": false,
+      "references": [
+        {
+          "source": "architecture/deliberation-02/12-continuity-and-verification.md",
+          "line": 62,
+          "href": "evidence/documentary-verification.json"
+        }
+      ]
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence/publication-receipt.json",
+      "creation_policy": "deferred_until_after_complete_content_commit",
+      "exists_at_check": false,
+      "references": [
+        {
+          "source": "architecture/deliberation-02/12-continuity-and-verification.md",
+          "line": 81,
+          "href": "evidence/publication-receipt.json"
+        },
+        {
+          "source": "architecture/deliberation-02/README.md",
+          "line": 51,
+          "href": "evidence/publication-receipt.json"
+        }
+      ]
+    }
+  ],
+  "pending_references": [
+    {
+      "source": "architecture/deliberation-02/12-continuity-and-verification.md",
+      "line": 62,
+      "href": "evidence/documentary-verification.json",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/evidence/documentary-verification.json",
+      "status": "immediate_creation_expected"
+    },
+    {
+      "source": "architecture/deliberation-02/12-continuity-and-verification.md",
+      "line": 81,
+      "href": "evidence/publication-receipt.json",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/evidence/publication-receipt.json",
+      "status": "deferred_until_after_complete_content_commit"
+    },
+    {
+      "source": "architecture/deliberation-02/README.md",
+      "line": 51,
+      "href": "evidence/publication-receipt.json",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/evidence/publication-receipt.json",
+      "status": "deferred_until_after_complete_content_commit"
+    }
+  ],
+  "relative_fragment_checks": [
+    {
+      "source": "architecture/deliberation-02/01-strategic-decision-and-critical-evaluation.md",
+      "line": 28,
+      "href": "../collection/03-recommendation-and-specializations.md#5-la-frontera-contractual-que-la-arquitectura-debe-reconocer",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/collection/03-recommendation-and-specializations.md",
+      "fragment": "5-la-frontera-contractual-que-la-arquitectura-debe-reconocer",
+      "status": "valid"
+    },
+    {
+      "source": "architecture/deliberation-02/07-conceptual-exercises.md",
+      "line": 67,
+      "href": "05-intellectual-constitution-and-knowledge.md#61-un-intervalo-artístico-descubre-una-forma-de-correspondencia",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+      "fragment": "61-un-intervalo-artístico-descubre-una-forma-de-correspondencia",
+      "status": "valid"
+    },
+    {
+      "source": "architecture/deliberation-02/07-conceptual-exercises.md",
+      "line": 97,
+      "href": "05-intellectual-constitution-and-knowledge.md#62-una-representación-descubre-la-interacción-de-conservar-una-pregunta",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+      "fragment": "62-una-representación-descubre-la-interacción-de-conservar-una-pregunta",
+      "status": "valid"
+    },
+    {
+      "source": "architecture/deliberation-02/07-conceptual-exercises.md",
+      "line": 173,
+      "href": "../collection/06-conceptual-simulations.md#6-una-consulta-sencilla-de-horarios-y-procedencia",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/collection/06-conceptual-simulations.md",
+      "fragment": "6-una-consulta-sencilla-de-horarios-y-procedencia",
+      "status": "valid"
+    },
+    {
+      "source": "architecture/deliberation-02/07-conceptual-exercises.md",
+      "line": 197,
+      "href": "05-intellectual-constitution-and-knowledge.md#64-una-intervención-artística-parcial-que-debe-poder-terminar-en-arte",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+      "fragment": "64-una-intervención-artística-parcial-que-debe-poder-terminar-en-arte",
+      "status": "valid"
+    },
+    {
+      "source": "architecture/deliberation-02/07-conceptual-exercises.md",
+      "line": 225,
+      "href": "05-intellectual-constitution-and-knowledge.md#63-recuperar-una-concepción-abierta-sin-convertir-lo-ausente-en-una-decisión",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+      "fragment": "63-recuperar-una-concepción-abierta-sin-convertir-lo-ausente-en-una-decisión",
+      "status": "valid"
+    },
+    {
+      "source": "architecture/deliberation-02/09-decisions-changes-risks-and-validation.md",
+      "line": 109,
+      "href": "10-technical-feasibility-and-critical-challenge.md#11-programa-adicional-de-validación-futura--no-ejecutar",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md",
+      "fragment": "11-programa-adicional-de-validación-futura--no-ejecutar",
+      "status": "valid"
+    },
+    {
+      "source": "architecture/deliberation-02/11-owner-report.md",
+      "line": 70,
+      "href": "07-conceptual-exercises.md#3-una-representación-hace-nacer-una-interacción",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/07-conceptual-exercises.md",
+      "fragment": "3-una-representación-hace-nacer-una-interacción",
+      "status": "valid"
+    },
+    {
+      "source": "architecture/deliberation-02/11-owner-report.md",
+      "line": 128,
+      "href": "10-technical-feasibility-and-critical-challenge.md#9-qué-permite-realmente-el-formato-y-qué-tiene-que-hacer-el-entorno",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md",
+      "fragment": "9-qué-permite-realmente-el-formato-y-qué-tiene-que-hacer-el-entorno",
+      "status": "valid"
+    },
+    {
+      "source": "architecture/deliberation-02/12-continuity-and-verification.md",
+      "line": 13,
+      "href": "09-decisions-changes-risks-and-validation.md#5-qué-merece-decisión-ahora",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/09-decisions-changes-risks-and-validation.md",
+      "fragment": "5-qué-merece-decisión-ahora",
+      "status": "valid"
+    },
+    {
+      "source": "architecture/deliberation-02/12-continuity-and-verification.md",
+      "line": 27,
+      "href": "10-technical-feasibility-and-critical-challenge.md#fuentes-y-alcance",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md",
+      "fragment": "fuentes-y-alcance",
+      "status": "valid"
+    },
+    {
+      "source": "architecture/deliberation-02/README.md",
+      "line": 11,
+      "href": "09-decisions-changes-risks-and-validation.md#5-qué-merece-decisión-ahora",
+      "syntax": "inline",
+      "resolved_repository_path": "architecture/deliberation-02/09-decisions-changes-risks-and-validation.md",
+      "fragment": "5-qué-merece-decisión-ahora",
+      "status": "valid"
+    }
+  ],
+  "relative_targets": [
+    {
+      "repository_path": "architecture/collection/02-alternatives.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/collection/03-recommendation-and-specializations.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/collection/04-knowledge-architecture.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/collection/05-coordination-context-and-realization.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/collection/06-conceptual-simulations.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/collection/07-integral-correspondence.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/collection/08-decisions-risks-and-open-questions.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/collection/09-technical-feasibility-and-validation.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/collection/README.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/00-owner-mandate.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/01-strategic-decision-and-critical-evaluation.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/02-architecture-recommendation.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/03-generative-activation-and-collaboration.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/06-context-authority-and-sufficiency.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/07-conceptual-exercises.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/08-source-correspondence-delta.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/09-decisions-changes-risks-and-validation.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/11-owner-report.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/12-continuity-and-verification.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/README.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence/documentary-verification.json",
+      "status": "immediate_creation_expected"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence/initial-checkpoint.json",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence/lucid/README.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence/matrix-verification.json",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence/mid-checkpoint.json",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence/publication-receipt.json",
+      "status": "deferred_until_after_complete_content_commit"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence/reading-and-review-register.json",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "architecture/deliberation-02/evidence/source-correspondence-delta.json",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "research/piece-08/35-intellectual-enrichments.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "research/piece-08/consolidated/creative/atlas-materiales.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "research/piece-08/consolidated/creative/tiempo-memoria.md",
+      "status": "available_local"
+    },
+    {
+      "repository_path": "research/piece-08/consolidated/creative/transformacion-funcional.md",
+      "status": "available_local"
+    }
+  ],
+  "reference_definitions": [
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 212,
+      "label": "P01",
+      "href": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-01/11-p01-operational-closure.md",
+      "uses": 6,
+      "status": "remote_http_not_tested"
+    },
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 213,
+      "label": "P02",
+      "href": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-02/06-p02-operational-closure.md",
+      "uses": 9,
+      "status": "remote_http_not_tested"
+    },
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 214,
+      "label": "P03",
+      "href": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-03/06-p03-operational-closure.md",
+      "uses": 5,
+      "status": "remote_http_not_tested"
+    },
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 215,
+      "label": "P04",
+      "href": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-04/06-p04-operational-closure.md",
+      "uses": 7,
+      "status": "remote_http_not_tested"
+    },
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 216,
+      "label": "P05",
+      "href": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-05/06-p05-operational-closure.md",
+      "uses": 7,
+      "status": "remote_http_not_tested"
+    },
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 217,
+      "label": "P06",
+      "href": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-06/06-p06-operational-closure.md",
+      "uses": 7,
+      "status": "remote_http_not_tested"
+    },
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 218,
+      "label": "P07",
+      "href": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-07/06-p07-operational-closure.md",
+      "uses": 12,
+      "status": "remote_http_not_tested"
+    },
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 219,
+      "label": "ACCION",
+      "href": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09",
+      "uses": 2,
+      "status": "remote_http_not_tested"
+    },
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 220,
+      "label": "REP",
+      "href": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20",
+      "uses": 3,
+      "status": "remote_http_not_tested"
+    },
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 221,
+      "label": "OPER",
+      "href": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25",
+      "uses": 2,
+      "status": "remote_http_not_tested"
+    },
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 222,
+      "label": "LENG",
+      "href": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06",
+      "uses": 2,
+      "status": "remote_http_not_tested"
+    },
+    {
+      "source": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "line": 224,
+      "label": "M",
+      "href": "00-owner-mandate.md",
+      "uses": 2,
+      "resolved_repository_path": "architecture/deliberation-02/00-owner-mandate.md",
+      "status": "available_local"
+    }
+  ],
+  "remote_urls_not_probed": [
+    {
+      "url": "https://agentskills.io/client-implementation/adding-skills-support",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      ]
+    },
+    {
+      "url": "https://code.claude.com/docs/en/skills",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/plugins/build/skills",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      ]
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/2456aeaf9ad510a1191705b81be34895a52e7a79/architecture/collection/evidence/knowledge-correspondence.json",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/08-source-correspondence-delta.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "architecture/collection/evidence/knowledge-correspondence.json",
+        "exists": true,
+        "version_in_url": "2456aeaf9ad510a1191705b81be34895a52e7a79",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-01/11-p01-operational-closure.md",
+      "occurrences": 6,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-01/11-p01-operational-closure.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-02/06-p02-operational-closure.md",
+      "occurrences": 9,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-02/06-p02-operational-closure.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-03/06-p03-operational-closure.md",
+      "occurrences": 5,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-03/06-p03-operational-closure.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-04/06-p04-operational-closure.md",
+      "occurrences": 7,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-04/06-p04-operational-closure.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-05/06-p05-operational-closure.md",
+      "occurrences": 7,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-05/06-p05-operational-closure.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-06/06-p06-operational-closure.md",
+      "occurrences": 7,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-06/06-p06-operational-closure.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-07/06-p07-operational-closure.md",
+      "occurrences": 12,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-07/06-p07-operational-closure.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/35-intellectual-enrichments.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09",
+      "occurrences": 2,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true,
+        "fragment": "ce-f09",
+        "fragment_status": "valid"
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/atlas-materiales.md",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/consolidated/creative/atlas-materiales.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06",
+      "occurrences": 2,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true,
+        "fragment": "ce-a06",
+        "fragment_status": "valid"
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/observacion-transformacion.md",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25",
+      "occurrences": 2,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true,
+        "fragment": "ce-f25",
+        "fragment_status": "valid"
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20",
+      "occurrences": 3,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+        "exists": true,
+        "version_in_url": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "not_a_remote_version_verification": true,
+        "fragment": "ce-f20",
+        "fragment_status": "valid"
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/commit/22466f6c5ec03345c2996d4ed5275b2adf15bfa5",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/12-continuity-and-verification.md"
+      ]
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/commit/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "occurrences": 2,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+        "architecture/deliberation-02/README.md"
+      ]
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/commit/72be45d56710e0ebcfddad4d38669c5a940e0848",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/12-continuity-and-verification.md"
+      ]
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/2456aeaf9ad510a1191705b81be34895a52e7a79/architecture/collection",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "architecture/collection",
+        "exists": true,
+        "version_in_url": "2456aeaf9ad510a1191705b81be34895a52e7a79",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/b8f17d5f0e37b09c7f094faf6b64a15e0883c0f1/architecture/collection",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/README.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "architecture/collection",
+        "exists": true,
+        "version_in_url": "b8f17d5f0e37b09c7f094faf6b64a15e0883c0f1",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/b8f17d5f0e37b09c7f094faf6b64a15e0883c0f1/architecture/collection/evidence/lucid",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/evidence/lucid/README.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "architecture/collection/evidence/lucid",
+        "exists": true,
+        "version_in_url": "b8f17d5f0e37b09c7f094faf6b64a15e0883c0f1",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/architecture/deliberation-02",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/evidence/lucid/README.md"
+      ],
+      "local_counterpart": {
+        "repository_path": "architecture/deliberation-02",
+        "exists": true,
+        "version_in_url": "main",
+        "not_a_remote_version_verification": true
+      }
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/build-skills",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      ]
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/customization/overview",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      ]
+    },
+    {
+      "url": "https://lucid.app/lucidchart/55e656ab-72ff-4467-8c53-255fa59fc076/edit",
+      "occurrences": 4,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/11-owner-report.md",
+        "architecture/deliberation-02/12-continuity-and-verification.md",
+        "architecture/deliberation-02/README.md"
+      ]
+    },
+    {
+      "url": "https://lucid.app/lucidchart/55e656ab-72ff-4467-8c53-255fa59fc076/edit?referringApp=chatgpt",
+      "occurrences": 1,
+      "status": "remote_not_probed",
+      "occurrence_sources": [
+        "architecture/deliberation-02/evidence/lucid/README.md"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "architecture/deliberation-02/00-owner-mandate.md",
+      "sha256": "c6fcf9bbb12a5b61cddc564eea312718088ca9da4dacb8becdba18c674b072cf",
+      "link_occurrences": 0,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/01-strategic-decision-and-critical-evaluation.md",
+      "sha256": "9b194ef8738a141fc926cbeaf1d46412a9ee6215aff3e88c5d0c67ddeab45406",
+      "link_occurrences": 6,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/02-architecture-recommendation.md",
+      "sha256": "38ddec346905e2f1a433be766b00dcf844334b78b95951a944a51579275ca228",
+      "link_occurrences": 5,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/03-generative-activation-and-collaboration.md",
+      "sha256": "93349ca98fe983718b730a84a1f9507b4aff47f078bf6e89e08e9178650647cd",
+      "link_occurrences": 9,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "sha256": "8e9ef8ba45f33388e743b073bc23a138cc83513c242906d068d133bfb2071e60",
+      "link_occurrences": 66,
+      "reference_definitions": 12
+    },
+    {
+      "path": "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+      "sha256": "bce34e7b7b6fcd6ebdda0b71dc545762417bfe1231de4aeeeeb95559c34ebbad",
+      "link_occurrences": 11,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/06-context-authority-and-sufficiency.md",
+      "sha256": "e0690611b556ea9b13e6de03499ae70d73b6fab70f71631d8c9281e83a2f37b8",
+      "link_occurrences": 4,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/07-conceptual-exercises.md",
+      "sha256": "5698d02345ac77de607f7797c33f14fc4433098d4241ddcc96558ec5f1cb65ae",
+      "link_occurrences": 24,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/08-source-correspondence-delta.md",
+      "sha256": "b3f7713dcce358a1b78bdba6c4d6abd322b18a791adbcd6eae8d2ffcc48e26d3",
+      "link_occurrences": 6,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/09-decisions-changes-risks-and-validation.md",
+      "sha256": "cb5efa33851a9b53904b037a993149dcdcdfdf9afbb17b9c458899fb73f08e07",
+      "link_occurrences": 4,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md",
+      "sha256": "c2639d63eb0d7bbfeb39d0e7bd29d8636a30fc1055843a17f178004b3bc194ce",
+      "link_occurrences": 19,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/11-owner-report.md",
+      "sha256": "5b83cc6fd0a5d42c6f64fab97e27e26b6c808f433510ebcf91c0b557b8667b0b",
+      "link_occurrences": 18,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/12-continuity-and-verification.md",
+      "sha256": "74f28488f67bb513c30cfd4a15b384a0c8b42f3ad922ba6411a22d2832944fdb",
+      "link_occurrences": 15,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/README.md",
+      "sha256": "fc747773f5d806bf6ccf1ad66e16c07cf9ecf828736e976737b66ace83f5cde7",
+      "link_occurrences": 29,
+      "reference_definitions": 0
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/README.md",
+      "sha256": "c71329a50566141195ff9e4286f9a00981d9a970b8fd3c53795b7fa8365138e8",
+      "link_occurrences": 7,
+      "reference_definitions": 0
+    }
+  ],
+  "files_changed_during_check": [],
+  "limits": [
+    "No HTTP availability, permissions, redirects or remote fragment rendering was verified.",
+    "A known source-tree path without local content can establish path existence but cannot establish fragment validity.",
+    "Expected immediate outputs and the deferred publication receipt are identified separately and are not represented as already created or verified.",
+    "This check does not revalidate factual content, matrices, publication commits or live Lucid documents."
+  ]
+}

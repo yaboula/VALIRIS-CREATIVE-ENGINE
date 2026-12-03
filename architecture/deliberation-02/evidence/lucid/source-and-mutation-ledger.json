@@ -1,0 +1,83 @@
+{
+  "mapDocumentId": "55e656ab-72ff-4467-8c53-255fa59fc076",
+  "observedRevision": 98,
+  "recordedAtUtc": "2026-12-03T07:59:29.278395+00:00",
+  "sourceFiles": [
+    {
+      "path": "upload/Texto pegado(5).txt",
+      "sha256": "c6fcf9bbb12a5b61cddc564eea312718088ca9da4dacb8becdba18c674b072cf",
+      "bytes": 30252,
+      "use": "Mandato íntegro; Modelo 4 aprobado como dirección (§2), nueva representación autorizada (§21), límites de implementación/validación (§22)."
+    },
+    {
+      "path": "deliverables/architecture/deliberation-02/01-strategic-decision-and-critical-evaluation.md",
+      "sha256": "9b194ef8738a141fc926cbeaf1d46412a9ee6215aff3e88c5d0c67ddeab45406",
+      "bytes": 13638,
+      "use": "Lectura íntegra y crítica; distinción entre dirección aprobada y precisiones propuestas."
+    },
+    {
+      "path": "deliverables/architecture/deliberation-02/02-architecture-recommendation.md",
+      "sha256": "38ddec346905e2f1a433be766b00dcf844334b78b95951a944a51579275ca228",
+      "bytes": 15984,
+      "use": "Lectura íntegra y crítica; componentes, responsabilidad/foco/carga, patrimonio, contexto, orientación visible y continuidad."
+    },
+    {
+      "path": "deliverables/architecture/deliberation-02/03-generative-activation-and-collaboration.md",
+      "sha256": "93349ca98fe983718b730a84a1f9507b4aff47f078bf6e89e08e9178650647cd",
+      "bytes": 16302,
+      "use": "Lectura íntegra y crítica; posibilidad compartida, transformación recíproca, activación generadora y ejemplo del campo de frases."
+    },
+    {
+      "path": "work/round2/model4-challenge-and-feasibility.md",
+      "sha256": "235dfa3ba5656dda26fa8d2e630271520c804c63752bb8f1d1518541fde668be",
+      "bytes": 42413,
+      "use": "Informe crítico propio; tres contracasos, límites del host, autoridad, suficiencia y pruebas futuras no ejecutadas; integrado por raíz en documento 10."
+    }
+  ],
+  "conceptualStatus": {
+    "approved": "Modelo 4 como dirección estratégica. Cualquier origen; sin secuencia universal ni participación simultánea obligatoria.",
+    "proposed": "Precisiones de arquitectura, orientación expuesta, contexto y suficiencia; no se atribuye eficacia creativa demostrada.",
+    "illustrations": "Dos ejercicios conceptuales, no pruebas empíricas ni prototipos de producto."
+  },
+  "operations": {
+    "newDocumentCreations": 1,
+    "newDocumentContentEditsAfterCreation": [
+      {
+        "pageId": "autoridad",
+        "itemId": "autoridad-nota",
+        "from": "La arquitectura reduce riesgos",
+        "to": "La arquitectura busca reducir riesgos",
+        "reason": "Evitar afirmar eficacia demostrada.",
+        "result": "final-note-and-validation.json"
+      }
+    ],
+    "previousMapEditOperations": 0,
+    "generalMapEditOperations": 0,
+    "atlasMapEditOperations": 0,
+    "permissionChanges": 0,
+    "externalComments": 0,
+    "clickNavigationTests": 0,
+    "experimentalArchitectureValidations": 0,
+    "skillsBuiltOrInstalled": 0
+  },
+  "previousMap": {
+    "documentId": "1938d0af-3d3b-4fec-a331-9a5df4ecfdea",
+    "historicallyRecordedRevision": 112,
+    "currentlyObservedRevision": 229,
+    "currentlyReportedLastModified": "2026-12-02T20:12:49Z",
+    "baselineCommit": "b8f17d5f0e37b09c7f094faf6b64a15e0883c0f1",
+    "fixedEvidenceUrl": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/b8f17d5f0e37b09c7f094faf6b64a15e0883c0f1/architecture/collection/evidence/lucid",
+    "interpretation": "La revisión 112 identifica la evidencia histórica preservada; 229 es la observación actual del servicio. No se infiere la causa de la diferencia ni se certifica una revisión remota estable."
+  },
+  "visualReview": {
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "method": "Inspección de los PNG exportados mediante la herramienta Lucid; página 3 reinspeccionada después del único ajuste de texto.",
+    "observed": "Texto legible, contraste suficiente a la escala de revisión, sin recortes ni solapamientos visibles.",
+    "limitations": "Sin interacción con el editor, sin prueba de clics, de vista móvil ni de comportamiento para otros usuarios. No certifica H05."
+  }
+}

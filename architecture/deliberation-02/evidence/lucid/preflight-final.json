@@ -1,0 +1,10 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"error_count\": 0,\n  \"warning_count\": 0,\n  \"summary\": \"Showing 0 error(s) and 0 warning(s).\",\n  \"findings\": [],\n  \"truncated\": false,\n  \"skipped_checks\": [],\n  \"finding_limit\": 100,\n  \"pairwise_comparison_limit\": 50000,\n  \"pairwise_comparisons\": 653,\n  \"payload_diagnostics\": {\n    \"submitted_json_bytes\": 42361,\n    \"document_json_bytes\": 42361,\n    \"document_json_limit_bytes_exclusive\": 2097152,\n    \"inline_image_count\": 0,\n    \"inline_image_url_bytes\": 0,\n    \"largest_inline_image_url_bytes\": 0\n  }\n}"
+    }
+  ],
+  "structuredContent": null,
+  "isError": false
+}
