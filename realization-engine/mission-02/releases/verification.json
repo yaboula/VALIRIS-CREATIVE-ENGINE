@@ -1,0 +1,419 @@
+{
+  "status": "PASS",
+  "kind": "final-portable-archive-verification",
+  "started_at": "2026-12-03T17:17:08.160578+00:00",
+  "source_root": "/workspace/scratch/241672c755b4/valiris",
+  "temporary_root": "/tmp/valiris-final-distribution-7sn827v4",
+  "workspace": "/tmp/valiris-final-distribution-7sn827v4/workspace",
+  "extracted_root": "/tmp/valiris-final-distribution-7sn827v4/extracted",
+  "commands": [
+    {
+      "label": "build-final",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/build.py",
+        "--out",
+        "/tmp/valiris-final-distribution-7sn827v4/workspace",
+        "--zip",
+        "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip"
+      ],
+      "cwd": "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02",
+      "exit_code": 0
+    },
+    {
+      "label": "verify-extracted-before",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/verify_distribution.py",
+        "."
+      ],
+      "cwd": "/tmp/valiris-final-distribution-7sn827v4/extracted",
+      "exit_code": 0
+    },
+    {
+      "label": "materialize-original-main-trace",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/materialize_archive.py",
+        "realization-engine/mission-02/evidence/claros/main-journey-trace.parts.json"
+      ],
+      "cwd": "/tmp/valiris-final-distribution-7sn827v4/extracted",
+      "exit_code": 0
+    },
+    {
+      "label": "verify-extracted-after",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/verify_distribution.py",
+        "."
+      ],
+      "cwd": "/tmp/valiris-final-distribution-7sn827v4/extracted",
+      "exit_code": 0
+    },
+    {
+      "label": "validate-extracted-structure",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/validate.py",
+        "--no-preservation"
+      ],
+      "cwd": "/tmp/valiris-final-distribution-7sn827v4/extracted",
+      "exit_code": 0
+    }
+  ],
+  "no_application_runtime_rerun": true,
+  "remote_uploads_by_this_run": false,
+  "source_head_before_build": "ed2ca36ffb225669de9ad55ddbb179bab7571b61",
+  "build": {
+    "output": "/tmp/valiris-final-distribution-7sn827v4/workspace",
+    "files": 827,
+    "native_entries": 5,
+    "protected_heritage_files": 279,
+    "historical_files_copied": 440,
+    "bytes": 97730486,
+    "verification": {
+      "status": "PASS",
+      "hashed_files": 827,
+      "protected_heritage_files": 279,
+      "native_entries": 5,
+      "checked_markdown_files": 323,
+      "checked_markdown_links": 3348,
+      "checked_discovery_links": 166,
+      "errors": [],
+      "materialized_archives": [
+        {
+          "bytes": 13935194,
+          "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+          "parts_verified": 2,
+          "manifest": "evidence/claros/main-journey-trace.parts.json",
+          "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+          "output": "evidence/claros/main-journey-trace.zip",
+          "output_present": false,
+          "parts": [
+            {
+              "path": "evidence/claros/main-journey-trace.zip.part-01",
+              "bytes": 8388608,
+              "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+            },
+            {
+              "path": "evidence/claros/main-journey-trace.zip.part-02",
+              "bytes": 5546586,
+              "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+            }
+          ]
+        }
+      ],
+      "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+      "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+      "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+    },
+    "archive": "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip",
+    "archive_sha256": "681c361590591d786b89bc17b73041e7206bc5b0dac7cada3452b6fe219e7217"
+  },
+  "zip_crc": "all members passed",
+  "integrity_before_materialization": {
+    "status": "PASS",
+    "hashed_files": 827,
+    "protected_heritage_files": 279,
+    "native_entries": 5,
+    "checked_markdown_files": 323,
+    "checked_markdown_links": 3348,
+    "checked_discovery_links": 166,
+    "errors": [],
+    "materialized_archives": [
+      {
+        "bytes": 13935194,
+        "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+        "parts_verified": 2,
+        "manifest": "evidence/claros/main-journey-trace.parts.json",
+        "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+        "output": "evidence/claros/main-journey-trace.zip",
+        "output_present": false,
+        "parts": [
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-01",
+            "bytes": 8388608,
+            "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+          },
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-02",
+            "bytes": 5546586,
+            "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+          }
+        ]
+      }
+    ],
+    "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+    "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+    "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+  },
+  "original_trace_materialization": {
+    "status": "created",
+    "output": "evidence/claros/main-journey-trace.zip",
+    "bytes": 13935194,
+    "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+    "parts_verified": 2,
+    "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+    "network_used": false
+  },
+  "integrity_after_materialization": {
+    "status": "PASS",
+    "hashed_files": 827,
+    "protected_heritage_files": 279,
+    "native_entries": 5,
+    "checked_markdown_files": 323,
+    "checked_markdown_links": 3348,
+    "checked_discovery_links": 166,
+    "errors": [],
+    "materialized_archives": [
+      {
+        "bytes": 13935194,
+        "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+        "parts_verified": 2,
+        "manifest": "evidence/claros/main-journey-trace.parts.json",
+        "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+        "output": "evidence/claros/main-journey-trace.zip",
+        "output_present": true,
+        "parts": [
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-01",
+            "bytes": 8388608,
+            "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+          },
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-02",
+            "bytes": 5546586,
+            "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+          }
+        ]
+      }
+    ],
+    "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+    "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+    "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+  },
+  "structure": {
+    "status": "PASS",
+    "counts": {
+      "skills": 5,
+      "local_links": 448,
+      "protected_files": 0,
+      "heritage_units": 42
+    },
+    "errors": [],
+    "scope": "Authored metadata, resource paths, anchors, correspondence destinations and byte/mode preservation. Does not assess artistic excellence, runtime behaviour or human accessibility."
+  },
+  "original_source_archive_unchanged": true,
+  "final_archive_parts_verification": {
+    "bytes": 72955869,
+    "sha256": "681c361590591d786b89bc17b73041e7206bc5b0dac7cada3452b6fe219e7217",
+    "parts_verified": 9,
+    "manifest": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.parts.json",
+    "manifest_sha256": "ef49621db0b08750a2ea1409fee71921e850d89fed085d1c4725c86f5159184a",
+    "output": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip",
+    "output_present": true,
+    "parts": [
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-01",
+        "bytes": 8388608,
+        "sha256": "7845e74655a9e1b863406ad9412d37ed7218a0bae7fdeac6148232deb4844998",
+        "git_blob": "a5c223453f11e39726f54208eccdb06e2a2aea78"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-02",
+        "bytes": 8388608,
+        "sha256": "7f8db276a1816ac699c64606cb81dab462b067376676665b31f22ffb0e830263",
+        "git_blob": "b95e11bfdb593371c37cef48d6bad806d9acd344"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-03",
+        "bytes": 8388608,
+        "sha256": "08516fd49abac66d39928d8f7aa970e8ab3896f254b6a4cec982a4683324a92d",
+        "git_blob": "84b68ab1f72ff10fe1700e8ac1c28b5f1e84fccc"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-04",
+        "bytes": 8388608,
+        "sha256": "090c67c1136bcfae5f142e780697ce8a2e0d0fbe412fd0c6df33dc85322ac030",
+        "git_blob": "0e92cbc11570b10e66c3520555610da3e9e4d6e7"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-05",
+        "bytes": 8388608,
+        "sha256": "e4a3c78250dc88da97f822890a11ef42df68ca00789baddd3cdd69ba536923eb",
+        "git_blob": "ebf0aa8b480bae3ad3e65f84f13f52101651a0d4"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-06",
+        "bytes": 8388608,
+        "sha256": "5cff2cd948061ed3ce79e36e7e57f0954aa09ae4282246c7c16a49c7f5d9ee59",
+        "git_blob": "985130326e54d9c6e3785518b8cd71becd0bea6e"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-07",
+        "bytes": 8388608,
+        "sha256": "346802e21439ee3d5f482675ecfd18565a2bc3730c130ce41210e844e3f93b80",
+        "git_blob": "894e7eba2338c7cdd8a0fc728a03299b2b55b4d4"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-08",
+        "bytes": 8388608,
+        "sha256": "8f67f59d50b374daebb79424a6d111232ae6cec3eb2ec1d8feaae6969a2b061a",
+        "git_blob": "dcb0e262d3f92878d5b1d61485965547a8b20bd0"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-09",
+        "bytes": 5847005,
+        "sha256": "570b656a5b90cf198bbf6641201f93b753b8582c19459f80aac1fe43db9ff181",
+        "git_blob": "925d22ea76336f31dab887ecc7f33d593976bd84"
+      }
+    ]
+  },
+  "archive": {
+    "path": "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip",
+    "bytes": 72955869,
+    "sha256": "681c361590591d786b89bc17b73041e7206bc5b0dac7cada3452b6fe219e7217",
+    "parts_index": "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/releases/VALIRIS_Realization_Engine_0.1.0_rc1.parts.json",
+    "parts_index_sha256": "ef49621db0b08750a2ea1409fee71921e850d89fed085d1c4725c86f5159184a",
+    "parts": [
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-01",
+        "bytes": 8388608,
+        "sha256": "7845e74655a9e1b863406ad9412d37ed7218a0bae7fdeac6148232deb4844998",
+        "git_blob": "a5c223453f11e39726f54208eccdb06e2a2aea78"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-02",
+        "bytes": 8388608,
+        "sha256": "7f8db276a1816ac699c64606cb81dab462b067376676665b31f22ffb0e830263",
+        "git_blob": "b95e11bfdb593371c37cef48d6bad806d9acd344"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-03",
+        "bytes": 8388608,
+        "sha256": "08516fd49abac66d39928d8f7aa970e8ab3896f254b6a4cec982a4683324a92d",
+        "git_blob": "84b68ab1f72ff10fe1700e8ac1c28b5f1e84fccc"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-04",
+        "bytes": 8388608,
+        "sha256": "090c67c1136bcfae5f142e780697ce8a2e0d0fbe412fd0c6df33dc85322ac030",
+        "git_blob": "0e92cbc11570b10e66c3520555610da3e9e4d6e7"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-05",
+        "bytes": 8388608,
+        "sha256": "e4a3c78250dc88da97f822890a11ef42df68ca00789baddd3cdd69ba536923eb",
+        "git_blob": "ebf0aa8b480bae3ad3e65f84f13f52101651a0d4"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-06",
+        "bytes": 8388608,
+        "sha256": "5cff2cd948061ed3ce79e36e7e57f0954aa09ae4282246c7c16a49c7f5d9ee59",
+        "git_blob": "985130326e54d9c6e3785518b8cd71becd0bea6e"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-07",
+        "bytes": 8388608,
+        "sha256": "346802e21439ee3d5f482675ecfd18565a2bc3730c130ce41210e844e3f93b80",
+        "git_blob": "894e7eba2338c7cdd8a0fc728a03299b2b55b4d4"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-08",
+        "bytes": 8388608,
+        "sha256": "8f67f59d50b374daebb79424a6d111232ae6cec3eb2ec1d8feaae6969a2b061a",
+        "git_blob": "dcb0e262d3f92878d5b1d61485965547a8b20bd0"
+      },
+      {
+        "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-09",
+        "bytes": 5847005,
+        "sha256": "570b656a5b90cf198bbf6641201f93b753b8582c19459f80aac1fe43db9ff181",
+        "git_blob": "925d22ea76336f31dab887ecc7f33d593976bd84"
+      }
+    ]
+  },
+  "distribution_manifest_sha256": "8547d9387d3e0de0ad1b31ee53416b0a8d272252d0e60169fe65d11378f3c848",
+  "source_manifest": {
+    "name": "VALIRIS Realization Engine",
+    "version": "0.1.0-rc.1",
+    "status": "audit-candidate",
+    "base_commit": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+    "canonical_realization_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+    "branch": "realization/mission-02",
+    "orientation": "shared/orientation.md",
+    "continuity": "shared/continuity.md",
+    "heritage": "shared/heritage-index.md",
+    "specializations": [
+      {
+        "name": "valiris-realizacion-visual",
+        "path": "skills/valiris-realizacion-visual",
+        "craft": "Realización visual y material"
+      },
+      {
+        "name": "valiris-interaccion-acceso",
+        "path": "skills/valiris-interaccion-acceso",
+        "craft": "Interacción y acceso"
+      },
+      {
+        "name": "valiris-movimiento-medios",
+        "path": "skills/valiris-movimiento-medios",
+        "craft": "Movimiento y medios temporales"
+      },
+      {
+        "name": "valiris-ingenieria-realizacion",
+        "path": "skills/valiris-ingenieria-realizacion",
+        "craft": "Ingeniería de realización"
+      },
+      {
+        "name": "valiris-diagnostico-perfeccionamiento",
+        "path": "skills/valiris-diagnostico-perfeccionamiento",
+        "craft": "Diagnóstico y perfeccionamiento"
+      }
+    ],
+    "execution_model": "active-agent-continuity",
+    "universal_sequence": false,
+    "personal_installation": false,
+    "runtime_dependencies_are_capabilities_not_skill_powers": true,
+    "distribution": "Complete portable workspace with generated native discovery copies; individual folders alone are not self-contained.",
+    "materialized_archives": [
+      "evidence/claros/main-journey-trace.parts.json"
+    ],
+    "distribution_policy": {
+      "protected_baseline_packages": [
+        "research/piece-08/",
+        "realization-engine/"
+      ],
+      "baseline": "evidence/source-baseline.json",
+      "complete_markdown_closure": true,
+      "preserve_evidence_logs": true,
+      "exclude": [
+        "dist/",
+        "releases/",
+        "node_modules/",
+        "__pycache__/",
+        ".pytest_cache/",
+        "npm-debug.log*"
+      ],
+      "verify_integrity_and_resources": "scripts/verify_distribution.py",
+      "validate_structure_separately": "scripts/validate.py --no-preservation",
+      "extraction": "Open the complete package outside the original repository so its Creative ancestor orientation is not inherited."
+    }
+  },
+  "publication_receipts_in_package": [
+    "publication-transport.json",
+    "publication-05.json",
+    "publication-04.json",
+    "publication-03.json",
+    "publication-02.json",
+    "publication-01.json"
+  ],
+  "source_head_after_build": "ed2ca36ffb225669de9ad55ddbb179bab7571b61",
+  "completed_at": "2026-12-03T17:17:15.872861+00:00",
+  "receipt_logs_sha256": {
+    "validate-extracted-structure.log": "36c09b52d89a5e24dbd754f97bde45392f2ac5dd85949daa1f0f68715ed4113f",
+    "verify-extracted-after.log": "5c1b655be067d62afb170e8b26de17d9a9aa762c9b47fb3f9f5d0f5f50edf641",
+    "build-final.log": "604987cbae51a099bec19d954879ed53720e1eb68e4f43eb9bee181e403c9b94",
+    "materialize-original-main-trace.log": "8254233910eda0b52f5e88f9f956f5b47369caace9643e68d9a70a19b945371a",
+    "verify-extracted-before.log": "6f33e1a207aa9ca3629f9979ffe95592bd04140a8e04c2bc8b7611ae485ed4cf"
+  }
+}

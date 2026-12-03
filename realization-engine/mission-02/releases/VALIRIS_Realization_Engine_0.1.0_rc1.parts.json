@@ -1,0 +1,74 @@
+{
+  "format": "valiris-archive-parts-v1",
+  "output": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip",
+  "bytes": 72955869,
+  "sha256": "681c361590591d786b89bc17b73041e7206bc5b0dac7cada3452b6fe219e7217",
+  "parts": [
+    {
+      "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-01",
+      "bytes": 8388608,
+      "sha256": "7845e74655a9e1b863406ad9412d37ed7218a0bae7fdeac6148232deb4844998",
+      "git_blob": "a5c223453f11e39726f54208eccdb06e2a2aea78"
+    },
+    {
+      "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-02",
+      "bytes": 8388608,
+      "sha256": "7f8db276a1816ac699c64606cb81dab462b067376676665b31f22ffb0e830263",
+      "git_blob": "b95e11bfdb593371c37cef48d6bad806d9acd344"
+    },
+    {
+      "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-03",
+      "bytes": 8388608,
+      "sha256": "08516fd49abac66d39928d8f7aa970e8ab3896f254b6a4cec982a4683324a92d",
+      "git_blob": "84b68ab1f72ff10fe1700e8ac1c28b5f1e84fccc"
+    },
+    {
+      "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-04",
+      "bytes": 8388608,
+      "sha256": "090c67c1136bcfae5f142e780697ce8a2e0d0fbe412fd0c6df33dc85322ac030",
+      "git_blob": "0e92cbc11570b10e66c3520555610da3e9e4d6e7"
+    },
+    {
+      "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-05",
+      "bytes": 8388608,
+      "sha256": "e4a3c78250dc88da97f822890a11ef42df68ca00789baddd3cdd69ba536923eb",
+      "git_blob": "ebf0aa8b480bae3ad3e65f84f13f52101651a0d4"
+    },
+    {
+      "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-06",
+      "bytes": 8388608,
+      "sha256": "5cff2cd948061ed3ce79e36e7e57f0954aa09ae4282246c7c16a49c7f5d9ee59",
+      "git_blob": "985130326e54d9c6e3785518b8cd71becd0bea6e"
+    },
+    {
+      "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-07",
+      "bytes": 8388608,
+      "sha256": "346802e21439ee3d5f482675ecfd18565a2bc3730c130ce41210e844e3f93b80",
+      "git_blob": "894e7eba2338c7cdd8a0fc728a03299b2b55b4d4"
+    },
+    {
+      "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-08",
+      "bytes": 8388608,
+      "sha256": "8f67f59d50b374daebb79424a6d111232ae6cec3eb2ec1d8feaae6969a2b061a",
+      "git_blob": "dcb0e262d3f92878d5b1d61485965547a8b20bd0"
+    },
+    {
+      "path": "releases/VALIRIS_Realization_Engine_0.1.0_rc1.zip.part-09",
+      "bytes": 5847005,
+      "sha256": "570b656a5b90cf198bbf6641201f93b753b8582c19459f80aac1fe43db9ff181",
+      "git_blob": "925d22ea76336f31dab887ecc7f33d593976bd84"
+    }
+  ],
+  "provenance": {
+    "kind": "new-final-distribution-archive",
+    "distribution_manifest_sha256": "8547d9387d3e0de0ad1b31ee53416b0a8d272252d0e60169fe65d11378f3c848",
+    "source_git_head_at_build": "ed2ca36ffb225669de9ad55ddbb179bab7571b61"
+  },
+  "transport": {
+    "reason": "8 MiB raw parts keep each base64 payload under the observed 16 MiB GitHub connector transport limit. This is not a permission exception.",
+    "limit_bytes": 16777216,
+    "part_raw_limit_bytes": 8388608,
+    "largest_part_base64_bytes": 11184812
+  },
+  "materialize": "python3 scripts/materialize_archive.py releases/VALIRIS_Realization_Engine_0.1.0_rc1.parts.json"
+}

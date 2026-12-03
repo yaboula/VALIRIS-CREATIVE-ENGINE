@@ -73,7 +73,7 @@ La construcción produjo intervenciones sobre fenómenos ejecutados, además de 
 |---|---|
 | Módulo servido con MIME inadecuado | Se distinguió HTTP 200 de ejecución efectiva del módulo; el helper sirve `.mjs` como JavaScript y se volvió a ejecutar. |
 | Dos tipos de puntero pueden competir por el mismo gesto | Se incorporó propiedad explícita por ID y se filtraron inicio, movimiento y cierre; la regla quedó en núcleo, referencia y adaptador. |
-| Un error antiguo podía desplazar un resultado vigente | La generación acompaña también al error y se comprueba antes de presentarlo; el mecanismo tiene pruebas ejecutadas. |
+| El helper no distinguía la vigencia de errores retenidos | La generación acompaña también al error y se comprueba antes de presentarlo; el mecanismo tiene pruebas ejecutadas. La revisión no observó una interfaz sustituyendo un resultado vigente. |
 | El helper de extracción recibía un namespace de módulo | Se observó el error real, se usó la exportación ESM predeterminada y se comprobó extracción y arranque por separado. |
 | Escape restauraba PULSO, pero soltar el ratón volvía a proponer un valor | Se separó un fixture sintético de los eventos reales; la corrección conserva el origen de la pulsación para distinguir clic de regla y final de arrastre. Hay código anterior, eventos y comprobación posterior. |
 | El aumento de espaciado desbordaba PULSO y el test móvil lo ocultaba | Se comparó contra el ancho solicitado, se conservó la captura que mostraba el fallo y se reparó reflujo de título, objetivos y reproductor. |

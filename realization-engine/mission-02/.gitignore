@@ -2,6 +2,6 @@ node_modules/
 __pycache__/
 .pytest_cache/
 dist/
-releases/
+/releases/*.zip
 npm-debug.log*
 /evidence/claros/main-journey-trace.zip

@@ -1,0 +1,219 @@
+{
+  "status": "PASS",
+  "kind": "preparatory-portable-workspace-verification",
+  "started_at": "2026-12-03T17:15:12.713960+00:00",
+  "source_root": "/workspace/scratch/241672c755b4/valiris",
+  "temporary_root": "/tmp/valiris-distribution-preparatory-pzuj7r8x",
+  "workspace": "/tmp/valiris-distribution-preparatory-pzuj7r8x/workspace",
+  "portable_root": "/tmp/valiris-distribution-preparatory-pzuj7r8x/portable-root",
+  "commands": [
+    {
+      "label": "build-preparatory",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/build.py",
+        "--out",
+        "/tmp/valiris-distribution-preparatory-pzuj7r8x/workspace"
+      ],
+      "cwd": "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02",
+      "exit_code": 0
+    },
+    {
+      "label": "verify-portable-before",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/verify_distribution.py",
+        "."
+      ],
+      "cwd": "/tmp/valiris-distribution-preparatory-pzuj7r8x/portable-root",
+      "exit_code": 0
+    },
+    {
+      "label": "materialize-original-main-trace",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/materialize_archive.py",
+        "realization-engine/mission-02/evidence/claros/main-journey-trace.parts.json"
+      ],
+      "cwd": "/tmp/valiris-distribution-preparatory-pzuj7r8x/portable-root",
+      "exit_code": 0
+    },
+    {
+      "label": "verify-portable-after",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/verify_distribution.py",
+        "."
+      ],
+      "cwd": "/tmp/valiris-distribution-preparatory-pzuj7r8x/portable-root",
+      "exit_code": 0
+    },
+    {
+      "label": "validate-portable-structure",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "realization-engine/mission-02/scripts/validate.py",
+        "--no-preservation"
+      ],
+      "cwd": "/tmp/valiris-distribution-preparatory-pzuj7r8x/portable-root",
+      "exit_code": 0
+    }
+  ],
+  "no_application_runtime_rerun": true,
+  "zip_creation": "deferred; no final ZIP or parts produced",
+  "archive_extraction": "not yet performed; an independent copy of the complete built workspace is verified outside the source repository",
+  "source_head": "ed2ca36ffb225669de9ad55ddbb179bab7571b61",
+  "version": "0.1.0-rc.1",
+  "status_at_build": "audit-candidate",
+  "build": {
+    "output": "/tmp/valiris-distribution-preparatory-pzuj7r8x/workspace",
+    "files": 827,
+    "native_entries": 5,
+    "protected_heritage_files": 279,
+    "historical_files_copied": 440,
+    "bytes": 97730480,
+    "verification": {
+      "status": "PASS",
+      "hashed_files": 827,
+      "protected_heritage_files": 279,
+      "native_entries": 5,
+      "checked_markdown_files": 323,
+      "checked_markdown_links": 3348,
+      "checked_discovery_links": 166,
+      "errors": [],
+      "materialized_archives": [
+        {
+          "bytes": 13935194,
+          "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+          "parts_verified": 2,
+          "manifest": "evidence/claros/main-journey-trace.parts.json",
+          "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+          "output": "evidence/claros/main-journey-trace.zip",
+          "output_present": false,
+          "parts": [
+            {
+              "path": "evidence/claros/main-journey-trace.zip.part-01",
+              "bytes": 8388608,
+              "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+            },
+            {
+              "path": "evidence/claros/main-journey-trace.zip.part-02",
+              "bytes": 5546586,
+              "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+            }
+          ]
+        }
+      ],
+      "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+      "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+      "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+    },
+    "archive": null,
+    "archive_sha256": null
+  },
+  "integrity_before_materialization": {
+    "status": "PASS",
+    "hashed_files": 827,
+    "protected_heritage_files": 279,
+    "native_entries": 5,
+    "checked_markdown_files": 323,
+    "checked_markdown_links": 3348,
+    "checked_discovery_links": 166,
+    "errors": [],
+    "materialized_archives": [
+      {
+        "bytes": 13935194,
+        "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+        "parts_verified": 2,
+        "manifest": "evidence/claros/main-journey-trace.parts.json",
+        "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+        "output": "evidence/claros/main-journey-trace.zip",
+        "output_present": false,
+        "parts": [
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-01",
+            "bytes": 8388608,
+            "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+          },
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-02",
+            "bytes": 5546586,
+            "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+          }
+        ]
+      }
+    ],
+    "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+    "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+    "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+  },
+  "materialization": {
+    "status": "created",
+    "output": "evidence/claros/main-journey-trace.zip",
+    "bytes": 13935194,
+    "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+    "parts_verified": 2,
+    "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+    "network_used": false
+  },
+  "integrity_after_materialization": {
+    "status": "PASS",
+    "hashed_files": 827,
+    "protected_heritage_files": 279,
+    "native_entries": 5,
+    "checked_markdown_files": 323,
+    "checked_markdown_links": 3348,
+    "checked_discovery_links": 166,
+    "errors": [],
+    "materialized_archives": [
+      {
+        "bytes": 13935194,
+        "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+        "parts_verified": 2,
+        "manifest": "evidence/claros/main-journey-trace.parts.json",
+        "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+        "output": "evidence/claros/main-journey-trace.zip",
+        "output_present": true,
+        "parts": [
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-01",
+            "bytes": 8388608,
+            "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+          },
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-02",
+            "bytes": 5546586,
+            "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+          }
+        ]
+      }
+    ],
+    "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+    "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+    "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+  },
+  "structure": {
+    "status": "PASS",
+    "counts": {
+      "skills": 5,
+      "local_links": 448,
+      "protected_files": 0,
+      "heritage_units": 42
+    },
+    "errors": [],
+    "scope": "Authored metadata, resource paths, anchors, correspondence destinations and byte/mode preservation. Does not assess artistic excellence, runtime behaviour or human accessibility."
+  },
+  "source_archive_unchanged": true,
+  "distribution_manifest_sha256": "66e8aa2bcb285a7cca1e3a22ad49139deedab24a474da8a2d3248fbfcedabfcb",
+  "included_publication_05": true,
+  "materialized_zip_excluded_from_built_sources": true,
+  "included_source_bytes": 97730480,
+  "completed_at": "2026-12-03T17:15:17.454125+00:00",
+  "receipt_logs_sha256": {
+    "build-preparatory.log": "ce19d2a0c6bcd288fa9e8c0ed87913bfe57039f20fd7e48411b3a1dee1669070",
+    "verify-portable-after.log": "5c1b655be067d62afb170e8b26de17d9a9aa762c9b47fb3f9f5d0f5f50edf641",
+    "validate-portable-structure.log": "36c09b52d89a5e24dbd754f97bde45392f2ac5dd85949daa1f0f68715ed4113f",
+    "verify-portable-before.log": "6f33e1a207aa9ca3629f9979ffe95592bd04140a8e04c2bc8b7611ae485ed4cf",
+    "materialize-original-main-trace.log": "8254233910eda0b52f5e88f9f956f5b47369caace9643e68d9a70a19b945371a"
+  }
+}
