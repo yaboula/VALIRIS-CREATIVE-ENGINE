@@ -1,0 +1,706 @@
+{
+  "document": "VALIRIS — Segunda deliberación arquitectónica: recibo de publicación y verificación",
+  "date": "2026-12-03",
+  "timezone": "Europe/Madrid",
+  "status": "Contenido completo publicado y cotejado; la arquitectura particular permanece propuesta para deliberación.",
+  "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+  "area": "architecture/deliberation-02",
+  "strategic_authority": {
+    "approved": "Modelo4 como dirección estratégica de referencia",
+    "source": "architecture/deliberation-02/00-owner-mandate.md",
+    "not_approved_by_publication": "Las precisiones propuestas, las redacciones operativas definitivas, la implementación y la eficacia comparativa."
+  },
+  "canonical_source_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "prior_architecture_commit": "b8f17d5f0e37b09c7f094faf6b64a15e0883c0f1",
+  "checkpoints": {
+    "initial": "22466f6c5ec03345c2996d4ed5275b2adf15bfa5",
+    "substantive_midpoint": "72be45d56710e0ebcfddad4d38669c5a940e0848",
+    "complete_content": "3a2eb014731a193050c283e619cfb0ee540553a1"
+  },
+  "publication": {
+    "content_commit": "3a2eb014731a193050c283e619cfb0ee540553a1",
+    "content_tree": "0d25141cccb12099535a3c62c88d0a47964401c3",
+    "parent_commit": "72be45d56710e0ebcfddad4d38669c5a940e0848",
+    "content_commit_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/commit/3a2eb014731a193050c283e619cfb0ee540553a1",
+    "files_in_content": 44,
+    "text_files": 40,
+    "png_files": 4,
+    "branch_update_confirmed": true,
+    "force_used": false
+  },
+  "baseline_preservation": {
+    "tree": "0d25141cccb12099535a3c62c88d0a47964401c3",
+    "baseline": "b8f17d5f0e37b09c7f094faf6b64a15e0883c0f1",
+    "baseline_blobs": 371,
+    "total_blobs": 415,
+    "new_files": 44,
+    "changed_baseline": [],
+    "content_mismatches": [],
+    "unexpected_additions": [],
+    "truncated": false
+  },
+  "remote_text_readback": {
+    "method": "fetch_file sobre el commit de contenido fijo; igualdad literal y SHA de blob con el archivo local.",
+    "verified_files": 40,
+    "failures": 0,
+    "files": [
+      {
+        "path": "architecture/deliberation-02/00-owner-mandate.md",
+        "exact_content": true,
+        "remote_sha": "c31a8e6881fe7dedb998604c83d75518e9b2a6d7",
+        "expected_sha": "c31a8e6881fe7dedb998604c83d75518e9b2a6d7",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/01-strategic-decision-and-critical-evaluation.md",
+        "exact_content": true,
+        "remote_sha": "ab345f35333aea2b53e6b32f68a02f6cd7d52931",
+        "expected_sha": "ab345f35333aea2b53e6b32f68a02f6cd7d52931",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/02-architecture-recommendation.md",
+        "exact_content": true,
+        "remote_sha": "a6d3785383d90ac19fc64189b7a5ae2783736523",
+        "expected_sha": "a6d3785383d90ac19fc64189b7a5ae2783736523",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/03-generative-activation-and-collaboration.md",
+        "exact_content": true,
+        "remote_sha": "83eb4aeec4c101cbfaf74b501ed6eb46cadbb5c1",
+        "expected_sha": "83eb4aeec4c101cbfaf74b501ed6eb46cadbb5c1",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+        "exact_content": true,
+        "remote_sha": "1252f9a2d9b34968d7f2c8ab47d5fa5f8e929fc6",
+        "expected_sha": "1252f9a2d9b34968d7f2c8ab47d5fa5f8e929fc6",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+        "exact_content": true,
+        "remote_sha": "55f3f59d97db4a013ee09e3bc519b37c84642a16",
+        "expected_sha": "55f3f59d97db4a013ee09e3bc519b37c84642a16",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/06-context-authority-and-sufficiency.md",
+        "exact_content": true,
+        "remote_sha": "7fb3045b9d18917a0908db2e6c8d9cd18f5f5182",
+        "expected_sha": "7fb3045b9d18917a0908db2e6c8d9cd18f5f5182",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/07-conceptual-exercises.md",
+        "exact_content": true,
+        "remote_sha": "e0c6ab6294c24fd76d213ec36d3b7d703f33d040",
+        "expected_sha": "e0c6ab6294c24fd76d213ec36d3b7d703f33d040",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/08-source-correspondence-delta.md",
+        "exact_content": true,
+        "remote_sha": "6a442f7d68be6e6b40bc80325579c03c98d0e990",
+        "expected_sha": "6a442f7d68be6e6b40bc80325579c03c98d0e990",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/09-decisions-changes-risks-and-validation.md",
+        "exact_content": true,
+        "remote_sha": "5ba841e035f43950c56d376f3561879a4efb631b",
+        "expected_sha": "5ba841e035f43950c56d376f3561879a4efb631b",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md",
+        "exact_content": true,
+        "remote_sha": "101605d6199811dfafc7a44f2e431cadb5f5b26c",
+        "expected_sha": "101605d6199811dfafc7a44f2e431cadb5f5b26c",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/11-owner-report.md",
+        "exact_content": true,
+        "remote_sha": "dabd5224407f91bfdcc12da98e8092bbec36f293",
+        "expected_sha": "dabd5224407f91bfdcc12da98e8092bbec36f293",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/12-continuity-and-verification.md",
+        "exact_content": true,
+        "remote_sha": "fb584bb86002b3fbccdb4fd0a75f02ec5a2ea8a6",
+        "expected_sha": "fb584bb86002b3fbccdb4fd0a75f02ec5a2ea8a6",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/README.md",
+        "exact_content": true,
+        "remote_sha": "e730a3472aa1b646a754538758fc5b9d6ef7a175",
+        "expected_sha": "e730a3472aa1b646a754538758fc5b9d6ef7a175",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/baseline-identity.json",
+        "exact_content": true,
+        "remote_sha": "f059a0994f8b62e692c7a303c47a8666c9ea3917",
+        "expected_sha": "f059a0994f8b62e692c7a303c47a8666c9ea3917",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "exact_content": true,
+        "remote_sha": "b8f9342b1299fc0d8b1c9ac09f38dedc1c6278b6",
+        "expected_sha": "b8f9342b1299fc0d8b1c9ac09f38dedc1c6278b6",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/initial-checkpoint.json",
+        "exact_content": true,
+        "remote_sha": "3b4a874586b3578f34a5fdfb455544bd48eed8bd",
+        "expected_sha": "3b4a874586b3578f34a5fdfb455544bd48eed8bd",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/README.md",
+        "exact_content": true,
+        "remote_sha": "c7eec6d81976317b6452784d50b6229cc56bd188",
+        "expected_sha": "c7eec6d81976317b6452784d50b6229cc56bd188",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/architecture-map-specification.json",
+        "exact_content": true,
+        "remote_sha": "294ab39ebcc66ed5c79c1bd02407023653dadd18",
+        "expected_sha": "294ab39ebcc66ed5c79c1bd02407023653dadd18",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/canvas-validation-final.json",
+        "exact_content": true,
+        "remote_sha": "e27b612d9b8f6ec651ceb44a68b2a2da53af32bc",
+        "expected_sha": "e27b612d9b8f6ec651ceb44a68b2a2da53af32bc",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/canvas-validation-initial.json",
+        "exact_content": true,
+        "remote_sha": "338b727eb89a379779dcb4121da531665d573999",
+        "expected_sha": "338b727eb89a379779dcb4121da531665d573999",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/creation-result.json",
+        "exact_content": true,
+        "remote_sha": "4618cfbaeac5c789bd74db9d136a344eeef3b7c7",
+        "expected_sha": "4618cfbaeac5c789bd74db9d136a344eeef3b7c7",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/creation-specification.json",
+        "exact_content": true,
+        "remote_sha": "802f2b6c7b807053337a0d4b114c30376dafc9e1",
+        "expected_sha": "802f2b6c7b807053337a0d4b114c30376dafc9e1",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/final-note-and-validation.json",
+        "exact_content": true,
+        "remote_sha": "4285ff99b0d58de396f6ecd088f49ebde43ac4b3",
+        "expected_sha": "4285ff99b0d58de396f6ecd088f49ebde43ac4b3",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/metadata-final.json",
+        "exact_content": true,
+        "remote_sha": "6671f70d644fd657811fa8445d175a5046b12f2e",
+        "expected_sha": "6671f70d644fd657811fa8445d175a5046b12f2e",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/persistence-comparison.json",
+        "exact_content": true,
+        "remote_sha": "cb27f03234d91f5d089c815ee1c51686543ecbd8",
+        "expected_sha": "cb27f03234d91f5d089c815ee1c51686543ecbd8",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/png-manifest.json",
+        "exact_content": true,
+        "remote_sha": "0c40aa4ffba70c5ee2cc4a7d20edd2a0eade3450",
+        "expected_sha": "0c40aa4ffba70c5ee2cc4a7d20edd2a0eade3450",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/preflight-final.json",
+        "exact_content": true,
+        "remote_sha": "0e720aa8d3c7a2ad87aa58d89662a6fe19d8c5f9",
+        "expected_sha": "0e720aa8d3c7a2ad87aa58d89662a6fe19d8c5f9",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/previous-map-metadata-observed.json",
+        "exact_content": true,
+        "remote_sha": "c21b92f7658691cfd7613c9be8dcb174c83bb762",
+        "expected_sha": "c21b92f7658691cfd7613c9be8dcb174c83bb762",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/readback-page-1-final.json",
+        "exact_content": true,
+        "remote_sha": "43681d98736465d69576737d37145adf29bbcca6",
+        "expected_sha": "43681d98736465d69576737d37145adf29bbcca6",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/readback-page-2-final.json",
+        "exact_content": true,
+        "remote_sha": "23ec8cfb8f05dac050872cb846a77084f0f5d456",
+        "expected_sha": "23ec8cfb8f05dac050872cb846a77084f0f5d456",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/readback-page-3-final.json",
+        "exact_content": true,
+        "remote_sha": "72639df769b1dea86d6be461bcb389f418c2743d",
+        "expected_sha": "72639df769b1dea86d6be461bcb389f418c2743d",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/readback-page-4-final.json",
+        "exact_content": true,
+        "remote_sha": "5d92ccfbd9711b375b376a2c69c2254090494a8c",
+        "expected_sha": "5d92ccfbd9711b375b376a2c69c2254090494a8c",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/source-and-mutation-ledger.json",
+        "exact_content": true,
+        "remote_sha": "144c3b51b771915258a8def98cbbf00d64900581",
+        "expected_sha": "144c3b51b771915258a8def98cbbf00d64900581",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/verify-readback.py",
+        "exact_content": true,
+        "remote_sha": "c9a20ac1ee00c04cd862df8d433daf99022b6649",
+        "expected_sha": "c9a20ac1ee00c04cd862df8d433daf99022b6649",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/matrix-verification.json",
+        "exact_content": true,
+        "remote_sha": "a6b3b14c4254dfb1cc920dc5ce425f88fe12d55d",
+        "expected_sha": "a6b3b14c4254dfb1cc920dc5ce425f88fe12d55d",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/mid-checkpoint.json",
+        "exact_content": true,
+        "remote_sha": "920a8c0b0f332d3ec9fe62e4210cdfef4591e1dc",
+        "expected_sha": "920a8c0b0f332d3ec9fe62e4210cdfef4591e1dc",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/reading-and-review-register.json",
+        "exact_content": true,
+        "remote_sha": "98a39334db34eaee9a3ac23fb051b189f3019c1d",
+        "expected_sha": "98a39334db34eaee9a3ac23fb051b189f3019c1d",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/source-correspondence-delta.json",
+        "exact_content": true,
+        "remote_sha": "83679673aa6ba5f25ad240ed6b71619f0305ce5a",
+        "expected_sha": "83679673aa6ba5f25ad240ed6b71619f0305ce5a",
+        "sha_matches": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/documentary-verification.json",
+        "exact_content": true,
+        "remote_sha": "c5317eb7ceec758dcbbf346676b2b8ae4df4c54f",
+        "expected_sha": "c5317eb7ceec758dcbbf346676b2b8ae4df4c54f",
+        "sha_matches": true
+      }
+    ]
+  },
+  "binary_integrity": {
+    "method": "Base64 creado desde bytes locales, blob remoto con SHA idéntico al Git blob local y presencia de ese SHA en el árbol completo.",
+    "verified_files": 4,
+    "failures": 0,
+    "files": [
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/page-1.png",
+        "sha": "718cab4337a4e0ef0009e2dfe6e37a41647d8524",
+        "bytes": 136692,
+        "verified": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/page-2.png",
+        "sha": "5ba606da6ca0fa2698135a685d5e6677ab5f3ebe",
+        "bytes": 138433,
+        "verified": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/page-3.png",
+        "sha": "a1d9464f57f47583bef2c61fc61e9fa80cb009d2",
+        "bytes": 142259,
+        "verified": true
+      },
+      {
+        "path": "architecture/deliberation-02/evidence/lucid/page-4.png",
+        "sha": "ac39d89aed85b0d7800ba30394c222552f598a85",
+        "bytes": 157188,
+        "verified": true
+      }
+    ],
+    "limit": "No se afirma una descarga binaria adicional ni una prueba de navegación del editor."
+  },
+  "local_content_manifest": [
+    {
+      "path": "architecture/deliberation-02/00-owner-mandate.md",
+      "bytes": 30252,
+      "git_blob_sha": "c31a8e6881fe7dedb998604c83d75518e9b2a6d7",
+      "sha256": "c6fcf9bbb12a5b61cddc564eea312718088ca9da4dacb8becdba18c674b072cf",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/01-strategic-decision-and-critical-evaluation.md",
+      "bytes": 13638,
+      "git_blob_sha": "ab345f35333aea2b53e6b32f68a02f6cd7d52931",
+      "sha256": "9b194ef8738a141fc926cbeaf1d46412a9ee6215aff3e88c5d0c67ddeab45406",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/02-architecture-recommendation.md",
+      "bytes": 15984,
+      "git_blob_sha": "a6d3785383d90ac19fc64189b7a5ae2783736523",
+      "sha256": "38ddec346905e2f1a433be766b00dcf844334b78b95951a944a51579275ca228",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/03-generative-activation-and-collaboration.md",
+      "bytes": 16302,
+      "git_blob_sha": "83eb4aeec4c101cbfaf74b501ed6eb46cadbb5c1",
+      "sha256": "93349ca98fe983718b730a84a1f9507b4aff47f078bf6e89e08e9178650647cd",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+      "bytes": 41484,
+      "git_blob_sha": "1252f9a2d9b34968d7f2c8ab47d5fa5f8e929fc6",
+      "sha256": "8e9ef8ba45f33388e743b073bc23a138cc83513c242906d068d133bfb2071e60",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+      "bytes": 54024,
+      "git_blob_sha": "55f3f59d97db4a013ee09e3bc519b37c84642a16",
+      "sha256": "bce34e7b7b6fcd6ebdda0b71dc545762417bfe1231de4aeeeeb95559c34ebbad",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/06-context-authority-and-sufficiency.md",
+      "bytes": 18974,
+      "git_blob_sha": "7fb3045b9d18917a0908db2e6c8d9cd18f5f5182",
+      "sha256": "e0690611b556ea9b13e6de03499ae70d73b6fab70f71631d8c9281e83a2f37b8",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/07-conceptual-exercises.md",
+      "bytes": 27790,
+      "git_blob_sha": "e0c6ab6294c24fd76d213ec36d3b7d703f33d040",
+      "sha256": "5698d02345ac77de607f7797c33f14fc4433098d4241ddcc96558ec5f1cb65ae",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/08-source-correspondence-delta.md",
+      "bytes": 27348,
+      "git_blob_sha": "6a442f7d68be6e6b40bc80325579c03c98d0e990",
+      "sha256": "b3f7713dcce358a1b78bdba6c4d6abd322b18a791adbcd6eae8d2ffcc48e26d3",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/09-decisions-changes-risks-and-validation.md",
+      "bytes": 17761,
+      "git_blob_sha": "5ba841e035f43950c56d376f3561879a4efb631b",
+      "sha256": "cb5efa33851a9b53904b037a993149dcdcdfdf9afbb17b9c458899fb73f08e07",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md",
+      "bytes": 42364,
+      "git_blob_sha": "101605d6199811dfafc7a44f2e431cadb5f5b26c",
+      "sha256": "c2639d63eb0d7bbfeb39d0e7bd29d8636a30fc1055843a17f178004b3bc194ce",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/11-owner-report.md",
+      "bytes": 22928,
+      "git_blob_sha": "dabd5224407f91bfdcc12da98e8092bbec36f293",
+      "sha256": "5b83cc6fd0a5d42c6f64fab97e27e26b6c808f433510ebcf91c0b557b8667b0b",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/12-continuity-and-verification.md",
+      "bytes": 10555,
+      "git_blob_sha": "fb584bb86002b3fbccdb4fd0a75f02ec5a2ea8a6",
+      "sha256": "74f28488f67bb513c30cfd4a15b384a0c8b42f3ad922ba6411a22d2832944fdb",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/README.md",
+      "bytes": 6836,
+      "git_blob_sha": "e730a3472aa1b646a754538758fc5b9d6ef7a175",
+      "sha256": "fc747773f5d806bf6ccf1ad66e16c07cf9ecf828736e976737b66ace83f5cde7",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/baseline-identity.json",
+      "bytes": 7681,
+      "git_blob_sha": "f059a0994f8b62e692c7a303c47a8666c9ea3917",
+      "sha256": "11e279b117d14b425a5802b8b812cc966067816840fb19dffe5a8940829e728a",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+      "bytes": 83430,
+      "git_blob_sha": "b8f9342b1299fc0d8b1c9ac09f38dedc1c6278b6",
+      "sha256": "5214e645078a89136de6e962af742a2e229660d2223bc114a1a50c14213e8e89",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/documentary-verification.json",
+      "bytes": 42469,
+      "git_blob_sha": "c5317eb7ceec758dcbbf346676b2b8ae4df4c54f",
+      "sha256": "27529901a157f3aed9a0a413326f476f04c0d3d6fa63c2598f960d1d8989f936",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/initial-checkpoint.json",
+      "bytes": 915,
+      "git_blob_sha": "3b4a874586b3578f34a5fdfb455544bd48eed8bd",
+      "sha256": "4cc6be1399a919103d73257dc6996e8c8e0d16f8ce29bf83e0d74abc6af55d33",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/README.md",
+      "bytes": 10729,
+      "git_blob_sha": "c7eec6d81976317b6452784d50b6229cc56bd188",
+      "sha256": "c71329a50566141195ff9e4286f9a00981d9a970b8fd3c53795b7fa8365138e8",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/architecture-map-specification.json",
+      "bytes": 74141,
+      "git_blob_sha": "294ab39ebcc66ed5c79c1bd02407023653dadd18",
+      "sha256": "abed30b0b0884b54e037ccad1b67759f8c475455f053ae08ecc815a76eb08b4f",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/canvas-validation-final.json",
+      "bytes": 1055,
+      "git_blob_sha": "e27b612d9b8f6ec651ceb44a68b2a2da53af32bc",
+      "sha256": "ba413cb595510b66cbb438fd72f388b9d1c5848bf333d162293b8efce2d246e6",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/canvas-validation-initial.json",
+      "bytes": 399,
+      "git_blob_sha": "338b727eb89a379779dcb4121da531665d573999",
+      "sha256": "8d2a930613ba7addce906ec63f7a253645e5ae20c0c918f889c0361657176ad1",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/creation-result.json",
+      "bytes": 1403,
+      "git_blob_sha": "4618cfbaeac5c789bd74db9d136a344eeef3b7c7",
+      "sha256": "3b963b77b1c4dbccab70ee8345692ba80a50fd8a910e78d9e55622a184d1fb1a",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/creation-specification.json",
+      "bytes": 74134,
+      "git_blob_sha": "802f2b6c7b807053337a0d4b114c30376dafc9e1",
+      "sha256": "b5f6d2166ba0bc8e9a3e51c83e5f4405e57ac7e399fb829c6410c7f932805565",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/final-note-and-validation.json",
+      "bytes": 687,
+      "git_blob_sha": "4285ff99b0d58de396f6ecd088f49ebde43ac4b3",
+      "sha256": "2cb854e4141c18b2b03bdb48e5b93a24e371d03b34e643dd94d7eeb6f4ea1b6e",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/metadata-final.json",
+      "bytes": 1081,
+      "git_blob_sha": "6671f70d644fd657811fa8445d175a5046b12f2e",
+      "sha256": "8b3b3097c96e9948d174b1a37952f1e8ee61d68cac434310b7b2d9cb5611bb0c",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/page-1.png",
+      "bytes": 136692,
+      "git_blob_sha": "718cab4337a4e0ef0009e2dfe6e37a41647d8524",
+      "sha256": "168517245965851dbd9331e8b55f2a8f0bf509c4e37051c59f8d29b17f0dec3e",
+      "type": "png"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/page-2.png",
+      "bytes": 138433,
+      "git_blob_sha": "5ba606da6ca0fa2698135a685d5e6677ab5f3ebe",
+      "sha256": "6f9708413fb9f678238f060d0449cdec47192e5c641437f02b2b0c5531a09a16",
+      "type": "png"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/page-3.png",
+      "bytes": 142259,
+      "git_blob_sha": "a1d9464f57f47583bef2c61fc61e9fa80cb009d2",
+      "sha256": "e11284d28dcf18c70c4a8c5d8710555b0d53b0cba97819c9a304f02e878e66c3",
+      "type": "png"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/page-4.png",
+      "bytes": 157188,
+      "git_blob_sha": "ac39d89aed85b0d7800ba30394c222552f598a85",
+      "sha256": "8b2310086341a7768b5986e123e08a420d2f51482fe78db7b57d32bed5b62371",
+      "type": "png"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/persistence-comparison.json",
+      "bytes": 2152,
+      "git_blob_sha": "cb27f03234d91f5d089c815ee1c51686543ecbd8",
+      "sha256": "7f7a196de18da3f96f08e34b0e54490e69c7eed6cc6dd0b60e99c2af1c74aa8c",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/png-manifest.json",
+      "bytes": 706,
+      "git_blob_sha": "0c40aa4ffba70c5ee2cc4a7d20edd2a0eade3450",
+      "sha256": "f09e6316e3592031d901c3bb465ed04e887e0160f47d46d606529734b12af1bc",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/preflight-final.json",
+      "bytes": 683,
+      "git_blob_sha": "0e720aa8d3c7a2ad87aa58d89662a6fe19d8c5f9",
+      "sha256": "f335f4c81db7a1097b666c5d4d5f400dc3c82da77aeba02a4e12911eb0c715a3",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/previous-map-metadata-observed.json",
+      "bytes": 1101,
+      "git_blob_sha": "c21b92f7658691cfd7613c9be8dcb174c83bb762",
+      "sha256": "001bd7b3b0531c0cc0d307e913aac93ecab009ce5d5203c48a22f11535f13f56",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/readback-page-1-final.json",
+      "bytes": 16621,
+      "git_blob_sha": "43681d98736465d69576737d37145adf29bbcca6",
+      "sha256": "28aa71f31bccd2d4945999c98cb809e11df72a40d717c042ee2fd137d41db896",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/readback-page-2-final.json",
+      "bytes": 17028,
+      "git_blob_sha": "23ec8cfb8f05dac050872cb846a77084f0f5d456",
+      "sha256": "5fc683eb1c2330985d5de5f38d862417ba1f000472891fd3b09eda68c66b8a00",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/readback-page-3-final.json",
+      "bytes": 16551,
+      "git_blob_sha": "72639df769b1dea86d6be461bcb389f418c2743d",
+      "sha256": "b2323a9355729101e851f4192b7d0ea8bd9a1ec5c04c4d5cf6ccadb37388e222",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/readback-page-4-final.json",
+      "bytes": 15932,
+      "git_blob_sha": "5d92ccfbd9711b375b376a2c69c2254090494a8c",
+      "sha256": "9f4e8f7072f2b82a5eecf2e02371df7560c69e587f104c2a69dde47c366c8277",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/source-and-mutation-ledger.json",
+      "bytes": 4160,
+      "git_blob_sha": "144c3b51b771915258a8def98cbbf00d64900581",
+      "sha256": "fe312c0d508abf852158953442bd5a15e740d7c44a08fdb5c401e8183cdef6c6",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/lucid/verify-readback.py",
+      "bytes": 4658,
+      "git_blob_sha": "c9a20ac1ee00c04cd862df8d433daf99022b6649",
+      "sha256": "61d73a6edf74203fce1c9e2bcf975153a834c93c4005065acb436e760548d66e",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/matrix-verification.json",
+      "bytes": 11556,
+      "git_blob_sha": "a6b3b14c4254dfb1cc920dc5ce425f88fe12d55d",
+      "sha256": "9c585560a3e85d71b83bf03f16058c393479494fac1d24aedc1eb1125bdf839b",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/mid-checkpoint.json",
+      "bytes": 5471,
+      "git_blob_sha": "920a8c0b0f332d3ec9fe62e4210cdfef4591e1dc",
+      "sha256": "6e1526394f81e5fface9eabfbbc4e330aecad55e8e0c080765dabd3d7523540e",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/reading-and-review-register.json",
+      "bytes": 6250,
+      "git_blob_sha": "98a39334db34eaee9a3ac23fb051b189f3019c1d",
+      "sha256": "e6f6200b5254747210f50c026304ea8cf0540a0e8751156ddd885379f0d2431b",
+      "type": "text"
+    },
+    {
+      "path": "architecture/deliberation-02/evidence/source-correspondence-delta.json",
+      "bytes": 89930,
+      "git_blob_sha": "83679673aa6ba5f25ad240ed6b71619f0305ce5a",
+      "sha256": "18fb46022274ec04c1b4794654828d6d8ce7dbb3955468bbac16004815bc531a",
+      "type": "text"
+    }
+  ],
+  "conceptual_source_checks": {
+    "CE": 53,
+    "EN": 8,
+    "delta_rows": 12,
+    "CE_explicit": 45,
+    "CE_inherited_without_specific_delta": 8,
+    "contract_rows": 54,
+    "contract_quotes": 66,
+    "contract_summaries": 7,
+    "source_contracts": 7,
+    "JSON_pointers_verified": 448,
+    "record": "architecture/deliberation-02/evidence/matrix-verification.json"
+  },
+  "representation": {
+    "document_id": "55e656ab-72ff-4467-8c53-255fa59fc076",
+    "url": "https://lucid.app/lucidchart/55e656ab-72ff-4467-8c53-255fa59fc076/edit",
+    "observed_revision": 98,
+    "pages": 4,
+    "shapes": 63,
+    "connections": 12,
+    "url_actions": 16,
+    "readback_mismatches": 0,
+    "pngs_observed": 4,
+    "record": "architecture/deliberation-02/evidence/lucid/README.md",
+    "old_maps_edited": false
+  },
+  "final_receipt_handling": "Este recibo se añade después del commit de contenido que verifica. Su propio commit y lectura remota se comprueban después de publicarlo, sin pretender incluir recursivamente su propio hash. La versión resultante tendrá 45 archivos en el área nueva.",
+  "relative_link_closure": "El control de Markdown registró sólo las salidas documentales previstas y este recibo como referencias diferidas. Ambas salidas documentales están presentes en el commit completo; este archivo cierra la referencia restante en el commit posterior.",
+  "limits": [
+    "No se ejecutó validación creativa, comparación empírica o prueba de portabilidad de las futuras skills.",
+    "La comprobación documental no demuestra utilización intelectual ni causalidad.",
+    "Las acciones URL de Lucid están persistidas; no se probaron clics, navegación del editor, móviles ni otras cuentas. H05 no certificada.",
+    "No se construyeron sistemas de coordinación, memoria o recuperación, ni SKILL.md definitivos. No se editaron las fuentes históricas ni el patrimonio auditado."
+  ],
+  "next_deliberation": "Cinco precisiones de architecture/deliberation-02/11-owner-report.md, sección10, sin reabrir la aprobación estratégica del Modelo4."
+}
