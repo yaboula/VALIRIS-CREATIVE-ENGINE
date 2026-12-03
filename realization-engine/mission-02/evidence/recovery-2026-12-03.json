@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-03",
+  "status": "recovery-in-progress-not-final-delivery",
+  "incident": "The local executor disconnected and returned with the working directory empty. Published GitHub commits remain intact. Newly written, uncommitted local sources and evidence are unavailable unless independently recovered.",
+  "authorization": {
+    "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+    "branch": "realization/mission-02",
+    "base": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+    "scope": "realization-engine/mission-02/"
+  },
+  "prior_verified_checkpoints": [
+    "f422edc109491cee7fb8a361e7f811c88b188ad0",
+    "9f14c72f3dd0f3792771f0f7c851a7851a2e9673"
+  ],
+  "recovered_exact_sources": [
+    {
+      "path": "realization-engine/mission-02/cases/claros/app.js",
+      "sha": "c1194affa3a3bab8b6d4ecc9ae5a4c6f9f8ab890",
+      "bytes": 26428,
+      "sha256": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d"
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/index.html",
+      "sha": "3ccdbb16833903a85c387f52463db71f3019c063",
+      "bytes": 11106,
+      "sha256": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb"
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/style.css",
+      "sha": "a9543b884b479dbdefadb40cf7991e7520c5ed1d",
+      "bytes": 19110,
+      "sha256": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85"
+    },
+    {
+      "path": "realization-engine/mission-02/cases/pulso/initial-state.js",
+      "sha": "bb52a44396372e32a6bc163de14663fd668cd2fe",
+      "bytes": 14656,
+      "sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019"
+    }
+  ],
+  "source_recovery_method": "Literal original write/read calls and patches retained in agent history; UTF-8 bytes verified by SHA256 against the final source hashes recorded before the outage; Git blob creation result verified.",
+  "recovered_original_binary_objects": [
+    {
+      "path": "realization-engine/mission-02/evidence/claros/after-desktop.png",
+      "bytes": 270778,
+      "sha": "54483900afabbfd012d202341031d32bdf99a443"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/after-changed-comparison.png",
+      "bytes": 157198,
+      "sha": "65cb630cdb31a947a531fea668152c5803b36672"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/after-changed-essay.png",
+      "bytes": 129323,
+      "sha": "63014c4e75e75763a8f6da38abf710a8e5137b6c"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/after-changed-landscape.png",
+      "bytes": 163989,
+      "sha": "0161b54d8953b611cc1effcedc98843d508824b0"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/after-corrupt-storage.png",
+      "bytes": 50439,
+      "sha": "67a09dae8dade5acd0635c214aaaa16a1d1c6b02"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/desktop-r1.png",
+      "bytes": 207781,
+      "sha": "7651b4e9a6fc6fc2b1452624882a9a4b77057d0e"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/desktop-r2.png",
+      "bytes": 230222,
+      "sha": "b2ada70424777aa78f904958870be756cc4d55fa"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/run-06/desktop-final.png",
+      "bytes": 231123,
+      "sha": "e5f8523e3aea7edbc62f8e7c3ccd5bf73c04c43f"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/inspection-delivery/mobile.png",
+      "bytes": 157668,
+      "sha": "442f9eec05be7211ccae6b67abf612da1c71c3d6"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/inspection-delivery/narrow.png",
+      "bytes": 144640,
+      "sha": "702bc00133580a6586b1848d455f261bab0786df"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/inspection-final/reduced-steps.png",
+      "bytes": 84887,
+      "sha": "b0dce6f27b95b8b7b649b712d4c62b3f0a6262e5"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/inspection-final/timeline-focus.png",
+      "bytes": 81228,
+      "sha": "46c59ea68522f38ee422c753543d8e817ba9011a"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/inspection-final/desktop.png",
+      "bytes": 230390,
+      "sha": "e1d0ebd8edf2a1820d6297e7de9183b02810b68d"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/inspection-final/mobile.png",
+      "bytes": 156422,
+      "sha": "de5b1cdd1f87d51ed6b3ee6b3838a2932117dd2d"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/inspection-final/narrow.png",
+      "bytes": 143561,
+      "sha": "434bdcd28ed193d89fba0dc337b2d09ba120fb1a"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/mobile-r1.png",
+      "bytes": 141056,
+      "sha": "3ecbd96c0705ff20a1aee2bd9fae8a4da8950c04"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/mobile-r2.png",
+      "bytes": 156345,
+      "sha": "13168dc68fa6e1a0517780fc545899636bef6af1"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/narrow-r2.png",
+      "bytes": 143490,
+      "sha": "610cba9b995078e2c788568f93edd312f25d0573"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/pointer-before/after-mixed-input.png",
+      "bytes": 230080,
+      "sha": "7a4ab141905ff66e26b3a48e4a9d707945feb406"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/narrow-r1.png",
+      "bytes": 133123,
+      "sha": "9f46ad7fa8a57c46f7235571aa0bd6103f353f46",
+      "review": "approved after exact visual/provenance/hash checks"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/pulso/pointer-after/after-mixed-input.png",
+      "bytes": 229352,
+      "sha": "5a96d70d7ecdd05dfb72d97f5a056eea50ef7c25",
+      "review": "approved after exact visual/provenance/hash checks"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/after-desktop-comparison.png",
+      "sha": "2d947ae58f44dca69c59f4494888d456b94b8c25",
+      "bytes": 237558
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/after-mobile-changed-essay.png",
+      "sha": "7a2c05a271fabf5f85141e730a20c43157ee5b1c",
+      "bytes": 122751
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/after-mobile-comparison-bottom.png",
+      "sha": "60dc7e424678489b710c11db1b8d5bd0af3c7850",
+      "bytes": 50029
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/after-mobile-comparison-top.png",
+      "sha": "2aced54e5b53bb1b37408f098f339082329078bd",
+      "bytes": 54813
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/after-mobile.png",
+      "sha": "17f738bd0ba0534161aac7b9ca7951b9408c3005",
+      "bytes": 226141
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/after-narrow-comparison.png",
+      "sha": "4d6288ae2c4d9f92e847b7f4c31e32262ec6f00d",
+      "bytes": 40286
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/claros/first-pass-desktop.png",
+      "sha": "54483900afabbfd012d202341031d32bdf99a443",
+      "bytes": 270778
+    }
+  ],
+  "before_outage_observations": {
+    "claros_functional_checks": 25,
+    "pulso_functional_groups": 22,
+    "integration_bootstrap_conditions": 6,
+    "scope": "Recorded observations before outage. Do not treat these counters as a substitute for missing original reports. Final delivery must identify recovered originals and newly executed checks."
+  },
+  "missing_originals": {
+    "pulso": "Four complete source files, most original raw reports, traces and temporal video are not presently recovered. The initial-state source is exact but cannot alone run the application.",
+    "final_reports": "The local REPORT.md, AUDIT.md and final integration reports are not yet recovered.",
+    "distribution": "The final portable archive was not built or published."
+  },
+  "pending_original_traces": [
+    {
+      "path": "evidence/claros/attempt-01-trace.zip",
+      "bytes": 3641443,
+      "git_sha": "c60c81f2defa7ecde37fcd8d5e590b106709e039"
+    },
+    {
+      "path": "evidence/claros/main-journey-trace.zip",
+      "bytes": 13935194,
+      "git_sha": "d633a8deba4b1a982e450c274ae29ef074b14588"
+    }
+  ],
+  "publication_review": {
+    "approved_after_exact_inspection": [
+      "evidence/pulso/narrow-r1.png",
+      "evidence/pulso/pointer-after/after-mixed-input.png"
+    ],
+    "not_published": "evidence/claros/after-trace.png remained rejected; the renewed evaluation was not initiated before the outage and its original bytes are not retained in memory. No alternate publication route is used for it."
+  }
+}
