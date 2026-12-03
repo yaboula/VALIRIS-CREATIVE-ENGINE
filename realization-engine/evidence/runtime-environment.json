@@ -1,0 +1,19 @@
+{
+  "observed_date": "2026-12-03",
+  "timezone": "Europe/Madrid",
+  "scope": "Read-only inspection of local command and package availability during documentary research",
+  "observed": {
+    "python": "Python 3.12.16",
+    "node": "v24.22.3",
+    "playwright_python_package": "1.62.0",
+    "codex_cli": "codex-cli 0.172.0-alpha.2",
+    "ffmpeg_present": true,
+    "ffprobe_present": true
+  },
+  "browser_runtime_tested": false,
+  "native_skill_discovery_tested": false,
+  "product_application_executed": false,
+  "audio_or_continuous_video_observed": false,
+  "external_skills_installed_or_executed": false,
+  "interpretation": "Availability and versions do not establish native skill discovery, browser launch, media perception or product validation. No configuration or permission changes were made."
+}

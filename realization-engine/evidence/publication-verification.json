@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+  "branch": "realization/mission-01",
+  "authorized_prefix": "realization-engine/",
+  "base_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "status": "Primer avance verificado; el recibo se actualizará después de publicar y leer el conjunto completo.",
+  "verified_publications": [
+    {
+      "kind": "first_substantive_checkpoint",
+      "commit": "4acb1d45e77f4fe05b9dd177ab37a3bf109d5c80",
+      "tree": "1b9a29e82f81bebf5068970825f669b7a6008196",
+      "base_blob_count": 553,
+      "unchanged_base_blobs": 553,
+      "changed_or_missing_base_paths": [],
+      "new_blob_count": 4,
+      "new_paths_outside_authorized_prefix": [],
+      "readback": "Los cuatro archivos se recuperaron desde esta revisión y se compararon exactamente con el texto publicado; comparación hecha durante el primer avance.",
+      "new_blobs": [
+        {
+          "path": "realization-engine/00-scope-and-authority.md",
+          "mode": "100644",
+          "git_blob_sha": "ed193abd5c43758c05f8c46a44f48576c4d0f450"
+        },
+        {
+          "path": "realization-engine/CONTINUITY.md",
+          "mode": "100644",
+          "git_blob_sha": "d2de9867a929afd2b70055a8066fd522d22d38e8"
+        },
+        {
+          "path": "realization-engine/README.md",
+          "mode": "100644",
+          "git_blob_sha": "a23e2852a9c96c9153b6c3fd49d2823df0fcda5c"
+        },
+        {
+          "path": "realization-engine/knowledge/05-motion-and-temporal-media.md",
+          "mode": "100644",
+          "git_blob_sha": "b83b8dec666e50b6aa76e72b7501fa25f3bd3deb"
+        }
+      ]
+    }
+  ],
+  "protected_refs_checked_before_final_publication": {
+    "main": "051a01726708b41572b0d70864e7a079ac48a73c",
+    "audit_independent_rc1": "0b480053e4c03fd69d428c2c364fccea16ea0686"
+  },
+  "limits": [
+    "Este registro verifica persistencia documental y preservación histórica, no calidad de aplicaciones o ejecución de skills.",
+    "Un commit posterior incorpora el recibo; el registro identifica expresamente la revisión que sus comprobaciones cubren."
+  ]
+}

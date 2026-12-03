@@ -1,0 +1,1142 @@
+{
+  "title": "Registro de fuentes de ingeniería y adaptadores",
+  "date": "2026-12-03",
+  "scope": "Patrimonio aplicado original y concepción de capacidades; no colección implementada.",
+  "source_count": 49,
+  "external_source_count": 46,
+  "historical_chapters": 3,
+  "reuse_policy": "Síntesis original con enlaces de procedencia. No se repiten manuales, no se instala o ejecuta ninguna skill externa y no se publica código de terceros.",
+  "evidence_limits": [
+    "Recuperación documental selectiva: alcance de lectura explícito por fuente.",
+    "Las lecturas de índice pueden ser copias indexadas de la fuente primaria; las decisiones dependientes de versión se comprobarán en la documentación correspondiente a la instalación real.",
+    "Las páginas recuperadas en vivo siguen siendo documentos mutables; la fecha de consulta no constituye fijación de una release.",
+    "Los ejemplos de los capítulos son conceptuales, propios y no ejecutados.",
+    "Los diagnósticos propuestos necesitan observación en una aplicación concreta antes de afirmar corrección o calidad."
+  ],
+  "sources": [
+    {
+      "id": "FE01",
+      "url": "https://react.dev/learn/choosing-the-state-structure",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Choosing the State Structure – React",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://react.dev/learn/choosing-the-state-structure",
+        "returned_url": "https://react.dev/learn/choosing-the-state-structure",
+        "scrape_id": "01a23c06-f668-7001-90b8-5c3baa3de0b1"
+      },
+      "reading_coverage": "Estado relacionado, contradictorio, redundante y duplicado; principio de estructura mínima coherente.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE02",
+      "url": "https://react.dev/learn/preserving-and-resetting-state",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Preserving and Resetting State – React",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://react.dev/learn/preserving-and-resetting-state",
+        "returned_url": "https://react.dev/learn/preserving-and-resetting-state",
+        "scrape_id": "01a23c06-f667-772b-b941-949d514cc8ee"
+      },
+      "reading_coverage": "Identidad por posición/tipo/claves y destrucción o conservación de estado al desmontar; lectura directa adicional de Option 2: Resetting state with a key y Resetting a form with a key, incluida la identidad limitada al mismo padre.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE03",
+      "url": "https://react.dev/learn/you-might-not-need-an-effect",
+      "used_in": [
+        "04-technology-adapters.md"
+      ],
+      "title": "You Might Not Need an Effect – React",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://react.dev/learn/you-might-not-need-an-effect",
+        "returned_url": "https://react.dev/learn/you-might-not-need-an-effect",
+        "scrape_id": "01a23c06-f667-7069-8d91-30ab5905fb7c"
+      },
+      "reading_coverage": "Derivación durante render, causalidad de eventos, efectos como sincronización externa, memoización y límites.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE04",
+      "url": "https://react.dev/reference/react/useTransition",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "useTransition – React",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_targeted_extraction",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://react.dev/reference/react/useTransition",
+        "returned_url": "https://react.dev/reference/react/useTransition",
+        "scrape_id": "01a23c0c-5215-7198-91d7-b6fa6f3d3957"
+      },
+      "reading_coverage": "Entradas controladas, prioridad de render, límites asíncronos y operaciones fuera de orden.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE05",
+      "url": "https://nextjs.org/docs/app/guides/server-and-client-boundary",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "The Server and Client Boundary",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_targeted_extraction",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://nextjs.org/docs/app/guides/server-and-client-boundary",
+        "returned_url": "https://nextjs.org/docs/app/guides/server-and-client-boundary",
+        "scrape_id": "01a23c0c-5111-7071-95b7-87f650d4664c"
+      },
+      "reading_coverage": "Ejecución servidor/cliente, hidratación, frontera de módulos y serialización de propiedades.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE06",
+      "url": "https://nextjs.org/docs/app/getting-started/caching",
+      "used_in": [
+        "04-technology-adapters.md"
+      ],
+      "title": "Caching",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://nextjs.org/docs/app/getting-started/caching",
+        "returned_url": "https://nextjs.org/docs/app/getting-started/caching",
+        "scrape_id": "01a23c07-868d-73b3-8a49-4157d4e7d492"
+      },
+      "reading_coverage": "Cache Components frente al modelo anterior; alcance de caché, entradas, vida útil y dependencias de request.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Página recuperada distingue Cache Components y modelo anterior; no hay proyecto/lockfile al que atribuir estos defaults",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE07",
+      "url": "https://nextjs.org/docs/app/guides/data-security",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "How to think about data security in Next.js",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://nextjs.org/docs/app/guides/data-security",
+        "returned_url": "https://nextjs.org/docs/app/guides/data-security",
+        "scrape_id": "01a23c07-83ca-7778-9491-d7785e505d2a"
+      },
+      "reading_coverage": "Data Access Layer, datos mínimos al cliente, validación y autorización de Server Actions.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE08",
+      "url": "https://nextjs.org/docs/app/getting-started/error-handling",
+      "used_in": [
+        "04-technology-adapters.md"
+      ],
+      "title": "Error Handling",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://nextjs.org/docs/app/getting-started/error-handling",
+        "returned_url": "https://nextjs.org/docs/app/getting-started/error-handling",
+        "scrape_id": "01a23c14-2996-7568-87e3-16c0f0aedd91"
+      },
+      "reading_coverage": "Handling expected errors y Handling uncaught exceptions, incluidos Server Functions, límites anidados/globales, errores en eventos y la condición de startTransition.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE09",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/History_API/Working_with_the_History_API",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Working with the History API",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/API/History_API/Working_with_the_History_API",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/API/History_API/Working_with_the_History_API",
+        "scrape_id": null
+      },
+      "reading_coverage": "pushState, replaceState, popstate y continuidad de navegación.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE10",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Using HTML form validation and the Constraint Validation API",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation",
+        "scrape_id": null
+      },
+      "reading_coverage": "Validación de restricciones HTML y necesidad de validación del servidor.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE11",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/requestSubmit",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "HTMLFormElement: requestSubmit() method",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/requestSubmit",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/requestSubmit",
+        "scrape_id": null
+      },
+      "reading_coverage": "Diferencia entre requestSubmit y submit en validación y eventos.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE12",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Pointer events",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events",
+        "scrape_id": null
+      },
+      "reading_coverage": "Modelo de punteros, captura, cancelación y coexistencia con pan/zoom.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE13",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "CSS container queries - MDN Web Docs",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries",
+        "scrape_id": null
+      },
+      "reading_coverage": "Consultas de tamaño del contenedor, contexto y efectos de contención.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE14",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Subgrid",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Subgrid - CSS - MDN Web Docs",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Subgrid",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Subgrid",
+        "scrape_id": null
+      },
+      "reading_coverage": "Retículas anidadas independientes frente a subgrid; alineación de pistas.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE15",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Logical_values_and_writing_modes",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Grids, logical values, and writing modes",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Logical_values_and_writing_modes",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Logical_values_and_writing_modes",
+        "scrape_id": null
+      },
+      "reading_coverage": "Ejes lógicos, dirección y modos de escritura en composición.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE16",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Using responsive images in HTML - MDN Web Docs",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+        "scrape_id": null
+      },
+      "reading_coverage": "Selección de resolución y dirección de encuadre mediante imágenes responsive.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE17",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model",
+      "used_in": [
+        "04-technology-adapters.md"
+      ],
+      "title": "JavaScript execution model - JavaScript | MDN",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model",
+        "scrape_id": null
+      },
+      "reading_coverage": "Ejecución hasta completar una tarea, colas, tareas prolongadas e interacción.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE18",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide/In_depth",
+      "used_in": [
+        "04-technology-adapters.md"
+      ],
+      "title": "In depth: Microtasks and the JavaScript runtime environment",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide/In_depth",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide/In_depth",
+        "scrape_id": null
+      },
+      "reading_coverage": "Microtareas, tareas y momento de renderizado en el bucle de eventos.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE19",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Using the Fetch API - Web APIs | MDN",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+        "scrape_id": "01a23c14-298b-776e-8525-20c4698a61cb"
+      },
+      "reading_coverage": "Lectura directa de Canceling a request, Handling the response y Checking response status: AbortSignal, cancelación de cuerpo tras cabeceras y diferencia entre error HTTP y rechazo de promesa.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE20",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortController/abort",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "AbortController: abort() method",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortController/abort",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortController/abort",
+        "scrape_id": null
+      },
+      "reading_coverage": "Alcance de AbortController.abort sobre peticiones, cuerpos y streams.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE21",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+      "used_in": [
+        "04-technology-adapters.md"
+      ],
+      "title": "TypeScript: Documentation - Narrowing",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+        "returned_url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+        "scrape_id": "01a23c07-8492-7668-b001-a8e52aba2682"
+      },
+      "reading_coverage": "Uniones discriminadas y análisis de flujo; lectura directa adicional de Exhaustiveness checking, con asignación a never y error al ampliar la unión sin tratar el nuevo caso.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE22",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Intl",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl",
+        "scrape_id": null
+      },
+      "reading_coverage": "Locale, formatos, comparación, plurales y negociación de formatos Intl.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE23",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Intl.Segmenter",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter",
+        "scrape_id": null
+      },
+      "reading_coverage": "Segmentación por grafemas, palabras y frases según locale.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE24",
+      "url": "https://www.w3.org/International/questions/qa-html-dir.en.html",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Structural markup and right-to-left text in HTML",
+      "authority": "guía primaria de internacionalización; no tratada como norma de conformidad",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://www.w3.org/International/questions/qa-html-dir.en.html",
+        "returned_url": "https://www.w3.org/International/questions/qa-html-dir.en.html",
+        "scrape_id": null
+      },
+      "reading_coverage": "Semántica de dir/lang, contenido bidi y propiedades lógicas.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE25",
+      "url": "https://www.w3.org/International/questions/qa-site-conneg.en.html",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Guiding users to translated pages",
+      "authority": "guía primaria de internacionalización; no tratada como norma de conformidad",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://www.w3.org/International/questions/qa-site-conneg.en.html",
+        "returned_url": "https://www.w3.org/International/questions/qa-site-conneg.en.html",
+        "scrape_id": null
+      },
+      "reading_coverage": "Diferencia entre ubicación y preferencia lingüística; negociación y elección.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE26",
+      "url": "https://web.dev/articles/optimize-inp",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Optimize Interaction to Next Paint",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://web.dev/articles/optimize-inp",
+        "returned_url": "https://web.dev/articles/optimize-inp",
+        "scrape_id": null
+      },
+      "reading_coverage": "INP, percentil 75 y separación de demora de entrada, procesamiento y presentación.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE27",
+      "url": "https://web.dev/articles/optimize-lcp",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Optimize Largest Contentful Paint",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://web.dev/articles/optimize-lcp",
+        "returned_url": "https://web.dev/articles/optimize-lcp",
+        "scrape_id": null
+      },
+      "reading_coverage": "LCP, umbral publicado y diferencia entre campo y laboratorio.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE28",
+      "url": "https://web.dev/articles/avoid-large-complex-layouts-and-layout-thrashing",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Avoid large, complex layouts and layout thrashing",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://web.dev/articles/avoid-large-complex-layouts-and-layout-thrashing",
+        "returned_url": "https://web.dev/articles/avoid-large-complex-layouts-and-layout-thrashing",
+        "scrape_id": null
+      },
+      "reading_coverage": "Costes de layout y alternancia de lecturas/escrituras que fuerza layout.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE29",
+      "url": "https://web.dev/articles/content-visibility",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "content-visibility: the new CSS property that boosts your rendering performance",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://web.dev/articles/content-visibility",
+        "returned_url": "https://web.dev/articles/content-visibility",
+        "scrape_id": null
+      },
+      "reading_coverage": "content-visibility, contención e intrinsic size como referencia para contenido no renderizado.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE30",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Optimizing canvas - Web APIs | MDN",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas",
+        "scrape_id": null
+      },
+      "reading_coverage": "Reutilización de dibujo y capas con diferentes ritmos de actualización.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE31",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "OffscreenCanvas",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas",
+        "returned_url": "https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas",
+        "scrape_id": null
+      },
+      "reading_coverage": "OffscreenCanvas, ejecución en worker y transferencia de resultados.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE32",
+      "url": "https://tailwindcss.com/docs/detecting-classes-in-source-files",
+      "used_in": [
+        "04-technology-adapters.md"
+      ],
+      "title": "Detecting classes in source files - Core concepts - Tailwind CSS",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://tailwindcss.com/docs/detecting-classes-in-source-files",
+        "returned_url": "https://tailwindcss.com/docs/detecting-classes-in-source-files",
+        "scrape_id": "01a23c09-49b7-75a2-898a-f98154b38bda"
+      },
+      "reading_coverage": "Detección textual de utilidades y límites de construcción dinámica de clases.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Página recuperada con cabecera v4.3",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE33",
+      "url": "https://tailwindcss.com/docs/theme",
+      "used_in": [
+        "04-technology-adapters.md"
+      ],
+      "title": "Theme variables - Core concepts - Tailwind CSS",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://tailwindcss.com/docs/theme",
+        "returned_url": "https://tailwindcss.com/docs/theme",
+        "scrape_id": "01a23c09-4986-76f7-bb81-0db6eddcd73d"
+      },
+      "reading_coverage": "Theme variables, @theme, CSS variables y correspondencia con utilidades y variantes.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Página recuperada con cabecera v4.3",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE35",
+      "url": "https://ui.shadcn.com/docs",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Introduction - shadcn/ui",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://ui.shadcn.com/docs",
+        "returned_url": "https://ui.shadcn.com/docs",
+        "scrape_id": "01a23c09-4986-7572-9283-a8fcd29ce964"
+      },
+      "reading_coverage": "Código editable y distribución; defaults como preferencia del proveedor y responsabilidad de adaptación.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE36",
+      "url": "https://www.radix-ui.com/primitives/docs/guides/composition",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Composition – Radix Primitives",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://www.radix-ui.com/primitives/docs/guides/composition",
+        "returned_url": "https://www.radix-ui.com/primitives/docs/guides/composition",
+        "scrape_id": "01a23c07-83fb-73d4-b791-9eddaae85807"
+      },
+      "reading_coverage": "Composición asChild, propagación de props/referencias y responsabilidad semántica del elemento.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE37",
+      "url": "https://storybook.js.org/docs/writing-tests/interaction-testing",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Interaction tests | Storybook docs",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://storybook.js.org/docs/writing-tests/interaction-testing",
+        "returned_url": "https://storybook.js.org/docs/writing-tests/interaction-testing",
+        "scrape_id": "01a23c09-4987-721f-9da0-d52b61c231c8"
+      },
+      "reading_coverage": "Stories, play functions, contexto inicial, interacciones y diferencias CSF.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Página recuperada ofrece CSF 4 y CSF 3; recursos de documentación 11.0",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE38",
+      "url": "https://storybook.js.org/docs/writing-tests/accessibility-testing",
+      "used_in": [
+        "04-technology-adapters.md"
+      ],
+      "title": "Accessibility tests | Storybook docs - JS.ORG",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://storybook.js.org/docs/writing-tests/accessibility-testing",
+        "returned_url": "https://storybook.js.org/docs/writing-tests/accessibility-testing",
+        "scrape_id": null
+      },
+      "reading_coverage": "Pruebas de accesibilidad en Storybook e integración con addons; no se adopta el porcentaje comercial como garantía.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE39",
+      "url": "https://playwright.dev/docs/best-practices",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Best Practices | Playwright",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://playwright.dev/docs/best-practices",
+        "returned_url": "https://playwright.dev/docs/best-practices",
+        "scrape_id": null
+      },
+      "reading_coverage": "Pruebas por comportamiento, locators y entorno controlado para regresión.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE40",
+      "url": "https://playwright.dev/docs/test-snapshots",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Visual comparisons | Playwright",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_markdown_retrieval",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://playwright.dev/docs/test-snapshots",
+        "returned_url": "https://playwright.dev/docs/test-snapshots",
+        "scrape_id": "01a23c09-4988-7409-97a4-fa27412fde4f"
+      },
+      "reading_coverage": "Comparación visual, condicionantes de plataforma, referencias y tolerancias.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE41",
+      "url": "https://playwright.dev/docs/trace-viewer",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Trace viewer | Playwright",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://playwright.dev/docs/trace-viewer",
+        "returned_url": "https://playwright.dev/docs/trace-viewer",
+        "scrape_id": null
+      },
+      "reading_coverage": "Snapshots de acciones, consola y lectura contextual de trazas.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE42",
+      "url": "https://playwright.dev/docs/accessibility-testing",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Accessibility testing | Playwright",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://playwright.dev/docs/accessibility-testing",
+        "returned_url": "https://playwright.dev/docs/accessibility-testing",
+        "scrape_id": null
+      },
+      "reading_coverage": "Límites de accesibilidad automatizada y combinación con evaluaciones manuales.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE43",
+      "url": "https://playwright.dev/docs/locators",
+      "used_in": [
+        "03-frontend-systems.md",
+        "04-technology-adapters.md"
+      ],
+      "title": "Locators | Playwright",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://playwright.dev/docs/locators",
+        "returned_url": "https://playwright.dev/docs/locators",
+        "scrape_id": null
+      },
+      "reading_coverage": "Locators, contratos orientados a la experiencia y límites del rol como evidencia de accesibilidad.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE44",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "DOM based XSS Prevention Cheat Sheet",
+      "authority": "guía primaria de seguridad; controles condicionados al contexto",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html",
+        "returned_url": "https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html",
+        "scrape_id": null
+      },
+      "reading_coverage": "Contextos de inserción, APIs DOM peligrosas y separación entre datos y código.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE45",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Cross Site Scripting Prevention - OWASP Cheat Sheet Series",
+      "authority": "guía primaria de seguridad; controles condicionados al contexto",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+        "returned_url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+        "scrape_id": null
+      },
+      "reading_coverage": "Controles de XSS por contexto; CSP/Trusted Types como capas y límites de saneamiento.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE46",
+      "url": "https://playwright.dev/docs/api/class-pageassertions",
+      "used_in": [
+        "04-technology-adapters.md"
+      ],
+      "title": "PageAssertions | Playwright",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "direct_live_targeted_extraction",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": 200,
+        "source_url": "https://playwright.dev/docs/api/class-pageassertions",
+        "returned_url": "https://playwright.dev/docs/api/class-pageassertions",
+        "scrape_id": "01a23c0c-52ac-767e-b94f-76b9c802daac"
+      },
+      "reading_coverage": "toHaveScreenshot: estabilidad de capturas, animaciones desactivadas por defecto y tratamiento temporal.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación estable; API añadida en v1.23 según página, sin fijar versión instalada",
+      "runtime_validation": false
+    },
+    {
+      "id": "FE47",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/basic-types.html",
+      "used_in": [
+        "04-technology-adapters.md"
+      ],
+      "title": "The Basics",
+      "authority": "documentación técnica primaria; comportamiento sujeto a versión y plataforma",
+      "accessed_on": "2026-12-03",
+      "access": "indexed_primary_passages",
+      "retrieval_evidence": {
+        "tool": "Firecrawl",
+        "http_status": null,
+        "source_url": "https://www.typescriptlang.org/docs/handbook/2/basic-types.html",
+        "returned_url": "https://www.typescriptlang.org/docs/handbook/2/basic-types.html",
+        "scrape_id": null
+      },
+      "reading_coverage": "Eliminación de anotaciones de tipos y ausencia de cambio del comportamiento runtime.",
+      "read_in_full": false,
+      "read_in_full_note": "Se estudiaron las secciones o pasajes pertinentes, no se afirma lectura de todos los ejemplos, enlaces o páginas del producto.",
+      "version_context": "Documentación recuperada en la fecha indicada; no se asigna versión instalada a una futura aplicación.",
+      "runtime_validation": false
+    },
+    {
+      "id": "P08-A",
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/realization/05-shared-agency.md",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Realization — Referencias comunes, propuestas y agencia compartida",
+      "authority": "patrimonio de investigación del proyecto; conserva sus límites documentales",
+      "source_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "accessed_on": "2026-12-03",
+      "access": "copia local recuperada del repositorio canónico por el equipo",
+      "reading_coverage": "Capítulo leído para integración de ingeniería; no se ha modificado ni vuelto a consolidar.",
+      "runtime_validation": false
+    },
+    {
+      "id": "P08-C",
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Realization — Representaciones, conocimiento y posibilidades computacionales",
+      "authority": "patrimonio de investigación del proyecto; conserva sus límites documentales",
+      "source_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "accessed_on": "2026-12-03",
+      "access": "copia local recuperada del repositorio canónico por el equipo",
+      "reading_coverage": "Capítulo leído para integración de ingeniería; no se ha modificado ni vuelto a consolidar.",
+      "runtime_validation": false
+    },
+    {
+      "id": "P08-O",
+      "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "used_in": [
+        "03-frontend-systems.md"
+      ],
+      "title": "Realization — Operaciones, estado y continuidad",
+      "authority": "patrimonio de investigación del proyecto; conserva sus límites documentales",
+      "source_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+      "accessed_on": "2026-12-03",
+      "access": "copia local recuperada del repositorio canónico por el equipo",
+      "reading_coverage": "Capítulo leído para integración de ingeniería; no se ha modificado ni vuelto a consolidar.",
+      "runtime_validation": false
+    }
+  ]
+}

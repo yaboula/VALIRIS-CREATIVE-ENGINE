@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "scope": "Investigación documental aplicada de oficio visual, experiencia y accesibilidad para la Misión 1 de Realization Engine.",
+  "date": "2026-12-03",
+  "documents": [
+    "knowledge/01-visual-and-material-craft.md",
+    "knowledge/02-experience-and-accessibility.md"
+  ],
+  "source_count": 27,
+  "evidence_policy": "Las lecturas son selectivas salvo que se indique lo contrario. Consulta documental no equivale a ejecución, observación de interfaz o validación con usuarios. Las propuestas de aplicación, diagnósticos y ejemplos propios se identifican en los capítulos.",
+  "historical_heritage": {
+    "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+    "paths": [
+      "research/piece-08/consolidated/realization/00-index.md",
+      "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md"
+    ],
+    "relationship": "Ampliación aplicada de patrimonio existente. No recodificación de las 42 unidades ni modificación histórica."
+  },
+  "sources": [
+    {
+      "id": "DC01",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "author": "W3C",
+      "url": "https://www.w3.org/TR/2024/REC-WCAG22-20241212/",
+      "accessed": "2026-12-03",
+      "version": "Recomendación W3C, 2024-12-12",
+      "authority": "estandar_normativo",
+      "coverage": "Cabecera, estado y distinción entre criterios y documentos explicativos.",
+      "limits": "Lectura selectiva; no auditoría integral de todos los criterios.",
+      "retrieval_ref": "turn642432222view0",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC02",
+      "title": "Understanding SC 1.4.3: Contrast (Minimum)",
+      "author": "W3C WAI",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "accessed": "2026-12-03",
+      "version": "WCAG 2.2 Understanding, versión web consultada",
+      "authority": "guia_informativa_de_criterio_normativo",
+      "coverage": "Criterio, texto grande, excepciones, cálculo y diferencia entre contraste nominal y trazos renderizados.",
+      "limits": "No se midió ningún producto ni se certificó conformidad.",
+      "retrieval_ref": "turn495178267view0",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC03",
+      "title": "Understanding SC 1.4.12: Text Spacing",
+      "author": "W3C WAI",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html",
+      "accessed": "2026-12-03",
+      "version": "WCAG 2.2 Understanding, versión web consultada",
+      "authority": "guia_informativa_de_criterio_normativo",
+      "coverage": "Valores de prueba, ausencia de obligación de diseño inicial y excepciones de sistemas de escritura.",
+      "limits": "No se ejecutaron sobreescrituras en una interfaz.",
+      "retrieval_ref": "turn495178267view1",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC04",
+      "title": "Understanding SC 1.4.11: Non-text Contrast",
+      "author": "W3C WAI",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+      "accessed": "2026-12-03",
+      "version": "WCAG 2.2 Understanding, versión web consultada",
+      "authority": "guia_informativa_de_criterio_normativo",
+      "coverage": "Información necesaria de componentes y estados, bordes y adyacencia.",
+      "limits": "No se generaliza 3:1 a toda decoración o a estados no adyacentes.",
+      "retrieval_ref": "turn495178267view2",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC05",
+      "title": "Registered Design-Variation Axis Tag: opsz",
+      "author": "Microsoft OpenType specification",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxistag_opsz",
+      "accessed": "2026-12-03",
+      "version": "OpenType 1.9.1; página vigente consultada",
+      "authority": "especificacion_tecnica",
+      "coverage": "Definición, tamaño óptico, adaptaciones de dibujo y condiciones de visualización.",
+      "limits": "La existencia del eje debe verificarse en cada fuente; no se probó ninguna fuente.",
+      "retrieval_ref": "turn863247018view0",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC06",
+      "title": "About kerning and tracking",
+      "author": "Adobe InDesign Help",
+      "url": "https://helpx.adobe.com/indesign/desktop/format-and-style-text/tabs-indents-and-spacing/about-kerning-and-tracking.html",
+      "accessed": "2026-12-03",
+      "version": "Actualización declarada 2026-06-02",
+      "authority": "documentacion_primaria_de_herramienta",
+      "coverage": "Distinción kerning/tracking, parejas métricas y ajuste óptico.",
+      "limits": "El algoritmo y los controles de InDesign no se atribuyen al navegador.",
+      "retrieval_ref": "turn695919161view3",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC07",
+      "title": "Typography",
+      "author": "U.S. Web Design System",
+      "url": "https://designsystem.digital.gov/components/typography/",
+      "accessed": "2026-12-03",
+      "version": "Página web consultada; redirección desde /typography/",
+      "authority": "heuristica_de_sistema_de_diseno",
+      "coverage": "Typesetting, tamaño, medida, interlineado y excepciones contextuales.",
+      "limits": "Los rangos y tokens de USWDS no se convierten en reglas universales.",
+      "retrieval_ref": "turn133616223view3",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC08",
+      "title": "Typography",
+      "author": "IBM Carbon Design System",
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/typography/overview",
+      "accessed": "2026-12-03",
+      "version": "Actualización declarada 2026-09-29",
+      "authority": "convencion_de_sistema_de_diseno",
+      "coverage": "Conjuntos productivos/expresivos, calibración con IBM Plex, escala y roles.",
+      "limits": "No se adopta la estética IBM ni su restricción contextual de uso expresivo como ley.",
+      "retrieval_ref": "turn863247018view2",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC09",
+      "title": "CSS Color Module Level 4",
+      "author": "W3C CSS Working Group",
+      "url": "https://www.w3.org/TR/2026/CRD-css-color-4-20261027/",
+      "accessed": "2026-12-03",
+      "version": "Candidate Recommendation Draft, 2026-10-27",
+      "authority": "especificacion_tecnica_en_evolucion",
+      "coverage": "Oklab/OkLCh, notación, gamas e interpolación en secciones pertinentes.",
+      "limits": "Lectura selectiva de un borrador; no certifica soporte de navegadores ni contraste.",
+      "retrieval_ref": "turn695919161view5",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC10",
+      "title": "Using responsive images in HTML",
+      "author": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+      "accessed": "2026-12-03",
+      "version": "Página web consultada",
+      "authority": "documentacion_tecnica_primaria",
+      "coverage": "Distinción entre selección de resolución y dirección de imagen; picture/srcset/sizes.",
+      "limits": "No se ejecutó código de la página ni se observaron sus ejemplos interactivos.",
+      "retrieval_ref": "turn695919161view4",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC11",
+      "title": "Understanding SC 1.4.10: Reflow",
+      "author": "W3C WAI",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow",
+      "accessed": "2026-12-03",
+      "version": "WCAG 2.2 Understanding, versión web consultada",
+      "authority": "guia_informativa_de_criterio_normativo",
+      "coverage": "Dimensiones, pérdida de información y excepciones para contenido bidimensional.",
+      "limits": "No se declara equivalencia entre responsive visual y conformidad integral.",
+      "retrieval_ref": "turn642432222view1",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC12",
+      "title": "Text size in translation",
+      "author": "W3C Internationalization",
+      "url": "https://www.w3.org/International/articles/article-text-size.en",
+      "accessed": "2026-12-03",
+      "version": "Artículo web consultado; ejemplos históricos",
+      "authority": "guia_profesional_primaria",
+      "coverage": "Expansión, anchura de glifos, palabras extensas y altura de escrituras.",
+      "limits": "No se adoptan porcentajes históricos como pronóstico de cada traducción.",
+      "retrieval_ref": "turn725957149view1",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC13",
+      "title": "Structural markup and right-to-left text in HTML",
+      "author": "W3C Internationalization",
+      "url": "https://www.w3.org/International/questions/qa-html-dir.en.html",
+      "accessed": "2026-12-03",
+      "version": "Artículo web consultado",
+      "authority": "guia_tecnica_primaria",
+      "coverage": "Dirección estructural, dir, diferencia idioma/dirección y propiedades lógicas.",
+      "limits": "No se verificó una aplicación multilingüe ni todas las escrituras.",
+      "retrieval_ref": "turn639485883view3",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC14",
+      "title": "A Century of Gestalt Psychology in Visual Perception I: Perceptual Grouping and Figure-Ground Organization",
+      "author": "Wagemans et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/",
+      "accessed": "2026-12-03",
+      "version": "Psychological Bulletin 138(6), 1172–1217, 2012",
+      "authority": "revision_cientifica_por_investigadores",
+      "coverage": "Resumen y pasajes indexados sobre agrupación, figura-fondo y combinación de señales.",
+      "limits": "Apertura PMC bloqueada por comprobación de navegador; PDF del laboratorio no accesible; PubMed posterior también bloqueado. No lectura íntegra ni examen de figuras.",
+      "retrieval_ref": "turn638712326search0",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC15",
+      "title": "Measuring visual clutter",
+      "author": "Rosenholtz, Li & Nakano",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18217832/",
+      "accessed": "2026-12-03",
+      "version": "Journal of Vision, 2007",
+      "authority": "investigacion_original_resumen",
+      "coverage": "Resumen y metadatos sobre congestión visual, búsqueda y límites de medidas.",
+      "limits": "No se recuperó el artículo completo ni se ejecutaron sus algoritmos.",
+      "retrieval_ref": "turn801271028view0",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC16",
+      "title": "Read Me First",
+      "author": "W3C ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/",
+      "accessed": "2026-12-03",
+      "version": "APG web consultada; ejemplos de ARIA 1.2",
+      "authority": "guia_tecnica_primaria",
+      "coverage": "Rol como compromiso de comportamiento e interoperabilidad con navegadores/tecnologías asistidas.",
+      "limits": "No se ejecutaron ejemplos ni se certificó compatibilidad.",
+      "retrieval_ref": "turn642432222view4",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC17",
+      "title": "Developing a Keyboard Interface",
+      "author": "W3C ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/",
+      "accessed": "2026-12-03",
+      "version": "APG web consultada",
+      "authority": "guia_tecnica_primaria",
+      "coverage": "Foco, selección, Tab, movimiento interior de componentes y patrones de teclado.",
+      "limits": "Lectura selectiva; no se transfiere un patrón sin comprobar semántica y contexto.",
+      "retrieval_ref": "turn642432222view5",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC18",
+      "title": "Understanding SC 2.5.8: Target Size (Minimum)",
+      "author": "W3C WAI",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
+      "accessed": "2026-12-03",
+      "version": "WCAG 2.2 Understanding, versión web consultada",
+      "authority": "guia_informativa_de_criterio_normativo",
+      "coverage": "24x24 CSS px, excepciones, separación y distinción con 44x44 de 2.5.5 AAA.",
+      "limits": "No se adopta un tamaño universal de plataforma ni se confunde mínimo con comodidad.",
+      "retrieval_ref": "turn642432222view2",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC19",
+      "title": "Understanding SC 2.5.7: Dragging Movements",
+      "author": "W3C WAI",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements",
+      "accessed": "2026-12-03",
+      "version": "WCAG 2.2 Understanding, versión web consultada",
+      "authority": "guia_informativa_de_criterio_normativo",
+      "coverage": "Alternativa de puntero sin arrastre y diferencia respecto a acceso por teclado.",
+      "limits": "La esencialidad no se presume por novedad estética; no se ejecutó una interacción.",
+      "retrieval_ref": "turn642432222view3",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC20",
+      "title": "Understanding SC 2.4.11: Focus Not Obscured (Minimum)",
+      "author": "W3C WAI",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+      "accessed": "2026-12-03",
+      "version": "WCAG 2.2 Understanding, versión web consultada",
+      "authority": "guia_informativa_de_criterio_normativo",
+      "coverage": "Ocultación total, notas de alcance, distinción frente a indicador visible y nivel AAA.",
+      "limits": "No se certificó el comportamiento de capas de una aplicación.",
+      "retrieval_ref": "turn495178267view3",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC21",
+      "title": "Error message",
+      "author": "GOV.UK Design System",
+      "url": "https://design-system.service.gov.uk/components/error-message/",
+      "accessed": "2026-12-03",
+      "version": "Página web consultada",
+      "authority": "patron_profesional_contextual",
+      "coverage": "Mensajes específicos, reparación, relación con etiquetas y consistencia.",
+      "limits": "Las elecciones de tono del servicio público no se convierten en voz universal.",
+      "retrieval_ref": "turn133616223view1",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC22",
+      "title": "Recover from validation errors",
+      "author": "GOV.UK Design System",
+      "url": "https://design-system.service.gov.uk/patterns/validation/",
+      "accessed": "2026-12-03",
+      "version": "Página web consultada",
+      "authority": "patron_profesional_contextual",
+      "coverage": "Preservación de respuestas, momento de validación, elegibilidad y servidor/cliente.",
+      "limits": "No se importa sin examen la desactivación de validación HTML nativa.",
+      "retrieval_ref": "turn133616223view2",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC23",
+      "title": "Understanding SC 4.1.3: Status Messages",
+      "author": "W3C WAI",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+      "accessed": "2026-12-03",
+      "version": "WCAG 2.2 Understanding, versión web consultada",
+      "authority": "guia_informativa_de_criterio_normativo",
+      "coverage": "Alcance de mensajes de estado, anuncios sin tomar foco y riesgo de excesiva locuacidad.",
+      "limits": "No todo cambio de DOM es un mensaje de estado; no se probó lector de pantalla.",
+      "retrieval_ref": "turn725957149view2",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC24",
+      "title": "Making Content Usable for People with Cognitive and Learning Disabilities",
+      "author": "W3C COGA Task Force",
+      "url": "https://www.w3.org/TR/2021/NOTE-coga-usable-20210429/",
+      "accessed": "2026-12-03",
+      "version": "Working Group Note, 2021-04-29",
+      "authority": "orientacion_complementaria_no_normativa",
+      "coverage": "Estado de documento y secciones selectivas 4.2 sobre propósito, familiaridad, control y contexto.",
+      "limits": "No es requisito de conformidad WCAG ni prohibición normativa de interfaces nuevas.",
+      "retrieval_ref": "turn801271028view2",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC25",
+      "title": "Understanding SC 3.3.8: Accessible Authentication (Minimum)",
+      "author": "W3C WAI",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html",
+      "accessed": "2026-12-03",
+      "version": "WCAG 2.2 Understanding, versión web consultada",
+      "authority": "guia_informativa_de_criterio_normativo",
+      "coverage": "Pruebas cognitivas, mecanismos de ayuda, pegado y pasos de autenticación.",
+      "limits": "No se auditó un sistema de autenticación concreto.",
+      "retrieval_ref": "turn725957149view3",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC26",
+      "title": "Direct Manipulation: A Step Beyond Programming Languages",
+      "author": "Ben Shneiderman",
+      "url": "https://www.cs.umd.edu/~ben/papers/Shneiderman1983Direct.pdf",
+      "accessed": "2026-12-03",
+      "version": "Computer 16(8), 1983; PDF de 13 páginas",
+      "authority": "articulo_original_hci",
+      "coverage": "Definición, ejemplos iniciales y sección de problemas/límites.",
+      "limits": "Lectura selectiva del texto, sin afirmar examen íntegro de figuras ni resultados actuales de usuarios.",
+      "retrieval_ref": "turn639485883view0",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    },
+    {
+      "id": "DC27",
+      "title": "Involving Users in Evaluating Web Accessibility",
+      "author": "W3C WAI",
+      "url": "https://www.w3.org/WAI/test-evaluate/involving-users/",
+      "accessed": "2026-12-03",
+      "version": "Actualizaciones declaradas 2021-06-01 y enlaces 2024-04-30",
+      "authority": "guia_metodologica_primaria",
+      "coverage": "Combinación de conformidad y usuarios, diagnóstico causal y límites de generalización.",
+      "limits": "No se realizaron estudios con participantes durante esta misión.",
+      "retrieval_ref": "turn801271028view3",
+      "reuse": "Síntesis original limitada y referencia; sin reproducción extensa, código ni activos externos."
+    }
+  ],
+  "screened_not_promoted": [
+    {
+      "url": "https://design.google/library/choosing-web-fonts-beginners-guide",
+      "reason": "Orientaciones de iniciación útiles, pero las generalizaciones tipográficas no aportan profundidad adicional suficiente respecto de especificaciones y patrimonio; no se adoptan como reglas."
+    },
+    {
+      "url": "https://www.nngroup.com/articles/minimize-cognitive-load/",
+      "reason": "Orientación general reconocida; no se utiliza para convertir toda actividad en minimización de esfuerzo ni para duplicar conocimiento ya presente."
+    },
+    {
+      "url": "https://www.nngroup.com/articles/recognition-and-recall/",
+      "reason": "Distinción general útil, sin necesidad de crear nueva unidad o inferir una regla universal de cantidad de opciones."
+    },
+    {
+      "url": "https://dspace.mit.edu/entities/publication/cbf48538-96a8-401c-a82a-2179ade7e6a8",
+      "reason": "Software de investigadores localizado como contexto de DC15; no descargado ni ejecutado."
+    }
+  ],
+  "blocked_accesses": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/",
+      "result": "Comprobación de navegador/CAPTCHA al abrir; búsqueda recuperó resumen y pasajes."
+    },
+    {
+      "url": "https://elderlab.yorku.ca/wp-content/uploads/2016/12/WagemansPsychBull12.pdf",
+      "result": "El lector web indicó URL no accesible."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22845751/",
+      "result": "Comprobación de navegador al abrir; búsqueda recuperó metadatos."
+    }
+  ],
+  "not_claimed": [
+    "Implementación de skills",
+    "Eficacia causal de la futura arquitectura",
+    "Conformidad WCAG de una aplicación",
+    "Pruebas de recepción, descubribilidad o aprendizaje con usuarios",
+    "Inspección temporal o sonora de un producto",
+    "Cobertura exhaustiva de todas las disciplinas de diseño"
+  ]
+}
