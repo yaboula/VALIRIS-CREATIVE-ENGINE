@@ -1,0 +1,234 @@
+{
+  "status": "PASS",
+  "kind": "new-local-materialization-test",
+  "started_at": "2026-12-03T16:45:23.554060+00:00",
+  "temporary_mission": "/tmp/valiris-archive-materialization-4vy0ncwk/mission-02",
+  "source_mission": "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02",
+  "checks": [
+    {
+      "name": "Reassembly outside source root creates the exact original bytes after checking both parts and total",
+      "status": "PASS",
+      "result": {
+        "status": "created",
+        "output": "evidence/claros/main-journey-trace.zip",
+        "bytes": 13935194,
+        "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+        "parts_verified": 2,
+        "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+        "network_used": false
+      }
+    },
+    {
+      "name": "An identical existing output is verified and left untouched",
+      "status": "PASS",
+      "result": {
+        "status": "already-present-identical",
+        "output": "evidence/claros/main-journey-trace.zip",
+        "bytes": 13935194,
+        "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+        "parts_verified": 2,
+        "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+        "network_used": false
+      }
+    },
+    {
+      "name": "A different existing output is refused without modification",
+      "status": "PASS",
+      "result": {
+        "status": "FAIL",
+        "error": "Refusing to overwrite a different existing file: evidence/claros/main-journey-trace.zip"
+      }
+    },
+    {
+      "name": "Corrupt part rejected before publication; temporary output cleaned up",
+      "status": "PASS",
+      "result": {
+        "status": "FAIL",
+        "error": "Part SHA256/size mismatch: evidence/claros/main-journey-trace.zip.part-01"
+      }
+    },
+    {
+      "name": "Valid individual parts in the wrong order fail the total SHA256",
+      "status": "PASS",
+      "result": {
+        "status": "FAIL",
+        "error": "Reassembled archive SHA256/size mismatch"
+      }
+    },
+    {
+      "name": "Parent, absolute and symlink escapes are rejected for output and part paths",
+      "status": "PASS",
+      "results": [
+        {
+          "status": "FAIL",
+          "error": "Unsafe archive path: ../escaped.zip"
+        },
+        {
+          "status": "FAIL",
+          "error": "Unsafe archive path: /tmp/valiris-archive-materialization-4vy0ncwk/escaped.zip"
+        },
+        {
+          "status": "FAIL",
+          "error": "Unsafe archive path: ../outside.part"
+        },
+        {
+          "status": "FAIL",
+          "error": "Symlink archive path is not accepted: evidence/claros/main-journey-trace.zip.part-01"
+        }
+      ]
+    },
+    {
+      "name": "Read-only inspection verifies optional unmaterialized output; builder selects parts/index and omits only the duplicate ZIP",
+      "status": "PASS",
+      "inspection": {
+        "bytes": 13935194,
+        "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+        "parts_verified": 2,
+        "manifest": "evidence/claros/main-journey-trace.parts.json",
+        "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+        "output": "evidence/claros/main-journey-trace.zip",
+        "output_present": false,
+        "parts": [
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-01",
+            "bytes": 8388608,
+            "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+          },
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-02",
+            "bytes": 5546586,
+            "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+          }
+        ]
+      }
+    }
+  ],
+  "commands": [
+    {
+      "label": "create-exact-archive",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/materialize_archive.py",
+        "evidence/claros/main-journey-trace.parts.json"
+      ],
+      "cwd": "/tmp/valiris-archive-materialization-4vy0ncwk/mission-02",
+      "exit_code": 0
+    },
+    {
+      "label": "identical-output",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/materialize_archive.py",
+        "evidence/claros/main-journey-trace.parts.json"
+      ],
+      "cwd": "/tmp/valiris-archive-materialization-4vy0ncwk/mission-02",
+      "exit_code": 0
+    },
+    {
+      "label": "reject-different-output",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/materialize_archive.py",
+        "evidence/claros/main-journey-trace.parts.json"
+      ],
+      "cwd": "/tmp/valiris-archive-materialization-4vy0ncwk/mission-02",
+      "exit_code": 1
+    },
+    {
+      "label": "reject-corrupt-part",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/materialize_archive.py",
+        "evidence/claros/main-journey-trace.parts.json"
+      ],
+      "cwd": "/tmp/valiris-archive-materialization-4vy0ncwk/mission-02",
+      "exit_code": 1
+    },
+    {
+      "label": "reject-wrong-concatenation",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/materialize_archive.py",
+        "evidence/claros/main-journey-trace.parts.json"
+      ],
+      "cwd": "/tmp/valiris-archive-materialization-4vy0ncwk/mission-02",
+      "exit_code": 1
+    },
+    {
+      "label": "reject-parent-output",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/materialize_archive.py",
+        "evidence/claros/main-journey-trace.parts.json"
+      ],
+      "cwd": "/tmp/valiris-archive-materialization-4vy0ncwk/mission-02",
+      "exit_code": 1
+    },
+    {
+      "label": "reject-absolute-output",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/materialize_archive.py",
+        "evidence/claros/main-journey-trace.parts.json"
+      ],
+      "cwd": "/tmp/valiris-archive-materialization-4vy0ncwk/mission-02",
+      "exit_code": 1
+    },
+    {
+      "label": "reject-parent-part",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/materialize_archive.py",
+        "evidence/claros/main-journey-trace.parts.json"
+      ],
+      "cwd": "/tmp/valiris-archive-materialization-4vy0ncwk/mission-02",
+      "exit_code": 1
+    },
+    {
+      "label": "reject-symlink-part",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "scripts/materialize_archive.py",
+        "evidence/claros/main-journey-trace.parts.json"
+      ],
+      "cwd": "/tmp/valiris-archive-materialization-4vy0ncwk/mission-02",
+      "exit_code": 1
+    }
+  ],
+  "source_archive": {
+    "path": "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/evidence/claros/main-journey-trace.zip",
+    "bytes": 13935194,
+    "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e"
+  },
+  "source_files": {
+    "scripts/materialize_archive.py": {
+      "bytes": 7288,
+      "sha256": "4181d5655dbffa52bf4dce1e6d46c9ca7bb2484589ad33f16b134c38edb1efe5"
+    },
+    "evidence/claros/main-journey-trace.parts.json": {
+      "bytes": 1171,
+      "sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409"
+    },
+    "evidence/claros/main-journey-trace.zip.part-01": {
+      "bytes": 8388608,
+      "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+    },
+    "evidence/claros/main-journey-trace.zip.part-02": {
+      "bytes": 5546586,
+      "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+    }
+  },
+  "original_archive_unchanged": true,
+  "completed_at": "2026-12-03T16:45:24.169407+00:00",
+  "evidence_sha256": {
+    "reject-wrong-concatenation.log": "f6fbdb18a09cb87102695582287d562449541c29003fb3ac3438c09a157c662c",
+    "create-exact-archive.log": "8254233910eda0b52f5e88f9f956f5b47369caace9643e68d9a70a19b945371a",
+    "reject-absolute-output.log": "bc3b8bce62041d7d93571c24d5405b58e59ee3cfa681808054c04b6fb0dedf31",
+    "identical-output.log": "3071052427f4961ba037fd20f15786a7050a240b95498f8830b29468731304f1",
+    "reject-symlink-part.log": "b018ccacb884b0cfae2c2b9bcb4101e0c0119cdf65c8567a8fe3c6e13952d641",
+    "reject-parent-output.log": "7f6dd97e5d6c5008a414b52705ef621cb78f9116936b236a6db2fb6a67f0c3f5",
+    "reject-parent-part.log": "11b26106fbf82ca93a26a00568e01900964e3e1f58e9f136674e1ae53b98e83d",
+    "reject-different-output.log": "6cfc245c169bb2bb4a4cdfe1812e78d6eb8f4a2daa223b41cb1b29c0dbaf2f07",
+    "reject-corrupt-part.log": "94cb776cb12643345939de61116d22e3f861d4eadefb92b56ced3e6feabedf24"
+  }
+}

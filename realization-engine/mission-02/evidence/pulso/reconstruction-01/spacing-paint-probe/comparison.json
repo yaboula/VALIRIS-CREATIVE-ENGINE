@@ -1,0 +1,60 @@
+{
+  "method": "Count RGB pixels below 90 in all channels within the same recorded document rectangles. This corroborates the observed omission; it does not identify its cause.",
+  "reproduction": "Omission not reproduced in narrow post-axe/resize probe or clean pages on final sources.",
+  "captures": [
+    {
+      "path": "verify-05/text-spacing-390.png",
+      "size": [
+        390,
+        3061
+      ],
+      "sha256": "f231826c62fe9e31f4f7098ef90c0dacbd0cd3b7a005e2ed20e6457ec12b7987",
+      "counts": [
+        {
+          "selector": ".commit-row p",
+          "darkPixels": 0
+        },
+        {
+          "selector": ".score-heading h2",
+          "darkPixels": 0
+        }
+      ]
+    },
+    {
+      "path": "spacing-paint-probe/immediate.png",
+      "size": [
+        390,
+        3061
+      ],
+      "sha256": "d7cb71db1f50ce0baa01384d1aa67d4b80474dffb4a3a04ee38f1b134bdb0ae7",
+      "counts": [
+        {
+          "selector": ".commit-row p",
+          "darkPixels": 614
+        },
+        {
+          "selector": ".score-heading h2",
+          "darkPixels": 9379
+        }
+      ]
+    },
+    {
+      "path": "spacing-paint-probe/two-frames.png",
+      "size": [
+        390,
+        3061
+      ],
+      "sha256": "3ce37549fbfbabdd78f1f6da37db5023deec42d2f537cdb0c81e66e5e0b77746",
+      "counts": [
+        {
+          "selector": ".commit-row p",
+          "darkPixels": 614
+        },
+        {
+          "selector": ".score-heading h2",
+          "darkPixels": 9379
+        }
+      ]
+    }
+  ]
+}

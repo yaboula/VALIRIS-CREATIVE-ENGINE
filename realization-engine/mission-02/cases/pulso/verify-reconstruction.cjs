@@ -75,7 +75,8 @@ async function serve() {
     await page.dispatchEvent('#total-handle', 'pointercancel', { pointerId: owner, pointerType: 'mouse', isPrimary: true }); await page.mouse.up(); assert.equal((await snapshot(page)).request, priorRequest); await cdp.detach();
     await page.locator('#cancel').click(); grip = await page.locator('#total-handle').boundingBox(); await page.mouse.move(grip.x + 22, grip.y + 22); await page.mouse.down(); await page.mouse.move(grip.x + 70, grip.y + 22, { steps: 4 }); await page.mouse.up();
     assert.equal((await snapshot(page)).historyLength, 0); assert.notEqual((await snapshot(page)).request, null); await page.locator('#adopt').click(); assert.equal((await snapshot(page)).historyLength, 1); await page.locator('#undo').click();
-    pass('Single gesture owner under mixed mouse/CDP touch; foreign cancellation ignored; owner cancellation restores prior preview; release remains provisional', 'Foreign cancel/lostcapture and owner cancel additionally use identified synthetic DOM events.');
+    grip = await page.locator('#total-handle').boundingBox(); await page.mouse.move(grip.x + 22, grip.y + 22); await page.mouse.down(); await page.mouse.move(grip.x + 82, grip.y + 22, { steps: 4 }); await page.keyboard.press('Escape'); assert.equal((await snapshot(page)).request, null); await page.mouse.up(); assert.equal((await snapshot(page)).request, null);
+    pass('Single gesture owner under mixed mouse/CDP touch; foreign cancellation ignored; owner cancellation restores prior preview; real Escape plus release does not create a ruler command', 'Foreign cancel/lostcapture and owner cancel additionally use identified synthetic DOM events. Escape and mouse release are browser-generated inputs.');
 
     await page.locator('#total-input').fill('1080'); await page.locator('#adopt').click(); await page.locator('#total-input').fill('1100');
     await page.reload(); await page.waitForFunction(() => window.PULSO); s = await snapshot(page); assert.deepEqual(s.adopted, { w3: 840, g2: 240 }); assert.equal(s.request, null); assert.equal(s.historyLength, 0); assert.equal(s.playing, false);
@@ -120,17 +121,34 @@ async function serve() {
     pass('Other-tab change prevents silent overwrite; local work continues; deliberate replacement is effective');
 
     const system = await fresh({ reducedMotion: 'reduce' }); await ready(system.page); assert.equal((await snapshot(system.page)).reduced, true); await system.page.locator('#next').click(); assert.equal((await snapshot(system.page)).phase, 2000);
-    await system.page.emulateMedia({ reducedMotion: 'no-preference' }); await system.page.waitForFunction(() => !PULSO.snapshot().reduced); await system.page.locator('#play').click(); await system.page.waitForTimeout(100);
-    await system.page.emulateMedia({ reducedMotion: 'reduce' }); await system.page.waitForFunction(() => PULSO.snapshot().reduced && !PULSO.snapshot().playing); await system.ctx.close();
+    await system.page.emulateMedia({ reducedMotion: 'no-preference' }); await system.page.waitForFunction(() => !document.querySelector('#play').disabled); await system.page.locator('#play').click(); await system.page.waitForTimeout(100);
+    await system.page.emulateMedia({ reducedMotion: 'reduce' }); await system.page.waitForFunction(() => document.querySelector('#play').disabled); const systemAfter = await snapshot(system.page); assert(systemAfter.reduced && !systemAfter.playing); report.observations.systemMotion = systemAfter; await system.ctx.close();
     pass('Initial and dynamically changed system motion preference pauses continuous movement without an explicit override');
 
     const mobile = await fresh({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 }); await ready(mobile.page);
     await mobile.page.locator('#more').tap(); await mobile.page.locator('#adopt').tap(); assert.equal((await snapshot(mobile.page)).adopted.g2, 132); await mobile.page.locator('#undo').tap();
-    for (const width of [390, 320, 760, 768, 1000]) { await mobile.page.setViewportSize({ width, height: 844 }); const overflow = await mobile.page.evaluate(() => ({ viewport: innerWidth, document: document.documentElement.scrollWidth })); assert(overflow.document <= overflow.viewport, JSON.stringify(overflow)); if (width <= 390) await mobile.page.screenshot({ path: path.join(OUT, `mobile-${width}.png`), fullPage: true }); }
+    report.observations.responsive = [];
+    for (const width of [390, 320, 760, 768, 1000]) {
+      await mobile.page.setViewportSize({ width, height: 844 });
+      const geometry = await mobile.page.evaluate(() => ({ innerWidth, clientWidth: document.documentElement.clientWidth, scrollWidth: document.documentElement.scrollWidth }));
+      report.observations.responsive.push({ requestedWidth: width, ...geometry });
+      if (width <= 390) await mobile.page.screenshot({ path: path.join(OUT, `mobile-${width}.png`), fullPage: true });
+      assert.equal(geometry.clientWidth, width); assert(geometry.scrollWidth <= width, JSON.stringify({ requestedWidth: width, ...geometry }));
+    }
     await mobile.page.setViewportSize({ width: 320, height: 740 }); await mobile.page.locator('#timeline').focus(); await mobile.page.keyboard.press('ArrowRight');
     const focus = await mobile.page.locator('#timeline').evaluate(e => { const r = e.getBoundingClientRect(), before = document.querySelector('.timeline-label').getBoundingClientRect(), after = document.querySelector('.time-labels').getBoundingClientRect(), css = getComputedStyle(e); return { active: e === document.activeElement, outline: css.outlineWidth, offset: css.outlineOffset, beforeGap: r.top - before.bottom, afterGap: after.top - r.bottom }; }); report.observations.focus = focus; assert(focus.active); assert(focus.beforeGap >= 7 && focus.afterGap >= 7); await mobile.page.locator('.score').screenshot({ path: path.join(OUT, 'mobile-timeline-focus.png') });
     await mobile.page.locator('#total-input').fill('1300'); await mobile.page.addScriptTag({ path: require.resolve('axe-core', { paths: [ROOT] }) }); const axeMobile = await mobile.page.evaluate(() => axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] } })); await fs.writeFile(path.join(OUT, 'axe-mobile.json'), JSON.stringify(axeMobile, null, 2)); assert.equal(axeMobile.violations.length, 0, JSON.stringify(axeMobile.violations.map(v => ({ id: v.id, nodes: v.nodes.map(n => n.target) })))); report.observations.axeMobile = { violations: 0, incomplete: axeMobile.incomplete.map(x => x.id), passes: axeMobile.passes.length };
-    await mobile.page.locator('#cancel').tap(); await mobile.page.setViewportSize({ width: 390, height: 844 }); await mobile.page.addStyleTag({ content: '*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}' }); assert.equal(await mobile.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true); await mobile.page.screenshot({ path: path.join(OUT, 'text-spacing.png'), fullPage: true }); await mobile.ctx.close();
+    await mobile.page.locator('#cancel').tap();
+    await mobile.page.addStyleTag({ content: '*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}' });
+    report.observations.textSpacing = [];
+    for (const width of [390, 320]) {
+      await mobile.page.setViewportSize({ width, height: 844 });
+      const geometry = await mobile.page.evaluate(() => ({ innerWidth, clientWidth: document.documentElement.clientWidth, scrollWidth: document.documentElement.scrollWidth }));
+      report.observations.textSpacing.push({ requestedWidth: width, ...geometry });
+      await mobile.page.screenshot({ path: path.join(OUT, `text-spacing-${width}.png`), fullPage: true });
+      assert.equal(geometry.clientWidth, width); assert(geometry.scrollWidth <= width, JSON.stringify({ requestedWidth: width, ...geometry }));
+    }
+    await mobile.ctx.close();
     pass('Touch preview/adopt/undo; five widths; timeline focus separation; scoped mobile axe and increased text spacing');
 
     report.observations.bootstrap = [];

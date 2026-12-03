@@ -1,0 +1,82 @@
+{
+  "kind": "source-candidate-verification",
+  "date": "2026-12-03T17:07:17.815593+00:00",
+  "version": "0.1.0-rc.1",
+  "status": "PASS_WITH_DECLARED_LIMITS",
+  "scope": "Authored source candidate and observed local applications; release artifact identity and extraction verification are separate in releases/verification.json.",
+  "gates": [
+    {
+      "name": "official metadata validator",
+      "status": "PASS",
+      "entries": 5,
+      "source_hashes_current": true,
+      "evidence": "evidence/core-metadata.json"
+    },
+    {
+      "name": "continuity and position-motion mechanisms",
+      "status": "PASS",
+      "evidence": "evidence/mechanisms/results.json"
+    },
+    {
+      "name": "Claros current fresh execution",
+      "status": "passed",
+      "checks": 26,
+      "evidence": "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/verification.json",
+      "sources_exact_recovered": true
+    },
+    {
+      "name": "PULSO reconstruction battery",
+      "status": "passed",
+      "checks": 12,
+      "evidence": "evidence/pulso/reconstruction-01/verify-05/results.json",
+      "scope": "Before the subsequent single timeline focus color change; all other native source hashes match final."
+    },
+    {
+      "name": "PULSO final focus",
+      "status": "passed",
+      "source_hashes_current": true,
+      "evidence": "evidence/pulso/reconstruction-01/focus-after/results.json"
+    },
+    {
+      "name": "integration final source revision",
+      "status": "PASS",
+      "checks": 8,
+      "source_hashes_current": true,
+      "errors": 0,
+      "evidence": "evidence/integration/run-2026-12-03T16-59-08-254Z/results.json"
+    },
+    {
+      "name": "paused surface",
+      "status": "PASS",
+      "evidence": "evidence/integration/paused-surface/results.json"
+    }
+  ],
+  "evidence_identity": {
+    "evidence/core-metadata.json": "db6a8a4ecb2e7f1a4dec9664915ef053cf5a100f4bbc673e011147a42152258e",
+    "evidence/mechanisms/results.json": "78918b564e585d8360faa8fd08c0518b7b925e699f89d9ab73f4a98d76d19ebd",
+    "evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/verification.json": "232f8533eb68562dbcfed9ffd3b8a90a31a3280e32aba65f65d60e72e1efb158",
+    "evidence/pulso/reconstruction-01/verify-05/results.json": "b4f6d6d6b18c0d468700773ec6bc59b14e89ade94a8540474d1ceff2e6dd2385",
+    "evidence/pulso/reconstruction-01/focus-after/results.json": "0d7d4bdb9e08779cedf4a417b4efd77101a2f5dcc7b2abf1f9baf2de19424eb0",
+    "evidence/integration/run-2026-12-03T16-59-08-254Z/results.json": "4038a4bf27ac58c02f3695a09c12246988420827bb4b06ea6c6ca2d3c2c03118",
+    "evidence/integration/paused-surface/results.json": "a1494ac2afdd22523e62e0b90f29634d513ed694617632be718a7b7ac0349a91"
+  },
+  "structure": {
+    "status": "PASS",
+    "counts": {
+      "skills": 5,
+      "local_links": 448,
+      "protected_files": 582,
+      "heritage_units": 42
+    },
+    "errors": [],
+    "scope": "Authored metadata, resource paths, anchors, correspondence destinations and byte/mode preservation. Does not assess artistic excellence, runtime behaviour or human accessibility."
+  },
+  "limits": [
+    "Native automatic skill discovery was not observed: runtime initialization blocked by read-only host state. Explicit file loading is available.",
+    "Local Chromium and emulated viewports; no physical device, real screen reader, user study or field performance certification.",
+    "Two distinct cases do not establish general artistic diversity or superiority.",
+    "Original previous PULSO sources and some prior evidence were lost in the executor incident; reconstructed source and new results are labelled.",
+    "Documentary adapters for stacks not executed retain that scope.",
+    "A text capture omission and screencast label retention have not been causally isolated; subsequent observations are documented without rewriting the originals."
+  ]
+}

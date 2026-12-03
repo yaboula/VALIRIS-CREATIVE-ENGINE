@@ -1,0 +1,40 @@
+{
+  "revision": "reconstruction-01",
+  "at": "2026-12-03T16:59:32.161415+00:00",
+  "status": "native sources frozen after scoped timeline focus repair",
+  "fullVerification": "verify-05/results.json",
+  "subsequentScopedVerification": "focus-after/results.json",
+  "sourceDifferenceAfterFullVerification": "style.css adds only #timeline:focus-visible{outline-color:var(--ink)}",
+  "files": [
+    {
+      "path": "cases/pulso/index.html",
+      "bytes": 11562,
+      "sha256": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+      "provenance": "newly authored reconstruction-01"
+    },
+    {
+      "path": "cases/pulso/style.css",
+      "bytes": 17334,
+      "sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "provenance": "newly authored reconstruction-01"
+    },
+    {
+      "path": "cases/pulso/app.js",
+      "bytes": 14416,
+      "sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "provenance": "newly authored reconstruction-01"
+    },
+    {
+      "path": "cases/pulso/domain.mjs",
+      "bytes": 418,
+      "sha256": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+      "provenance": "newly authored reconstruction-01"
+    },
+    {
+      "path": "cases/pulso/initial-state.js",
+      "bytes": 14656,
+      "sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+      "provenance": "exact recovered original"
+    }
+  ]
+}

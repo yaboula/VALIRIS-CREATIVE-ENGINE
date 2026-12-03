@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-03T16:53:07.634Z",
+  "hashes": {
+    "index.html": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+    "style.css": "4ad591de96902a6a471597b65af4b7270700ec090caf9512daea9d646a7063a9",
+    "app.js": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+    "domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+    "initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+    "verify-reconstruction.cjs": "42c0d2387549a32f81595f91ceba65d9df9c13ff3c3d8cfc3c82600fafecfcd0"
+  },
+  "browser": "158.0.8127.0",
+  "scenarios": [
+    {
+      "requestedWidth": 390,
+      "baseline": {
+        "requested": null,
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "visualViewport": 390,
+        "overflow": []
+      },
+      "spacing": {
+        "requested": null,
+        "innerWidth": 492,
+        "clientWidth": 390,
+        "scrollWidth": 492,
+        "visualViewport": 390,
+        "overflow": []
+      }
+    },
+    {
+      "requestedWidth": 320,
+      "baseline": {
+        "requested": null,
+        "innerWidth": 320,
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "visualViewport": 320,
+        "overflow": []
+      },
+      "spacing": {
+        "requested": null,
+        "innerWidth": 407,
+        "clientWidth": 320,
+        "scrollWidth": 407,
+        "visualViewport": 320,
+        "overflow": []
+      }
+    }
+  ]
+}

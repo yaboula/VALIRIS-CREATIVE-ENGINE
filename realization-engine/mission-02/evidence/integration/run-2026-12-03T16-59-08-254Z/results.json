@@ -1,0 +1,2600 @@
+{
+  "started": "2026-12-03T16:59:08.677Z",
+  "status": "PASS",
+  "sourceHashes": {
+    "cases/index.html": "46aeae964390721ebf7decd93212b4cdc2404235ded17174cc8ac5c92bdb266c",
+    "cases/claros/index.html": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb",
+    "cases/claros/style.css": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85",
+    "cases/claros/app.js": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d",
+    "cases/pulso/index.html": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+    "cases/pulso/style.css": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+    "cases/pulso/app.js": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+    "cases/pulso/domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+    "cases/pulso/initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+    "scripts/browser.cjs": "e014841bddb7b63efa8017f09c9434d5a6771117e12e88cc6e35e93f629247e1",
+    "evidence/integration/verify.cjs": "8277fb4c155b40aebb55d0e1b32fcf5093c708daf4d812c9d639951a5eda8c2c"
+  },
+  "checks": [
+    {
+      "name": "index to Claros to PULSO through visible links, writing and adoption",
+      "status": "PASS"
+    },
+    {
+      "name": "each application restores its own adopted work on the same origin",
+      "status": "PASS"
+    },
+    {
+      "name": "320px no horizontal overflow: index",
+      "status": "PASS",
+      "viewport": 320,
+      "scroll": 320
+    },
+    {
+      "name": "320px no horizontal overflow: claros",
+      "status": "PASS",
+      "viewport": 320,
+      "scroll": 320
+    },
+    {
+      "name": "320px no horizontal overflow: pulso",
+      "status": "PASS",
+      "viewport": 320,
+      "scroll": 320
+    },
+    {
+      "name": "local load observations and shared first projection",
+      "status": "PASS",
+      "conditions": 6,
+      "notFieldMetrics": true
+    },
+    {
+      "name": "playback, two target changes and an exact pause over 750ms",
+      "status": "PASS",
+      "trajectorySamples": 331
+    },
+    {
+      "name": "source hashes unchanged and no console/page/request/HTTP errors",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "narrow-index.png",
+    "narrow-claros.png",
+    "narrow-pulso.png"
+  ],
+  "localLoads": [
+    {
+      "longTasks": [],
+      "shifts": [],
+      "frames": [],
+      "windowMs": 713.0999999998603,
+      "navigation": [
+        {
+          "domContentLoaded": 7.599999999860302,
+          "load": 9.300000000046566
+        }
+      ],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:46105/cases/",
+          "bytes": 3069
+        }
+      ],
+      "bodyBytes": 3069,
+      "condition": "index",
+      "width": 1440
+    },
+    {
+      "longTasks": [],
+      "shifts": [],
+      "frames": [],
+      "windowMs": 734.4000000001397,
+      "navigation": [
+        {
+          "domContentLoaded": 26.5,
+          "load": 26.5
+        }
+      ],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:46105/cases/claros/",
+          "bytes": 11106
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/claros/style.css",
+          "bytes": 19110
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/claros/app.js",
+          "bytes": 26428
+        }
+      ],
+      "bodyBytes": 56644,
+      "condition": "claros",
+      "width": 1440
+    },
+    {
+      "longTasks": [],
+      "shifts": [],
+      "frames": [
+        {
+          "time": 30,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 33.699999999953434,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 47.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 59,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 75.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 92.19999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 108.89999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 125.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 142.19999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 158.89999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 175.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 192.19999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 208.89999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 225.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 242.19999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 259.0999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 275.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 292.19999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 308.89999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 325.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 342.19999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 358.89999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 375.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 392.29999999981374,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 408.89999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 425.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 442.19999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 458.89999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 475.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 492.19999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 508.89999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 525.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 542.1999999999534,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 559,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 575.6999999999534,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 592.1999999999534,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 609,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 625.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 642.1999999999534,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 658.8999999999069,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 675.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 692.0999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 708.7999999998137,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 725.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 742.1999999999534,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        }
+      ],
+      "windowMs": 752.0999999998603,
+      "navigation": [
+        {
+          "domContentLoaded": 32.799999999813735,
+          "load": 32.89999999990687
+        }
+      ],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/",
+          "bytes": 11562
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/style.css",
+          "bytes": 17334
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/initial-state.js",
+          "bytes": 14656
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/app.js",
+          "bytes": 14416
+        }
+      ],
+      "bodyBytes": 57968,
+      "condition": "pulso-clean",
+      "width": 1440,
+      "firstFrame": {
+        "time": 30,
+        "active": false,
+        "box": {
+          "x": 296,
+          "y": 465.1875,
+          "width": 804.359375,
+          "height": 235
+        },
+        "label": "T = 960 u"
+      },
+      "lastFrame": {
+        "time": 742.1999999999534,
+        "active": true,
+        "box": {
+          "x": 296,
+          "y": 465.1875,
+          "width": 804.359375,
+          "height": 235
+        },
+        "label": "T = 960 u"
+      },
+      "preControllerFrameObserved": true
+    },
+    {
+      "longTasks": [],
+      "shifts": [],
+      "frames": [
+        {
+          "time": 29.199999999953434,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 30.699999999953434,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 33.299999999813735,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 49.699999999953434,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 66.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 83.0999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 99.69999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 116.39999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 133.19999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 149.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 166.29999999981374,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 183.0999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 199.69999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 216.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 233.0999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 249.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 266.29999999981374,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 283,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 299.69999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 316.39999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 333.0999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 349.69999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 366.39999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 383,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 399.69999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 416.39999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 433,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 449.69999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 466.39999999990687,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 483,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 499.69999999995343,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 516.3999999999069,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 533.1999999999534,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 549.7999999998137,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 566.2999999998137,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 583,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 599.6999999999534,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 616.3999999999069,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 633,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 649.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 666.3999999999069,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 683.0999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 699.5999999998603,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 716.2999999998137,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        },
+        {
+          "time": 733,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 814.40625,
+            "height": 235
+          },
+          "label": "T = 972 u"
+        }
+      ],
+      "windowMs": 748.7999999998137,
+      "navigation": [
+        {
+          "domContentLoaded": 31.899999999906868,
+          "load": 32
+        }
+      ],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/",
+          "bytes": 11562
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/style.css",
+          "bytes": 17334
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/initial-state.js",
+          "bytes": 14656
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/app.js",
+          "bytes": 14416
+        }
+      ],
+      "bodyBytes": 57968,
+      "condition": "pulso-stored",
+      "width": 1440,
+      "firstFrame": {
+        "time": 29.199999999953434,
+        "active": false,
+        "box": {
+          "x": 296,
+          "y": 465.1875,
+          "width": 814.40625,
+          "height": 235
+        },
+        "label": "T = 972 u"
+      },
+      "lastFrame": {
+        "time": 733,
+        "active": true,
+        "box": {
+          "x": 296,
+          "y": 465.1875,
+          "width": 814.40625,
+          "height": 235
+        },
+        "label": "T = 972 u"
+      },
+      "preControllerFrameObserved": true
+    },
+    {
+      "longTasks": [],
+      "shifts": [],
+      "frames": [
+        {
+          "time": 26.299999999813735,
+          "active": false,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 27.699999999953434,
+          "active": false,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 39.89999999990687,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 55.39999999990687,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 87.39999999990687,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 89,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 105.39999999990687,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 122.0999999998603,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 138.89999999990687,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 155.5999999998603,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 172.19999999995343,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 188.79999999981374,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 205.5,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 222.19999999995343,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 238.79999999981374,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 255.5999999998603,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 272.0999999998603,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 288.79999999981374,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 305.69999999995343,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 322.19999999995343,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 338.79999999981374,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 355.5,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 372.0999999998603,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 388.79999999981374,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 405.5999999998603,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 422.0999999998603,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 438.79999999981374,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 455.39999999990687,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 472.0999999998603,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 488.79999999981374,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 505.5,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 522.0999999998603,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 538.6999999999534,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 555.6999999999534,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 572.1999999999534,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 588.7999999998137,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 605.3999999999069,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 622.0999999998603,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 638.7999999998137,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 655.3999999999069,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 672.1999999999534,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 688.8999999999069,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 705.5,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 722.0999999998603,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 738.7999999998137,
+          "active": true,
+          "box": {
+            "x": 26,
+            "y": 656.78125,
+            "width": 194.90625,
+            "height": 190
+          },
+          "label": "T = 960 u"
+        }
+      ],
+      "windowMs": 747.1999999999534,
+      "navigation": [
+        {
+          "domContentLoaded": 29.0999999998603,
+          "load": 29.199999999953434
+        }
+      ],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/",
+          "bytes": 11562
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/style.css",
+          "bytes": 17334
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/initial-state.js",
+          "bytes": 14656
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/app.js",
+          "bytes": 14416
+        }
+      ],
+      "bodyBytes": 57968,
+      "condition": "pulso-narrow",
+      "width": 320,
+      "firstFrame": {
+        "time": 26.299999999813735,
+        "active": false,
+        "box": {
+          "x": 26,
+          "y": 656.78125,
+          "width": 194.90625,
+          "height": 190
+        },
+        "label": "T = 960 u"
+      },
+      "lastFrame": {
+        "time": 738.7999999998137,
+        "active": true,
+        "box": {
+          "x": 26,
+          "y": 656.78125,
+          "width": 194.90625,
+          "height": 190
+        },
+        "label": "T = 960 u"
+      },
+      "preControllerFrameObserved": true
+    },
+    {
+      "longTasks": [],
+      "shifts": [],
+      "frames": [
+        {
+          "time": 29,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 30.200000000186265,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 41.800000000046566,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 58.60000000009313,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 75.20000000018626,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 91.9000000001397,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 108.5,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 125.20000000018626,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 141.80000000004657,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 158.60000000009313,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 175.20000000018626,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 191.9000000001397,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 208.5,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 225.20000000018626,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 241.80000000004657,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 258.60000000009313,
+          "active": false,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 276.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 291.80000000004657,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 308.60000000009313,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 325.4000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 341.80000000004657,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 358.4000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 375.4000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 391.9000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 408.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 425.30000000004657,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 441.80000000004657,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 458.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 475.4000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 491.9000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 508.60000000009313,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 525.3000000000466,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 541.8000000000466,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 558.6000000000931,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 575.4000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 591.9000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 608.6000000000931,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 625.2000000001863,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 641.9000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 658.6000000000931,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 675.2000000001863,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 691.8000000000466,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 708.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 725.2000000001863,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 742,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 758.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 775.2000000001863,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 791.9000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 808.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 825.1000000000931,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 841.9000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 858.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 875.2000000001863,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 891.9000000001397,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 908.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 925.2000000001863,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 941.8000000000466,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 958.5,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        },
+        {
+          "time": 975.2000000001863,
+          "active": true,
+          "box": {
+            "x": 296,
+            "y": 465.1875,
+            "width": 804.359375,
+            "height": 235
+          },
+          "label": "T = 960 u"
+        }
+      ],
+      "windowMs": 983,
+      "navigation": [
+        {
+          "domContentLoaded": 264.9000000001397,
+          "load": 265
+        }
+      ],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/",
+          "bytes": 11562
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/style.css",
+          "bytes": 17334
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/initial-state.js",
+          "bytes": 14656
+        },
+        {
+          "url": "http://127.0.0.1:46105/cases/pulso/app.js",
+          "bytes": 14416
+        }
+      ],
+      "bodyBytes": 57968,
+      "condition": "pulso-module-delayed-250ms",
+      "width": 1440,
+      "firstFrame": {
+        "time": 29,
+        "active": false,
+        "box": {
+          "x": 296,
+          "y": 465.1875,
+          "width": 804.359375,
+          "height": 235
+        },
+        "label": "T = 960 u"
+      },
+      "lastFrame": {
+        "time": 975.2000000001863,
+        "active": true,
+        "box": {
+          "x": 296,
+          "y": 465.1875,
+          "width": 804.359375,
+          "height": 235
+        },
+        "label": "T = 960 u"
+      },
+      "preControllerFrameObserved": true
+    }
+  ],
+  "scope": "Local Chromium execution, emulated viewports, original video and numeric state. No field percentile, physical-device, screen-reader or perceptual-fluency claim.",
+  "browser": "158.0.8127.0",
+  "origin": "http://127.0.0.1:46105",
+  "viewport": {
+    "width": 1440,
+    "height": 1100
+  },
+  "video": {
+    "file": "pulso-playback.webm",
+    "sha256": "35fbfdc4c675ab1924911ed4111e77f606ae0804d2a2b74f2d1e618d2dc64e5c",
+    "bytes": 793143,
+    "metadata": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "vp8",
+          "codec_long_name": "On2 VP8",
+          "profile": "0",
+          "codec_type": "video",
+          "codec_tag_string": "[0][0][0][0]",
+          "codec_tag": "0x0000",
+          "width": 1280,
+          "height": 900,
+          "coded_width": 1280,
+          "coded_height": 900,
+          "closed_captions": 0,
+          "film_grain": 0,
+          "has_b_frames": 0,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "64:45",
+          "pix_fmt": "yuv420p",
+          "level": -99,
+          "color_range": "pc",
+          "color_space": "bt470bg",
+          "chroma_location": "center",
+          "field_order": "progressive",
+          "refs": 1,
+          "r_frame_rate": "25/1",
+          "avg_frame_rate": "25/1",
+          "time_base": "1/1000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "eng",
+            "ENCODER": "Lavc61.19.101 libvpx",
+            "DURATION": "00:00:06.560000000"
+          }
+        }
+      ],
+      "format": {
+        "filename": "/workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/evidence/integration/run-2026-12-03T16-59-08-254Z/pulso-playback.webm",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "matroska,webm",
+        "format_long_name": "Matroska / WebM",
+        "start_time": "0.000000",
+        "duration": "6.560000",
+        "size": "793143",
+        "bit_rate": "967247",
+        "probe_score": 100,
+        "tags": {
+          "ENCODER": "Lavf61.7.103"
+        }
+      }
+    },
+    "original": true,
+    "transcoded": false,
+    "recording": "Playwright recordVideo, emitted frames encoded by available FFmpeg; container frame rate is not application frame rate.",
+    "ffmpeg": "/usr/bin/ffmpeg"
+  },
+  "finished": "2026-12-03T16:59:22.961Z",
+  "evidence": [
+    {
+      "file": "narrow-claros.png",
+      "bytes": 215267,
+      "sha256": "59f7113bc12520fd6fec8e197e24233e24c08a9038c1748981a0ca5c3a634e34"
+    },
+    {
+      "file": "narrow-index.png",
+      "bytes": 57113,
+      "sha256": "a1d174caa812acc38eca14c40eea39c0e5b81242f8193c9032676b00bcbe75c3"
+    },
+    {
+      "file": "narrow-pulso.png",
+      "bytes": 148939,
+      "sha256": "efea8a2c27a4205790907f4b6e84fd5e89ecc79d85d7a5207416b3eb753d6369"
+    },
+    {
+      "file": "pulso-playback.webm",
+      "bytes": 793143,
+      "sha256": "35fbfdc4c675ab1924911ed4111e77f606ae0804d2a2b74f2d1e618d2dc64e5c"
+    },
+    {
+      "file": "temporal-state.json",
+      "bytes": 303798,
+      "sha256": "a3fa54a61706f0b9455695b0285006dce1aaecc7e2fd1eda539bfb0e2f06b24f"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "date": "2026-12-03T17:05:38.876Z",
+  "browser": "158.0.8127.0",
+  "sourceHashes": {
+    "index.html": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+    "style.css": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+    "app.js": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+    "domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+    "initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019"
+  },
+  "before": {
+    "adopted": {
+      "w3": 840,
+      "g2": 120
+    },
+    "preview": null,
+    "request": null,
+    "keep": "w",
+    "revision": 0,
+    "historyLength": 0,
+    "storageBlocked": null,
+    "target": "encuentro",
+    "reduced": false,
+    "motionPreference": null,
+    "systemReduced": false,
+    "phase": 327.0000000001863,
+    "playing": false,
+    "poses": [
+      [
+        -26,
+        -25,
+        -18,
+        1
+      ],
+      [
+        0,
+        32,
+        15,
+        1
+      ],
+      [
+        26,
+        -25,
+        18,
+        1
+      ]
+    ],
+    "velocities": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "activePointer": null
+  },
+  "after": {
+    "adopted": {
+      "w3": 840,
+      "g2": 120
+    },
+    "preview": null,
+    "request": null,
+    "keep": "w",
+    "revision": 0,
+    "historyLength": 0,
+    "storageBlocked": null,
+    "target": "encuentro",
+    "reduced": false,
+    "motionPreference": null,
+    "systemReduced": false,
+    "phase": 327.0000000001863,
+    "playing": false,
+    "poses": [
+      [
+        -26,
+        -25,
+        -18,
+        1
+      ],
+      [
+        0,
+        32,
+        15,
+        1
+      ],
+      [
+        26,
+        -25,
+        18,
+        1
+      ]
+    ],
+    "velocities": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "activePointer": null
+  },
+  "label": " Reproducir",
+  "visibleStatus": "En pausa. Puedes explorar cualquier instante.",
+  "screenshot": {
+    "file": "paused.png",
+    "sha256": "9882c6e46e353f2daa77e941f9ac7fc817104c8db2f991ce375abd32f81369a9"
+  },
+  "scope": "DOM labels, rendered screenshot and unchanged numeric pose/phase over 750 ms. Does not establish why a screencast frame can retain an earlier label."
+}

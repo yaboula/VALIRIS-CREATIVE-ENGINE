@@ -163,8 +163,16 @@ handle.addEventListener('keydown', event => {
   if (value !== undefined) { event.preventDefault(); clearGesture(false); setRequest(constrained(value)); }
   if (event.key === 'Enter') { event.preventDefault(); adoptPreview(); }
 });
+// A release after a cancelled handle drag must not become a fresh ruler command.
+let rulerPress = null;
+$('#total-track').addEventListener('pointerdown', event => {
+  rulerPress = !gesture && !event.target.closest('#total-handle') && event.isPrimary && event.button === 0 ? event.pointerId : null;
+}, true);
+$('#total-track').addEventListener('pointercancel', event => { if (event.pointerId === rulerPress) rulerPress = null; });
 $('#total-track').addEventListener('click', event => {
-  if (event.target.closest('#total-handle') || gesture) return;
+  const beganOnRuler = rulerPress !== null && (typeof event.pointerId === 'number' ? event.pointerId === rulerPress : event.detail > 0);
+  rulerPress = null;
+  if (!beganOnRuler || event.target.closest('#total-handle') || gesture) return;
   const box = $('#drawing-area').getBoundingClientRect();
   if (box.width <= 0) return;
   setRequest(constrained((event.clientX - box.left) / box.width * MAX_TOTAL));

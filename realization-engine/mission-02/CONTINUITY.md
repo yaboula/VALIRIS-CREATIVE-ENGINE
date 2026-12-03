@@ -1,35 +1,33 @@
-# Misión 2 · continuidad de construcción
+# Misión 2 · continuidad de la candidata
 
-Base inmutable: `ee9bc340178ae9a852a169ce0c82e066372ec939`. Rama autorizada: `realization/mission-02`. Todas las incorporaciones permanecen en `realization-engine/mission-02/`. Los 582 archivos previos conservan SHA y modo; Creative Behavior sigue suspendido.
+**Objeto:** VALIRIS Realization Engine 0.1.0-rc.1, candidata para auditoría independiente. **Base inmutable:** `ee9bc340178ae9a852a169ce0c82e066372ec939`. **Rama autorizada:** `realization/mission-02`. Toda incorporación permanece en `realization-engine/mission-02/`. Creative Behavior sigue suspendido.
 
-## Cuarto punto de continuidad · fuentes y verificación restablecidas
+## Estado intelectual y operativo
 
-La colección de cinco constituciones, doce recursos próximos, adaptadores, orientación, puente con Creative y correspondencia de las 42 unidades históricas y seis capítulos está construida. Los mecanismos de continuidad y movimiento volvieron a ejecutarse después de recuperar el runtime. Las cinco entradas pasan el validador de metadatos de skill-creator; esto no acredita descubrimiento nativo ni calidad material por sí solo.
+Están construidas cinco constituciones de oficio, doce recursos próximos, adaptadores, orientación, puente con Creative, soporte de continuidad y correspondencia de las 42 unidades históricas y seis capítulos. La colección permite intervención completa o localizada manteniendo al agente activo; no exige pipeline ni agentes por especialización. [Informe](REPORT.md), [uso](README.md) y [expediente de auditoría](AUDIT.md).
 
-El tercer avance publicado, `aa1faa888eb71ccddbdbf3684efc1d92acae2da2`, aseguró las tres fuentes exactas de Claros, el arranque de PULSO y capturas originales. Su [recibo](evidence/publication-03.json) verifica los 582 archivos protegidos y el alcance autorizado. Este punto incorpora fuentes, instrumentos, resultados nuevos y la recuperación documentada; todavía no constituye la entrega final.
+Los mecanismos de continuidad y movimiento se ejecutaron después de recuperar el runtime. Las cinco entradas pasan el validador de metadatos de skill-creator. El catálogo encuentra archivos; no acredita carga ni selección automática. El intento nativo se bloqueó antes de inicializar por estado de sólo lectura, sin alterar configuración. La lectura explícita y los recursos locales sí están disponibles.
 
-## Realizaciones
+## Realizaciones y evidencia vigente
 
-[Claros](cases/claros/CASE.md) conserva exactamente JavaScript, HTML y CSS de la revisión probada antes del incidente, identificados por SHA-256. El runner original se recuperó de una traza y se archivó sin cambios. Una nueva ejecución completó **26 comprobaciones**, con cuatro análisis axe sin violaciones de las reglas ejecutadas e incompletos conservados. Se inspeccionaron ocho renders. [Revisión actual](evidence/claros/REVIEW.md). El nuevo informe no se presenta como el JSON original perdido.
+[Claros](cases/claros/CASE.md) conserva exactamente las tres fuentes finales recuperadas por SHA-256. Una ejecución nueva completó 26 comprobaciones y cuatro análisis axe sin violaciones de las reglas ejecutadas, manteniendo los incompletos. Se observaron ocho renders. Conserva las relaciones de Creative E02/E05: paisaje, relatos, huellas y escritura propia. Su [revisión](evidence/claros/REVIEW.md) distingue originales rescatados e informes nuevos.
 
-[PULSO](cases/pulso/CASE.md) tiene de nuevo una aplicación funcional. Conserva exactamente `initial-state.js`, que contiene dominio, validación y proyección inicial; las otras cuatro fuentes son una **nueva revisión reconstruida**, con su propia evidencia. El arranque, la operación +12/adoptar/deshacer y tres anchuras se han observado; se están cerrando los riesgos de recuperación, gesto, temporalidad y acceso. No se le atribuyen los 22 grupos de la revisión anterior.
+[PULSO](cases/pulso/CASE.md) conserva exactamente `initial-state.js`; las otras cuatro fuentes son la revisión nueva reconstruida. Su batería final completó 12 grupos; el posterior ajuste exclusivo de foco tiene prueba localizada y la integración utiliza todas las fuentes finales. Hay evidencias antes/después de Escape, espaciado y foco, y una anomalía de captura no reproducida conservada sin causa inventada. [Índice vigente](evidence/pulso/reconstruction-01/INDEX.md).
 
-El [índice común](cases/index.html) permite acceder a ambas. Claros conserva paisaje, relatos, huellas y escritura propia de Creative E02/E05. PULSO desarrolla una dirección densa, geométrica y cromática, con inversión causal, estados de prueba/adopción y una partitura controlable. Dos casos delimitados no acreditan diversidad artística general.
+La [integración final](evidence/integration/REVIEW.md) completó ocho grupos: navegación mediante enlaces, retorno y guardado independiente, 320 px, seis condiciones de carga/presentación y reproducción con dos cambios de objetivo y pausa. Incluye vídeo original nuevo, trayectoria, frames derivados y una sonda de superficie pausada. Los límites de emulación, duración, percepción y rendimiento local están declarados.
 
-## Incidente y conservación de originales
+## Incidente y originales
 
-El ejecutor anterior se desconectó y volvió sin el directorio de trabajo. Los commits remotos permanecieron intactos. Se restauró la rama y se recuperaron textos literales sólo cuando coincidían con los hashes anteriores; el [registro de recuperación](evidence/recovery-2026-12-03.json) conserva el estado conocido en ese momento.
+El ejecutor se desconectó y volvió sin el directorio transitorio. Los avances publicados permanecieron intactos. Se recuperaron fuentes exactas sólo cuando coincidían con hashes anteriores, ambos ZIP originales de Claros y capturas ya publicadas. Parte de las evidencias anteriores se perdió: no se reconstruye ni atribuye a ejecuciones nuevas. [Registro inicial](evidence/recovery-2026-12-03.json), [objetos recuperados](evidence/recovery-git-objects.json), [runtime](evidence/runtime-recovery.json).
 
-Se rescataron completos los dos ZIP originales de Claros y se verificaron sus CRC y hashes. La traza principal supera el límite de transporte de 16 MiB de una llamada MCP al codificarse en base64. Se distribuye por partes verificadas y con reconstrucción exacta; esto es un límite de tamaño, no una excepción a permisos. Las capturas rechazadas o no recuperadas no se sustituyen silenciosamente. La revisión de Claros enlaza el índice y el comando pertinente.
+La traza grande de Claros se conserva en partes por el límite de transporte de 16 MiB de la herramienta. El [índice](evidence/claros/main-journey-trace.parts.json) y el materializador verifican cada parte y los bytes concatenados del original. Hubo tres denegaciones iniciales de cargas de capturas; dos cargas revisadas fueron autorizadas posteriormente con evidencia de contenido. La captura de Claros no recuperada no se volvió a cargar ni se recreó como original. La historia de autorizaciones no se oculta dentro de la reconstrucción.
 
-Los informes de integración antiguos y el vídeo de la revisión perdida de PULSO no se recuperaron; deberán reemplazarse como soporte de la entrega por observaciones nuevas, identificadas como tales. Se publica ahora con mayor frecuencia para no depender de una única superficie transitoria.
+## Publicación y distribución
 
-## Distribución y límites
+Los recibos [01](evidence/publication-01.json), [02](evidence/publication-02.json), [03](evidence/publication-03.json) y [04](evidence/publication-04.json) son puntos intermedios comprobables. La [verificación de fuentes](evidence/verification-final.json) identifica los resultados que sostienen la candidata. El recibo y los hashes del paquete definitivo se publican junto a la [distribución](https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/realization/mission-02/realization-engine/mission-02/releases), fuera del propio ZIP para evitar una identidad circular.
 
-El constructor incorpora los paquetes históricos completos que la colección necesita, cierra las dependencias Markdown y conserva únicamente cinco entradas de descubrimiento nativo. Una carpeta de skill aislada no contiene toda la distribución. El verificador coteja hashes, recursos y enlaces; la integridad no sustituye ejecución, observación ni juicio.
+El paquete incluye sólo cinco entradas locales de descubrimiento, los recursos de soporte, los paquetes históricos necesarios y sus dependencias Markdown. Debe extraerse fuera del repositorio original. La verificación contrasta archivos, hashes, modos, enlaces y partes; no sustituye ejecución ni juicio. Los 582 archivos previos y las referencias protegidas se cotejan en publicación; no se modifica main, Misión 1, Creative Engine, sus auditorías ni el patrimonio.
 
-El [intento de descubrimiento nativo](evidence/native-discovery/status.json) se bloqueó antes de inicializar por un filesystem de estado de sólo lectura. No se alteró configuración ni se declaró selección automática acreditada. La lectura explícita de archivos está disponible. Las tecnologías documentadas que no se han ejecutado permanecen identificadas como adaptadores, no como certificaciones de runtime.
+## Siguiente intervención útil
 
-## Siguiente acción
-
-Cerrar QA y observación de la revisión nueva de PULSO; ejecutar integración entre ambas aplicaciones y evidencia temporal pertinente; terminar informe y expediente de auditoría; construir y verificar la distribución final; publicar todos los originales recuperados y nuevos resultados; cotejar nuevamente preservación, ramas y árbol remoto. No modificar main, Misión 1, Creative Engine, sus auditorías ni el patrimonio histórico.
+Abrir la distribución, leer `START.md` y realizar una auditoría crítica independiente usando el expediente. Si aparece una deficiencia, registrar el episodio y la revisión, elegir la evidencia que discrimine su causa y conservar las cualidades que sí funcionan. La siguiente revisión debe mantener los originales, sus límites y los hashes de esta candidata. No reabrir investigación general ni añadir aplicaciones sólo para aumentar cobertura.

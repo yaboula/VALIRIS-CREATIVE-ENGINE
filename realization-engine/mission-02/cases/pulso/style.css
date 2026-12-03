@@ -17,7 +17,7 @@ a{color:inherit;text-underline-offset:4px}
 .topline{display:flex;justify-content:space-between;gap:14px;background:var(--ink);color:var(--paper);padding:11px 28px;font-size:11px;font-weight:700;letter-spacing:1.1px}
 .topline span span{margin-left:20px}
 .masthead{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;background:var(--acid);padding:4px 28px 20px}
-.masthead h1{font-size:clamp(100px,16vw,244px);line-height:.96;font-weight:800;letter-spacing:-.085em;margin-left:-.015em}
+.masthead h1{font-size:clamp(100px,16vw,244px);line-height:.96;font-weight:800;letter-spacing:-.085em;margin-left:-.015em;min-width:0;overflow-wrap:anywhere}
 .masthead-note{width:215px;flex-shrink:0;padding-bottom:0}
 .masthead-note p{font-size:26px;font-weight:800;line-height:1;letter-spacing:-.8px;margin-bottom:22px}
 .masthead-note>span{display:block;border-top:1px solid;padding-top:10px;font-size:10px;letter-spacing:.7px;font-weight:700}
@@ -110,7 +110,7 @@ html:not([data-controls-ready]) #total-track{pointer-events:none;cursor:default}
 .targets button[aria-pressed=true]{color:var(--coral);background:var(--ink)}
 .targets button:not(:disabled):hover{color:var(--paper);background:var(--ink)}
 .targets button svg{display:block;width:90px;max-width:100%;height:34px;fill:currentColor;margin-bottom:10px}
-.targets button>span{display:block;font-size:14px;white-space:nowrap}
+.targets button>span{display:block;font-size:14px;overflow-wrap:anywhere}
 .targets button small{font-size:10px;font-weight:400;vertical-align:super;margin-right:4px}
 #target-description{font-size:13px;line-height:1.5;margin:11px 0 19px;min-height:36px}
 .player{display:flex;align-items:center;gap:8px;margin:12px 0 21px}
@@ -121,6 +121,7 @@ html:not([data-controls-ready]) #total-track{pointer-events:none;cursor:default}
 #time-display{margin-left:auto;font-size:21px;font-weight:700;letter-spacing:-.8px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .timeline-label{display:flex;justify-content:space-between;gap:16px;font-size:10px;font-weight:700;margin-bottom:8px}
 #timeline{display:block;width:100%;height:28px;margin:8px 0;accent-color:var(--ink);cursor:pointer;background:transparent}
+#timeline:focus-visible{outline-color:var(--ink)}
 #timeline::-webkit-slider-runnable-track{height:7px;background:var(--paper);border-radius:8px}
 #timeline::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:15px;height:15px;margin-top:-4px;border-radius:50%;background:var(--ink)}
 #timeline{-webkit-appearance:none;appearance:none}
@@ -192,7 +193,7 @@ footer{flex-wrap:wrap;padding:22px 16px;gap:18px;font-size:8px}footer span:nth-c
 .topline{font-size:8px;letter-spacing:.5px;gap:8px}.topline>span{white-space:nowrap}
 .masthead-note p{font-size:12px}.section-bar{gap:12px}.section-bar h2{font-size:12px}.section-bar p{font-size:14px}
 .section-bar #undo{padding:8px 3px;font-size:10px}
-.player{display:grid;grid-template-columns:minmax(100px,1fr) 40px 40px auto;gap:6px}
-#play{min-width:0;padding:8px;font-size:14px}.play-icon{border-left-width:7px;margin-right:4px}
+.player{flex-wrap:wrap;gap:6px}
+#play{flex:1 0 auto;min-width:0;padding:8px;font-size:14px}.play-icon{border-left-width:7px;margin-right:4px}
 #previous,#next{width:40px;padding:8px}#time-display{font-size:16px;letter-spacing:-.6px}
 }

@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-03T17:00:03.965216+00:00",
+  "records": [
+    {
+      "originalPath": "evidence/pulso/reconstruction-01/verify-03/interaction-trace.zip",
+      "retainedLocalPath": "dist/noncanonical-pulso/verify-03-interaction-trace.zip",
+      "bytes": 12387043,
+      "sha256": "3f4fc7ee9604a10c9ff2a754493f9d201c5a4615e823ddea6d1219b4e848276f",
+      "reason": "Duplicate main journey; recording ended before the later diagnostic failure. JSON/log/PNG/probes remain in evidence.",
+      "publication": "not selected"
+    },
+    {
+      "originalPath": "evidence/pulso/reconstruction-01/verify-04/interaction-trace.zip",
+      "retainedLocalPath": "dist/noncanonical-pulso/verify-04-interaction-trace.zip",
+      "bytes": 12705352,
+      "sha256": "d2a644f32338bd0b51822c64ed152f75810213df3d0677de42ac6b2b08044bb1",
+      "reason": "Duplicate main journey; recording ended before the later diagnostic failure. JSON/log/PNG/probes remain in evidence.",
+      "publication": "not selected"
+    }
+  ]
+}

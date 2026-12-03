@@ -1,0 +1,31 @@
+{
+  "source": "pulso-playback.webm",
+  "source_sha256": "35fbfdc4c675ab1924911ed4111e77f606ae0804d2a2b74f2d1e618d2dc64e5c",
+  "transformation": "FFmpeg decoded one original frame after each requested seek; original video unchanged",
+  "frames": [
+    {
+      "file": "frames/frame-1-4.png",
+      "requested_seek_seconds": 1.4,
+      "bytes": 454324,
+      "sha256": "8ceafe7000786ba83e4be151a21ecf930ab316c3b58909b90378231867af23cd"
+    },
+    {
+      "file": "frames/frame-3-2.png",
+      "requested_seek_seconds": 3.2,
+      "bytes": 486909,
+      "sha256": "a05ceec6b272ec786021ea671cab19eac0220a0ec5d152bf4883e2ff7dffc26e"
+    },
+    {
+      "file": "frames/frame-5-1.png",
+      "requested_seek_seconds": 5.1,
+      "bytes": 370470,
+      "sha256": "8da64f31025eed32c5a4b91269e62d088b863b2a5f1226d0ea641f4793e327a9"
+    },
+    {
+      "file": "frames/frame-6-2.png",
+      "requested_seek_seconds": 6.2,
+      "bytes": 478354,
+      "sha256": "b3d695bfb32a3c843b36343f35603017616fea14040acc04c1acf6482b48c0d8"
+    }
+  ]
+}

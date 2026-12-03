@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-03T17:07:17.812221+00:00",
+  "selected_run": "evidence/integration/run-2026-12-03T16-59-08-254Z",
+  "images_observed": [
+    {
+      "path": "evidence/integration/run-2026-12-03T16-59-08-254Z/frames/frame-1-4.png",
+      "sha256": "8ceafe7000786ba83e4be151a21ecf930ab316c3b58909b90378231867af23cd",
+      "observation": "Encuentro seleccionado; tres motivos diferenciados y controles legibles en el marco coral.",
+      "observed_by": "root assistant, image inspection tool"
+    },
+    {
+      "path": "evidence/integration/run-2026-12-03T16-59-08-254Z/frames/frame-3-2.png",
+      "sha256": "a05ceec6b272ec786021ea671cab19eac0220a0ec5d152bf4883e2ff7dffc26e",
+      "observation": "Relevo seleccionado, poses distintas; jerarquía y marco conservados.",
+      "observed_by": "root assistant, image inspection tool"
+    },
+    {
+      "path": "evidence/integration/run-2026-12-03T16-59-08-254Z/frames/frame-5-1.png",
+      "sha256": "8da64f31025eed32c5a4b91269e62d088b863b2a5f1226d0ea641f4793e327a9",
+      "observation": "Órbita seleccionada; fotograma comprimido, relación de tres motivos reconocible.",
+      "observed_by": "root assistant, image inspection tool"
+    },
+    {
+      "path": "evidence/integration/run-2026-12-03T16-59-08-254Z/frames/frame-6-2.png",
+      "sha256": "b3d695bfb32a3c843b36343f35603017616fea14040acc04c1acf6482b48c0d8",
+      "observation": "Última muestra inspeccionada: fase 5,5 s; etiqueta aún Pausar. No se usa como prueba visual de la pausa.",
+      "observed_by": "root assistant, image inspection tool"
+    },
+    {
+      "path": "evidence/integration/run-2026-12-03T16-59-08-254Z/narrow-index.png",
+      "sha256": "a1d174caa812acc38eca14c40eea39c0e5b81242f8193c9032676b00bcbe75c3",
+      "observation": "Índice a 320 px: entradas legibles, títulos completos y contraste de direcciones entre casos.",
+      "observed_by": "root assistant, image inspection tool"
+    },
+    {
+      "path": "evidence/pulso/reconstruction-01/focus-after/timeline-320.png",
+      "sha256": "9a95942ec599b1d74f904619a661e6841f9d1899bc92058a66dc2dc2d96fabb4",
+      "observation": "Foco de tinta en control temporal, sin invadir etiquetas; reproducción pausada a 0,1 s.",
+      "observed_by": "root assistant, image inspection tool"
+    },
+    {
+      "path": "evidence/integration/paused-surface/paused.png",
+      "sha256": "9882c6e46e353f2daa77e941f9ac7fc817104c8db2f991ce375abd32f81369a9",
+      "observation": "Superficie posterior a pausa real: Reproducir y En pausa visibles, tres motivos y marco intactos.",
+      "observed_by": "root assistant, image inspection tool"
+    }
+  ],
+  "temporal_observation": "Original video saved; four decoded frames actually inspected plus executed state trajectory and a separate paused-surface probe. No claim of human continuous viewing or perceptual fluency.",
+  "source_modifications_for_inspection": false
+}

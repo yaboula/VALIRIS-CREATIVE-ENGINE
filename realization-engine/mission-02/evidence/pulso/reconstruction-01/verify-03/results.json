@@ -1,0 +1,217 @@
+{
+  "revision": "reconstruction-01",
+  "startedAt": "2026-12-03T16:46:41.896Z",
+  "checks": [
+    {
+      "name": "Both inverse causes, exact thirds, provisional/adopted separation, cancel focus, adopt/undo and incompatible cause",
+      "result": "passed"
+    },
+    {
+      "name": "Keyboard and pointer without dragging share exact candidates; Home/End obey cause; ruler click operates result",
+      "result": "passed"
+    },
+    {
+      "name": "Single gesture owner under mixed mouse/CDP touch; foreign cancellation ignored; owner cancellation restores prior preview; real Escape plus release does not create a ruler command",
+      "result": "passed",
+      "detail": "Foreign cancel/lostcapture and owner cancel additionally use identified synthetic DOM events. Escape and mouse release are browser-generated inputs."
+    },
+    {
+      "name": "Reload restores adopted relation and preferences while pending preview/history/playback are session-only",
+      "result": "passed"
+    },
+    {
+      "name": "Playback, same-instant position/velocity retargeting, latest objective, pause freeze, eight-second wrap and keyboard seeking; geometry invariant",
+      "result": "passed"
+    },
+    {
+      "name": "Reduced mode preserves objectives, steps and exact seeking; scoped axe rules on reduced desktop",
+      "result": "passed",
+      "detail": {
+        "violations": 0,
+        "incomplete": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ],
+        "passes": 30
+      }
+    },
+    {
+      "name": "Future schema and corrupt JSON are preserved; explicit replacement restores focus; denied writes retain adoption in memory",
+      "result": "passed"
+    },
+    {
+      "name": "Other-tab change prevents silent overwrite; local work continues; deliberate replacement is effective",
+      "result": "passed"
+    }
+  ],
+  "errors": [],
+  "observations": {
+    "ruler": {
+      "commandedX": 1200.909090909091,
+      "delivered": {
+        "clientX": 1200,
+        "clientY": 422
+      },
+      "candidate": {
+        "w3": 840,
+        "g2": 239
+      },
+      "handleCenterX": 1200.0625,
+      "note": "Fractional mouse coordinates are delivered quantized by this browser; exact entry is tested separately."
+    },
+    "retarget": {
+      "method": "DOM activation within one task to compare the same instant, in addition to Playwright UI activations",
+      "before": {
+        "adopted": {
+          "w3": 840,
+          "g2": 240
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 5,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 1710.599999999907,
+        "playing": true,
+        "poses": [
+          [
+            -25.162629488886992,
+            -24.19483604700673,
+            -17.420281953844842,
+            1.0028985902307757
+          ],
+          [
+            0,
+            30.969390140168606,
+            14.516901628204035,
+            1.0028985902307757
+          ],
+          [
+            25.162629488886992,
+            -24.19483604700673,
+            17.420281953844842,
+            1.0028985902307757
+          ]
+        ],
+        "velocities": [
+          [
+            5.259981642945344,
+            5.0576746566782305,
+            3.641525752808346,
+            0.018207628764042614
+          ],
+          [
+            0,
+            -6.473823560548112,
+            -3.0346047940069307,
+            0.018207628764042614
+          ],
+          [
+            -5.259981642945344,
+            5.0576746566782305,
+            -3.641525752808346,
+            0.018207628764042614
+          ]
+        ],
+        "activePointer": null
+      },
+      "after": {
+        "adopted": {
+          "w3": 840,
+          "g2": 240
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 5,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "orbita",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 1710.599999999907,
+        "playing": true,
+        "poses": [
+          [
+            -25.162629488886992,
+            -24.19483604700673,
+            -17.420281953844842,
+            1.0028985902307757
+          ],
+          [
+            0,
+            30.969390140168606,
+            14.516901628204035,
+            1.0028985902307757
+          ],
+          [
+            25.162629488886992,
+            -24.19483604700673,
+            17.420281953844842,
+            1.0028985902307757
+          ]
+        ],
+        "velocities": [
+          [
+            5.259981642945344,
+            5.0576746566782305,
+            3.641525752808346,
+            0.018207628764042614
+          ],
+          [
+            0,
+            -6.473823560548112,
+            -3.0346047940069307,
+            0.018207628764042614
+          ],
+          [
+            -5.259981642945344,
+            5.0576746566782305,
+            -3.641525752808346,
+            0.018207628764042614
+          ]
+        ],
+        "activePointer": null
+      }
+    },
+    "axeDesktop": {
+      "violations": 0,
+      "incomplete": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "passes": 30
+    }
+  },
+  "sourceHashes": {
+    "index.html": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+    "style.css": "4ad591de96902a6a471597b65af4b7270700ec090caf9512daea9d646a7063a9",
+    "app.js": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+    "domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+    "initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019"
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "browser": "158.0.8127.0",
+    "playwright": "1.62.1",
+    "axe": "4.14.1",
+    "locale": "es-ES",
+    "transport": "Same-process loopback HTTP, no-store, no CPU throttling",
+    "launch": {
+      "executablePath": "/tmp/chromium",
+      "headless": true
+    }
+  },
+  "status": "failed",
+  "failure": {
+    "message": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#play')\u001b[22m\n\u001b[2m    - locator resolved to <button disabled id=\"play\" type=\"button\" data-playing=\"false\" aria-label=\"Por pasos. Reproducción continua desactivada. Usa los pasos o la línea de tiempo.\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    58 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+    "stack": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#play')\u001b[22m\n\u001b[2m    - locator resolved to <button disabled id=\"play\" type=\"button\" data-playing=\"false\" aria-label=\"Por pasos. Reproducción continua desactivada. Usa los pasos o la línea de tiempo.\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    58 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at /workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs:124:176"
+  },
+  "finishedAt": "2026-12-03T16:47:20.479Z"
+}

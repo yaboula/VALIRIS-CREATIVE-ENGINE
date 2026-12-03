@@ -1,0 +1,60 @@
+{
+  "sourcePNG": "../verify-05/score-00.png",
+  "pngSHA256": "748c1c5f8f0488df3bce26e9f4adf422749004529432dff0fba253fd64150945",
+  "styleSHA256": "bfbf56986ded1490778032f013afd84646c00b5a077985d89527b94048308a75",
+  "method": "Read pixels of original screenshot in timeline focus region (525,480)-(1425,530); compute relative sRGB luminance. Not a complete accessibility audit.",
+  "dominantColors": [
+    {
+      "rgb": [
+        255,
+        112,
+        90
+      ],
+      "pixels": 32895
+    },
+    {
+      "rgb": [
+        238,
+        234,
+        226
+      ],
+      "pixels": 6009
+    },
+    {
+      "rgb": [
+        157,
+        150,
+        142
+      ],
+      "pixels": 5550
+    },
+    {
+      "rgb": [
+        32,
+        34,
+        31
+      ],
+      "pixels": 205
+    },
+    {
+      "rgb": [
+        198,
+        91,
+        74
+      ],
+      "pixels": 16
+    }
+  ],
+  "focusRGB": [
+    157,
+    150,
+    142
+  ],
+  "backgroundRGB": [
+    255,
+    112,
+    90
+  ],
+  "contrast": 1.0738230340564614,
+  "proposedInkContrast": 5.891018697381363
+}

@@ -1,0 +1,34 @@
+/* Bounded observation: numeric pause and its visible label after screencast sampling. */
+const { observe } = require('../../scripts/browser.cjs');
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const crypto = require('node:crypto');
+const out = path.join(__dirname, 'paused-surface');
+if (fs.existsSync(out)) throw new Error('Evidence output already exists');
+fs.mkdirSync(out);
+const hash = p => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+observe(async ({browser, baseURL, root, version}) => {
+  const page = await browser.newPage({viewport:{width:1280,height:900}});
+  await page.goto(baseURL+'/cases/pulso/');
+  await page.waitForFunction(()=>window.PULSO);
+  await page.locator('#play').click();
+  await page.waitForTimeout(300);
+  await page.locator('#play').click();
+  const before = await page.evaluate(()=>window.PULSO.snapshot());
+  await page.waitForTimeout(750);
+  const after = await page.evaluate(()=>window.PULSO.snapshot());
+  const label = await page.locator('#play').innerText();
+  const status = await page.locator('#motion-status').innerText();
+  assert.equal(after.playing,false);
+  assert.equal(before.phase,after.phase);
+  assert.deepEqual(before.poses,after.poses);
+  assert.match(label,/Reproducir/);
+  assert.match(status,/En pausa/);
+  await page.locator('#partitura').scrollIntoViewIfNeeded().catch(()=>{});
+  await page.locator('#play').scrollIntoViewIfNeeded();
+  await page.screenshot({path:path.join(out,'paused.png')});
+  const sources = ['index.html','style.css','app.js','domain.mjs','initial-state.js'];
+  fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({status:'PASS',date:new Date().toISOString(),browser:version,sourceHashes:Object.fromEntries(sources.map(n=>[n,hash(path.join(root,'cases/pulso',n))])),before,after,label,visibleStatus:status,screenshot:{file:'paused.png',sha256:hash(path.join(out,'paused.png'))},scope:'DOM labels, rendered screenshot and unchanged numeric pose/phase over 750 ms. Does not establish why a screencast frame can retain an earlier label.'},null,2));
+  console.log(JSON.stringify({status:'PASS',label,visibleStatus:status}));
+}).catch(e=>{console.error(e);process.exitCode=1;});

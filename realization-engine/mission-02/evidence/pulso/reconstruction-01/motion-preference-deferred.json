@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-03T16:49:05.945Z",
+  "browser": "158.0.8127.0",
+  "samples": [
+    {
+      "label": "initial",
+      "hidden": false,
+      "query": true,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": true,
+        "motionPreference": null,
+        "systemReduced": true,
+        "phase": 2000,
+        "playing": false,
+        "poses": [
+          [
+            -20.9869384765625,
+            -20.17974853515625,
+            -14.5294189453125,
+            1.0173529052734376
+          ],
+          [
+            0,
+            25.830078125,
+            12.10784912109375,
+            1.0173529052734376
+          ],
+          [
+            20.9869384765625,
+            -20.17974853515625,
+            14.5294189453125,
+            1.0173529052734376
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      },
+      "disabled": true,
+      "events": []
+    },
+    {
+      "label": "after 300ms",
+      "hidden": false,
+      "query": false,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 2000,
+        "playing": false,
+        "poses": [
+          [
+            -20.9869384765625,
+            -20.17974853515625,
+            -14.5294189453125,
+            1.0173529052734376
+          ],
+          [
+            0,
+            25.830078125,
+            12.10784912109375,
+            1.0173529052734376
+          ],
+          [
+            20.9869384765625,
+            -20.17974853515625,
+            14.5294189453125,
+            1.0173529052734376
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      },
+      "disabled": false,
+      "events": [
+        {
+          "at": 177.80000000004657,
+          "matches": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "label": "after bringToFront",
+      "hidden": false,
+      "query": false,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 2000,
+        "playing": false,
+        "poses": [
+          [
+            -20.9869384765625,
+            -20.17974853515625,
+            -14.5294189453125,
+            1.0173529052734376
+          ],
+          [
+            0,
+            25.830078125,
+            12.10784912109375,
+            1.0173529052734376
+          ],
+          [
+            20.9869384765625,
+            -20.17974853515625,
+            14.5294189453125,
+            1.0173529052734376
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      },
+      "disabled": false,
+      "events": [
+        {
+          "at": 177.80000000004657,
+          "matches": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "label": "back to reduce",
+      "hidden": false,
+      "query": true,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": true,
+        "motionPreference": null,
+        "systemReduced": true,
+        "phase": 2000,
+        "playing": false,
+        "poses": [
+          [
+            -20.9869384765625,
+            -20.17974853515625,
+            -14.5294189453125,
+            1.0173529052734376
+          ],
+          [
+            0,
+            25.830078125,
+            12.10784912109375,
+            1.0173529052734376
+          ],
+          [
+            20.9869384765625,
+            -20.17974853515625,
+            14.5294189453125,
+            1.0173529052734376
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      },
+      "disabled": true,
+      "events": [
+        {
+          "at": 177.80000000004657,
+          "matches": false,
+          "hidden": false
+        },
+        {
+          "at": 593.1999999999534,
+          "matches": true,
+          "hidden": false
+        }
+      ]
+    }
+  ]
+}
