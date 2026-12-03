@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "name": "VALIRIS Creative Engine",
+  "version": "0.1.0-rc.1",
+  "status": "integral-candidate-under-internal-verification",
+  "authority": "collection/docs/00-owner-mandate.md",
+  "architecture_approval": "70fe95900ea593422c5dcc67c5260bb52b0a1c91",
+  "editorial_root": "collection",
+  "runtime": "Codex with local file access, one active agent",
+  "distribution": "complete repository or generated complete workspace; individual folders require shared resources",
+  "specializations": [
+    {
+      "id": "P01",
+      "name": "valiris-concepto-creativo",
+      "title": "Concepto creativo",
+      "path": "collection/skills/valiris-concepto-creativo"
+    },
+    {
+      "id": "P02",
+      "name": "valiris-soluciones-funcionales",
+      "title": "Soluciones funcionales",
+      "path": "collection/skills/valiris-soluciones-funcionales"
+    },
+    {
+      "id": "P03",
+      "name": "valiris-arquitectura-experiencia",
+      "title": "Arquitectura de la experiencia",
+      "path": "collection/skills/valiris-arquitectura-experiencia"
+    },
+    {
+      "id": "P04",
+      "name": "valiris-experiencia-usuario",
+      "title": "Experiencia del usuario",
+      "path": "collection/skills/valiris-experiencia-usuario"
+    },
+    {
+      "id": "P05",
+      "name": "valiris-conceptos-interaccion",
+      "title": "Conceptos de interacción",
+      "path": "collection/skills/valiris-conceptos-interaccion"
+    },
+    {
+      "id": "P06",
+      "name": "valiris-conceptos-interfaz",
+      "title": "Conceptos de interfaz",
+      "path": "collection/skills/valiris-conceptos-interfaz"
+    },
+    {
+      "id": "P07",
+      "name": "valiris-direccion-artistica",
+      "title": "Dirección artística",
+      "path": "collection/skills/valiris-direccion-artistica"
+    }
+  ],
+  "shared": [
+    "collection/shared/orientation.md",
+    "collection/shared/context.md",
+    "collection/shared/interdisciplinary.md",
+    "collection/shared/knowledge-index.md"
+  ],
+  "historical_knowledge": {
+    "creative_units": 53,
+    "enrichments": 8,
+    "creative_chapters": 13,
+    "artistic_atlas": 1,
+    "realization_units_preserved_separately": 42
+  },
+  "activation": "host discovery plus native agent judgment; no mutual invocation API",
+  "persistence": "explicit files/version control; no autonomous memory",
+  "excluded": [
+    "Realization Engine implementation",
+    "Creative Behavior reactivation",
+    "independent acceptance",
+    "experimental superiority claim"
+  ],
+  "source_baseline": "collection/evidence/source-baseline.json"
+}

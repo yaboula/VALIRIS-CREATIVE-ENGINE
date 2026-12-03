@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "codex_version": "codex-cli 0.172.0-alpha.2",
+  "attempts": [
+    {
+      "id": "R01",
+      "surface": "App Server, default state location",
+      "initialization_completed": false,
+      "observed_error": "failed to initialize sqlite state runtime; unable to open database file (SQLite code 14)",
+      "diagnosis": "default host state location was not writable"
+    },
+    {
+      "id": "R02",
+      "surface": "App Server with documented sqlite_home in a writable task directory",
+      "initialization_completed": false,
+      "observed_error": "Read-only file system (os error 30)",
+      "diagnosis": "a further startup write remains blocked; the exact file is not established"
+    }
+  ],
+  "personal_configuration_modified": false,
+  "permissions_or_approval_policy_changed": false,
+  "secrets_copied": false,
+  "scope": "Host startup observations, not a result of the collection's skill-discovery query"
+}

@@ -1,0 +1,435 @@
+{
+  "specialization": "P03",
+  "status": "editorial_candidate",
+  "date": "2026-12-03",
+  "read_sources": [
+    "collection/docs/00-owner-mandate.md",
+    "architecture/12-owner-architecture-approval.md",
+    "architecture/deliberation-02/03-generative-activation-and-collaboration.md",
+    "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+    "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+    "architecture/deliberation-02/06-context-authority-and-sufficiency.md",
+    "architecture/deliberation-02/08-source-correspondence-delta.md",
+    "architecture/deliberation-02/evidence/contracts-adaptation.json",
+    "research/29-creative-engine-master-transfer.md",
+    "research/piece-08/consolidated/creative/realidades-relaciones.md",
+    "research/piece-08/consolidated/creative/accion-continuidad.md",
+    "research/piece-08/consolidated/creative/tiempo-memoria.md",
+    "research/piece-08/consolidated/creative/transformacion-funcional.md",
+    "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+    "research/piece-08/consolidated/creative/creacion-compartida.md",
+    "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+    "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+    "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+    "research/piece-08/consolidated/creative/expresion-significado.md",
+    "research/piece-08/consolidated/creative/juicio-evidencia.md",
+    "research/piece-08/consolidated/creative/atlas-materiales.md",
+    "research/piece-08/35-intellectual-enrichments.md",
+    "research/piece-08/complementary/C005-shared-agency.md",
+    "research/piece-08/analyses/S022-storylet-system.md",
+    "collection/shared/orientation.md",
+    "collection/shared/context.md",
+    "research/piece-03/01-scope-and-contract.md",
+    "research/piece-03/02-research-deliberation-and-design.md",
+    "research/piece-03/05-p03-01-result.md",
+    "research/piece-03/06-p03-operational-closure.md"
+  ],
+  "reading_notes": {
+    "research/29-creative-engine-master-transfer.md": "Lectura de contexto y pasajes de P03/P04, no se declara lectura integral de los siete contratos en este expediente. Los contratos propios se leyeron íntegros en sus archivos canónicos.",
+    "collection/docs/00-owner-mandate.md": "Mandato recuperado y leído en el trabajo de colección; foco específico en responsabilidades 9.3/9.4, constitución, operación, autoridad, verificación y límites.",
+    "scope": "Los capítulos Creative enumerados y EN01–EN08 se leyeron completos, incluidos sus ejemplos, contracasos y límites. Una lectura compartida entre P03/P04 no se cuenta como fuente independiente ni como evidencia de eficacia."
+  },
+  "contracts": [
+    {
+      "id": "R2-P03-ENTRY",
+      "implementation": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-entrada",
+      "transformation": "Conserva contexto pertinente y organización inteligible; admite una relación o posibilidad en formación sin P01/P02 terminados."
+    },
+    {
+      "id": "R2-P03-AUTHORITY",
+      "implementation": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-entrada",
+      "transformation": "Mantiene hechos, restricciones y decisiones con alcance; una reconsideración se desarrolla como alternativa sin sustituir silenciosamente lo vigente."
+    },
+    {
+      "id": "R2-P03-CORE",
+      "implementation": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-realidades",
+      "transformation": "Conserva la lógica de valor y permite que organización descubra capacidades; no obliga a unidad central, metáfora o novedad."
+    },
+    {
+      "id": "R2-P03-ALTERNATIVES",
+      "implementation": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-concepcion",
+      "transformation": "Compara relaciones y promesas con razones; conserva lo adoptado y explica cambios conjuntos de lo abierto."
+    },
+    {
+      "id": "R2-P03-SCOPE",
+      "implementation": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-concepcion",
+      "transformation": "Permite co-concebir acción, representación y arte cuando transforman o aclaran organización, sin equiparar el estudio con implementación."
+    },
+    {
+      "id": "R2-P03-PRECISION",
+      "implementation": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-concepcion",
+      "transformation": "Desarrolla acceso y relaciones con el medio y detalle necesarios para juzgar; no impone sitemap, pantallas ni fidelidad."
+    },
+    {
+      "id": "R2-P03-HANDOFF",
+      "implementation": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-concepcion",
+      "transformation": "Mantiene adopción y pendientes; otras responsabilidades pueden contribuir en cualquier momento y la suficiencia parcial no exige tránsito a P04. Confirmar no valida hipótesis."
+    }
+  ],
+  "units": [
+    {
+      "id": "CE-F01",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-realidades",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-identidad",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-identidad",
+      "contribution": "Distinguir identidad, apariencia, versión y afirmación permite elegir qué persiste y reunir entradas sobre un referente.",
+      "preserved_limits": "Nombres distintos no prueban entidades distintas; una identidad incierta permanece abierta. No se convierte cada sustantivo en entidad.",
+      "adaptation": "Se convierte la distinción de identidad en origen de organización y posibles capacidades."
+    },
+    {
+      "id": "CE-F02",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f02",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-realidades",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-identidad",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-identidad",
+      "contribution": "Reconocer relaciones con historia y consecuencias propias permite concebir cesión, propuesta o permiso como ámbitos cuando su vida lo justifica.",
+      "preserved_limits": "Independencia conceptual tiene costes; una relación múltiple no exige página ni objeto de trabajo separado.",
+      "adaptation": "Aplicación arquitectónica situada, con contracaso de una consulta simple."
+    },
+    {
+      "id": "CE-F03",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-realidades",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-identidad",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-identidad",
+      "contribution": "La organización mantiene accesible la relación entre necesidad, transformación y resultado, y puede revelar una capacidad ausente.",
+      "preserved_limits": "Una categoría o una estructura completa no realiza un mecanismo; la causalidad concebida no acredita un cambio del mundo.",
+      "adaptation": "Se usa la causalidad para juzgar suficiencia arquitectónica, sin imponer flujo lineal."
+    },
+    {
+      "id": "CE-F04",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f04",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-realidades",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-identidad",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-identidad",
+      "contribution": "Entradas desde obra, fecha o compromiso convergen sobre la misma situación conservando contribución, necesidad y obligación como vidas distintas.",
+      "preserved_limits": "Convergencia no es acuerdo; aportación terminada no prueba necesidad resuelta; fecha de llegada no equivale a momento observado.",
+      "adaptation": "La distinción del patrimonio se transfiere a una exposición colectiva, sin usar el jardín histórico como patrón universal."
+    },
+    {
+      "id": "CE-F07",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f07",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-ambitos",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-contextos",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-ambitos",
+      "contribution": "Separar pertenencia, contexto de acción, navegación y transformación de información permite concebir ámbitos simultáneos y accesos transversales.",
+      "preserved_limits": "Abrir o filtrar no implica mover ni modificar el objeto. Ninguna acción necesita por principio un único lugar.",
+      "adaptation": "La semántica de acción se vuelve principio de organización, sin especificar navegación de producción."
+    },
+    {
+      "id": "CE-F08",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-ambitos",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-contextos",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-ambitos",
+      "contribution": "Determinar si se transporta resultado, selección, referencia viva o definición conserva la continuidad necesaria entre ámbitos.",
+      "preserved_limits": "Enlace operativo no asegura misma comparación; receta, realización, versión y derechos tienen continuidades distintas.",
+      "adaptation": "Se utiliza la relación productor-consumidor-portador para concebir vínculos, sin atribuir transporte técnico implementado."
+    },
+    {
+      "id": "CE-F09",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-compartido",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-compartido",
+      "contribution": "Situar recuperación y reparación donde ocurrieron sus efectos mantiene accesibles obligaciones y acciones humanas pendientes.",
+      "preserved_limits": "Revertir datos no retira lo comunicado ni lo actuado fuera del sistema; restaurar puede afectar aportaciones posteriores.",
+      "adaptation": "La recuperación se integra en las relaciones de la arquitectura, con juicio experiencial y de interacción abierto."
+    },
+    {
+      "id": "CE-F17",
+      "source": "research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f17",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-oportunidades",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-tiempo",
+      "contribution": "Organizar oportunidades con condiciones y consecuencias permite que la actividad disponible cambie por relaciones surgidas durante el trabajo.",
+      "preserved_limits": "Disponibilidad, ofrecimiento y elección se separan; la selección puede distribuir poder; un vacío o secuencia causal puede ser adecuado.",
+      "adaptation": "Se retiene recombinación de situaciones, sin reglas de selección, cuotas ni procedimientos del paquete externo investigado."
+    },
+    {
+      "id": "CE-F18",
+      "source": "research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-oportunidades",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-tiempo",
+      "contribution": "El retorno conserva un referente y transforma pregunta o capacidad mediante memoria pertinente.",
+      "preserved_limits": "Memoria no prueba aprendizaje ni identidad mental; puede corregirse, retirarse o dejar de gobernar. Recurrencia no es valor universal.",
+      "adaptation": "La temporalidad puede originar el producto antes de existir una organización cerrada."
+    },
+    {
+      "id": "CE-F20",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-ambitos",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-contextos",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-ambitos",
+      "contribution": "Perspectivas por tiempo, relación o actividad abren razonamientos diferentes sobre referentes reconocibles.",
+      "preserved_limits": "Topologías pueden insinuar causalidad o pertenencia falsas; no hay una vista verdadera única ni obligación de multiplicar vistas.",
+      "adaptation": "Se usa la semántica representacional para concebir ámbitos y relaciones globales."
+    },
+    {
+      "id": "CE-F21",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-ambitos",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-contextos",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-ambitos",
+      "contribution": "Se distingue continuidad de identidad, información, razonamiento y expresión al transformar proyecciones y medios.",
+      "preserved_limits": "Conservar todos los valores no conserva una comparación; otra modalidad puede cambiar la pregunta o la experiencia.",
+      "adaptation": "La continuidad entre perspectivas informa organización y acceso, sin prometer equivalencia sensible."
+    },
+    {
+      "id": "CE-F23",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-trabajo",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-trabajo",
+      "contribution": "Una operación persistente puede organizar definición, alcance, excepciones y resultados como relaciones revisables.",
+      "preserved_limits": "Persistencia no equivale a historial o deshacer; la edición puede seguir teniendo efectos reales sobre otros.",
+      "adaptation": "Se concibe la coexistencia arquitectónica de operación y efectos, sin exigir un editor universal."
+    },
+    {
+      "id": "CE-F27",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-trabajo",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-trabajo",
+      "contribution": "Una construcción puede adquirir vida como instrumento al explicitar dependencias y grados de libertad.",
+      "preserved_limits": "Generalización puede perder singularidad y fallar; no es copiar un preset ni obligación de crear herramientas.",
+      "adaptation": "Se organizan obra, instrumento y versión como vidas posibles del trabajo, según valor situado."
+    },
+    {
+      "id": "CE-F28",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-trabajo",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-trabajo",
+      "contribution": "Lo parcialmente determinado conserva significado y contexto sin simular que todas las decisiones están tomadas.",
+      "preserved_limits": "Ausencia de decisión no se vuelve cero o valor por defecto; cálculo parcial no autoriza efectos externos incompletos.",
+      "adaptation": "Se sitúan resultados y dependencias abiertas en la organización; no se prescribe semántica técnica de implementación."
+    },
+    {
+      "id": "CE-F34",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-compartido",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-compartido",
+      "contribution": "La referencia común puede construirse y repararse mediante demostraciones, selecciones o versiones del material.",
+      "preserved_limits": "Comprensión suficiente es relativa a la actividad y no equivale a acuerdo; no se exige documentación exhaustiva.",
+      "adaptation": "La arquitectura conserva el material al que se responde y las posibilidades de reparación."
+    },
+    {
+      "id": "CE-F35",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-ambitos",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-compartido",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-compartido",
+      "contribution": "Mediar entre prácticas permite perspectivas, traducciones parciales y preparación privada sobre referentes compartidos.",
+      "preserved_limits": "El formato distribuye poder; un artefacto exploratorio no obtiene autoridad organizadora por ser compartido.",
+      "adaptation": "La mediación puede ser principio organizador sin uniformar vocabularios."
+    },
+    {
+      "id": "CE-F36",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-compartido",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-compartido",
+      "contribution": "Las propuestas interdependientes se conservan como combinaciones y versiones a las que se dirigieron respuestas.",
+      "preserved_limits": "Recomponer elementos no hereda aceptación y las partes ausentes no quedan vinculadas. No se impone acuerdo.",
+      "adaptation": "Se incorporan vínculos entre propuesta, respuesta y alcance en vez de un estado genérico de aceptación."
+    },
+    {
+      "id": "CE-F37",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f37",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-compartido",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-compartido",
+      "contribution": "Las consecuencias condicionales requieren conservar condición, observación, posibilidad de disputa y responsables.",
+      "preserved_limits": "Un disparador calculado no crea mandato humano; no se atribuye legitimidad institucional universal.",
+      "adaptation": "La organización vuelve accesibles las condiciones del compromiso sin convertirlas en contratos de dominio inventados."
+    },
+    {
+      "id": "CE-F38",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-compartido",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-compartido",
+      "contribution": "La práctica puede extender sus instrumentos distinguiendo invención local, ensayo, adopción y mantenimiento común.",
+      "preserved_limits": "Contribuir no obliga a codiseñar ni mantener; una bifurcación formal puede no ofrecer salida viable.",
+      "adaptation": "Se conciben vidas y ámbitos de extensión comunitaria sólo cuando aportan valor."
+    },
+    {
+      "id": "CE-A06",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-sensible",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-sensible",
+      "contribution": "Desarrollo, recontextualización y contrapunto pueden originar continuidad y organización temporal con varias líneas.",
+      "preserved_limits": "No imponen arco o clímax; las operaciones documentadas en fotogramas no acreditan ritmo ni sonido completos.",
+      "adaptation": "Las relaciones sensibles participan en la arquitectura, con valor artístico propio."
+    },
+    {
+      "id": "CE-A07",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-sensible",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-sensible",
+      "contribution": "Un campo de encuentros abiertos permite concebir organización con duraciones y manifestaciones variables.",
+      "preserved_limits": "Cumplir reglas no demuestra calidad perceptiva; una secuencia fija puede ser necesaria y una visita breve merece valor si la duración es libre.",
+      "adaptation": "Se relaciona apertura autoral con organización sin convertir elegibilidad funcional en criterio artístico suficiente."
+    },
+    {
+      "id": "CE-J01",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-concepcion",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-juicio",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-juicio",
+      "contribution": "La suficiencia se juzga frente al objeto y afirmación del encargo, distinguiendo intervención parcial y promesa global.",
+      "preserved_limits": "No se exige completar todas las responsabilidades ni se declara global una relación local.",
+      "adaptation": "El juicio de alcance reemplaza la entrada por etapas y la salida universal hacia P04."
+    },
+    {
+      "id": "CE-J02",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-concepcion",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-juicio",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-juicio",
+      "contribution": "Las alternativas se comparan por relaciones y promesas sustantivas, con invariantes y consecuencias visibles.",
+      "preserved_limits": "Nombres o rasgos agregados no producen diferencia; no hay cuota ni obligación de novedad.",
+      "adaptation": "Lo abierto puede cambiar conjuntamente con función y concepto, preservando decisiones adoptadas."
+    },
+    {
+      "id": "CE-J04",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-concepcion",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-juicio",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-juicio",
+      "contribution": "Se separa organización concebida, capacidad hipotética, decisión adoptada y experiencia observada.",
+      "preserved_limits": "Una escena no demuestra recepción; lectura, instalación y comparación textual no prueban superioridad creativa.",
+      "adaptation": "El límite de evidencia se conserva en toda activación dinámica."
+    },
+    {
+      "id": "CE-J05",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-concepcion",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-juicio",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-juicio",
+      "contribution": "La revisión puede transformar el principio organizador conservando virtudes, razones y pendientes decisivos.",
+      "preserved_limits": "Corrección no exige mínima edición universal; bloqueo, insuficiencia conceptual y falta de observación son pendientes distintos.",
+      "adaptation": "Se cierra según alcance y se mantiene continuidad sin un expediente obligatorio por pieza."
+    },
+    {
+      "id": "EN01",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-oportunidades",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-tiempo",
+      "contribution": "Un referente estable permite transformar el encuentro y la pregunta mediante contexto y memoria pertinente.",
+      "preserved_limits": "Conservar fuente no conserva automáticamente interpretación, capacidad ni compromiso; no se cambian permisos por recontextualizar.",
+      "adaptation": "Se articula la continuidad arquitectónica con cambio de significado sin multiplicar entidades."
+    },
+    {
+      "id": "EN02",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-compartido",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-compartido",
+      "contribution": "Una propuesta compartida puede permanecer material editable mientras las respuestas conservan versión y alcance.",
+      "preserved_limits": "Comprender, apoyar y asumir consecuencias no se intercambian; editar no renegocia silenciosamente compromisos.",
+      "adaptation": "Se organizan propuestas, aportaciones y compromisos como relaciones distintas, abiertas a trabajo conjunto."
+    },
+    {
+      "id": "EN03",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-trabajo",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-trabajo",
+      "contribution": "Diferenciar decisión pendiente, construcción incompleta y apertura artística permite dar lugar a trabajos y ámbitos distintos.",
+      "preserved_limits": "No es una taxonomía obligatoria; apertura de cálculo no autoriza acciones externas con condiciones ausentes.",
+      "adaptation": "Se usa para reconocer vidas arquitectónicas diferentes sin una etiqueta única de borrador."
+    },
+    {
+      "id": "EN04",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-sensible",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-sensible",
+      "contribution": "La composición de encuentros mantiene dos juicios: condiciones de posibilidad y cualidad sensible de sus relaciones.",
+      "preserved_limits": "Elegibilidad no demuestra ritmo ni carácter; apertura temporal no es siempre superior a orden fijo.",
+      "adaptation": "La distinción transforma organización y acceso desde una relación artística, sin instrumentalizarla."
+    },
+    {
+      "id": "EN05",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-vidas",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-trabajo",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-trabajo",
+      "contribution": "Una creación puede continuar como obra e instrumento con parentesco y vidas propias, y abrir extensiones de práctica.",
+      "preserved_limits": "No toda obra debe generalizarse; ensayo, adopción y mantenimiento no se confunden.",
+      "adaptation": "Se incorpora como organización de capacidades y continuidad de trabajos singulares."
+    },
+    {
+      "id": "EN06",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-ambitos",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-compartido",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-compartido",
+      "contribution": "Un artefacto que pasa de explorar a organizar decisiones necesita un cambio de papel reconocible y autorizado.",
+      "preserved_limits": "Una representación legible o cálculo robusto no confiere autoridad para repartir trabajo ni obliga a ausentes.",
+      "adaptation": "La arquitectura preserva el alcance de cada ámbito y permite discutir su papel organizador."
+    },
+    {
+      "id": "EN07",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-concepcion",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-juicio",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-juicio",
+      "contribution": "Una relación de una alternativa descartada puede enriquecer otra si se conservan sus condiciones y dependencias.",
+      "preserved_limits": "No se suman virtudes incompatibles; puede ser necesario aceptar una pérdida.",
+      "adaptation": "Se transfiere la relación arquitectónica y sus condiciones, no un rasgo superficial."
+    },
+    {
+      "id": "EN08",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-ambitos",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-contextos",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-ambitos",
+      "contribution": "Cambiar medio puede conservar una pregunta y originar otra actividad, distinguiendo acción, razonamiento y expresión.",
+      "preserved_limits": "Conservar datos o controles no asegura equivalencia perceptiva ni accesibilidad verificada.",
+      "adaptation": "Se usa para reconsiderar ámbitos y perspectivas, no sólo adaptar una organización congelada."
+    },
+    {
+      "id": "ATLAS",
+      "source": "research/piece-08/consolidated/creative/atlas-materiales.md#c007-kentridge",
+      "skill_section": "collection/skills/valiris-arquitectura-experiencia/SKILL.md#p03-tiempo",
+      "constitution_section": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md#p03-sensible",
+      "question_section": "collection/skills/valiris-arquitectura-experiencia/references/questions.md#p03-q-sensible",
+      "contribution": "Kentridge permite pensar continuidad de una operación; Matisse, retornos a conjuntos cambiados; LeWitt, relación entre regla, soporte y realización.",
+      "preserved_limits": "Se conserva el alcance documental: fotogramas sin experiencia audiovisual completa, cinco estados de veintidós y tres obras distintas. Sin observación nueva ni redistribución de imágenes.",
+      "adaptation": "Transferencias arquitectónicas propias y conceptuales, sin afirmar efectos sobre usuarios ni copiar soluciones artísticas.",
+      "supporting_sources": [
+        "research/piece-08/consolidated/creative/atlas-materiales.md#c007-matisse",
+        "research/piece-08/consolidated/creative/atlas-materiales.md#c007-lewitt"
+      ]
+    }
+  ],
+  "verification": {
+    "type": "structural_check",
+    "date": "2026-12-03",
+    "quick_validate": "Ejecutado con el validador instalado de skill-creator; ambas skills devolvieron Skill is valid! y exit code 0.",
+    "additional_checks": "Se comprobó nombre igual a carpeta, sintaxis y longitud de nombre/description, YAML de presentación, mención de invocación por nombre, ausencia de TODO, existencia de fuentes, igualdad de cláusulas con contracts-adaptation.json y resolución de archivos/anclas.",
+    "scope": "Conjunto de los seis Markdown operativos P03/P04, dos documentos de diseño y dos JSON de cobertura.",
+    "link_occurrences_checked": 490,
+    "link_or_anchor_errors": 0,
+    "not_established": "Estas comprobaciones no acreditan descubrimiento nativo, activación, ejecución, recepción de usuarios, eficacia creativa ni evaluación independiente. Las pruebas runtime pertenecen al expediente común."
+  }
+}

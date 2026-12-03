@@ -1,0 +1,496 @@
+{
+  "specialization": "P04",
+  "status": "editorial_candidate",
+  "date": "2026-12-03",
+  "read_sources": [
+    "collection/docs/00-owner-mandate.md",
+    "architecture/12-owner-architecture-approval.md",
+    "architecture/deliberation-02/03-generative-activation-and-collaboration.md",
+    "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+    "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+    "architecture/deliberation-02/06-context-authority-and-sufficiency.md",
+    "architecture/deliberation-02/08-source-correspondence-delta.md",
+    "architecture/deliberation-02/evidence/contracts-adaptation.json",
+    "research/29-creative-engine-master-transfer.md",
+    "research/piece-08/consolidated/creative/realidades-relaciones.md",
+    "research/piece-08/consolidated/creative/accion-continuidad.md",
+    "research/piece-08/consolidated/creative/tiempo-memoria.md",
+    "research/piece-08/consolidated/creative/transformacion-funcional.md",
+    "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+    "research/piece-08/consolidated/creative/creacion-compartida.md",
+    "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+    "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+    "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+    "research/piece-08/consolidated/creative/expresion-significado.md",
+    "research/piece-08/consolidated/creative/juicio-evidencia.md",
+    "research/piece-08/consolidated/creative/atlas-materiales.md",
+    "research/piece-08/35-intellectual-enrichments.md",
+    "research/piece-08/complementary/C005-shared-agency.md",
+    "research/piece-08/analyses/S022-storylet-system.md",
+    "collection/shared/orientation.md",
+    "collection/shared/context.md",
+    "research/piece-04/01-scope-and-contract.md",
+    "research/piece-04/02-research-deliberation-and-design.md",
+    "research/piece-04/05-p04-01-result.md",
+    "research/piece-04/06-p04-operational-closure.md"
+  ],
+  "reading_notes": {
+    "research/29-creative-engine-master-transfer.md": "Lectura de contexto y pasajes de P03/P04, no se declara lectura integral de los siete contratos en este expediente. Los contratos propios se leyeron íntegros en sus archivos canónicos.",
+    "collection/docs/00-owner-mandate.md": "Mandato recuperado y leído en el trabajo de colección; foco específico en responsabilidades 9.3/9.4, constitución, operación, autoridad, verificación y límites.",
+    "scope": "Los capítulos Creative enumerados y EN01–EN08 se leyeron completos, incluidos sus ejemplos, contracasos y límites. Una lectura compartida entre P03/P04 no se cuenta como fuente independiente ni como evidencia de eficacia."
+  },
+  "contracts": [
+    {
+      "id": "R2-P04-ENTRY",
+      "implementation": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-entrada",
+      "transformation": "Admite situación, cualidad o posibilidad abierta y permite que experiencia origine producto sin P01–P03 terminados, conservando contexto suficiente."
+    },
+    {
+      "id": "R2-P04-AUTHORITY",
+      "implementation": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-entrada",
+      "transformation": "Conserva propósito, hechos, restricciones y decisiones con alcance; una alternativa revisa hipótesis sin sustituir silenciosamente lo adoptado."
+    },
+    {
+      "id": "R2-P04-CORE",
+      "implementation": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-cualidad",
+      "transformation": "La cualidad vivida se concibe mediante relaciones concretas, esfuerzo significativo, participación y sentido, sin imponer emoción o novedad."
+    },
+    {
+      "id": "R2-P04-ALTERNATIVES",
+      "implementation": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+      "transformation": "Compara diferencias sustantivas con razones y explica cuándo cambian función, participantes o promesa; lo abierto puede evolucionar conjuntamente."
+    },
+    {
+      "id": "R2-P04-SCOPE",
+      "implementation": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+      "transformation": "Permite acciones, representación y materia artística cuando descubren o hacen juzgable la experiencia, sin equipararlas con producto implementado."
+    },
+    {
+      "id": "R2-P04-PRECISION",
+      "implementation": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+      "transformation": "Elige la concreción y medios adecuados a la relación, sin detenerse ante P05 ni exigir pantallas, textos definitivos o detalle ajeno."
+    },
+    {
+      "id": "R2-P04-HANDOFF",
+      "implementation": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+      "transformation": "Mantiene adopción con alcance y pendientes, sin permiso cronológico hacia P05; una intervención parcial puede concluir y la aceptación no valida recepción."
+    },
+    {
+      "id": "R2-P04-EVIDENCE",
+      "implementation": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+      "transformation": "Distingue vivencia imaginada, concepción, adopción y observación; no atribuye necesidades, reacciones, usabilidad o beneficio sin evidencia pertinente."
+    }
+  ],
+  "units": [
+    {
+      "id": "CE-F05",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f05",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-agencia",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-esfuerzo",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-esfuerzo",
+      "contribution": "Distinguir carga evitable y esfuerzo constitutivo permite intervenir sobre la causa sin vaciar la actividad de aprender o crear.",
+      "preserved_limits": "No hay mínimo universal de pasos ni automatización siempre deseable; el coste debe mirarse en quien lo soporta.",
+      "adaptation": "Se convierte la transformación de carga en juicio sobre la vivencia y la agencia."
+    },
+    {
+      "id": "CE-F06",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-consecuencias",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-efectos",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-efectos",
+      "contribution": "Foco, selección, acción y compromiso se diferencian cuando sus efectos requieren expectativas o control distintos.",
+      "preserved_limits": "La confirmación no es universal: un instrumento expresivo puede unir gesto y percepción de inmediato.",
+      "adaptation": "Se desarrolla cómo una persona puede anticipar y asumir consecuencias, sin fijar controles de producción."
+    },
+    {
+      "id": "CE-F09",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-consecuencias",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-efectos",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-efectos",
+      "contribution": "La recuperación se concibe desde la intención y el lugar del efecto, conservando actores y aportaciones posteriores.",
+      "preserved_limits": "Restaurar datos no elimina mensajes leídos ni efectos humanos; una reversión puede causar nuevas pérdidas.",
+      "adaptation": "Se distingue retomar una interrupción de reparar una consecuencia y de volver por una motivación nueva."
+    },
+    {
+      "id": "CE-F10",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-consecuencias",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-efectos",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-efectos",
+      "contribution": "Estados pertinentes y honestos sostienen expectativas sobre ausencia, filtro, resolución, permiso o fallo.",
+      "preserved_limits": "No se inventan estados universales; respuesta inmediata no prueba éxito, presencia no prueba acuerdo y reproducción no prueba comprensión.",
+      "adaptation": "La semántica de estados se incorpora a la experiencia situada, no como checklist de pantallas."
+    },
+    {
+      "id": "CE-F11",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-medios",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-modalidades",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-medios",
+      "contribution": "Se distingue acceso a controles de posibilidad de realizar la actividad y conservar razonamiento o expresión.",
+      "preserved_limits": "Un dispositivo no determina modalidad; parámetro final no conserva trayectoria y una adaptación no acredita accesibilidad.",
+      "adaptation": "El cambio de medio puede originar otra experiencia valiosa en lugar de copiar una única forma."
+    },
+    {
+      "id": "CE-F12",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f12",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-agencia",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-esfuerzo",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-esfuerzo",
+      "contribution": "Se examina el acoplamiento que produce una tensión entre estabilidad, expresión, participación o control para concebir otra relación.",
+      "preserved_limits": "Los costes pueden desplazarse y algunas incompatibilidades merecen conservarse como elección.",
+      "adaptation": "La transformación funcional se pone al servicio de una vivencia concreta sin imponer optimización universal."
+    },
+    {
+      "id": "CE-F13",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f13",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-agencia",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-esfuerzo",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-esfuerzo",
+      "contribution": "Separar ensayo y presentación o versión compartida y exploración puede preservar propiedades en tensión, con recomposición explícita.",
+      "preserved_limits": "Separar no elimina coordinación; una actividad continua puede necesitar mantener juntos gesto y resultado.",
+      "adaptation": "La separación se juzga por sus efectos sobre experiencia y participantes, no como fases obligatorias."
+    },
+    {
+      "id": "CE-F17",
+      "source": "research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f17",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo",
+      "contribution": "Disponibilidad, ofrecimiento y elección se separan para concebir oportunidades y espera sin imponer actividad permanente.",
+      "preserved_limits": "Un vacío, final o secuencia fija puede ser correcto; tener otra opción no obliga a prestar atención.",
+      "adaptation": "Las oportunidades se juzgan por agencia, ritmo y significado de la situación."
+    },
+    {
+      "id": "CE-F18",
+      "source": "research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo",
+      "contribution": "Un retorno transforma pregunta, interpretación o capacidad a partir de memoria pertinente.",
+      "preserved_limits": "Memoria no prueba aprendizaje; puede fijar una lectura injustificada y necesitar corrección, descanso, olvido o cierre.",
+      "adaptation": "Se distingue de recuperación tras interrupción y de retención por calendario."
+    },
+    {
+      "id": "CE-F19",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-agencia",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-esfuerzo",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-esfuerzo",
+      "contribution": "Distribuir memoria, búsqueda y comparación puede sostener la elaboración de criterios sin sustituir el juicio de la persona.",
+      "preserved_limits": "Reducir elementos o pasos no mide aprendizaje; automatizar una conclusión puede eliminar la actividad central.",
+      "adaptation": "Se conciben apoyos diferentes para aprender y consultar sin convertir iniciación en peaje."
+    },
+    {
+      "id": "CE-F21",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-medios",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-modalidades",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-medios",
+      "contribution": "Se examina qué significado y razonamiento se conserva en proyecciones y modalidades distintas.",
+      "preserved_limits": "Disponibilidad de todos los valores no acredita comparación; resultado equivalente no significa libertad expresiva equivalente.",
+      "adaptation": "La continuidad representacional se conecta con la experiencia vivida, con transformaciones explícitas."
+    },
+    {
+      "id": "CE-F28",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-aprendizaje",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-abierto",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-abierto",
+      "contribution": "Una construcción parcial conserva lo determinado y lo todavía decidido para permitir trabajo útil sin completitud ficticia.",
+      "preserved_limits": "Ausencia no se rellena con un valor arbitrario; cálculo parcial no autoriza efectos externos con condiciones pendientes.",
+      "adaptation": "Se diferencia estudio conceptual, apertura artística y operación pendiente en una escena de sombras."
+    },
+    {
+      "id": "CE-F29",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f29",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-aprendizaje",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-abierto",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-abierto",
+      "contribution": "Separar evidencia, afirmación, interpretación y posición permite aprender y disentir sin atribuir estados mentales.",
+      "preserved_limits": "Una observación de conducta no acredita comprensión; formalizar toda conversación también tiene coste.",
+      "adaptation": "Las distinciones sostienen una experiencia de revisión y duda sin convertirla en expediente obligatorio."
+    },
+    {
+      "id": "CE-F30",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f30",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-aprendizaje",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-abierto",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-abierto",
+      "contribution": "La llegada parcial de información puede revisar las conclusiones afectadas preservando trabajo y preguntas aún abiertas.",
+      "preserved_limits": "Nueva evidencia no cambia automáticamente compromisos ni autoridad y no toda actualización necesita interrumpir.",
+      "adaptation": "Se incorpora el aprendizaje revisable como relación temporal situada."
+    },
+    {
+      "id": "CE-F31",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f31",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-aprendizaje",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-abierto",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-abierto",
+      "contribution": "La experiencia permite cuestionar modelos, supuestos y valores, además de variar parámetros.",
+      "preserved_limits": "Más controles no resuelven lo que el modelo omite; preferencias de valor no son hechos empíricos.",
+      "adaptation": "Se concibe qué discusión puede sostener una actividad sin traducir toda discrepancia a números."
+    },
+    {
+      "id": "CE-F33",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-aprendizaje",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-abierto",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-abierto",
+      "contribution": "Examinar consecuencias bajo modelos y valores diferentes permite una decisión consciente de su alcance.",
+      "preserved_limits": "Robustez en casos examinados no acredita todos los futuros ni aceptación; modelos, valores y autoridad no se confunden.",
+      "adaptation": "Se retiene el límite de inferencia para la experiencia de decidir, sin exigir utilidad numérica."
+    },
+    {
+      "id": "CE-F34",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-participacion",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-cooperacion",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-cooperacion",
+      "contribution": "Ejemplos, demostraciones y transformaciones del material permiten mostrar y reparar comprensión sin exigir adhesión.",
+      "preserved_limits": "Comprensión suficiente es relativa a la tarea; reparar indefinidamente puede desplazar carga a quien tiene menos poder o tiempo.",
+      "adaptation": "Se convierte grounding en una forma generadora de participación y respuesta, sin imponer acuerdo."
+    },
+    {
+      "id": "CE-F35",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-participacion",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-cooperacion",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-cooperacion",
+      "contribution": "La mediación conserva prácticas, significados y preparación privada mientras permite trabajo común sobre referentes.",
+      "preserved_limits": "El formato común distribuye poder y editar un artefacto no le concede autoridad para organizar a otros.",
+      "adaptation": "Se concibe la vivencia de cooperación y de límite declarado sin uniformar personas o prácticas."
+    },
+    {
+      "id": "CE-F36",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-participacion",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-cooperacion",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-cooperacion",
+      "contribution": "Las respuestas conservan combinación y versión para que la persona comprenda qué está aceptando realmente.",
+      "preserved_limits": "Recomponer elementos no hereda aceptación, una respuesta tardía conserva referente y una parte ausente no queda vinculada.",
+      "adaptation": "La interdependencia se convierte en una condición de agencia compartida, sin forzar acuerdo."
+    },
+    {
+      "id": "CE-F37",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f37",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-participacion",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-cooperacion",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-cooperacion",
+      "contribution": "Las disposiciones condicionales requieren condición observable, posibilidad de disputa y consecuencias autorizadas reconocibles.",
+      "preserved_limits": "El cálculo de un disparador no crea un nuevo mandato; no se inventa legitimidad de un dominio.",
+      "adaptation": "Se desarrolla cómo asumir consecuencias futuras sin prometer certeza o consenso."
+    },
+    {
+      "id": "CE-F38",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-participacion",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-cooperacion",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-cooperacion",
+      "contribution": "Participar puede extender prácticas e instrumentos distinguiendo invención, ensayo, adopción y mantenimiento.",
+      "preserved_limits": "No todos deben codiseñar o programar; una salida formal puede ser inviable si se pierden relaciones esenciales.",
+      "adaptation": "Se conserva la experiencia de contribución ocasional y los costes humanos de la extensión comunitaria."
+    },
+    {
+      "id": "CE-A04",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a04",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo",
+      "contribution": "Entrada, práctica habitual, interrupción y salida pueden cambiar intensidad preservando relaciones de carácter.",
+      "preserved_limits": "Continuidad no exige apariencia idéntica ni celebración, compartir o presión por inactividad.",
+      "adaptation": "El parentesco expresivo se concibe en ritmos y situaciones de la experiencia."
+    },
+    {
+      "id": "CE-A06",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo",
+      "contribution": "Desarrollo, recontextualización y contrapunto permiten concebir relaciones temporales y cambios de significado.",
+      "preserved_limits": "No se impone arco, clímax o emoción; retornar a una apariencia no restituye su relación anterior.",
+      "adaptation": "Se integran como posibilidades de vivencia temporal y de origen del producto."
+    },
+    {
+      "id": "CE-A07",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo",
+      "contribution": "Un campo de encuentros permite duraciones y manifestaciones abiertas, con valor en visitas diversas.",
+      "preserved_limits": "Conformidad de reglas no acredita interés; duración libre no puede esconder todo valor tras un final obligatorio y orden fijo puede ser constitutivo.",
+      "adaptation": "La apertura se juzga desde experiencia y cualidad sensible, no como novedad estructural por sí sola."
+    },
+    {
+      "id": "CE-A08",
+      "source": "research/piece-08/consolidated/creative/expresion-significado.md#ce-a08",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-consecuencias",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-efectos",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-efectos",
+      "contribution": "La apertura interpretativa puede coexistir con claridad factual sobre guardar, enviar o perder.",
+      "preserved_limits": "No se atribuye emoción por estilo; otro medio puede transformar afecto y sentido sin equivalencia automática.",
+      "adaptation": "Se concibe la relación entre ambigüedad, agencia y expresión sin neutralizar la voz artística."
+    },
+    {
+      "id": "CE-J01",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-criterio",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-criterio",
+      "contribution": "Se juzga suficiencia respecto del objeto parcial o promesa global, con relaciones concretas que permitan valorar la experiencia.",
+      "preserved_limits": "No se exige journey, lista universal de casos ni siete intervenciones.",
+      "adaptation": "Suficiencia situada sustituye el tránsito obligatorio entre responsabilidades."
+    },
+    {
+      "id": "CE-J02",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-criterio",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-criterio",
+      "contribution": "Las alternativas se distinguen por quién interpreta, cuándo se compromete, qué esfuerzo se conserva y dónde puede concluir.",
+      "preserved_limits": "No hay cuota de opciones ni diversidad por rótulos; cambiar mecanismo o participantes modifica la promesa y debe explicarse.",
+      "adaptation": "Se permite coevolución de función y experiencia conservando invariantes adoptados."
+    },
+    {
+      "id": "CE-J03",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j03",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-criterio",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-criterio",
+      "contribution": "Las comparaciones conservan qué se contrastó, las condiciones conocidas y las razones de preferencia.",
+      "preserved_limits": "Juicio propio no es independiente; esfuerzo no verificado no acredita equivalencia de condiciones y piloto textual no observa uso.",
+      "adaptation": "Se incorporan los límites del piloto histórico al juicio de nuevas concepciones sin repetirlo como evidencia causal."
+    },
+    {
+      "id": "CE-J04",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-criterio",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-criterio",
+      "contribution": "Se distingue vivencia imaginada, concepción desarrollada, dirección adoptada y experiencia observada.",
+      "preserved_limits": "Escenas plausibles, lecturas y muestras no demuestran aprendizaje, recepción, accesibilidad ni impacto sin evidencia apropiada.",
+      "adaptation": "El límite empírico acompaña exploración temprana, desarrollo y recomendación."
+    },
+    {
+      "id": "CE-J05",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-criterio",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-criterio",
+      "contribution": "La revisión reconoce contradicciones fuera de la escena ideal y conserva relaciones valiosas, límites y pendientes para continuar.",
+      "preserved_limits": "La corrección puede cambiar el conjunto; falta de mecanismo, material o observación no es el mismo pendiente.",
+      "adaptation": "Se cierra con alcance explícito y transferencia rica sin una fase obligatoria posterior."
+    },
+    {
+      "id": "EN01",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo",
+      "contribution": "El mismo referente puede permitir otra lectura cuando cambian contexto, pregunta o antecedentes pertinentes.",
+      "preserved_limits": "La memoria no fija identidad ni acredita aprendizaje; corregir, dejar descansar o cerrar puede ser valioso.",
+      "adaptation": "Se desarrolla la vivencia del retorno y se diferencia de recuperar una interrupción."
+    },
+    {
+      "id": "EN02",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-participacion",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-cooperacion",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-cooperacion",
+      "contribution": "La propuesta compartida puede transformarse materialmente mientras comprensión, apoyo y obligación mantienen alcance.",
+      "preserved_limits": "Una recomposición no hereda compromiso y editar no implica adhesión; respuesta antigua conserva versión.",
+      "adaptation": "Se conciben formas de participación que generan alternativas sin forzar decisiones."
+    },
+    {
+      "id": "EN03",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-aprendizaje",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-abierto",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-abierto",
+      "contribution": "Distinguir formas de apertura permite aprender, ensayar, cuestionar o contemplar de maneras diferentes.",
+      "preserved_limits": "Información incompleta, modelo incierto, valores y sentido artístico no se resuelven con el mismo control ni con más datos.",
+      "adaptation": "Se convierte la distinción en posibilidades situadas de actividad sin fijar una taxonomía universal."
+    },
+    {
+      "id": "EN04",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo",
+      "contribution": "La experiencia de encuentros variables necesita juzgar tanto lo funcionalmente posible como la relación sensible concreta.",
+      "preserved_limits": "Reglas válidas no producen por sí mismas ritmo, carácter o interés; secuencia fija y visita breve conservan legitimidad según propósito.",
+      "adaptation": "Se concibe valor temporal sin equiparar apertura con mejora ni recurrencia con éxito."
+    },
+    {
+      "id": "EN05",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-participacion",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-cooperacion",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-cooperacion",
+      "contribution": "Crear puede ampliar instrumentos y prácticas sin exigir que toda obra o contribución se vuelva herramienta común.",
+      "preserved_limits": "Singularidad, ensayo, adopción y mantenimiento tienen alcances distintos; no se impone programar o codiseñar.",
+      "adaptation": "El foco está en la participación, la libertad de alcance y los costes humanos de extender."
+    },
+    {
+      "id": "EN06",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-aprendizaje",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-abierto",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-abierto",
+      "contribution": "La persona puede discutir el modelo, la propuesta y el papel organizador del artefacto que sustenta una decisión.",
+      "preserved_limits": "Comprensión y robustez limitada no equivalen a consentimiento; cambiar parámetros no cambia automáticamente autoridad ni valores.",
+      "adaptation": "Se integra con agencia y cooperación para concebir una decisión discutible con consecuencias claras."
+    },
+    {
+      "id": "EN07",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-juicio",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-criterio",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-criterio",
+      "contribution": "Una relación de una experiencia descartada puede enriquecer otra si se conservan condiciones como privacidad o libertad temporal.",
+      "preserved_limits": "Combinar rasgos preferidos no produce coherencia; puede ser necesario aceptar una virtud perdida.",
+      "adaptation": "La transferencia atiende relaciones de vivencia y sus dependencias, no apariencia o adjetivos."
+    },
+    {
+      "id": "EN08",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-medios",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-modalidades",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-medios",
+      "contribution": "Otro medio puede conservar una pregunta o capacidad y originar una experiencia distinta con valor propio.",
+      "preserved_limits": "Acceso a controles, razonamiento y expresión no son equivalentes; no se promete misma emoción ni accesibilidad ya verificada.",
+      "adaptation": "Se usa el cambio de modalidad como origen creativo y no sólo adaptación de un producto cerrado."
+    },
+    {
+      "id": "ATLAS",
+      "source": "research/piece-08/consolidated/creative/atlas-materiales.md#c007-kentridge",
+      "skill_section": "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-retorno",
+      "constitution_section": "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-temporalidad",
+      "question_section": "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-tiempo",
+      "contribution": "Matisse permite pensar retorno a un conjunto cambiado; Kentridge continuidad de operación; LeWitt límite de reglas; S023 transformación de afecto al conservar rasgos.",
+      "preserved_limits": "Se preservan observación parcial, límites de medio y obras distintas; no se declara inspección audiovisual nueva ni recepción de usuarios.",
+      "adaptation": "Se transfieren relaciones a temporalidad y cambio de modalidad, como elaboraciones conceptuales propias.",
+      "supporting_sources": [
+        "research/piece-08/consolidated/creative/atlas-materiales.md#c007-matisse",
+        "research/piece-08/consolidated/creative/atlas-materiales.md#c007-lewitt",
+        "research/piece-08/consolidated/creative/atlas-materiales.md#s023-snow-falls-lightly"
+      ],
+      "additional_implementation": [
+        "collection/skills/valiris-experiencia-usuario/references/constitution.md#p04-modalidades",
+        "collection/skills/valiris-experiencia-usuario/SKILL.md#p04-medios",
+        "collection/skills/valiris-experiencia-usuario/references/questions.md#p04-q-medios"
+      ]
+    }
+  ],
+  "verification": {
+    "type": "structural_check",
+    "date": "2026-12-03",
+    "quick_validate": "Ejecutado con el validador instalado de skill-creator; ambas skills devolvieron Skill is valid! y exit code 0.",
+    "additional_checks": "Se comprobó nombre igual a carpeta, sintaxis y longitud de nombre/description, YAML de presentación, mención de invocación por nombre, ausencia de TODO, existencia de fuentes, igualdad de cláusulas con contracts-adaptation.json y resolución de archivos/anclas.",
+    "scope": "Conjunto de los seis Markdown operativos P03/P04, dos documentos de diseño y dos JSON de cobertura.",
+    "link_occurrences_checked": 490,
+    "link_or_anchor_errors": 0,
+    "not_established": "Estas comprobaciones no acreditan descubrimiento nativo, activación, ejecución, recepción de usuarios, eficacia creativa ni evaluación independiente. Las pruebas runtime pertenecen al expediente común."
+  }
+}

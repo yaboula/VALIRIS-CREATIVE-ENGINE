@@ -8,7 +8,11 @@ Construir la primera colección operativa candidata de siete especializaciones s
 
 ## Estado efectivo de este checkpoint
 
-Repositorio recuperado íntegramente: 417 archivos históricos inventariados con objetos Git y SHA-256. Main remoto y clon coinciden con la aprobación. No había una colección operativa posterior. Las fuentes históricas y arquitectura se conservan; esta nueva área es `collection/`. Se está realizando lectura y concepción paralela con deliberación transversal (opción C). No hay todavía skills finalizadas, instalación ni validación de eficacia.
+Las siete especializaciones están construidas: cada una tiene núcleo operativo, constitución próxima, accesos por preguntas, metadatos, fundamento de diseño y correspondencia documental. También existen orientación común, continuidad, deliberación interdisciplinar, índice del patrimonio, generador de distribución y verificadores. La orientación se expone mediante `AGENTS.md` y los siete paquetes mediante `.agents/skills/`, sin instalar ni modificar el catálogo personal del anfitrión.
+
+La primera comprobación integral pasó sin errores: 417 archivos históricos idénticos a la base, 53 unidades creativas, 8 enriquecimientos y atlas accesibles, 42 unidades de Realization preservadas, 54 filas contractuales con sus 66 citas exactas y correspondencia de las 62 unidades de conocimiento con los paquetes. Los 31 dossiers y los 8 complementarios permanecen accesibles; se preservan las 129 formulaciones, 509 controles adicionales y 1.485 relaciones históricas. Esta comprobación acredita integridad y acceso documental, no calidad creativa. Véase [evidencia estructural](../evidence/structural-verification.json).
+
+El descubrimiento nativo está en comprobación. El App Server local no ha completado la inicialización: el estado predeterminado no es escribible; un intento con el directorio SQLite documentado encuentra después otro error de sistema de archivos de solo lectura. No se cuenta como descubrimiento verificado. Están comenzando ejercicios nuevos con agentes sin historia de construcción y lectura efectiva de la colección. No hay todavía informe final, auditoría independiente ni aceptación del propietario.
 
 ## Plan de ejecución asumido
 
@@ -23,7 +27,7 @@ La modalidad prioritaria es un agente con siete formas de juicio; la paralelizac
 
 ## Próximo punto exacto
 
-Completar lectura canónica y los paquetes P01–P07; construir el generador y la orientación. Las futuras publicaciones actualizarán este estado y conservarán recibos verificables.
+Ejecutar y conservar los ejercicios; revisar sus fallos y límites, comprobar una distribución en otra ubicación, cerrar la comprobación técnica con su alcance real, crear la representación Lucid de la colección efectiva y completar el expediente de auditoría. Publicar ahora el segundo checkpoint sustantivo de los siete paquetes y su integración. Las futuras publicaciones actualizarán este estado y conservarán recibos verificables.
 
 ## Límites preservados
 
