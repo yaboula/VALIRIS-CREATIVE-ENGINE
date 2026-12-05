@@ -1,0 +1,1853 @@
+{
+  "schemaVersion": 1,
+  "kind": "closure-zip-extraction",
+  "status": "PASS",
+  "source_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "archive": "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2_closure.zip",
+  "archive_bytes": 3688260,
+  "archive_sha256": "201d431ed4bca2ede3cf05d10d04538ebe5c8f952d30151b3b69d60a47637fcd",
+  "output": "/workspace/scratch/2d22d739a845/rc2-delivery-c1/extracted-closure",
+  "members": 306,
+  "uncompressed_bytes": 9235136,
+  "archive_crc_passed": true,
+  "executables_restored_from_zip_modes": true,
+  "files": [
+    {
+      "path": "BUILD-CHECKS.json",
+      "bytes": 9958,
+      "sha256": "4587672c0fee2e12b84cf8d54b5da6fa3134d8d4bde7481eff116f308065aa56",
+      "mode": "0o644"
+    },
+    {
+      "path": "CLOSURE-MANIFEST.json",
+      "bytes": 209595,
+      "sha256": "a93b4bf6248f4fa318c2cd41774db50011d87ed06ffcd62cb2d4b4e1fc3720db",
+      "mode": "0o644"
+    },
+    {
+      "path": "CONTENTS.md",
+      "bytes": 112536,
+      "sha256": "0a877d94b9f364b914b0cf8170904e006e45a3d36b8db16dca42a1ddf098202a",
+      "mode": "0o644"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3909,
+      "sha256": "81c6945557b9f80672571dededf55024dad56a6ac61aea9455dc0987da93b8dc",
+      "mode": "0o644"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 4508,
+      "sha256": "73eb4f7462116abd89a3a927ddfff1bf50845e91dfc63542cb48e063024c539d",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/REPRODUCIR.md.txt",
+      "bytes": 8826,
+      "sha256": "7722e8bda51ff4679b09a51bb1642523cb8875eb36d204f040248e0822ede323",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/SHA256SUMS.txt",
+      "bytes": 53003,
+      "sha256": "d049f743493c3a5b434946e2b349568e902d1cdc58956be48644acb763d33638",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/deliverables/VALIRIS_M3_registro.json",
+      "bytes": 458703,
+      "sha256": "524981571d80581c735d16632e32f968c208430ea4f4c5e6e7f9e4c4fe19796a",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/evidence/candidate-observation-01/claros-cross-tab-after-reload.png",
+      "bytes": 285308,
+      "sha256": "e99c18578ddc2875b575f4ca1ebd601e090afe31255d8555521dce7a685b7b9d",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/evidence/candidate-observation-01/claros-cross-tab-before-reload.png",
+      "bytes": 264583,
+      "sha256": "99bca12e1965a3806eff0ba5ca95caa2cc4f6d3e40069a61567d8a4f9d0561e3",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/evidence/candidate-observation-01/results.json",
+      "bytes": 63517,
+      "sha256": "edc5af1c14ee075a47d63394b9c15097d7aeff533f203626816fd324ff7e9ae6",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/evidence/focused-followup-02/claros-spacing-header-before.png",
+      "bytes": 41114,
+      "sha256": "ca51510197019853b6fe667ec5777d3ab0fa13b9c519ea07022064bab48fe36f",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/evidence/focused-followup-02/claros-spacing-header-wrap-perturbation.png",
+      "bytes": 40264,
+      "sha256": "99b2191c2773740ac5cca7c245442d6a3de1fd1005a1292490e3f4d226e252af",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/evidence/focused-followup-02/results.json",
+      "bytes": 8175,
+      "sha256": "b617f5a7e03b3ebd76302c06ff62a3768619961652390c5aeed743795175d5e5",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/reports/VALIRIS_M3_informe.md.txt",
+      "bytes": 229589,
+      "sha256": "62f6308a965ea4c787ca31ad0d6cf9fcf878e731b225edf5d8835e4da14a30c4",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/reports/integrated-narrative.md.txt",
+      "bytes": 47789,
+      "sha256": "581fe28d904462c4e6a7e1e397ce87b895cdc482239006d845425dea4eacdab1",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/reports/intellectual-heritage.json",
+      "bytes": 166444,
+      "sha256": "16951d844485a51c3aaba5555ad19b82912c641204ec3b0b7dfb6bcc44d0f604",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/reports/intellectual-heritage.md.txt",
+      "bytes": 149294,
+      "sha256": "aab039fbf3c519a68e198a0e5a067f1c8566bc5bc0ea7acd4a8613f502177913",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/reports/material-baseline-before-refinement.md.txt",
+      "bytes": 5963,
+      "sha256": "05c31c48ae1d2d73b11b4b46099d2b5ee40dfe94df517a48ef9dfa50f42235d9",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/reports/material-second-read.json",
+      "bytes": 11665,
+      "sha256": "ec9eb5613e4b4ee7c8f31b4d9bfa299feb8bd1ab16b02356eec757bd0b046c2a",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/reports/material-second-read.md.txt",
+      "bytes": 11077,
+      "sha256": "67168073ec454b8d95e0c8b4fedec306cddb33cb3811cf6f53d6d092706b4e0c",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/reports/technical-integrity.json",
+      "bytes": 20806,
+      "sha256": "a0e621eb30f6e5b780c426f84330bebfbd062da96367f15b7c0ed5781ec75f4d",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/reports/technical-integrity.md.txt",
+      "bytes": 27744,
+      "sha256": "c0bbaacd261aafab0c5bb4db042977c47722e7a7d83ff8b439f3059194a6bf2b",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/scripts/focused_followup.py",
+      "bytes": 6351,
+      "sha256": "950cd60aea2ccc79789055edb6ce0ddf945aaa4b05c5e153c4a66330f8798c48",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/scripts/observe_candidates.py",
+      "bytes": 11566,
+      "sha256": "0fd1cd2f68fc9139db37226d33147c4d9015ff4fb88a41fb027007dfbf36c6c3",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/technical/REPRODUCTION.md.txt",
+      "bytes": 4238,
+      "sha256": "23283c2fece9f99c36c6c9657b91880128f2b6e127a58ac2c6a997e907af8e41",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/technical/probe_launch_failure.py",
+      "bytes": 2577,
+      "sha256": "37c2fe5144cf375d4e8ef4c5ca253ba92898f659abf4630ef6924d07013853bf",
+      "mode": "0o644"
+    },
+    {
+      "path": "audit-original/VALIRIS_M3/technical/runner-launch-failure.json",
+      "bytes": 1321,
+      "sha256": "c6967256731bc51ffaa2d86a927cf52c32b7458ea46ae6070bb53cfe73c077a8",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/adapters/examples/motion-position.test.cjs",
+      "bytes": 3582,
+      "sha256": "b5ed9ae75201857f0a466edcf8cd78f5d8e8cad54dbcd973b3fcbb81241852b3",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/cases/claros/app.js",
+      "bytes": 26428,
+      "sha256": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/cases/claros/index.html",
+      "bytes": 11106,
+      "sha256": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/cases/claros/style.css",
+      "bytes": 19110,
+      "sha256": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/cases/pulso/capture-reconstruction.cjs",
+      "bytes": 4264,
+      "sha256": "1d88423b2dc8d858471734941b7e8727a76898dcdd1756469a9ea156ffc08f07",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/cases/pulso/probe-gesture-cancel.cjs",
+      "bytes": 4009,
+      "sha256": "dfd14668b15663f6fafc383262a559dfd76c35d82520402c17de2ebe31a4ec1d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/cases/pulso/probe-motion-preference.cjs",
+      "bytes": 2770,
+      "sha256": "e083daa12b0ee7c7823d57f5b8fedf7cc1c3a898d7ff5f9a98cf6c09209e0e8d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/cases/pulso/probe-spacing-paint.cjs",
+      "bytes": 4738,
+      "sha256": "ad7f232396107f3540523ce8f5e8f2df449331f103944ef14c3c63ad1466f6f7",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/cases/pulso/probe-text-spacing.cjs",
+      "bytes": 3261,
+      "sha256": "d692c0a902301df0abf56bf35cd00f65d49a1da5ea8ba09818f60e62156d107a",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/cases/pulso/verify-focus-reconstruction.cjs",
+      "bytes": 5438,
+      "sha256": "484e0d3cd5a74e730aa89a90a0febec49564f237649f99769737438270261c4b",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs",
+      "bytes": 25387,
+      "sha256": "2de2a15549f772dad46208a6c9bd49819ed6bf3fa1ca7028bd110cb97868ff92",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/evidence/claros/recovered-run/verify-recovered.cjs",
+      "bytes": 25701,
+      "sha256": "df27a297499a76a084a6df00fb342c8a42caf3393a028f3926a2d0973c982e9d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/evidence/heritage-correspondence.json",
+      "bytes": 42388,
+      "sha256": "105618a00f9d8c663364b8b61e8e15230233e054ab6a43c833ed8e0cb622d4f9",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/scripts/browser.cjs",
+      "bytes": 1893,
+      "sha256": "e014841bddb7b63efa8017f09c9434d5a6771117e12e88cc6e35e93f629247e1",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/scripts/heritage.py",
+      "bytes": 12675,
+      "sha256": "c5d3664551f8b4198de520fe09a67ba9926cf75837d0fc6286a83ad23a1724e2",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc1/realization-engine/mission-02/shared/heritage-index.md.txt",
+      "bytes": 20584,
+      "sha256": "636e101f473c09d6ea85674f5b1478e20bec4f16205a7d297373747a8c7181b1",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/knowledge/01-visual-and-material-craft.md.txt",
+      "bytes": 37194,
+      "sha256": "281c43302c23beac89e9f4c90fece0d1adfbc595047a5f27686071aa49bd1c93",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/knowledge/02-experience-and-accessibility.md.txt",
+      "bytes": 37849,
+      "sha256": "8da6ae582c573c901c9171cc72dc9acf5073e8d581deac6547c3c78489548e00",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/knowledge/03-frontend-systems.md.txt",
+      "bytes": 41934,
+      "sha256": "7dbebcae5a8e537164792777f4f2fba31b15bd7b2c39af2f789aa4826bcca1fd",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/knowledge/04-technology-adapters.md.txt",
+      "bytes": 31011,
+      "sha256": "e9c3979c05f4c4bfbce6df4ca6e502eb65923891717b1e40d29a98399e655a1d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/knowledge/05-motion-and-temporal-media.md.txt",
+      "bytes": 30210,
+      "sha256": "b852d575a364f1680de61b8f3dc4c755e5c71d5ae8ea55e835d652fac6994326",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/knowledge/06-observation-and-refinement.md.txt",
+      "bytes": 23902,
+      "sha256": "33728af26c6ee5bf217cb91536d2a3d928574541204a66e2342a998814475b30",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/adapters/examples/continuity.mjs",
+      "bytes": 9209,
+      "sha256": "9b0d4496d409fe9387283434ca22745b90c01f4f2c48b857374e99e585241059",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/adapters/examples/continuity.test.mjs",
+      "bytes": 7595,
+      "sha256": "8cc361ddedeaaa60816fca2fd273ba74777b2cafbd3d71d7157e70dd37c4e419",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/adapters/examples/motion-position.mjs",
+      "bytes": 1899,
+      "sha256": "c6cd781cb902371d39dd43b0ead983e29c9ab73e8fb71d3256e4457310e535b3",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/adapters/examples/motion-position.test.cjs",
+      "bytes": 3366,
+      "sha256": "0b13e546b39e16751e61224fca083a3b295f007f338dca59204c2903f93ccb02",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/claros/app.js",
+      "bytes": 36086,
+      "sha256": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/claros/index.html",
+      "bytes": 12114,
+      "sha256": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/claros/persistence.css",
+      "bytes": 1002,
+      "sha256": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/claros/persistence.js",
+      "bytes": 18307,
+      "sha256": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/claros/style.css",
+      "bytes": 19689,
+      "sha256": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/app.js",
+      "bytes": 14416,
+      "sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/capture-reconstruction.cjs",
+      "bytes": 3230,
+      "sha256": "699d5809122b3dce2009556d7b01f1293101970f63f365d6d371f19cc1e7a969",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/domain.mjs",
+      "bytes": 418,
+      "sha256": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/index.html",
+      "bytes": 11562,
+      "sha256": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/initial-state.js",
+      "bytes": 14656,
+      "sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/probe-gesture-cancel.cjs",
+      "bytes": 3427,
+      "sha256": "8df0a2657d835df47e1d2fccdeb3f1f39b4e0c4347318926c75633127a9bc8b3",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/probe-motion-preference.cjs",
+      "bytes": 2298,
+      "sha256": "2da7052b0bde98fb51d646078aac518f09f7d5cf6ecad77c82648350a5eb4ade",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/probe-spacing-paint.cjs",
+      "bytes": 4137,
+      "sha256": "41a1a1119cdf7e934a1439a7002e005446f20abb2025e98787604c94d712015e",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/probe-text-spacing.cjs",
+      "bytes": 2589,
+      "sha256": "1ce7796eba41d517a2e814205fe187852ae15a7cf0e2d978eefeadc9a37061dc",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/style.css",
+      "bytes": 17334,
+      "sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/verify-focus-reconstruction.cjs",
+      "bytes": 4772,
+      "sha256": "5989e2e28c84ef09b9d3d173693a02822ca4dc3ad373c925ab7b9b05fae3cf6b",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs",
+      "bytes": 24389,
+      "sha256": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/evidence/authoring-engineering.md.txt",
+      "bytes": 14146,
+      "sha256": "c7ac58049120f718ef9397d957956967a9b50db20f508b200e68671ad54e7e40",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/evidence/heritage-correspondence.json",
+      "bytes": 42526,
+      "sha256": "55f7094426a08bb4c7184ad2c942103f8dbc3432c0843a6ecc77c6bb23087c6b",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/manifest.json",
+      "bytes": 2613,
+      "sha256": "250b2ba666591599a5228ea7305f869aa559f3a5f25fbbb5a1e5aed7189409e4",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/package-lock.json",
+      "bytes": 3108,
+      "sha256": "75d5a4948fc2d64d3a3aa0eb30f033b3834a16d2ffc83818be9f57f8d46b7098",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/package.json",
+      "bytes": 597,
+      "sha256": "d19cec4eed0d4f0ad989b7df85079ffb85d48046675561fd21d8270242df0243",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/CLOSURE.md.txt",
+      "bytes": 3623,
+      "sha256": "8f88c587cd46263bf55dc86a95011c3afb00bc9d29f858b7386a6f8fad24f872",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/README.md.txt",
+      "bytes": 3096,
+      "sha256": "c94075de9f5f2f97fd28f12b46612ea4d0a162daf94a2ba5065316f93a545de2",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/REPORT.md.txt",
+      "bytes": 19845,
+      "sha256": "ddab5e9aa17b194cfa4135eb91e2f1a47f5472725fcc69d4b75ab6d14fb00a12",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/audit-original/integrity.json",
+      "bytes": 120103,
+      "sha256": "51a19af9adac5b5d97f318890fa2fcc4cc1584ddc691218216890d2c6dd4cbc3",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/audit-original/manifest.json",
+      "bytes": 2764,
+      "sha256": "129d00ce3b0dede95c51dae7cbe4f85239b14854d744851774ea0c82348bb289",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/distribution/CLOSURE-BUILD.md.txt",
+      "bytes": 5945,
+      "sha256": "6901f390e89683b12ee144eb85f7bf38a965fd4bff0480786b6eb2ae9ce0d852",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/distribution/README.md.txt",
+      "bytes": 5793,
+      "sha256": "113b24af5573d02f5353db81bbf7a3a73f7cf7e5283c6b75b61e3e0e59d12279",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/distribution/build_closure.py",
+      "bytes": 31427,
+      "sha256": "e2fb352a845e1c0a7f23cb76cc59ee5e89661e5ca5a6954ccfc93cc7cb79c18f",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/distribution/closure-selection.json",
+      "bytes": 5599,
+      "sha256": "863e6bc42d051409369862280d4544797f069384a2e3338e13cc47b3fb7cc1fe",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/distribution/test_closure_builder.py",
+      "bytes": 5085,
+      "sha256": "df9bde49c888c5c8bd81242304b2bd1580ec11896d553ee620484e6189bdd1e4",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/distribution/verify_closure.py",
+      "bytes": 8592,
+      "sha256": "d003dc7d7ce6e924794914fdd030fc88d883877fa7c05179edb8973e1a744460",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/RESOLUTION.md.txt",
+      "bytes": 9847,
+      "sha256": "070663201efcee0ad398d91acb127b1df0ede3522805452d1cede2e245558b1d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/audit-concordance.json",
+      "bytes": 6842,
+      "sha256": "9c950bb4d538860d6679877c51f8f3fe08906aa10aefa9ad98845e1bba8b3204",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/material-opportunities.md.txt",
+      "bytes": 3980,
+      "sha256": "76a4b43e2ad83342295fb499caa20415676a5803df05f602baa1543b1b0bd1e1",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/rc1-sources/app.js",
+      "bytes": 26428,
+      "sha256": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/rc1-sources/index.html",
+      "bytes": 11106,
+      "sha256": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/rc1-sources/style.css",
+      "bytes": 19110,
+      "sha256": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/resolution.json",
+      "bytes": 3748,
+      "sha256": "2ed9b73b7e26514ac3805cbb9c402dcf0a9e0d3f71c645b677a71beafdac2ed8",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/320-spacing-count.png",
+      "bytes": 40479,
+      "sha256": "7f36b09c1199e25a13a7aa9658d84b1ce88eb91f671c54168e48acb3c9447c26",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/320-spacing-focus.png",
+      "bytes": 40688,
+      "sha256": "8b631bdc27c4e8276b3008718e060382f4fc912242ce7c3f2443df3b5bed3a8d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/320-spacing-long-note.png",
+      "bytes": 41341,
+      "sha256": "0d73306058e1b022395d2622b721d3a3298d2ffec574477eb75b3e39d7581756",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/320-spacing-recovery-choice-1.png",
+      "bytes": 39551,
+      "sha256": "a285ad7b33dd603ae7e5ae2a6779893d4d0173aa5cadae10520c85b3b6936664",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/320-spacing-recovery-choice-2.png",
+      "bytes": 41545,
+      "sha256": "5d1d826ffd40d516b2c7c7c2664970696b2ac9febf2da8bb4652405e215ea205",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/320-spacing-recovery-full.png",
+      "bytes": 503653,
+      "sha256": "0208850aa1d7de3e280e3255f633b77e8fed935a5ed30e093b8868b8abc51c9d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/320-spacing-three-references.png",
+      "bytes": 40640,
+      "sha256": "78c8225f94543ee80d7970afe467bd62a4f8f110168252e4ab89258a6f733176",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/320-spacing.png",
+      "bytes": 40629,
+      "sha256": "c3be66b1114ad17c8c7c0706c4a5bc6f9463d478b23039ea1ff2a23d3d761a7a",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/browser-helper-source.cjs",
+      "bytes": 6119,
+      "sha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/lifecycle.json",
+      "bytes": 1068,
+      "sha256": "fad26c68e875e524099432f8cb22327e592bae32912a9ccb89dd76bde4f44c81",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/results.json",
+      "bytes": 278586,
+      "sha256": "92d198cd8e6bd0c19aa3187cdc0d588eb684011d59fb2e771c5e798cfd87371b",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/runner-source.cjs",
+      "bytes": 17013,
+      "sha256": "2b1a861029559ff30f16594bea477474d2c67617c81fa32fd2b037ab29a6b361",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-before-2026-12-05T08-30-25.724Z/320-spacing-focus.png",
+      "bytes": 41137,
+      "sha256": "cbc6e5595122be1c125185c28e8747e21cfe8e146e08f8a7c4c1b808c77792dd",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-before-2026-12-05T08-30-25.724Z/320-spacing-temporary-wrap.png",
+      "bytes": 40264,
+      "sha256": "99b2191c2773740ac5cca7c245442d6a3de1fd1005a1292490e3f4d226e252af",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-before-2026-12-05T08-30-25.724Z/320-spacing.png",
+      "bytes": 41114,
+      "sha256": "ca51510197019853b6fe667ec5777d3ab0fa13b9c519ea07022064bab48fe36f",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-before-2026-12-05T08-30-25.724Z/browser-helper-source.cjs",
+      "bytes": 6119,
+      "sha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-before-2026-12-05T08-30-25.724Z/lifecycle.json",
+      "bytes": 1068,
+      "sha256": "9b3992c6d44959d683420c64e24974bd7bed1b69c715b1c3c371a21346696a98",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-before-2026-12-05T08-30-25.724Z/results.json",
+      "bytes": 93862,
+      "sha256": "8e56aa240a7e035ae56ecaf491adb73283762a9d15aea2b13b7c9c4bf58792ea",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/run-before-2026-12-05T08-30-25.724Z/runner-source.cjs",
+      "bytes": 12306,
+      "sha256": "7e27d21e29fd621e73364dc7e2cecc2229dc6f6fc97673b2ff0a2295b90bd3dd",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/verify-header.cjs",
+      "bytes": 17013,
+      "sha256": "2b1a861029559ff30f16594bea477474d2c67617c81fa32fd2b037ab29a6b361",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/header/visual-review.json",
+      "bytes": 3772,
+      "sha256": "4fab126926626149fdbc54174bef4853688512f8b984229534141bfa0ab796ab",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/README.md.txt",
+      "bytes": 6885,
+      "sha256": "1fb47bae4468d6f1a343c1b7b730327dd2543172470243e363b262e9deb59c04",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/TI-01.md.txt",
+      "bytes": 3423,
+      "sha256": "451934a70165bdf415be8acbb413b9af492edaec6fcc2e7113afcc8a685982f5",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/TI-02.md.txt",
+      "bytes": 4106,
+      "sha256": "abe655341c2f0402e0ba6f4a484e5909dfda9431db1fa0605caaead61d149896",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/baseline/probe-stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/baseline/probe-stdout.txt",
+      "bytes": 1488,
+      "sha256": "0a2b0feafb63ed20266d047b9c33b51400b3cadf396647276612d3767b4e9e6f",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/baseline/runner-failure-lab/inject-launch-failure.cjs",
+      "bytes": 579,
+      "sha256": "3a6bcf6ffd2b53fb4ce1ae464a09d3f23287723ade92e854abbf3f5a893dc431",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/baseline/runner-launch-failure.json",
+      "bytes": 1487,
+      "sha256": "f98c4007c9fcc2b24b5b24ca615f4ffb6b23f5935a12b7688af395a83ac93be3",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/candidate/inject-launch-failure.cjs",
+      "bytes": 579,
+      "sha256": "3a6bcf6ffd2b53fb4ce1ae464a09d3f23287723ade92e854abbf3f5a893dc431",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/candidate/mission/resolution-rc2/instruments/runs/injected-launch-failure/observation.json",
+      "bytes": 1266,
+      "sha256": "b9e92c43d38a6b6763da953d6952ddd79f56bc7ef300e16c99b7e37e9e85666c",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/candidate/stderr.txt",
+      "bytes": 2808,
+      "sha256": "e252b7b515e2119844939315178db7cfeeffea641c4d601405abe3528dce4cf5",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/candidate/stdout.txt",
+      "bytes": 607,
+      "sha256": "c4e75e045219dc08a90a264415f27148c308ed4b3b56c4bee59b717badaa00c0",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/comparison.json",
+      "bytes": 6163,
+      "sha256": "f6b362632449ee22db965b9ed4c2d64ae81eb71e68817ecd4397c93d399bdbb1",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/replay-auditor-launch.py",
+      "bytes": 7668,
+      "sha256": "f6756c1e60c6b62a46ac0e36afa13b309c7417869b2f2438c7cc6311b33e2388",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/resolutions.json",
+      "bytes": 10297,
+      "sha256": "02f8a4eea34c6618356c9ac28488416c5ae06c41ffbb11b369ee06638cdfcae0",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/browser-close-failure/artifacts/fixture/observation.json",
+      "bytes": 1270,
+      "sha256": "c31f6869f545ff77682f610dcebff9c7b15bfb88faef2d7eb4a6b12e2e360ffd",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/browser-close-failure/stderr.txt",
+      "bytes": 1096,
+      "sha256": "0d8a1400923c9975dcc55eff9e6b3be5c73b334932232f6a2e7dce78240b0bac",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/browser-close-failure/stdout.txt",
+      "bytes": 403,
+      "sha256": "81d4ee8b897434f167cc0fd5130fd88f86680094773b7883af3350039ff8dd8d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/canonical-precedence/artifacts/run/capture.json",
+      "bytes": 1639,
+      "sha256": "dabf404bac6b5537e133c24e668550f0267bfe103adf88dd5292d0534e70c8fa",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/canonical-precedence/artifacts/run/observation.json",
+      "bytes": 1152,
+      "sha256": "346e74366e3e3b60bfb753d9f70be41a0a583c9faed06fbb122f2a0a6c328ab6",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/canonical-precedence/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/canonical-precedence/stdout.txt",
+      "bytes": 3258,
+      "sha256": "826bd38019664fa10300661cb32d8f39d83ebdda35fab77c72b26221d16f7f30",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-capture-reconstruction/artifacts/run/capture.json",
+      "bytes": 1640,
+      "sha256": "d5de64164f4adc125f4ea34409f13c50190ac557ad52acde14e2b01c497f7ee5",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-capture-reconstruction/artifacts/run/observation.json",
+      "bytes": 1153,
+      "sha256": "7f87d9ad9d4df9456c66ff74c84bcfb5ce428334589a130835fd8307c005240a",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-capture-reconstruction/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-capture-reconstruction/stdout.txt",
+      "bytes": 3274,
+      "sha256": "9739286216b8bf2ae94e994bf73abe7d530e7d696e2d18307e0eb66ed2b0503e",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-gesture-cancel/artifacts/run/events.json",
+      "bytes": 15616,
+      "sha256": "d66164d3bb78bf5adb417a888cd7dbc72111aa5bb22424f5483fd528f6b2dd16",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-gesture-cancel/artifacts/run/observation.json",
+      "bytes": 1163,
+      "sha256": "a240a72b322f0df3902059c10025a905a21140ca9bdee97a8cfe0b5340d4c95e",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-gesture-cancel/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-gesture-cancel/stdout.txt",
+      "bytes": 3132,
+      "sha256": "cfc1343141581e92aea0cc3e3187ea5da2d7940555d291bf314ad61b546ec5a5",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-motion-preference/artifacts/motion-preference-run/observation.json",
+      "bytes": 1166,
+      "sha256": "ebeda946101e06e019ca51ce01f54b889a00cbfe1ea90e1e79500e4ef5e62cde",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-motion-preference/artifacts/motion-preference-run/results.json",
+      "bytes": 7647,
+      "sha256": "c7f2b42ce60b9922a01fc246e748aa3e569ff8b018425b732d140dae4bbd22f9",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-motion-preference/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-motion-preference/stdout.txt",
+      "bytes": 2678,
+      "sha256": "d3de8edefda114b7ed7829ee609323529f6d0922ea26c55a6a4c369c4537bc50",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-spacing-paint/artifacts/run/observation.json",
+      "bytes": 1150,
+      "sha256": "a9ba4a5fa3595394adcbff7000c2a9d7f9f26f81dc5e1e41369776aa12ce88a2",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-spacing-paint/artifacts/run/results.json",
+      "bytes": 11521,
+      "sha256": "17c9ce4f367d007fe65a795f6d5f5bb9519b7bf2966341b5bbdef03f9a209e14",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-spacing-paint/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-spacing-paint/stdout.txt",
+      "bytes": 3553,
+      "sha256": "20aa3cae0dade9ec14cb076cbb0e649951a97576185975f43bc6edac778f2eeb",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-text-spacing/artifacts/run/observation.json",
+      "bytes": 1149,
+      "sha256": "d41399c7e73dd4e2d396d3c4e9acff10d6d52fbb9bf429cdc19a0b6394e40d52",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-text-spacing/artifacts/run/results.json",
+      "bytes": 1942,
+      "sha256": "eeb31da115da7c497f364f540f481236e2c30b0151f03537f4274d812208466b",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-text-spacing/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-probe-text-spacing/stdout.txt",
+      "bytes": 3363,
+      "sha256": "ace4b96718be838b6273b45c94a2a4125989313b3be3bf27891f6c2ec69a256e",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-focus-reconstruction/artifacts/run/observation.json",
+      "bytes": 1158,
+      "sha256": "314cc2ea353fd0d00ad64e67d46316eff8ed91a25a2100f759cebda2d6027a95",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-focus-reconstruction/artifacts/run/results.json",
+      "bytes": 3147,
+      "sha256": "97154e9aacf07d6d0e57fda4e07503dcc26d1193d9a04e0f0571808f5486cec9",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-focus-reconstruction/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-focus-reconstruction/stdout.txt",
+      "bytes": 4586,
+      "sha256": "390f2400c31754570c4b22160ee91003d809fb734165661e1d4fb31d95079f08",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-reconstruction/artifacts/run/axe-desktop.json",
+      "bytes": 274802,
+      "sha256": "6cd28b8e676929b737aadfa5a51496c21a0294ee37a0889df4edf14d0c63d272",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-reconstruction/artifacts/run/axe-mobile.json",
+      "bytes": 280085,
+      "sha256": "4df262456a13fdf1d7e3b192431b0556df9501f9803b9934c30b30625a098595",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-reconstruction/artifacts/run/motion-samples.json",
+      "bytes": 91449,
+      "sha256": "7ddd533d2c3f2083c6968f1671345204c9c53f03b07a96d2d623db80e3772f49",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-reconstruction/artifacts/run/observation.json",
+      "bytes": 1152,
+      "sha256": "4bab5774123aebfee845a121c9d9aaee986ad9008b549aca930c11d6ac425e41",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-reconstruction/artifacts/run/results.json",
+      "bytes": 138102,
+      "sha256": "566162b12ab94df414d2c64aa78189cb8f2858275ef30a312ab3503f79ee942c",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-reconstruction/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-reconstruction/stdout.txt",
+      "bytes": 3048,
+      "sha256": "b1aca840dcfd20de304c30ae4641fb8ae6faa1da7fc5458f4489811d1ae56b33",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-capture-reconstruction/artifacts/run/observation.json",
+      "bytes": 1342,
+      "sha256": "677975e6b0b8e82f534cd675dfec9b027f62e07e5e93b04f879973158912546f",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-capture-reconstruction/stderr.txt",
+      "bytes": 2647,
+      "sha256": "50703e997319a8ed2b2735bf12bb6788eabfa87128da0f8f31eccd374d726dc6",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-capture-reconstruction/stdout.txt",
+      "bytes": 399,
+      "sha256": "4ce95bb78a561942daeff37abfe1cd0c49afa3178a61eadc6d7cf27a045218c2",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-gesture-cancel/artifacts/run/observation.json",
+      "bytes": 1352,
+      "sha256": "54c685d8655b0dcd88d9cb176d2b2b9b2fcbf6f7e3383a57e3ee970932d6f53f",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-gesture-cancel/stderr.txt",
+      "bytes": 2665,
+      "sha256": "cd4938f58384bbb362819b3e293c3c6c829310be515961111c3d92b1f7e7fab0",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-gesture-cancel/stdout.txt",
+      "bytes": 397,
+      "sha256": "1bba4eb8118265220e12a52d908904ff9dee26a0e4ad768e2cd5f0c7b5cedc1d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-motion-preference/artifacts/motion-preference-run/observation.json",
+      "bytes": 1355,
+      "sha256": "51a10a1667bdb151408c22294ce3b05c67788d4a48c6ffcdb1da8927e50f6b89",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-motion-preference/stderr.txt",
+      "bytes": 2673,
+      "sha256": "97b569bc62e229be1d2ee7e421e27b9cf85881062d06e3b000db739449b1b11a",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-motion-preference/stdout.txt",
+      "bytes": 400,
+      "sha256": "5e1bfdcbffb0898129f47f4692b0cc555ad5c8a73535514c6b8c822d022fcdcc",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-spacing-paint/artifacts/run/observation.json",
+      "bytes": 1339,
+      "sha256": "50a3b4865f0611542e681ed6d6b2a5db7bc227450258ebaf21ecd37e93f51680",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-spacing-paint/stderr.txt",
+      "bytes": 2637,
+      "sha256": "e11b48f0a2545132ea3b356d1faa04ee1b8952bacbec759b7590bcfce99439f7",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-spacing-paint/stdout.txt",
+      "bytes": 396,
+      "sha256": "06167cbe4cbc89c6cf7d0041d563e9eafae2ce6feb75faa6a6fdb16c9fcbdb7d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-text-spacing/artifacts/run/observation.json",
+      "bytes": 1338,
+      "sha256": "b2331d34d972ba2e5fa66b10c1353e646aa8e2a81bfc1e834ec449640d1476a6",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-text-spacing/stderr.txt",
+      "bytes": 2635,
+      "sha256": "903ae65e356dab2c95be253da0e8149396706ae9bb9f99236727c3ff52cd022c",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-probe-text-spacing/stdout.txt",
+      "bytes": 395,
+      "sha256": "7fc95a97c73c9f14a32e9e717de71be46fc65b8d2876295c7b7f2c65f71f49e2",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-verify-focus-reconstruction/artifacts/run/observation.json",
+      "bytes": 1347,
+      "sha256": "27b55d6df09dc885d5a4de821bc89e0a8bc16c1ab777b82143cedd72aa8ae431",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-verify-focus-reconstruction/stderr.txt",
+      "bytes": 2662,
+      "sha256": "19faa9f9447d37d0260e1d7e9284648164ce0b510079dde3f0bae11a2abf83e5",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-verify-focus-reconstruction/stdout.txt",
+      "bytes": 404,
+      "sha256": "5cafe4053a77ae2d7ef70741f6585bf5f6789d32da8826b99eb857a67f82a1c5",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-verify-reconstruction/artifacts/run/observation.json",
+      "bytes": 1341,
+      "sha256": "77e85348bd24c0afa1290eb7d77f31a9885b413fd818e061d00bb1ba7e7d67c3",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-verify-reconstruction/stderr.txt",
+      "bytes": 2644,
+      "sha256": "bef2db6a1ca824e012782855fff076e4a589ff1496c94cab8d43d6de9c46fc88",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/launch-failure-verify-reconstruction/stdout.txt",
+      "bytes": 398,
+      "sha256": "0deabfc3f491faa336d057b17a6b75a21de797c4352eccdb76b38e0c9a3a5b50",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/legacy-alias/artifacts/run/capture.json",
+      "bytes": 1642,
+      "sha256": "65b57dc95c6d25fa3ae6f1ea02e2c5412367aa1f29d9e18e75dc5f2128949a1c",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/legacy-alias/artifacts/run/observation.json",
+      "bytes": 1155,
+      "sha256": "8f7a05a6a34f6ac0c797a8e4a47dce6fb0f09216c60148a9ab19aeff60a2011e",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/legacy-alias/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/legacy-alias/stdout.txt",
+      "bytes": 3259,
+      "sha256": "627da21199a2ceab60144f3e265abcb01116e5a2d6c811e05f85aa58d5b147d6",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/managed-resolution/artifacts/run/capture.json",
+      "bytes": 1743,
+      "sha256": "efce39bf9fd4dd80a01b61fcda2cb34edce7076e06477cfa3ecaa5a0a033e95d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/managed-resolution/artifacts/run/observation.json",
+      "bytes": 1256,
+      "sha256": "0e5a8325db22cc2c08e7fb121db8a8858754dec254f2314d133a120f6a27515b",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/managed-resolution/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/managed-resolution/stdout.txt",
+      "bytes": 3568,
+      "sha256": "95bca4c754a33cefc2d0f0e6c523e676fbac121872c6d04ce14028b74e94ffaa",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/motion-example-alias/artifacts/motion-position-1796459357726/observation.json",
+      "bytes": 1153,
+      "sha256": "30a269e167139358350a03c09be15346c7fefb4035132407b45ca00d603fd1a8",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/motion-example-alias/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/motion-example-alias/stdout.txt",
+      "bytes": 2266,
+      "sha256": "6c04bd865091d3af23fc9389dba9e95c50bd6ada2239bb2ce54767d95f13bf42",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/motion-example-launch-failure/artifacts/motion-position-1796459358309/observation.json",
+      "bytes": 1341,
+      "sha256": "98634a1ae55c11647c8ff71c9e17351d2a0113aa36439b5c8558d4788875ae4b",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/motion-example-launch-failure/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/motion-example-launch-failure/stdout.txt",
+      "bytes": 3345,
+      "sha256": "a22e271c2f7d1e736e7a2c2636000b259af94db29bb10461d3bbd50bfd2649d4",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/observation-setup-failure/artifacts/fixture/observation.json",
+      "bytes": 1266,
+      "sha256": "cbd57fa94ad11336b8850028655de487e634951740b720f0ef44450161f4f7d9",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/observation-setup-failure/stderr.txt",
+      "bytes": 1106,
+      "sha256": "10e6f8254deb29384fd1f4ac32a3c17a8024904e642163fb058084c757e01859",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/observation-setup-failure/stdout.txt",
+      "bytes": 403,
+      "sha256": "81d4ee8b897434f167cc0fd5130fd88f86680094773b7883af3350039ff8dd8d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/rc1-configuration-ignored/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/rc1-configuration-ignored/stdout.txt",
+      "bytes": 1605,
+      "sha256": "01269fe4aea764216f3e8ade7c791c1fcd2ff3a7f299be790b29b5608bfa0e94",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/rc1-launch-resource-leak/stderr.txt",
+      "bytes": 540,
+      "sha256": "cb6fddc00c32f1d37b41e58ecea158aff3acc76499f71e7304939df8ba8f893b",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/rc1-launch-resource-leak/stdout.txt",
+      "bytes": 145,
+      "sha256": "e4bce0752f434049260f5acb114f908737a7e7b25f693fd36d66a3df7af86684",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/summary.json",
+      "bytes": 42369,
+      "sha256": "f8854639db0da4dd5cc5c26a0ad6b9d892d7f572bcd71255020a7c8853e98ab4",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/instruments/verify-instruments.cjs",
+      "bytes": 12729,
+      "sha256": "83692a2088f7a525557fbb5962b28c9ab47ffe020a8635dc0d30855b7e3172d7",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/knowledge/IH-02.md.txt",
+      "bytes": 5422,
+      "sha256": "96233312652aee41342cb5d0850b0fe5c3527331a6e95ffba518dd735012477c",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/knowledge/MAT-01-design-review.md.txt",
+      "bytes": 7964,
+      "sha256": "0f961d768269492932f2c2fd8f5b138dcf2140420377aaf4ce0522b9db1422e0",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/knowledge/MAT-01-knowledge-use.md.txt",
+      "bytes": 7800,
+      "sha256": "6d003a3703a8fc738ac1cac518aca0e90ae33e50d1a4295b9dc3fc9804d2a5dd",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/knowledge/audit-concordance.json",
+      "bytes": 18433,
+      "sha256": "e242003ac05708804fc2ac312c9c63e105ce670c4f29f03c8db74f683d5048b9",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/knowledge/baseline.json",
+      "bytes": 47993,
+      "sha256": "b2ebfadec6f85a35b95cca3afbb9cb360e5e077bce2e6e303a60327c7bd89d9c",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/knowledge/knowledge-use-review.json",
+      "bytes": 6257,
+      "sha256": "9b21ea8175695e33c4a3cbd85442238d6ca32bfeb66e2b7eea04a889bcc9d579",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/knowledge/semantic-review.json",
+      "bytes": 4459,
+      "sha256": "1c370854fb426b25c1f7473736b0306dc0aa03278a4770cf3c8a4e2549ec228e",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/knowledge/verification.json",
+      "bytes": 25878,
+      "sha256": "7c20681256c22dc86239af44f1f371fe6a9c1be68c37c3133379728b83eafbaf",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/knowledge/verify_knowledge.py",
+      "bytes": 5082,
+      "sha256": "778239f4efd573a536d8f9b1d3ba8cecd8777c1a5a0aac3f44ebe5e410afb2aa",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/README.md.txt",
+      "bytes": 11876,
+      "sha256": "01bb08243481db5a39cb8ad0cb746cb1c459040f6fa1f4d5e2dcc6aebbd0264f",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/execution-summary.json",
+      "bytes": 12745,
+      "sha256": "7ae4abd339e4422691d5d5ac4adc32559dd365c1d9f23d4042380f65aab9d9d2",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/probe-recovery-envelope.cjs",
+      "bytes": 3200,
+      "sha256": "e65aaf5696570960d0629c952380af35c6d03fc53feb584a6fe71471d225b2f8",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-envelope-after.json",
+      "bytes": 1225,
+      "sha256": "39e6e2cb4b4ce82c9fb7d842d155d75da6436d66fa69cb3005ad0ef58b9ae34e",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/combined-unread-warning.png",
+      "bytes": 62108,
+      "sha256": "29c529f365f2cbbab51d54c60190d81d68db98e4282a37c28f051a0e69d452aa",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/history-read-failure.png",
+      "bytes": 13660,
+      "sha256": "614f41f0598ed0b702b4b3c092ee07a3481fe0c229157e1c66624792056cb747",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/journal-original.json",
+      "bytes": 329,
+      "sha256": "faac9c9f57a7cb7d6887dbf5d4ac7579f1bc332202886842d645eb4596404cc8",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/legacy-after-complete-retry.txt",
+      "bytes": 94,
+      "sha256": "dcbf19fbcb65d3146aea976d823ab4942f0c7bb13977cb72fe0d922794ea2e72",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/legacy-after-partial-retry.txt",
+      "bytes": 94,
+      "sha256": "dcbf19fbcb65d3146aea976d823ab4942f0c7bb13977cb72fe0d922794ea2e72",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/legacy-original.txt",
+      "bytes": 94,
+      "sha256": "dcbf19fbcb65d3146aea976d823ab4942f0c7bb13977cb72fe0d922794ea2e72",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/lifecycle.json",
+      "bytes": 1073,
+      "sha256": "9f21ca825c1367b9d3417f0017bfd8ab8ab5e18d5f68cb6a5441929aee7f3596",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/verification.json",
+      "bytes": 2321,
+      "sha256": "8643de789dd5ad566900b2b3bc9ec0fe8d01d29802514e970f92803b5f01da43",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/verify-recovery-ui.cjs",
+      "bytes": 10423,
+      "sha256": "d0deb93e49cb52e3d214881bc0f8e767aae1f3328724f66acc054b9565e66043",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/visible-while-history-unread.txt",
+      "bytes": 55,
+      "sha256": "6dbbf91ff37f6fd79b73982d28487cdced6ed5aa618720ce05c88a3c268751de",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/after-corrupt-storage.png",
+      "bytes": 50357,
+      "sha256": "36b385a6878261dbc4592cdc18a0d3f5321f0258ea90ab04480bb86f90edef50",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/after-withdrawn-comparison.png",
+      "bytes": 215308,
+      "sha256": "ac126dbe2dc4ff8ed703da614d2fc528cf1a28cd4e3bff47960a0e41c59a4ac6",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/axe-changed-references.json",
+      "bytes": 319430,
+      "sha256": "399af46edf7bdddacf58303797430aa2102ddfbbfe910c5ca0b1039479b711b0",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/axe-desktop-base.json",
+      "bytes": 265198,
+      "sha256": "f00dd77e5189ef4891d956b58e548ce6ee15c9b6e3b46d9b5cd9190fd1e1cb84",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/axe-desktop-comparison.json",
+      "bytes": 93233,
+      "sha256": "8de0b006d6130af1a3cb697afb862238a6c08813200431be7c4010c5e1d3a7fe",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/axe-mobile-comparison.json",
+      "bytes": 103684,
+      "sha256": "6c7381bea01dd695895e694371b4502c8d0c1dc8150dd361900913077291cfcb",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/axe-writing-history.json",
+      "bytes": 303997,
+      "sha256": "7d61bee8beb1846132af87c80f5d7aa20a0153609961bab271c7052b932da0c9",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/export-consultable.txt",
+      "bytes": 1126,
+      "sha256": "8dd83dfda51c27c18c50600a61f29a485737c008b096a34d0fc2e7ca7cd67d6d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/export-quota-error.txt",
+      "bytes": 365,
+      "sha256": "21990094bf0a526fc304090e36e7c000dfcf06c5ea0de0c4bcfa237c5f0f1e90",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/export-storage-error.txt",
+      "bytes": 356,
+      "sha256": "f5a6025f65e5a577d1aa9c4a21d48783948f8c1ea1eaff062bd4e2ce29f1f190",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/export-withdrawn.txt",
+      "bytes": 1009,
+      "sha256": "523130ab67b04ae8452eaeadb4298f2d0b7db2c7aa5d4a6219c2a29c4cf46e57",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/history-restored.png",
+      "bytes": 88445,
+      "sha256": "ed154292e0271854708cb9d60bff0099ea73d86d93eda13bcfce9fae4fa7e488",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/lifecycle.json",
+      "bytes": 1072,
+      "sha256": "1a6e2027d7d5dff6cdfd9a9d82ff806c25538fb72d9e1c61313d5d462f3f38c3",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/malformed-only-after-writing.json",
+      "bytes": 312,
+      "sha256": "17152b774e619e114aee0df19c51a09520d45f10f13bd3e65217b4c76df485d7",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/unknown-format-original.txt",
+      "bytes": 84,
+      "sha256": "ce0a45d2b76c72b337815786aa756a3798b87bbe88656ef56326eee0c7dd5fab",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/unread-journal-copies.json",
+      "bytes": 1351,
+      "sha256": "20f5bb4493c0906c7deda0b6b1b2f7356aca8ab0901aaf4c6d57f98dc9d7c8ab",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/verification.json",
+      "bytes": 8913,
+      "sha256": "5a6e49ee347bf311e363a03724cb5faff29883dc844cb0077199e66ea5fdc908",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/verify.cjs",
+      "bytes": 37651,
+      "sha256": "98e625b1a18a9c72949c8957312bb9aac9860dd5d92703f428bd41dd452033d8",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/writing-history-after-withdrawal.json",
+      "bytes": 5710,
+      "sha256": "3f2f3f1bf06fea23dd46e49ac48b5680aa29f71bba9557daea7d4984bebeec74",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/writing-history-restored.json",
+      "bytes": 2467,
+      "sha256": "44cf5d675f2e5cb244197e00750fcfcd44b45eb885bff3b79b06a12910a00be1",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/verify-recovery-ui.cjs",
+      "bytes": 10423,
+      "sha256": "d0deb93e49cb52e3d214881bc0f8e767aae1f3328724f66acc054b9565e66043",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence-regression/verify.cjs",
+      "bytes": 37651,
+      "sha256": "98e625b1a18a9c72949c8957312bb9aac9860dd5d92703f428bd41dd452033d8",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/RESOLUTION.md.txt",
+      "bytes": 10042,
+      "sha256": "b65708a1675840b992667593b48db0b1e25fc75fd42a97ff98cbb69781e0acc6",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc1-2026-12-05T08-33-24.257Z/filter-after-reload.png",
+      "bytes": 56445,
+      "sha256": "a20f7100f6dc64354d775d0c7a8769bb2bd258c4d4980a3b94d8f6b1e0e4dbcb",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc1-2026-12-05T08-33-24.257Z/observation.json",
+      "bytes": 1110,
+      "sha256": "2af52d690f3cd02e32e8bbc7ee761a258ab22bb0edd97e812c9ba6db0f36de23",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc1-2026-12-05T08-33-24.257Z/reference-after-reload.png",
+      "bytes": 76156,
+      "sha256": "dd698833012f697e27dddf72043b99481e379099ab54bd2ead28efa24a2192a2",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc1-2026-12-05T08-33-24.257Z/results.json",
+      "bytes": 4437,
+      "sha256": "76764b9c4c69cf47ca86470358320c871719a85108c3cabea76cfe26c7b3ed33",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc2-2026-12-05T08-36-41.250Z/aborted-transaction.png",
+      "bytes": 79448,
+      "sha256": "25386f000ce738382b73ca9b0144e6efe197000f2439083444e2828f5fca50bf",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc2-2026-12-05T08-36-41.250Z/both-storage-failed.txt",
+      "bytes": 62,
+      "sha256": "cbad7fd855886fe8b4acd67fd5190089439da0febfb390c369d8ee8aeea01a29",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc2-2026-12-05T08-36-41.250Z/conflict-both-versions.png",
+      "bytes": 155435,
+      "sha256": "01a6ba3acae2b14f8c2e74aa63a9cac042620195b099b408c81f12a1f3363e40",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc2-2026-12-05T08-36-41.250Z/filter-after-reload.png",
+      "bytes": 61473,
+      "sha256": "7acc3abe8e8e68d765023f972b923569657fb48c4bd85ba287129526370b30a0",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc2-2026-12-05T08-36-41.250Z/observation.json",
+      "bytes": 1094,
+      "sha256": "b48cadafedca70b6cfec20a0789a48b39ba2a7ef89c1d1dfbe9af5b68ab70920",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc2-2026-12-05T08-36-41.250Z/reference-after-reload.png",
+      "bytes": 81035,
+      "sha256": "1bdc96ae2412bbe33dc97e4e837c3d2d2d40959ad17e137292667610d8c6a323",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc2-2026-12-05T08-36-41.250Z/results.json",
+      "bytes": 76458,
+      "sha256": "d0a3fb970c9046c4c7314aee9ad6d543978ec7fe1649b9d92506c36b19a66a30",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/rc2-2026-12-05T08-36-41.250Z/verify-as-run.cjs.txt",
+      "bytes": 22810,
+      "sha256": "3125f08f5ed96c410fb1fc74d28b8a8c24a60e4b6f9c3143af3f3cf41f9ca556",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/persistence/verify.cjs",
+      "bytes": 22810,
+      "sha256": "3125f08f5ed96c410fb1fc74d28b8a8c24a60e4b6f9c3143af3f3cf41f9ca556",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/preservation.json",
+      "bytes": 628083,
+      "sha256": "e144636b1e9cd88d04cd031efc12066db478d305a294482dda92ccc2efc5e68f",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/resolutions.json",
+      "bytes": 21834,
+      "sha256": "6bb825aa5bf047403e5addf4c513ebc2b2754d7332aa0840854a4a325bdebd42",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/resolution-rc2/verification.json",
+      "bytes": 17986,
+      "sha256": "28c53bed8ab2199cc70cd2658b27950bc35325c8f93115e56d650227fbc5e1c0",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/scripts/browser.cjs",
+      "bytes": 6119,
+      "sha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/scripts/common.py",
+      "bytes": 2633,
+      "sha256": "e6fcf3742886c0efbbc79c8fd8e40dc4882df3bdc5c8d605df98baf5ca4a5597",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/scripts/heritage.py",
+      "bytes": 13624,
+      "sha256": "f4987d5ac39a792471280977627686ba74a1dfa4df858e01773efa495442a923",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/scripts/materialize_archive.py",
+      "bytes": 7288,
+      "sha256": "4181d5655dbffa52bf4dce1e6d46c9ca7bb2484589ad33f16b134c38edb1efe5",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/scripts/prepare-browser.cjs",
+      "bytes": 750,
+      "sha256": "87f22d1438ccef249c36c9c48c7d31b71de874eb2451d4ece59ff224c8d77eb0",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/shared/creative-bridge.md.txt",
+      "bytes": 5284,
+      "sha256": "ef77f951b81dda1230071106a779840e336bb9ea024062f2da8a4df9a2311cb7",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/shared/heritage-index.md.txt",
+      "bytes": 20895,
+      "sha256": "ecb4d6c2db10599f2151011a26edc133b578496e503bc9780fb14952dfd45813",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/shared/orientation.md.txt",
+      "bytes": 5199,
+      "sha256": "d2235aa6a0e67bc245e22b247d17dedd6f8fadf2b6b618dbb23fc70f4224cc41",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/SKILL.md.txt",
+      "bytes": 10676,
+      "sha256": "a157e288ad53f1567a253b03aef77db3c58b1b8429e5db83a071b87ea52cd188",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md.txt",
+      "bytes": 8784,
+      "sha256": "060ec56143802684c17f84c7223404ece605416d80a7ab30781ab0cec70a67ef",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md.txt",
+      "bytes": 4111,
+      "sha256": "270e5a115c435d684505f5af977d85f39caa4aba29d1b34e3a21dc4e82f7159c",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-ingenieria-realizacion/SKILL.md.txt",
+      "bytes": 17562,
+      "sha256": "9a8f68f7972fd4ff197f5520a44db15f543405a075634702d128ac9bd0d27194",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/computational-representations.md.txt",
+      "bytes": 15168,
+      "sha256": "412ff231a1bea58b0bd870a15e167fca2f2857ebfbe4eb499938f2401f434d16",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/rendering-and-performance.md.txt",
+      "bytes": 12665,
+      "sha256": "8d959b6e367ca17a99d8b7780ed8cbf29c80ec6baa57f8f3ce09a13214bd89d3",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/state-and-recovery.md.txt",
+      "bytes": 14593,
+      "sha256": "5497154635df79b883c21be36cccef4019be953cdff8a1b5fe8d7e491ac4d357",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md.txt",
+      "bytes": 15795,
+      "sha256": "0e44c16b06071441113abe71e9fc4a5e6e5d978156d85c53b77be6f83f5a7b22",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md.txt",
+      "bytes": 23441,
+      "sha256": "1e08d6a3c4b425f5dd0b717ada1467fc4ec233beba24dbcfcd55d02c93592167",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md.txt",
+      "bytes": 23723,
+      "sha256": "5481b9c1781072460bdf1105ae5517df30f078a43de838c025dd5a9791b9bb1a",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-movimiento-medios/SKILL.md.txt",
+      "bytes": 15801,
+      "sha256": "639f4d5c673cddf056a91a4babb43914462dfa478491b642fa2ce227aa9d08f1",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-movimiento-medios/references/composition-and-media.md.txt",
+      "bytes": 23007,
+      "sha256": "b071426f2e69d9c533d966df5a27cddb6b16d26124a2fa9a5825d29289b0e15d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-movimiento-medios/references/temporal-mechanics.md.txt",
+      "bytes": 18022,
+      "sha256": "64395dc41bb5833a3e9aec026c30efabe9e816dbfd457b1e7ab5cbaf9f3eb6b7",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-realizacion-visual/SKILL.md.txt",
+      "bytes": 15557,
+      "sha256": "7e6520b925069a19b665af46008e3ee8bf23b6f0b38eb98cc544ffbac48f3e46",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-realizacion-visual/references/color-image-and-matter.md.txt",
+      "bytes": 17186,
+      "sha256": "40620c2046b6d285f98b843269789610bbe11be5f4a671d165887b43c321b69d",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-realizacion-visual/references/composition-and-type.md.txt",
+      "bytes": 18584,
+      "sha256": "390db76191caeea0984da6a5a28ccc9f3fc5128adb4dee91c2f3400ed0902d37",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/realization-engine/mission-02/skills/valiris-realizacion-visual/references/responsive-craft.md.txt",
+      "bytes": 19824,
+      "sha256": "08d6bbdb612443e212dcd806efcaf85ac8bc3b863c7e104a4f6a81b99531273b",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/research/piece-08/consolidated/realization/00-index.md.txt",
+      "bytes": 8592,
+      "sha256": "4c22fea810a4ddf58533a450be6636d02b05ad0ac5b28104f1799b19d300589e",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/research/piece-08/consolidated/realization/01-material-form-and-identity.md.txt",
+      "bytes": 27291,
+      "sha256": "af4ee59e36512b33fa24cf507cc72893805775f499ceebe39492331fdd683d81",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md.txt",
+      "bytes": 20038,
+      "sha256": "2f936d75e24fc8d1536f213ffb04042d74d43a4baf9e6236e4ad9181aa0a5039",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/research/piece-08/consolidated/realization/03-operations-state-and-continuity.md.txt",
+      "bytes": 31483,
+      "sha256": "fab90a63697cb0165f636e395f1c372a11e86500baeab054ff26d2b21cba1ccc",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/research/piece-08/consolidated/realization/04-representations-and-computation.md.txt",
+      "bytes": 29363,
+      "sha256": "db8dac2442ffabee3919ea478d2d7194701823f91fb7c6a400f53567266962f2",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/research/piece-08/consolidated/realization/05-shared-agency.md.txt",
+      "bytes": 16440,
+      "sha256": "93a952765f258a1f99d516ca192e7f3457b4167949d3b19c8cd73cfed9cff897",
+      "mode": "0o644"
+    },
+    {
+      "path": "snapshots/rc2/research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md.txt",
+      "bytes": 25852,
+      "sha256": "db078a9292b38d6c8c8e738e9c4ec950db73ce8df7092ada3408a0ed23fc188a",
+      "mode": "0o644"
+    },
+    {
+      "path": "verify_closure.py",
+      "bytes": 8592,
+      "sha256": "d003dc7d7ce6e924794914fdd030fc88d883877fa7c05179edb8973e1a744460",
+      "mode": "0o644"
+    }
+  ],
+  "extracted_at": "2026-12-05T08:47:25.765633+00:00"
+}

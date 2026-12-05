@@ -1,0 +1,107 @@
+{
+  "output": "/workspace/scratch/2d22d739a845/rc2-delivery-c1/development",
+  "files": 1357,
+  "native_entries": 5,
+  "protected_heritage_files": 279,
+  "historical_files_copied": 440,
+  "bytes": 220473334,
+  "verification": {
+    "status": "PASS",
+    "hashed_files": 1357,
+    "protected_heritage_files": 279,
+    "native_entries": 5,
+    "checked_markdown_files": 341,
+    "checked_markdown_links": 3488,
+    "checked_discovery_links": 166,
+    "errors": [],
+    "materialized_archives": [
+      {
+        "bytes": 13935194,
+        "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+        "parts_verified": 2,
+        "manifest": "evidence/claros/main-journey-trace.parts.json",
+        "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+        "output": "evidence/claros/main-journey-trace.zip",
+        "output_present": false,
+        "parts": [
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-01",
+            "bytes": 8388608,
+            "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+          },
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-02",
+            "bytes": 5546586,
+            "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+          }
+        ]
+      },
+      {
+        "bytes": 76388204,
+        "sha256": "cd1a7561f9cb10d63f282d1106c57ec3590ce2af231b03c54ebe937dda5e443d",
+        "parts_verified": 10,
+        "manifest": "resolution-rc2/audit-original/manifest.json",
+        "manifest_sha256": "129d00ce3b0dede95c51dae7cbe4f85239b14854d744851774ea0c82348bb289",
+        "output": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip",
+        "output_present": false,
+        "parts": [
+          {
+            "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-01",
+            "bytes": 8388608,
+            "sha256": "b23c14a21e71e9186f58e2349c698e897d71b8ba3c00eb766063c7ae46096419"
+          },
+          {
+            "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-02",
+            "bytes": 8388608,
+            "sha256": "252a5b0d34e144713d861b135014c9d83584f04e313e42117d0638ce4f51a1fc"
+          },
+          {
+            "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-03",
+            "bytes": 8388608,
+            "sha256": "671ae8a5ee2d000783dd3350428b113dc0aec8d6c9b24674f6146255a47eff79"
+          },
+          {
+            "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-04",
+            "bytes": 8388608,
+            "sha256": "bb79f6d55a479447fc13c25d1bd2c1f11730350498d52b89a094091374eb5cec"
+          },
+          {
+            "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-05",
+            "bytes": 8388608,
+            "sha256": "b286b41a4967df379e75b6908d2bc4b7b34ff20f80fe6c6a2f4333a43e6785e4"
+          },
+          {
+            "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-06",
+            "bytes": 8388608,
+            "sha256": "2de3753b8a93bd80e3bf1936846210c1aece525138b6ce4c6df437e66fef2b83"
+          },
+          {
+            "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-07",
+            "bytes": 8388608,
+            "sha256": "242f71117bee4e48681578574785992d21366355c221f5f8f619c5b194e7a57c"
+          },
+          {
+            "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-08",
+            "bytes": 8388608,
+            "sha256": "9f1fe59ee5d5f91eb4a6341ca4000d919403e43f8fe73bf096cc3c59b9099e8a"
+          },
+          {
+            "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-09",
+            "bytes": 8388608,
+            "sha256": "a9f3daac9c07c881f7dcec7005a17ee01a04678ed2fe417b51f0a22ef916d5b7"
+          },
+          {
+            "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-10",
+            "bytes": 890732,
+            "sha256": "7e0f02302e2ad2869d79546e5918a431d4434f549a652acb7af7d467b71df29e"
+          }
+        ]
+      }
+    ],
+    "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+    "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+    "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+  },
+  "archive": "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip",
+  "archive_sha256": "74f6645296a311dac0b2eb44c8965fad51ddae0951036f0a313288e8660672b9"
+}

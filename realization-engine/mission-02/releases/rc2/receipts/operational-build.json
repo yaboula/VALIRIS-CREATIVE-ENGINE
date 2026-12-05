@@ -1,0 +1,115 @@
+{
+  "profile": "operational",
+  "version": "0.1.0-rc.2",
+  "output": "/workspace/scratch/2d22d739a845/rc2-delivery-c1/operational",
+  "files": 596,
+  "source_selection": {
+    "files": 570,
+    "bytes": 66382025,
+    "groups": {
+      "mission02-operational": {
+        "files": 80,
+        "bytes": 876230
+      },
+      "mission02-referenced-evidence": {
+        "files": 50,
+        "bytes": 34314064
+      },
+      "other-local-foundations": {
+        "files": 190,
+        "bytes": 3935050
+      },
+      "protected-P08": {
+        "files": 250,
+        "bytes": 27256681
+      }
+    }
+  },
+  "coverage": {
+    "specializations": 5,
+    "proximal_references": 12,
+    "applied_mission01_chapters": 6,
+    "historical_units": 42,
+    "complete_protected_files": 279,
+    "applications": [
+      "Claros",
+      "PULSO"
+    ]
+  },
+  "verification": {
+    "status": "PASS",
+    "hashed_files": 596,
+    "protected_heritage_files": 279,
+    "native_entries": 5,
+    "checked_markdown_files": 315,
+    "checked_markdown_links": 3252,
+    "checked_discovery_links": 166,
+    "errors": [],
+    "materialized_archives": [
+      {
+        "bytes": 13935194,
+        "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+        "parts_verified": 2,
+        "manifest": "evidence/claros/main-journey-trace.parts.json",
+        "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+        "output": "evidence/claros/main-journey-trace.zip",
+        "output_present": false,
+        "parts": [
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-01",
+            "bytes": 8388608,
+            "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+          },
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-02",
+            "bytes": 5546586,
+            "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+          }
+        ]
+      }
+    ],
+    "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+    "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+    "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+  },
+  "unchanged_development_builder_used": true,
+  "development_builder_verification": {
+    "status": "PASS",
+    "hashed_files": 596,
+    "protected_heritage_files": 279,
+    "native_entries": 5,
+    "checked_markdown_files": 315,
+    "checked_markdown_links": 3251,
+    "checked_discovery_links": 166,
+    "errors": [],
+    "materialized_archives": [
+      {
+        "bytes": 13935194,
+        "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+        "parts_verified": 2,
+        "manifest": "evidence/claros/main-journey-trace.parts.json",
+        "manifest_sha256": "eedf39ac2b218f1ccc97e211f37621588e790551f1e32393676afd9bbcd09409",
+        "output": "evidence/claros/main-journey-trace.zip",
+        "output_present": false,
+        "parts": [
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-01",
+            "bytes": 8388608,
+            "sha256": "0d789efcd1bf0c2b7238969ed5e1d8b9f506b104db048a8725689dbc7b524ccf"
+          },
+          {
+            "path": "evidence/claros/main-journey-trace.zip.part-02",
+            "bytes": 5546586,
+            "sha256": "09370a04f5fa3b45aeec74a0698a0b0cdad11a49d9b2635771d4f018528453a9"
+          }
+        ]
+      }
+    ],
+    "scope": "Manifest hashes, complete baseline P08/prior Realization blobs and modes, and every distributed Markdown path/anchor. No source Git checkout required.",
+    "separate_structural_command": "python3 realization-engine/mission-02/scripts/validate.py --no-preservation",
+    "limits": "Not a signature, application-runtime test, native-host discovery, artistic judgment, human accessibility evaluation or arbitrary code-dependency resolver."
+  },
+  "archive": "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip",
+  "archive_bytes": 46128147,
+  "archive_sha256": "26b4ba98c58776c2a63e7f94cf70e47a07dc4ee6b36bd746ed54158932aca604"
+}

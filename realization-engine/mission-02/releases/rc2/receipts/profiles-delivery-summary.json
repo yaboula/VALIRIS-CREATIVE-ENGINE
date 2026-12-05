@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "kind": "final-rc2-profile-delivery-summary",
+  "status": "PASS",
+  "generatedAt": "2026-12-05T08:47:51.300967+00:00",
+  "sourceCommit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "sourceTree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+  "auditedDirectParent": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "sourceUnchangedAndClean": true,
+  "publication": "Not performed; these are local artifacts.",
+  "profiles": [
+    {
+      "profile": "operational",
+      "status": "PASS",
+      "archive": {
+        "path": "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip",
+        "bytes": 46128147,
+        "sha256": "26b4ba98c58776c2a63e7f94cf70e47a07dc4ee6b36bd746ed54158932aca604",
+        "entries": 597
+      },
+      "uncompressedArchiveMemberBytes": 67046539,
+      "indexedFiles": 596,
+      "canonicalFinalSourcesCompared": 569,
+      "sourceCommitAtBuild": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+      "distributionManifestSha256": "697128d7486c12fcd859dfe49442f86b9584e9fe43cb5d85981b247818d30e63",
+      "verifiedChecks": 597,
+      "protectedHeritageFiles": 279,
+      "markdownFiles": 315,
+      "markdownLinksAndAnchors": 3252,
+      "discoveryLinks": 166,
+      "coverage": {
+        "specializations": 5,
+        "proximalReferences": 12,
+        "appliedMission1Chapters": 6,
+        "historicalUnits": 42,
+        "protectedBaselineFiles": 279
+      },
+      "materializedArchives": [
+        {
+          "manifest": "evidence/claros/main-journey-trace.parts.json",
+          "bytes": 13935194,
+          "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+          "partsVerified": 2,
+          "optionalMaterializedCopyPresent": false
+        }
+      ]
+    },
+    {
+      "profile": "development",
+      "status": "PASS",
+      "archive": {
+        "path": "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip",
+        "bytes": 187100007,
+        "sha256": "74f6645296a311dac0b2eb44c8965fad51ddae0951036f0a313288e8660672b9",
+        "entries": 1358
+      },
+      "uncompressedArchiveMemberBytes": 221035337,
+      "indexedFiles": 1357,
+      "canonicalFinalSourcesCompared": 1333,
+      "sourceCommitAtBuild": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+      "distributionManifestSha256": "5125d6215cbd65f816b6e91d459c9c65446527a598cee061ba9d94ecb61f6584",
+      "verifiedChecks": 1357,
+      "protectedHeritageFiles": 279,
+      "markdownFiles": 341,
+      "markdownLinksAndAnchors": 3488,
+      "discoveryLinks": 166,
+      "coverage": {
+        "specializations": 5,
+        "proximalReferences": 12,
+        "appliedMission1Chapters": 6,
+        "historicalUnits": 42,
+        "protectedBaselineFiles": 279
+      },
+      "materializedArchives": [
+        {
+          "manifest": "evidence/claros/main-journey-trace.parts.json",
+          "bytes": 13935194,
+          "sha256": "ca7c3187485fc0f2b89532b25797e1ff05e734bd1a95cc9d5f2f80418b8ac01e",
+          "partsVerified": 2,
+          "optionalMaterializedCopyPresent": false
+        },
+        {
+          "manifest": "resolution-rc2/audit-original/manifest.json",
+          "bytes": 76388204,
+          "sha256": "cd1a7561f9cb10d63f282d1106c57ec3590ce2af231b03c54ebe937dda5e443d",
+          "partsVerified": 10,
+          "optionalMaterializedCopyPresent": false
+        }
+      ]
+    }
+  ],
+  "operationalSavingAgainstDevelopment": {
+    "compressedBytes": 140971860,
+    "compressedPercent": 75.345727,
+    "explanation": "Both retain complete 5/12/6/42/279 intellectual coverage and local Markdown closure. The operational profile retains referenced historical evidence; complete development also carries unreferenced development evidence and the original M3 archive."
+  },
+  "originalReceipts": {
+    "profile-build-execution.json": {
+      "bytes": 15062,
+      "sha256": "6746443e33d6507248e956fcc8847669ee240f94d45e3befad974e50a4b8d4ba"
+    },
+    "operational-build.json": {
+      "bytes": 4376,
+      "sha256": "c4bc1f6fbcbceee9bb35b136d69ae45a708a1a0b7161244d41a7efd2ba6fb633"
+    },
+    "operational-build.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "development-build.json": {
+      "bytes": 4805,
+      "sha256": "078c603a1195f53105a16af3e9b62ab6fd29d9ea9f64ba914a70e0aa4bbaaa38"
+    },
+    "development-build.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "extraction-execution.json": {
+      "bytes": 2455,
+      "sha256": "a6e0cde5bb8f8b291db0ab2dfb4544297349922005e1f9585e6ea283d51af1b9"
+    },
+    "profiles-verification.json": {
+      "bytes": 509320,
+      "sha256": "7407dc5a8a0ba1d34b58efd550c7049d33a46cd60a6d42c90ace5b4e0f9a8576"
+    },
+    "profiles-verification.stdout.json": {
+      "bytes": 834,
+      "sha256": "c769e4a9b6930e5a5e4d5036649b012fbef7fa20e004b51167d3842a2f44ea36"
+    },
+    "profiles-verification.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "scope": "Actual extracted ZIPs compared with frozen C1 sources; all hashes, archive bytes/CRC/modes, full protected history, intellectual coverage, local Markdown paths/anchors, catalog and structure. Functional results remain linked by final source hashes in the RC2 resolution records. No new application-runtime, native-selection, comparative-efficacy or audiovisual-perception claim."
+}

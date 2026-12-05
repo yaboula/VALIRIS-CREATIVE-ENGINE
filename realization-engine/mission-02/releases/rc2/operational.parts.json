@@ -1,0 +1,47 @@
+{
+  "format": "valiris-archive-parts-v1",
+  "output": "releases/rc2/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip",
+  "bytes": 46128147,
+  "sha256": "26b4ba98c58776c2a63e7f94cf70e47a07dc4ee6b36bd746ed54158932aca604",
+  "parts": [
+    {
+      "path": "releases/rc2/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip.part-01",
+      "bytes": 8388608,
+      "sha256": "4ee2dfdd6fb01d327c2f0b66e1152f3d42221e9d6dee17599ac2908887079be8"
+    },
+    {
+      "path": "releases/rc2/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip.part-02",
+      "bytes": 8388608,
+      "sha256": "b57352170c0b157d683f050253d7d30328d3d2ae604da8966ee8b11e3951a819"
+    },
+    {
+      "path": "releases/rc2/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip.part-03",
+      "bytes": 8388608,
+      "sha256": "2fbab0dadc712303f3387aa77aa43a14533ffedb37fd59e999c69366992d9de6"
+    },
+    {
+      "path": "releases/rc2/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip.part-04",
+      "bytes": 8388608,
+      "sha256": "f7d4abe45342a5785c0eab79a1ac7cd76a6981ed0a9222bb6f0588800be2e676"
+    },
+    {
+      "path": "releases/rc2/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip.part-05",
+      "bytes": 8388608,
+      "sha256": "c470f70c10204e3eb0e057863b4a60bd166fb8fc4a21073f5f096da1f757edf6"
+    },
+    {
+      "path": "releases/rc2/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip.part-06",
+      "bytes": 4185107,
+      "sha256": "fee5ad88c0f040cf44b678cf142f4aa007a17e7a8e575597f37180b54dc30a97"
+    }
+  ],
+  "provenance": {
+    "candidate": "0.1.0-rc.2",
+    "profile": "operational",
+    "source_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+    "audited_parent": "0d09e2304643aa68a915efd847db874b6105bddd",
+    "publication": "local-only-pending-explicit-owner-confirmation",
+    "original_zip_not_recompressed": true
+  },
+  "materialize": "python3 scripts/materialize_archive.py releases/rc2/operational.parts.json"
+}

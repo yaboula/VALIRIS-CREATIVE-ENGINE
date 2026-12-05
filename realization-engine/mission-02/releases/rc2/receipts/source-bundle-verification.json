@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-bundle-import-into-base-only-repository",
+  "status": "PASS",
+  "observed_at_utc": "2026-12-05T08:48:32.648823+00:00",
+  "source_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "source_tree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+  "required_base": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "imported_ref": "refs/heads/rc2",
+  "remote_network_used": false,
+  "publication_performed": false,
+  "method": "Created a fresh local Git repository, fetched only the original RC1 ancestry from the local source repository, verified and imported the incremental bundle, and checked commit/tree/parent identity plus full object integrity.",
+  "steps": [
+    {
+      "command": [
+        "git",
+        "init",
+        "-q",
+        "/workspace/scratch/2d22d739a845/rc2-delivery-c1/bundle-verification-repository"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "fetch",
+        "--no-tags",
+        "/workspace/scratch/2d22d739a845/valiris-engine",
+        "0d09e2304643aa68a915efd847db874b6105bddd"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "From /workspace/scratch/2d22d739a845/valiris-engine\n * branch            0d09e2304643aa68a915efd847db874b6105bddd -> FETCH_HEAD\n"
+    },
+    {
+      "command": [
+        "git",
+        "update-ref",
+        "refs/heads/base",
+        "FETCH_HEAD"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "bundle",
+        "verify",
+        "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle"
+      ],
+      "exit_code": 0,
+      "stdout": "The bundle contains this ref:\n1e4ca6a85953f81e9f392e3cadf8a293d7acfed7 refs/heads/realization/rc2-audit-resolution\nThe bundle requires this ref:\n0d09e2304643aa68a915efd847db874b6105bddd \nThe bundle uses this hash algorithm: sha1\n",
+      "stderr": "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle is okay\n"
+    },
+    {
+      "command": [
+        "git",
+        "fetch",
+        "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle",
+        "refs/heads/realization/rc2-audit-resolution:refs/heads/rc2"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "From /workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle\n * [new branch]      realization/rc2-audit-resolution -> rc2\n"
+    },
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "rc2",
+        "rc2^{tree}",
+        "rc2^"
+      ],
+      "exit_code": 0,
+      "stdout": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7\n49ade3105e04833af7fa31660dd05f4e19faa45c\n0d09e2304643aa68a915efd847db874b6105bddd\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "fsck",
+        "--full",
+        "--no-reflogs"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

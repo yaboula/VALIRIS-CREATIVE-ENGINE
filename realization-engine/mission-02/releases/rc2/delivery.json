@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "candidate": "0.1.0-rc.2",
+  "kind": "complete-local-delivery-ready-for-publication-approval",
+  "source_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "source_tree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+  "direct_parent_rc1": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "local_branch": "realization/rc2-audit-resolution",
+  "created_at_utc": "2026-12-05T08:49:14.765670+00:00",
+  "source_layer_frozen": true,
+  "packages": [
+    {
+      "profile": "operational",
+      "file": "VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip",
+      "bytes": 46128147,
+      "sha256": "26b4ba98c58776c2a63e7f94cf70e47a07dc4ee6b36bd746ed54158932aca604",
+      "parts_index": "operational.parts.json",
+      "parts": 6,
+      "members": 597
+    },
+    {
+      "profile": "development",
+      "file": "VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip",
+      "bytes": 187100007,
+      "sha256": "74f6645296a311dac0b2eb44c8965fad51ddae0951036f0a313288e8660672b9",
+      "parts_index": "development.parts.json",
+      "parts": 23,
+      "members": 1358
+    },
+    {
+      "profile": "closure",
+      "file": "VALIRIS_Realization_Engine_0.1.0-rc.2_closure.zip",
+      "bytes": 3688260,
+      "sha256": "201d431ed4bca2ede3cf05d10d04538ebe5c8f952d30151b3b69d60a47637fcd",
+      "parts_index": "closure.parts.json",
+      "parts": 1,
+      "members": 306
+    }
+  ],
+  "package_verification": "All ZIPs extracted to new directories; hashes, inventory, CRC, modes, local resource paths and source-byte identity passed. See original receipts.",
+  "source_bundle": {
+    "file": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle",
+    "bytes": 103678945,
+    "sha256": "82d2cef4b4f358c24fd0f27b4a00b5464b5d6987f9d8479137e9fa3237806c83",
+    "source_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+    "base_required": "0d09e2304643aa68a915efd847db874b6105bddd",
+    "ref": "refs/heads/realization/rc2-audit-resolution",
+    "includes_later_delivery_commit": false
+  },
+  "source_bundle_import_verified": "receipts/source-bundle-verification.json",
+  "source_bundle_transport_note": "Delivered alongside the ZIPs, external to this Git delivery layer. It carries the immutable source C1 only and requires RC1 ancestry; Git publication, when authorized, can expose the later receipt commit separately.",
+  "source_records": [
+    {
+      "path": "resolution-rc2/verification.json",
+      "sha256": "28c53bed8ab2199cc70cd2658b27950bc35325c8f93115e56d650227fbc5e1c0"
+    },
+    {
+      "path": "resolution-rc2/preservation.json",
+      "sha256": "e144636b1e9cd88d04cd031efc12066db478d305a294482dda92ccc2efc5e68f"
+    },
+    {
+      "path": "resolution-rc2/resolutions.json",
+      "sha256": "6bb825aa5bf047403e5addf4c513ebc2b2754d7332aa0840854a4a325bdebd42"
+    },
+    {
+      "path": "resolution-rc2/REPORT.md",
+      "sha256": "ddab5e9aa17b194cfa4135eb91e2f1a47f5472725fcc69d4b75ab6d14fb00a12"
+    },
+    {
+      "path": "resolution-rc2/publication-status.json",
+      "sha256": "754f8a5e62c3de6f0ccb3db2410628c9f6c358668d436fa99cad5f47c0fc1073"
+    }
+  ],
+  "receipts": [
+    {
+      "path": "receipts/Informe_RC2.source.json",
+      "bytes": 406,
+      "sha256": "e8f5e875fcde86c2cd4e1b4a94e89aa1c4806bb6cc2eb78e1211a3a9d317f644"
+    },
+    {
+      "path": "receipts/closure-build.json",
+      "bytes": 471040,
+      "sha256": "7c422f19ceb92e0169d6b47e5b9835e419c9c9083761d62f51690937f31a1045"
+    },
+    {
+      "path": "receipts/closure-extraction.json",
+      "bytes": 83237,
+      "sha256": "c1eaf8f277180ee689cd4bc913429932e54a575183938c478bc1bd907c0f4939"
+    },
+    {
+      "path": "receipts/closure-verification.json",
+      "bytes": 499650,
+      "sha256": "ea3c7408ee76105fd7187ce75c2134c6c3009ae529902b47b85f15407e422624"
+    },
+    {
+      "path": "receipts/development-build.json",
+      "bytes": 4805,
+      "sha256": "078c603a1195f53105a16af3e9b62ab6fd29d9ea9f64ba914a70e0aa4bbaaa38"
+    },
+    {
+      "path": "receipts/development-build.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "receipts/extraction-execution.json",
+      "bytes": 2455,
+      "sha256": "a6e0cde5bb8f8b291db0ab2dfb4544297349922005e1f9585e6ea283d51af1b9"
+    },
+    {
+      "path": "receipts/operational-build.json",
+      "bytes": 4376,
+      "sha256": "c4bc1f6fbcbceee9bb35b136d69ae45a708a1a0b7161244d41a7efd2ba6fb633"
+    },
+    {
+      "path": "receipts/operational-build.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "receipts/profile-build-execution.json",
+      "bytes": 15062,
+      "sha256": "6746443e33d6507248e956fcc8847669ee240f94d45e3befad974e50a4b8d4ba"
+    },
+    {
+      "path": "receipts/profiles-delivery-summary.json",
+      "bytes": 5567,
+      "sha256": "325d17116c9cdaac6e2b301ca7b50013657310346e33e676e2a933a7fc4f45e3"
+    },
+    {
+      "path": "receipts/profiles-verification.json",
+      "bytes": 509320,
+      "sha256": "7407dc5a8a0ba1d34b58efd550c7049d33a46cd60a6d42c90ace5b4e0f9a8576"
+    },
+    {
+      "path": "receipts/profiles-verification.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "receipts/profiles-verification.stdout.json",
+      "bytes": 834,
+      "sha256": "c769e4a9b6930e5a5e4d5036649b012fbef7fa20e004b51167d3842a2f44ea36"
+    },
+    {
+      "path": "receipts/source-bundle-build.json",
+      "bytes": 879,
+      "sha256": "e402d60d08d4dbb8a0eab26f77163afed56795f26ef4be1d6fc64f2db87e605f"
+    },
+    {
+      "path": "receipts/source-bundle-build.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "receipts/source-bundle-build.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "receipts/source-bundle-verification.json",
+      "bytes": 3075,
+      "sha256": "44b80982ac429033c34571fbdfb3949c98dc7007f0275053172adbbe2292860a"
+    },
+    {
+      "path": "receipts/remote-ref-verification.json",
+      "bytes": 1229,
+      "sha256": "c533a919b4a28ddf867b139edc9a35676c3b38ef79e83cd86d6b2a2f31b5b8a7"
+    }
+  ],
+  "operational_saving_against_development": {
+    "compressedBytes": 140971860,
+    "compressedPercent": 75.345727,
+    "explanation": "Both retain complete 5/12/6/42/279 intellectual coverage and local Markdown closure. The operational profile retains referenced historical evidence; complete development also carries unreferenced development evidence and the original M3 archive."
+  },
+  "publication": {
+    "status": "blocked-by-automatic-approval-review",
+    "target_repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+    "target_visibility": "public",
+    "target_new_branch": "realization/rc2-audit-resolution",
+    "explicit_confirmation_required": true,
+    "scope_to_authorize": "Candidate sources, RC2 evidence, complete original M3 audit and delivery archives.",
+    "existing_refs_verified_unchanged": true,
+    "rc2_remote_ref_exists": false
+  },
+  "identity_policy": "The source commit is C1. A later local C2 contains only this release layer. Its hash is communicated outside itself. No ZIP or commit embeds its own hash."
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "kind": "final-rc2-archive-extraction-and-source-comparison",
+  "sourceCommit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "startedAt": "2026-12-05T08:47:28.535169+00:00",
+  "extractions": [
+    {
+      "profile": "operational",
+      "command": [
+        "unzip",
+        "-q",
+        "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip",
+        "-d",
+        "/workspace/scratch/2d22d739a845/rc2-delivery-c1/extracted-operational"
+      ],
+      "startedAt": "2026-12-05T08:47:28.535851+00:00",
+      "finishedAt": "2026-12-05T08:47:29.071623+00:00",
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "profile": "development",
+      "command": [
+        "unzip",
+        "-q",
+        "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip",
+        "-d",
+        "/workspace/scratch/2d22d739a845/rc2-delivery-c1/extracted-development"
+      ],
+      "startedAt": "2026-12-05T08:47:28.536002+00:00",
+      "finishedAt": "2026-12-05T08:47:30.258012+00:00",
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "verification": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/resolution-rc2/distribution/verify_profiles.py",
+      "--operational",
+      "/workspace/scratch/2d22d739a845/rc2-delivery-c1/extracted-operational",
+      "--development",
+      "/workspace/scratch/2d22d739a845/rc2-delivery-c1/extracted-development",
+      "--operational-zip",
+      "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip",
+      "--development-zip",
+      "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip",
+      "--report",
+      "/workspace/scratch/2d22d739a845/rc2-delivery-c1/profiles-verification.json"
+    ],
+    "startedAt": "2026-12-05T08:47:30.258437+00:00",
+    "finishedAt": "2026-12-05T08:47:35.174707+00:00",
+    "exitCode": 0,
+    "stdout": "profiles-verification.stdout.json",
+    "stderr": "profiles-verification.stderr.txt"
+  },
+  "sourceHeadAfter": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "sourcePorcelainAfter": "",
+  "sourceUnchanged": true,
+  "status": "PASS",
+  "finishedAt": "2026-12-05T08:47:35.183412+00:00"
+}

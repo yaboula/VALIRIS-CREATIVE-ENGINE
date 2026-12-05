@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "kind": "read-only-reference-verification-after-publication-block",
+  "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+  "refs_before": [
+    {
+      "ref": "refs/heads/audit/independent-rc1-2026-12-03",
+      "sha": "0b480053e4c03fd69d428c2c364fccea16ea0686"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "ref": "refs/heads/realization/mission-01",
+      "sha": "ee9bc340178ae9a852a169ce0c82e066372ec939"
+    },
+    {
+      "ref": "refs/heads/realization/mission-02",
+      "sha": "0d09e2304643aa68a915efd847db874b6105bddd"
+    }
+  ],
+  "refs_after": [
+    {
+      "ref": "refs/heads/audit/independent-rc1-2026-12-03",
+      "sha": "0b480053e4c03fd69d428c2c364fccea16ea0686"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "ref": "refs/heads/realization/mission-01",
+      "sha": "ee9bc340178ae9a852a169ce0c82e066372ec939"
+    },
+    {
+      "ref": "refs/heads/realization/mission-02",
+      "sha": "0d09e2304643aa68a915efd847db874b6105bddd"
+    }
+  ],
+  "all_existing_refs_unchanged": true,
+  "rc2_ref_created": false,
+  "write_action_performed": false
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "profiles": [
+    {
+      "profile": "operational",
+      "status": "PASS",
+      "checks": 597,
+      "errors": [],
+      "archive": {
+        "path": "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip",
+        "bytes": 46128147,
+        "sha256": "26b4ba98c58776c2a63e7f94cf70e47a07dc4ee6b36bd746ed54158932aca604",
+        "entries": 597
+      }
+    },
+    {
+      "profile": "development",
+      "status": "PASS",
+      "checks": 1357,
+      "errors": [],
+      "archive": {
+        "path": "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip",
+        "bytes": 187100007,
+        "sha256": "74f6645296a311dac0b2eb44c8965fad51ddae0951036f0a313288e8660672b9",
+        "entries": 1358
+      }
+    }
+  ]
+}

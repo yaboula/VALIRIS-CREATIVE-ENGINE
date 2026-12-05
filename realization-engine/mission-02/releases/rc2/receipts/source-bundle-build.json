@@ -1,0 +1,24 @@
+{
+  "kind": "incremental-source-commit-git-bundle",
+  "source_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "base_required": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "ref": "refs/heads/realization/rc2-audit-resolution",
+  "includes_later_delivery_commit": false,
+  "command": [
+    "git",
+    "-c",
+    "pack.threads=2",
+    "bundle",
+    "create",
+    "/workspace/scratch/2d22d739a845/rc2-delivery-c1/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle",
+    "refs/heads/realization/rc2-audit-resolution",
+    "^0d09e2304643aa68a915efd847db874b6105bddd"
+  ],
+  "started_at_utc": "2026-12-05T08:47:54.673696+00:00",
+  "finished_at_utc": "2026-12-05T08:48:02.344094+00:00",
+  "exit_code": 0,
+  "status": "PASS",
+  "file": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle",
+  "bytes": 103678945,
+  "sha256": "82d2cef4b4f358c24fd0f27b4a00b5464b5d6987f9d8479137e9fa3237806c83"
+}
