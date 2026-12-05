@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "profile": "focused-independent-closure-dossier",
+  "version": "0.1.0-rc.2",
+  "baselineCommit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "repository": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE.git",
+  "auditArchiveSha256": "cd1a7561f9cb10d63f282d1106c57ec3590ce2af231b03c54ebe937dda5e443d",
+  "runs": {
+    "persistence": "persistence/rc2-2026-12-05T08-36-41.250Z",
+    "persistenceBefore": "persistence/rc1-2026-12-05T08-33-24.257Z",
+    "regression": "persistence-regression/run-2026-12-05T08-36-37-208Z",
+    "recoveryUI": "persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z",
+    "header": "header/run-after-2026-12-05T08-36-30.305Z",
+    "headerBefore": "header/run-before-2026-12-05T08-30-25.724Z",
+    "instruments": "instruments/verification-2026-12-05T08-28-49-767Z",
+    "launchReplay": "instruments/auditor-replay-01"
+  },
+  "documents": [
+    "README.md", "REPORT.md", "resolutions.json", "verification.json", "preservation.json", "CLOSURE.md",
+    "persistence/RESOLUTION.md",
+    "persistence-regression/README.md", "persistence-regression/execution-summary.json",
+    "persistence-regression/recovery-envelope-after.json",
+    "header/RESOLUTION.md", "header/resolution.json", "header/audit-concordance.json", "header/visual-review.json", "header/material-opportunities.md",
+    "instruments/README.md", "instruments/TI-01.md", "instruments/TI-02.md", "instruments/resolutions.json",
+    "knowledge/IH-02.md", "knowledge/MAT-01-knowledge-use.md", "knowledge/MAT-01-design-review.md",
+    "knowledge/audit-concordance.json", "knowledge/baseline.json", "knowledge/semantic-review.json", "knowledge/knowledge-use-review.json", "knowledge/verification.json",
+    "audit-original/manifest.json", "audit-original/integrity.json",
+    "distribution/CLOSURE-BUILD.md", "distribution/README.md"
+  ],
+  "runners": [
+    "persistence/verify.cjs", "persistence-regression/verify.cjs", "persistence-regression/verify-recovery-ui.cjs", "persistence-regression/probe-recovery-envelope.cjs",
+    "header/verify-header.cjs", "instruments/verify-instruments.cjs", "instruments/replay-auditor-launch.py", "knowledge/verify_knowledge.py",
+    "distribution/build_closure.py", "distribution/verify_closure.py", "distribution/test_closure_builder.py", "distribution/closure-selection.json"
+  ],
+  "missionSources": [
+    "package.json", "package-lock.json", "manifest.json", "scripts/browser.cjs", "scripts/prepare-browser.cjs", "scripts/heritage.py", "scripts/common.py", "scripts/materialize_archive.py",
+    "shared/heritage-index.md", "shared/orientation.md", "shared/creative-bridge.md", "evidence/heritage-correspondence.json", "evidence/authoring-engineering.md"
+  ],
+  "baselineSources": [
+    "cases/claros/app.js", "cases/claros/index.html", "cases/claros/style.css",
+    "scripts/browser.cjs", "scripts/heritage.py", "shared/heritage-index.md", "evidence/heritage-correspondence.json",
+    "evidence/claros/recovered-run/verify-recovered.cjs", "adapters/examples/motion-position.test.cjs"
+  ],
+  "screenshots": {
+    "persistence": ["filter-after-reload.png", "reference-after-reload.png", "conflict-both-versions.png", "aborted-transaction.png"],
+    "persistenceBefore": ["filter-after-reload.png", "reference-after-reload.png"],
+    "regression": ["history-restored.png", "after-corrupt-storage.png", "after-withdrawn-comparison.png"],
+    "recoveryUI": ["combined-unread-warning.png", "history-read-failure.png"],
+    "header": ["320-spacing.png", "320-spacing-focus.png", "320-spacing-count.png", "320-spacing-three-references.png", "320-spacing-long-note.png", "320-spacing-recovery-full.png", "320-spacing-recovery-choice-1.png", "320-spacing-recovery-choice-2.png"],
+    "headerBefore": ["320-spacing.png", "320-spacing-focus.png", "320-spacing-temporary-wrap.png"]
+  },
+  "auditMembers": [
+    "REPRODUCIR.md", "SHA256SUMS.txt", "deliverables/VALIRIS_M3_registro.json",
+    "reports/VALIRIS_M3_informe.md", "reports/integrated-narrative.md",
+    "reports/intellectual-heritage.md", "reports/intellectual-heritage.json",
+    "reports/technical-integrity.md", "reports/technical-integrity.json",
+    "reports/material-baseline-before-refinement.md", "reports/material-second-read.md", "reports/material-second-read.json",
+    "scripts/observe_candidates.py", "scripts/focused_followup.py",
+    "technical/probe_launch_failure.py", "technical/runner-launch-failure.json", "technical/REPRODUCTION.md",
+    "evidence/candidate-observation-01/results.json", "evidence/focused-followup-02/results.json",
+    "evidence/candidate-observation-01/claros-cross-tab-before-reload.png",
+    "evidence/candidate-observation-01/claros-cross-tab-after-reload.png",
+    "evidence/focused-followup-02/claros-spacing-header-before.png",
+    "evidence/focused-followup-02/claros-spacing-header-wrap-perturbation.png"
+  ],
+  "omissions": [
+    "El ZIP completo M3 y sus partes; se conservan íntegros en el commit fuente y el expediente de desarrollo.",
+    "LINTERNA y la variante independiente de Claros como aplicaciones; sus informes se conservan como evidencia histórica, no se incorporan a la candidata.",
+    "Intentos intermedios de desarrollo, imágenes redundantes y trazas voluminosas; el expediente completo conserva sus bytes y estatuto.",
+    "node_modules, navegador, cachés y objetos Git; se obtienen según la configuración autorizada del entorno.",
+    "La colección intelectual completa y su cierre de enlaces; este dossier selecciona los recursos pertinentes y no sustituye el perfil operativo ni el expediente de desarrollo."
+  ]
+}

@@ -1,0 +1,107 @@
+{"event":"valiris-browser-launch","label":"probe-spacing-paint.cjs","node":"v24.22.3","playwright":"1.62.1","launch":{"source":"BROWSER_EXECUTABLE","requested":"/tmp/valiris-instruments-9Z2OOr/browser with spaces","executablePath":"/tmp/valiris-instruments-9Z2OOr/browser with spaces","ignoredLegacyAlias":false,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":null}
+{
+  "status": "completed",
+  "errors": [],
+  "captures": [
+    {
+      "name": "immediate",
+      "darkPixelCounts": [
+        {
+          "selector": ".commit-row h3",
+          "darkPixels": 592
+        },
+        {
+          "selector": ".commit-row p",
+          "darkPixels": 614
+        },
+        {
+          "selector": "#cancel",
+          "darkPixels": 0
+        },
+        {
+          "selector": "#adopt",
+          "darkPixels": 0
+        },
+        {
+          "selector": ".score-heading h2",
+          "darkPixels": 9379
+        },
+        {
+          "selector": ".eyebrow",
+          "darkPixels": 142
+        },
+        {
+          "selector": ".score-heading>p:last-child",
+          "darkPixels": 618
+        }
+      ]
+    },
+    {
+      "name": "two-frames",
+      "darkPixelCounts": [
+        {
+          "selector": ".commit-row h3",
+          "darkPixels": 592
+        },
+        {
+          "selector": ".commit-row p",
+          "darkPixels": 614
+        },
+        {
+          "selector": "#cancel",
+          "darkPixels": 0
+        },
+        {
+          "selector": "#adopt",
+          "darkPixels": 0
+        },
+        {
+          "selector": ".score-heading h2",
+          "darkPixels": 9379
+        },
+        {
+          "selector": ".eyebrow",
+          "darkPixels": 142
+        },
+        {
+          "selector": ".score-heading>p:last-child",
+          "darkPixels": 618
+        }
+      ]
+    },
+    {
+      "name": "after-150ms",
+      "darkPixelCounts": [
+        {
+          "selector": ".commit-row h3",
+          "darkPixels": 592
+        },
+        {
+          "selector": ".commit-row p",
+          "darkPixels": 614
+        },
+        {
+          "selector": "#cancel",
+          "darkPixels": 0
+        },
+        {
+          "selector": "#adopt",
+          "darkPixels": 0
+        },
+        {
+          "selector": ".score-heading h2",
+          "darkPixels": 9379
+        },
+        {
+          "selector": ".eyebrow",
+          "darkPixels": 142
+        },
+        {
+          "selector": ".score-heading>p:last-child",
+          "darkPixels": 618
+        }
+      ]
+    }
+  ]
+}
+{"event":"valiris-observation-result","schemaVersion":1,"kind":"local-browser-observation","label":"probe-spacing-paint.cjs","startedAt":"2026-12-05T08:29:07.532Z","stage":"observation","status":"completed","observationStarted":true,"root":"/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02","runtime":{"node":"v24.22.3","playwright":"1.62.1","launch":{"source":"BROWSER_EXECUTABLE","requested":"/tmp/valiris-instruments-9Z2OOr/browser with spaces","executablePath":"/tmp/valiris-instruments-9Z2OOr/browser with spaces","ignoredLegacyAlias":false,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":"158.0.8127.0"},"helperSha256":"fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5","cleanup":{"browser":"closed","server":"closed","errors":[],"serverListening":false},"baseURL":"http://127.0.0.1:36541","scope":"Observation callback completed; application assertions are recorded by its runner.","finishedAt":"2026-12-05T08:29:09.005Z"}

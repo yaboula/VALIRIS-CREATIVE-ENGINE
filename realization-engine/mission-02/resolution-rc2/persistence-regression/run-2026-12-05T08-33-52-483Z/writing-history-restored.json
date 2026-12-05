@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "essayId": "87bef32f-3202-4776-a5cf-8f026193b997",
+  "exportedAt": "2026-12-05T08:34:18.091Z",
+  "revisions": [
+    {
+      "id": "a606b910-52d1-4264-ae93-697db8dcc933",
+      "essayId": "87bef32f-3202-4776-a5cf-8f026193b997",
+      "field": "notes",
+      "value": "Primera escritura propia para recuperar.",
+      "base": "c1cf9e98-fb25-45e2-abaa-8c10d99e47a3",
+      "writer": "639d1be2-9d37-4a3a-84a3-c5c8b78add3f",
+      "createdAt": "2026-12-05T08:34:16.615Z",
+      "outcome": "restored",
+      "documentRevision": 4
+    },
+    {
+      "id": "c1cf9e98-fb25-45e2-abaa-8c10d99e47a3",
+      "essayId": "87bef32f-3202-4776-a5cf-8f026193b997",
+      "field": "notes",
+      "value": "Segunda escritura propia que también debe conservarse.",
+      "base": "b3d6c795-eb4e-4612-8949-abfa164466cd",
+      "writer": "639d1be2-9d37-4a3a-84a3-c5c8b78add3f",
+      "createdAt": "2026-12-05T08:34:16.575Z",
+      "outcome": "current",
+      "documentRevision": 3
+    },
+    {
+      "id": "b3d6c795-eb4e-4612-8949-abfa164466cd",
+      "essayId": "87bef32f-3202-4776-a5cf-8f026193b997",
+      "field": "notes",
+      "value": "Primera escritura propia para recuperar.",
+      "base": "5147effc-4070-41aa-b1ba-666df765c766",
+      "writer": "639d1be2-9d37-4a3a-84a3-c5c8b78add3f",
+      "createdAt": "2026-12-05T08:34:16.569Z",
+      "outcome": "current",
+      "documentRevision": 2
+    },
+    {
+      "id": "940c19c6-07d5-4175-95d7-2066cee7cf99",
+      "essayId": "87bef32f-3202-4776-a5cf-8f026193b997",
+      "field": "intention",
+      "value": "Mi intención no cambia al recuperar notas",
+      "base": "af7336ad-be70-40aa-a586-f5614d4a73d4",
+      "writer": "639d1be2-9d37-4a3a-84a3-c5c8b78add3f",
+      "createdAt": "2026-12-05T08:34:16.562Z",
+      "outcome": "current",
+      "documentRevision": 1
+    },
+    {
+      "id": "5147effc-4070-41aa-b1ba-666df765c766",
+      "essayId": "87bef32f-3202-4776-a5cf-8f026193b997",
+      "field": "notes",
+      "value": "",
+      "base": null,
+      "writer": "migration",
+      "createdAt": "2026-12-05T08:34:16.538Z",
+      "documentRevision": 0,
+      "outcome": "initial"
+    },
+    {
+      "id": "af7336ad-be70-40aa-a586-f5614d4a73d4",
+      "essayId": "87bef32f-3202-4776-a5cf-8f026193b997",
+      "field": "intention",
+      "value": "",
+      "base": null,
+      "writer": "migration",
+      "createdAt": "2026-12-05T08:34:16.538Z",
+      "documentRevision": 0,
+      "outcome": "initial"
+    }
+  ]
+}

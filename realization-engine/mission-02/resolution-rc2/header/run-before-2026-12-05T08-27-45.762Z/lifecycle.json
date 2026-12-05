@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-browser-observation",
+  "label": "verify-header.cjs",
+  "startedAt": "2026-12-05T08:27:45.766Z",
+  "stage": "observation",
+  "status": "completed",
+  "observationStarted": true,
+  "root": "/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02",
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/chromium",
+      "executablePath": "/tmp/chromium",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "helperSha256": "4f7631156bffa6b9cb6b16b474530890d97947c7fe000f6324f1d51b7adabdaf",
+  "cleanup": {
+    "browser": "closed",
+    "server": "closed",
+    "errors": [],
+    "serverListening": false
+  },
+  "baseURL": "http://127.0.0.1:42179",
+  "scope": "Observation callback completed; application assertions are recorded by its runner.",
+  "finishedAt": "2026-12-05T08:27:46.740Z"
+}

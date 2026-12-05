@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "finding": "MAT-01",
+  "kind": "constructor-regression-and-recovery-ui",
+  "status": "PASS",
+  "auditedCommit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "historicalRunner": {
+    "path": "realization-engine/mission-02/evidence/claros/recovered-run/verify-recovered.cjs",
+    "sha256": "df27a297499a76a084a6df00fb342c8a42caf3393a028f3926a2d0973c982e9d",
+    "groupsAdapted": 26,
+    "inheritedResults": false
+  },
+  "finalSources": {
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484"
+  },
+  "finalRuns": [
+    {
+      "path": "run-2026-12-05T08-36-37-208Z",
+      "kind": "browser-regression",
+      "result": "passed",
+      "passedGroups": 32,
+      "sourcesStable": true,
+      "checks": [
+        {
+          "id": "REG-01",
+          "name": "Fuentes RC2 identificadas por hash y preservadas para esta ejecución; los resultados RC1 permanecen históricos",
+          "result": "passed"
+        },
+        {
+          "id": "REG-02",
+          "name": "Paisaje de escritorio sin desbordamiento horizontal",
+          "result": "passed",
+          "inner": 1440,
+          "document": 1440,
+          "client": 1440,
+          "dialogs": []
+        },
+        {
+          "id": "REG-03",
+          "name": "Seguir T-04 conserva dos referentes, foco y legibilidad de la tercera historia",
+          "result": "passed"
+        },
+        {
+          "id": "REG-04",
+          "name": "Explorar y salir con teclado no crea referencias; Escape devuelve foco al banco",
+          "result": "passed"
+        },
+        {
+          "id": "REG-05",
+          "name": "La aguja genérica no se fusiona con otra herramienta",
+          "result": "passed"
+        },
+        {
+          "id": "REG-06",
+          "name": "Comparación mantiene las diferencias; elección de ambos relatos es explícita e idempotente",
+          "result": "passed"
+        },
+        {
+          "id": "REG-07",
+          "name": "Volver a la escritura conserva campo, texto y selección del cursor",
+          "result": "passed"
+        },
+        {
+          "id": "REG-08",
+          "name": "Recarga recupera intención, notas, referencias y huella seguida",
+          "result": "passed"
+        },
+        {
+          "id": "REG-09",
+          "name": "Corregir la fuente actualiza las proyecciones sin actualizar por lectura la consulta elegida",
+          "result": "passed"
+        },
+        {
+          "id": "REG-10",
+          "name": "Vincular, deshacer y mantener la consulta tienen efectos locales precisos y persistentes",
+          "result": "passed"
+        },
+        {
+          "id": "REG-11",
+          "name": "No comprobado conserva consulta histórica sin declarar retirada ni datos actuales",
+          "result": "passed"
+        },
+        {
+          "id": "REG-12",
+          "name": "Retirada retira citas de todas las superficies; deshacer, exportar y recargar no las restauran",
+          "result": "passed"
+        },
+        {
+          "id": "REG-13",
+          "name": "Reapertura de la muestra requiere una consulta nueva para recuperar un extracto",
+          "result": "passed"
+        },
+        {
+          "id": "REG-14",
+          "name": "Volver tras salir a about:blank recupera la escritura en el mismo perfil y origen de aplicación",
+          "result": "passed"
+        },
+        {
+          "id": "REG-15",
+          "name": "Paisaje a 390 CSS px sin desbordamiento horizontal",
+          "result": "passed",
+          "inner": 390,
+          "document": 390,
+          "client": 390,
+          "dialogs": []
+        },
+        {
+          "id": "REG-16",
+          "name": "Comparación a 390 CSS px mantiene los dos términos",
+          "result": "passed",
+          "inner": 390,
+          "document": 390,
+          "client": 390,
+          "dialogs": [
+            {
+              "width": 356,
+              "scroll": 356
+            }
+          ]
+        },
+        {
+          "id": "REG-17",
+          "name": "Ensayo largo a 320 CSS px sin pérdida lateral",
+          "result": "passed",
+          "inner": 320,
+          "document": 320,
+          "client": 320,
+          "dialogs": []
+        },
+        {
+          "id": "REG-18",
+          "name": "Comparación a 320 CSS px sin pérdida lateral",
+          "result": "passed",
+          "inner": 320,
+          "document": 320,
+          "client": 320,
+          "dialogs": [
+            {
+              "width": 286,
+              "scroll": 286
+            }
+          ]
+        },
+        {
+          "id": "REG-19",
+          "name": "Recorrido móvil emulado: seguir S-02, comparar, elegir, escribir y revisar fuente",
+          "result": "passed"
+        },
+        {
+          "id": "REG-20",
+          "name": "Guardado inválido no se sobrescribe y la escritura nueva puede exportarse",
+          "result": "passed"
+        },
+        {
+          "id": "REG-21",
+          "name": "El journal localStorage puede fallar sin impedir la confirmación IndexedDB ni la exportación o recuperación de escritura",
+          "result": "passed"
+        },
+        {
+          "id": "REG-22",
+          "name": "Guardado v1 migra sin perder escritura, fecha ni fragmento",
+          "result": "passed"
+        },
+        {
+          "id": "REG-23",
+          "name": "Formato desconocido conserva bytes y descarga exacta; escritura nueva se guarda separadamente y el original no se reemplaza",
+          "result": "passed"
+        },
+        {
+          "id": "REG-24",
+          "name": "Vaciar la última nota y recargar inmediatamente también persiste el cambio",
+          "result": "passed"
+        },
+        {
+          "id": "REG-25",
+          "name": "Con una fuente retirada, comparar sólo permite añadir el relato consultable y lo nombra",
+          "result": "passed"
+        },
+        {
+          "id": "REG-26",
+          "name": "Esquema 2 migra manteniendo identidad posterior, referencia histórica, revisión elegida, filtro y condición; el legado conserva bytes",
+          "result": "passed"
+        },
+        {
+          "id": "REG-27",
+          "name": "Historial accesible con teclado: restaurar notas devuelve foco y conserva la escritura posterior y la intención",
+          "result": "passed"
+        },
+        {
+          "id": "REG-28",
+          "name": "Más versiones muestra el historial anterior sin truncarlo ni borrar la recuperación",
+          "result": "passed"
+        },
+        {
+          "id": "REG-29",
+          "name": "Descarga del historial conserva sólo escritura propia, no extractos de fuentes; retirada y recarga permanecen vigentes",
+          "result": "passed"
+        },
+        {
+          "id": "REG-30",
+          "name": "Journal dañado o de otra identidad no bloquea escritura válida; conserva y permite descargar originales sin ejecutarlos",
+          "result": "passed"
+        },
+        {
+          "id": "REG-31",
+          "name": "Una edición válida posterior conserva el acceso visible al journal que sigue sin interpretarse",
+          "result": "passed"
+        },
+        {
+          "id": "REG-32",
+          "name": "Fuentes sin cambios; sin errores JS, de consola o de red registrados en todos los contextos",
+          "result": "passed"
+        }
+      ]
+    },
+    {
+      "path": "recovery-ui-2026-12-05T08-36-37-297Z",
+      "kind": "browser-recovery-ui",
+      "result": "passed",
+      "passedGroups": 5,
+      "sourcesStable": true,
+      "checks": [
+        {
+          "id": "RUI-01",
+          "name": "Legado ilegible y journal ilegible conservan simultáneamente sus accesos de descarga al abrir",
+          "result": "passed"
+        },
+        {
+          "id": "RUI-02",
+          "name": "Reintentar con journal todavía ilegible mantiene también el acceso al legado original",
+          "result": "passed"
+        },
+        {
+          "id": "RUI-03",
+          "name": "Reintento completado conserva acceso al legado ilegible que sigue archivado",
+          "result": "passed"
+        },
+        {
+          "id": "RUI-04",
+          "name": "Reintentar desde la interfaz confirma la escritura pendiente cuando cesa un fallo de transacción",
+          "result": "passed"
+        },
+        {
+          "id": "RUI-05",
+          "name": "Fallo de lectura de historial se explica y permite descargar escritura visible; un reintento reabre versiones",
+          "result": "passed"
+        }
+      ]
+    }
+  ],
+  "targetedProbe": {
+    "path": "recovery-envelope-after.json",
+    "passedCases": 2,
+    "sourceMatchesFinal": true,
+    "scope": "recover validation and error isolation only; mocked submit, no IndexedDB/UI"
+  },
+  "accessibility": [
+    {
+      "state": "desktop-base",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    },
+    {
+      "state": "desktop-comparison",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [],
+      "passes": 13
+    },
+    {
+      "state": "changed-references",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 26
+    },
+    {
+      "state": "mobile-comparison",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 14
+    },
+    {
+      "state": "writing-history",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    }
+  ],
+  "browserErrors": {
+    "pageErrors": [],
+    "consoleErrors": [],
+    "failedRequests": [],
+    "httpErrors": [],
+    "recoveryUI": []
+  },
+  "priorRuns": [
+    {
+      "path": "run-2026-12-05T08-33-11-618Z",
+      "result": "failed",
+      "passedGroupsBeforeStop": 5,
+      "classification": "harness-defect",
+      "cause": "Focus/Enter before asynchronous filter had exposed comparison control; fixed waits."
+    },
+    {
+      "path": "run-2026-12-05T08-33-52-483Z",
+      "result": "failed",
+      "passedGroupsBeforeStop": 30,
+      "classification": "application-defect-observed-during-resolution",
+      "cause": "A later successful write hid warning/download for a malformed recovery entry. Corrected and verified by final REG-31."
+    },
+    {
+      "path": "run-2026-12-05T08-35-27-620Z",
+      "result": "passed",
+      "passedGroups": 32,
+      "classification": "intermediate-application-hashes",
+      "cause": "Repeated after subsequent legacy/recovery warning separation."
+    }
+  ],
+  "staticReviewOnlyBeforeFix": [
+    "Legacy recovery access could disappear when retryStorage reused or hid the shared warning. No pre-fix browser execution is claimed. Final RUI-01..03 verify corrected behavior."
+  ],
+  "visualReview": [
+    {
+      "path": "run-2026-12-05T08-36-37-208Z/history-restored.png",
+      "observations": [
+        "Previous and later notes present; intention separate; blank revisions explicitly named; version count and actions readable.",
+        "Return focus and restore effect established by runner, not by screenshot alone."
+      ]
+    },
+    {
+      "path": "recovery-ui-2026-12-05T08-36-37-297Z/combined-unread-warning.png",
+      "observations": [
+        "Recovery and legacy explanations and downloads visible together.",
+        "Exact original bytes established by downloaded fixtures, not screenshot alone."
+      ]
+    }
+  ],
+  "limits": [
+    "Internal constructor verification; independent closure remains separate.",
+    "Automated accessibility has no violations but color-contrast incomplete in four states; no screen-reader/device/participant claim.",
+    "Injected failures do not simulate physical disk or process loss.",
+    "Same browser and origin; stored data can be removed by clearing site storage; no native activation/comparative efficacy claim.",
+    "Design-review matrix entries require their own executed evidence and are not passed by enumeration."
+  ]
+}

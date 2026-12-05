@@ -1,0 +1,38 @@
+# MAT-01 · Conocimiento disponible y utilización insuficiente
+
+**Conclusión:** la protección pertinente ya estaba formulada en RC1, de forma suficientemente concreta para reconocer y evitar la pérdida entre pestañas. El defecto comprobable es su utilización insuficiente en el modelo, la persistencia, las señales y la verificación de Claros. No hace falta añadir otra instrucción general a las constituciones.
+
+Este diagnóstico compara documentos y código conservados en el commit auditado. No atribuye una intención ni reconstruye procesos mentales del constructor. La explicación causal se limita a decisiones y omisiones observables. El registro [estructurado](knowledge-use-review.json) identifica los archivos de RC1, hashes, fragmentos discriminantes y límites de la conclusión.
+
+El [cotejo del expediente M3](audit-concordance.json) confirma que el subinforme intelectual ya formulaba esta distinción en su sección 8, con la advertencia de `state-and-recovery` y los guardados completos de Claros como evidencias. El hallazgo MAT-01 del registro integral documenta por separado los episodios materiales. Esos episodios pertenecen al auditor; este análisis documental no se atribuye su ejecución ni la confunde con las nuevas pruebas de RC2.
+
+Los originales se recuperan desde el [manifiesto independiente](../audit-original/manifest.json), en `VALIRIS_M3/reports/intellectual-heritage.md` y `VALIRIS_M3/deliverables/VALIRIS_M3_registro.json`. El cotejo registra sus hashes sin modificar el expediente.
+
+## Qué conocimiento estaba disponible
+
+| Recurso de RC1 | Conocimiento pertinente | Consecuencia para Claros |
+|---|---|---|
+| [Ingeniería · E1–E4](../../skills/valiris-ingenieria-realizacion/SKILL.md) | Identidad, autoridad y duración del estado; revisión de base; políticas distintas para incorporaciones acumulables, escritura dependiente y conflicto; peligro de restaurar snapshots completos. | Una huella, una referencia y la escritura propia tienen alcances diferentes. Guardar un estado completo desde una pestaña obsoleta no realiza esa distinción. |
+| [Estado y recuperación · Persistencia](../../skills/valiris-ingenieria-realizacion/references/state-and-recovery.md#persistencia-que-admite-fallos) | Advierte expresamente que `localStorage` no ofrece compare-and-swap; el evento `storage` no resuelve conflictos; identifica IndexedDB como posible autoridad transaccional local. | Una lectura previa seguida de `setItem` no crea una transacción. Un aviso tampoco protege los bytes ya guardados. |
+| [Estado y recuperación · Propietario y continuidad](../../skills/valiris-ingenieria-realizacion/references/state-and-recovery.md#propietario-y-continuidad) | Separa identidad, revisión de base y duración; distingue condición actual de la fuente, referencia consultada y escritura propia; exige que deshacer no resucite contenido retirado. | La solución debe conservar notas y referencias por identidad y revisión, y tratar la retirada también en recuperación e historia. |
+| [Operaciones y continuidad](../../skills/valiris-interaccion-acceso/references/operations-and-continuity.md#recuperación-sin-destruir-trabajo-posterior) | La restauración del documento entero puede borrar trabajo posterior; la recuperación tiene que acotar la operación y el referente. | No basta con conservar un snapshot de una pestaña ni restaurarlo íntegramente para resolver un conflicto. |
+| [Interacción y acceso](../../skills/valiris-interaccion-acceso/SKILL.md) y [microcopy aplicado](../../../knowledge/02-experience-and-accessibility.md#5-escritura-operativa-y-microcopy) | La señal de guardado requiere persistencia lograda con el alcance prometido; la frase sobre conservación depende del mecanismo real. | «Guardado» no debe seguir funcionando como afirmación incondicional cuando la revisión fue sustituida o su conservación está pendiente. |
+| [Diagnóstico y perfeccionamiento](../../skills/valiris-diagnostico-perfeccionamiento/SKILL.md) | Elegir evidencia por afirmación, volver al episodio y examinar relaciones vecinas que la corrección pueda afectar. | Guardar y recargar en una sola página no comprueba dos pestañas del mismo origen con estados divergentes. |
+
+## Dónde no se aplicó
+
+El [código auditado](https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/0d09e2304643aa68a915efd847db874b6105bddd/realization-engine/mission-02/cases/claros/app.js) cargaba la clave de `localStorage` una sola vez. Su documento tenía `schema: 2`, pero no una identidad y revisión que permitieran discriminar la base de cada escritura. `save()` serializaba todo `state` sobre la misma clave. `setFilter()` llamaba a ese guardado completo; `addReferences()` también. Por ello una acción cuyo alcance era seguir una huella o incorporar otra referencia podía reemplazar notas e intención que no formaban parte de esa acción. El éxito de `setItem` acreditaba la escritura de ese snapshot, no la conservación de trabajo guardado desde otra pestaña.
+
+La interfaz cambiaba el indicador a «Guardado en este navegador» después de `setItem`. No había una reconciliación de revisiones entre pestañas que mantuviera vinculada esa señal al estado efectivamente conservado. La defensa frente a cuota, formato ilegible o esquema desconocido era valiosa y concreta, pero protegía otra familia de fallos. El tratamiento de retirada y deshacer también tenía valor propio y debe conservarse en RC2.
+
+La [batería histórica](../../evidence/claros/recovered-run/verify-recovered.cjs) operaba una página del contexto de escritorio; después cerraba ese contexto y creaba otros para móvil y fallos inducidos. Comprobaba guardado, recarga, formato anterior, datos ilegibles, formato futuro, cuota, retirada y deshacer. Esos resultados se mantienen como evidencia de sus recorridos. No existe en esa batería un episodio con dos páginas vivas del mismo contexto de navegador guardando estados divergentes. La cifra de comprobaciones no cubría esa relación.
+
+Los [ejemplos de ingeniería](../../evidence/authoring-engineering.md) sí comprobaban revisión por elemento e inversa localizada en un módulo reducido, y declaraban que no acreditaban la interfaz completa. La evidencia disponible no permite concluir que el ejemplo se integrara en Claros ni que la concurrencia de escritura local del producto se hubiera probado. El salto de un mecanismo explicado y ensayado en aislamiento a su aplicación en la realización quedó incompleto.
+
+## Reparación del uso, sin redundancia doctrinal
+
+La intervención en RC2 debe convertir esas distinciones en el mecanismo real: identidad y revisión de documento y operaciones, persistencia con una unidad de confirmación válida, conservación de versiones que entran en conflicto, recuperación accesible y señales que dependan del resultado confirmado. La aplicación local puede hacerlo sin inventar servidor, cuenta o sincronización entre dispositivos.
+
+La comprobación correspondiente debe abrir varias pestañas del mismo origen y usar los controles ordinarios: escritura guardada seguida de una huella o una incorporación desde una pestaña obsoleta; incorporaciones compatibles; escrituras simultáneas sobre el mismo campo; deshacer tras otra modificación; retirada de fuente y recuperación; fallos de almacenamiento y recarga. Debe conservar datos y estados observados, identidad de las fuentes ejecutadas y límites del mecanismo.
+
+Esos son requisitos de la reparación aplicada y de sus evidencias, no nuevas normas añadidas a los núcleos. El informe de MAT-01 y sus resultados de ejecución determinan cuáles se han comprobado realmente. Este análisis por sí solo no declara resuelta la pérdida ni sustituye la reproducción del episodio original del auditor.

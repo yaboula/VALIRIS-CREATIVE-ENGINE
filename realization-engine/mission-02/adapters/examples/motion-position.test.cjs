@@ -1,13 +1,12 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
-const { chromium } = require('playwright');
+const {observe, observationOutput} = require('../../scripts/browser.cjs');
 
 test('presentación nativa: trayectoria, retarget continuo, reducción dinámica y limpieza', async () => {
   const moduleSource = fs.readFileSync(path.join(__dirname, 'motion-position.mjs'), 'utf8');
-  const server = http.createServer((request, response) => {
+  const requestHandler = (request, response) => {
     if (request.url === '/motion-position.mjs') {
       response.writeHead(200, { 'content-type': 'text/javascript' }); response.end(moduleSource); return;
     }
@@ -18,14 +17,10 @@ test('presentación nativa: trayectoria, retarget continuo, reducción dinámica
       import {createPositionAnimator} from '/motion-position.mjs';
       window.presentation = createPositionAnimator(document.querySelector('#reference'), {duration:1000,easing:'linear'});
       </script></html>`);
-  });
-  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
-  let browser;
-  try {
-    const executablePath = process.env.VALIRIS_BROWSER_PATH;
-    browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
+  };
+  await observe(async ({browser, baseURL, runtime}) => {
     const page = await browser.newPage({ reducedMotion: 'no-preference' });
-    await page.goto(`http://127.0.0.1:${server.address().port}/`);
+    await page.goto(baseURL + '/');
     await page.waitForFunction(() => Boolean(window.presentation));
     assert.equal((await page.evaluate(() => window.presentation.snapshot())).target, 14);
     await page.emulateMedia({ reducedMotion: 'reduce' });
@@ -54,9 +49,6 @@ test('presentación nativa: trayectoria, retarget continuo, reducción dinámica
       try { window.presentation.present(5); } catch (error) { return error.message; }
     });
     assert.equal(disposal, 'disposed');
-    console.log(JSON.stringify({ browser: browser.version(), interruption, reduced, disposal }));
-  } finally {
-    await browser?.close();
-    await new Promise(resolve => server.close(resolve));
-  }
+    console.log(JSON.stringify({ runtime, interruption, reduced, disposal }));
+  }, {requestHandler, label:'motion-position.test.cjs', lifecyclePath:path.join(observationOutput(`motion-position-${Date.now()}`), 'observation.json')});
 });

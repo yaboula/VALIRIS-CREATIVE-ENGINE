@@ -1,16 +1,16 @@
 /* Classify one incomplete full-page screenshot; does not change application sources. */
-const fs=require('node:fs/promises'),path=require('node:path'),http=require('node:http'),crypto=require('node:crypto');
+const fs=require('node:fs/promises'),path=require('node:path'),crypto=require('node:crypto');
 const {execFileSync}=require('node:child_process');
-const {chromium}=require('playwright');
-const ROOT=path.resolve(__dirname,'../..'),OUT=path.join(ROOT,'evidence/pulso/reconstruction-01',(process.argv[2]||'spacing-paint-probe').replace(/[^a-zA-Z0-9_-]/g,'-'));
+const {observe, observationOutput}=require('../../scripts/browser.cjs');
+const ROOT=path.resolve(__dirname,'../..'),OUT=observationOutput(process.argv[2]||`spacing-paint-${Date.now()}`);
 (async()=>{
- await fs.mkdir(OUT);
+ await fs.mkdir(path.dirname(OUT), {recursive:true}); await fs.mkdir(OUT);
  const sourceHashes={};for(const n of ['index.html','style.css','app.js','domain.mjs','initial-state.js'])sourceHashes[n]=crypto.createHash('sha256').update(await fs.readFile(path.join(__dirname,n))).digest('hex');
- const server=http.createServer(async(req,res)=>{let file=path.resolve(ROOT,'.'+new URL(req.url,'http://local').pathname);if(!file.startsWith(ROOT+path.sep)){res.writeHead(403);res.end();return;}try{if((await fs.stat(file)).isDirectory())file=path.join(file,'index.html');res.setHeader('content-type',({'.html':'text/html','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript'})[path.extname(file)]||'application/octet-stream');res.end(await fs.readFile(file));}catch{res.writeHead(404);res.end();}});await new Promise(r=>server.listen(0,'127.0.0.1',r));
- const browser=await chromium.launch({executablePath:'/tmp/chromium',headless:true}),ctx=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:1,locale:'es-ES'}),page=await ctx.newPage();
- const report={at:new Date().toISOString(),sourceHashes,browser:await browser.version(),errors:[],captures:[]};page.on('pageerror',e=>report.errors.push(String(e)));
+ await observe(async ({browser, baseURL, runtime}) => {
+ const ctx=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:1,locale:'es-ES'}),page=await ctx.newPage();
+ const report={at:new Date().toISOString(),sourceHashes,browser:await browser.version(),runtime,errors:[],captures:[]};page.on('pageerror',e=>report.errors.push(String(e)));
  try{
-  await page.goto(`http://127.0.0.1:${server.address().port}/cases/pulso/`);await page.waitForFunction(()=>window.PULSO);
+  await page.goto(baseURL + '/cases/pulso/');await page.waitForFunction(()=>window.PULSO);
   await page.locator('#more').tap();await page.locator('#adopt').tap();await page.locator('#undo').tap();
   for(const width of [390,320,760,768,1000])await page.setViewportSize({width,height:844});
   await page.setViewportSize({width:320,height:740});await page.locator('#timeline').focus();await page.keyboard.press('ArrowRight');
@@ -26,5 +26,6 @@ const ROOT=path.resolve(__dirname,'../..'),OUT=path.join(ROOT,'evidence/pulso/re
   }
   report.status='completed';
  }catch(error){report.status='failed';report.failure=String(error);process.exitCode=1;}
- finally{await fs.writeFile(path.join(OUT,'results.json'),JSON.stringify(report,null,2));await ctx.close();await browser.close();await new Promise(r=>server.close(r));console.log(JSON.stringify({status:report.status,errors:report.errors,captures:report.captures.map(c=>({name:c.name,darkPixelCounts:c.darkPixelCounts}))},null,2));}
+ finally{await fs.writeFile(path.join(OUT,'results.json'),JSON.stringify(report,null,2));await ctx.close();console.log(JSON.stringify({status:report.status,errors:report.errors,captures:report.captures.map(c=>({name:c.name,darkPixelCounts:c.darkPixelCounts}))},null,2));}
+  }, {root:ROOT, lifecyclePath:path.join(OUT, 'observation.json')});
 })().catch(error=>{console.error(error);process.exitCode=1;});

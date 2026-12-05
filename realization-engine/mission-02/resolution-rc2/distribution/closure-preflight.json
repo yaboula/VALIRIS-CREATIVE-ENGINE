@@ -1,0 +1,371 @@
+{
+  "status": "PASS",
+  "scope": "Unfrozen working-tree preflight and synthetic packaging tests only. No final closure dossier or RC2 ZIP was built.",
+  "source_commit": null,
+  "selected_members_with_generated_entries": 306,
+  "selected_bytes_excluding_manifest": 9022684,
+  "required_missing": [],
+  "evidence_gates": [
+    {
+      "name": "MAT-01 concurrent scenarios",
+      "passed": true,
+      "scope": "Recorded execution only; not rerun by this builder."
+    },
+    {
+      "name": "Claros regression groups",
+      "passed": true,
+      "scope": "Recorded execution only; not rerun by this builder."
+    },
+    {
+      "name": "Recovery UI countercases",
+      "passed": true,
+      "scope": "Recorded execution only; not rerun by this builder."
+    },
+    {
+      "name": "MAT-02 rendered assertions",
+      "passed": true,
+      "scope": "Recorded execution only; not rerun by this builder."
+    },
+    {
+      "name": "IH-02 documentary checks",
+      "passed": true,
+      "scope": "Documentary/hash/link checks, not browser execution."
+    },
+    {
+      "name": "TI instrument matrix: 23 scenarios",
+      "passed": true,
+      "scope": "Recorded process and browser matrix."
+    },
+    {
+      "name": "Exact auditor launch replay: 10 checks",
+      "passed": true,
+      "scope": "Dependency-injected rejection; not a natural browser crash."
+    },
+    {
+      "name": "Stable execution sources: persistence",
+      "passed": true,
+      "scope": "Source hashes in the canonical result."
+    },
+    {
+      "name": "Frozen source equals observed persistence: app.js",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed persistence: index.html",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed persistence: style.css",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed persistence: persistence.js",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed persistence: persistence.css",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Stable execution sources: regression",
+      "passed": true,
+      "scope": "Source hashes in the canonical result."
+    },
+    {
+      "name": "Frozen source equals observed regression: app.js",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed regression: persistence.js",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed regression: index.html",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed regression: style.css",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Stable execution sources: recovery UI",
+      "passed": true,
+      "scope": "Source hashes in the canonical result."
+    },
+    {
+      "name": "Frozen source equals observed recovery UI: app.js",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed recovery UI: persistence.js",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed recovery UI: index.html",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed recovery UI: style.css",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Stable execution sources: header",
+      "passed": true,
+      "scope": "Source hashes in the canonical result."
+    },
+    {
+      "name": "Frozen source equals observed header: app.js",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed header: index.html",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed header: persistence.css",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed header: persistence.js",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed header: style.css",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Stable execution sources: instruments",
+      "passed": true,
+      "scope": "Source hashes in the canonical result."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/capture-reconstruction.cjs",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/verify-reconstruction.cjs",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/probe-gesture-cancel.cjs",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/probe-motion-preference.cjs",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/probe-spacing-paint.cjs",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/probe-text-spacing.cjs",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/verify-focus-reconstruction.cjs",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: scripts/browser.cjs",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: scripts/prepare-browser.cjs",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: adapters/examples/motion-position.test.cjs",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/index.html",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/app.js",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/style.css",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/domain.mjs",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed instruments: cases/pulso/initial-state.js",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Stable execution sources: IH-02",
+      "passed": true,
+      "scope": "Source hashes in the canonical result."
+    },
+    {
+      "name": "Frozen source equals observed IH-02: realization-engine/mission-02/scripts/heritage.py",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed IH-02: realization-engine/mission-02/shared/heritage-index.md",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Frozen source equals observed IH-02: realization-engine/mission-02/evidence/heritage-correspondence.json",
+      "passed": true,
+      "scope": "SHA-256 equality, not inherited behavior."
+    },
+    {
+      "name": "Exact executed instrument: realization-engine/mission-02/resolution-rc2/persistence/verify.cjs",
+      "passed": true,
+      "scope": "Instrument provenance."
+    },
+    {
+      "name": "Exact executed instrument: realization-engine/mission-02/scripts/browser.cjs",
+      "passed": true,
+      "scope": "Instrument provenance."
+    },
+    {
+      "name": "Exact executed instrument: realization-engine/mission-02/resolution-rc2/header/verify-header.cjs",
+      "passed": true,
+      "scope": "Instrument provenance."
+    },
+    {
+      "name": "Exact executed instrument: persistence-regression/verify.cjs",
+      "passed": true,
+      "scope": "Copied runner-as-run equals the selected source."
+    },
+    {
+      "name": "Exact executed instrument: persistence-regression/verify-recovery-ui.cjs",
+      "passed": true,
+      "scope": "Copied runner-as-run equals the selected source."
+    },
+    {
+      "name": "Original audit ZIP and 443 ledger members rechecked",
+      "passed": true,
+      "scope": "Byte integrity only; the audit is not repeated and only the declared subset is packaged."
+    }
+  ],
+  "audit": {
+    "archive_sha256": "cd1a7561f9cb10d63f282d1106c57ec3590ce2af231b03c54ebe937dda5e443d",
+    "archive_bytes": 76388204,
+    "ledger_members_rechecked": 443,
+    "selected_members": 23,
+    "complete_archive_included": false,
+    "source_manifest": "realization-engine/mission-02/resolution-rc2/audit-original/manifest.json"
+  },
+  "generated_navigation": {
+    "links": 314,
+    "errors": []
+  },
+  "synthetic_tests": {
+    "status": "PASS",
+    "checks": [
+      {
+        "name": "Fresh external output paths accepted",
+        "passed": true
+      },
+      {
+        "name": "Existing output rejected",
+        "passed": true
+      },
+      {
+        "name": "ZIP within dossier rejected",
+        "passed": true
+      },
+      {
+        "name": "Receipt within dossier rejected",
+        "passed": true
+      },
+      {
+        "name": "Source repository destination rejected",
+        "passed": true
+      },
+      {
+        "name": "Traversal member rejected",
+        "passed": true
+      },
+      {
+        "name": "Markdown mapping changes filename only",
+        "passed": true
+      },
+      {
+        "name": "Exact text originals with historical links do not create active broken navigation",
+        "passed": true
+      },
+      {
+        "name": "Byte tampering detected",
+        "passed": true
+      },
+      {
+        "name": "Unexpected member detected",
+        "passed": true
+      },
+      {
+        "name": "Generated broken navigation detected",
+        "passed": true
+      },
+      {
+        "name": "Synthetic ZIP bytes inventory CRC and modes verified",
+        "passed": true
+      },
+      {
+        "name": "Selected audit restores exact original names and bytes",
+        "passed": true
+      },
+      {
+        "name": "Existing audit input destination rejected",
+        "passed": true
+      },
+      {
+        "name": "Final build without frozen source commit rejected",
+        "passed": true
+      }
+    ],
+    "count": 15,
+    "scope": "Temporary synthetic packaging fixtures only. No final closure dossier or RC2 ZIP was built."
+  },
+  "tool_sources": {
+    "build_closure.py": "e2fb352a845e1c0a7f23cb76cc59ee5e89661e5ca5a6954ccfc93cc7cb79c18f",
+    "verify_closure.py": "d003dc7d7ce6e924794914fdd030fc88d883877fa7c05179edb8973e1a744460",
+    "test_closure_builder.py": "df9bde49c888c5c8bd81242304b2bd1580ec11896d553ee620484e6189bdd1e4",
+    "closure-selection.json": "863e6bc42d051409369862280d4544797f069384a2e3338e13cc47b3fb7cc1fe",
+    "CLOSURE-BUILD.md": "6901f390e89683b12ee144eb85f7bf38a965fd4bff0480786b6eb2ae9ce0d852"
+  }
+}

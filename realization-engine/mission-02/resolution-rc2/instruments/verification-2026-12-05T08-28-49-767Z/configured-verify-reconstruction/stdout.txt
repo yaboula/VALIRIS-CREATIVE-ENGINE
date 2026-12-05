@@ -1,0 +1,15 @@
+{"event":"valiris-browser-launch","label":"verify-reconstruction.cjs","node":"v24.22.3","playwright":"1.62.1","launch":{"source":"BROWSER_EXECUTABLE","requested":"/tmp/valiris-instruments-9Z2OOr/browser with spaces","executablePath":"/tmp/valiris-instruments-9Z2OOr/browser with spaces","ignoredLegacyAlias":false,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":null}
+PASS Both inverse causes, exact thirds, provisional/adopted separation, cancel focus, adopt/undo and incompatible cause
+PASS Keyboard and pointer without dragging share exact candidates; Home/End obey cause; ruler click operates result
+PASS Single gesture owner under mixed mouse/CDP touch; foreign cancellation ignored; owner cancellation restores prior preview; real Escape plus release does not create a ruler command
+PASS Reload restores adopted relation and preferences while pending preview/history/playback are session-only
+PASS Playback, same-instant position/velocity retargeting, latest objective, pause freeze, eight-second wrap and keyboard seeking; geometry invariant
+PASS Reduced mode preserves objectives, steps and exact seeking; scoped axe rules on reduced desktop
+PASS Future schema and corrupt JSON are preserved; explicit replacement restores focus; denied writes retain adoption in memory
+PASS Other-tab change prevents silent overwrite; local work continues; deliberate replacement is effective
+PASS Initial and dynamically changed system motion preference pauses continuous movement without an explicit override
+PASS Touch preview/adopt/undo; five widths; timeline focus separation; scoped mobile axe and increased text spacing
+PASS First geometry stable in fresh/restored/narrow loads and a separately identified 250ms module-delay diagnostic
+PASS No uncaught page errors across tested contexts
+RESULT passed /workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/configured-verify-reconstruction/artifacts/run
+{"event":"valiris-observation-result","schemaVersion":1,"kind":"local-browser-observation","label":"verify-reconstruction.cjs","startedAt":"2026-12-05T08:28:52.475Z","stage":"observation","status":"completed","observationStarted":true,"root":"/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02","runtime":{"node":"v24.22.3","playwright":"1.62.1","launch":{"source":"BROWSER_EXECUTABLE","requested":"/tmp/valiris-instruments-9Z2OOr/browser with spaces","executablePath":"/tmp/valiris-instruments-9Z2OOr/browser with spaces","ignoredLegacyAlias":false,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":"158.0.8127.0"},"helperSha256":"fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5","cleanup":{"browser":"closed","server":"closed","errors":[],"serverListening":false},"baseURL":"http://127.0.0.1:40285","scope":"Observation callback completed; application assertions are recorded by its runner.","finishedAt":"2026-12-05T08:29:04.836Z"}

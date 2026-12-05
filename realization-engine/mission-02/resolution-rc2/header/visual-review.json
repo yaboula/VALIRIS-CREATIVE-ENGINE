@@ -1,0 +1,61 @@
+{
+  "finding": "MAT-02",
+  "kind": "constructor_visual_inspection",
+  "run": "run-after-2026-12-05T08-36-30.305Z",
+  "result": "run-after-2026-12-05T08-36-30.305Z/results.json",
+  "source_sha256": {
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484"
+  },
+  "method": "The eight original PNG captures were opened and visually inspected. Measurements and raw screenshots remain in the run directory; no screenshot was altered.",
+  "screenshots": [
+    {
+      "path": "run-after-2026-12-05T08-36-30.305Z/320-standard.png",
+      "sha256": "3e444b35aba976b3b2ae755ecc3d1925162be29a73edee538104a017e06a4d79",
+      "observed": "The brand, original note, essay link and zero counter remain legible in two rows. Warm paper, green ink and original typographic voices remain visible."
+    },
+    {
+      "path": "run-after-2026-12-05T08-36-30.305Z/320-spacing.png",
+      "sha256": "c3be66b1114ad17c8c7c0706c4a5bc6f9463d478b23039ea1ff2a23d3d761a7a",
+      "observed": "At the exact 320×720 auditor viewport and spacing, the original note wraps without colliding with the essay action or losing the counter. No horizontal cropping is visible."
+    },
+    {
+      "path": "run-after-2026-12-05T08-36-30.305Z/320-spacing-long-note.png",
+      "sha256": "0d73306058e1b022395d2622b721d3a3298d2ffec574477eb75b3e39d7581756",
+      "observed": "The synthetic longer note is fully present in five lines. Header height grows; the essay action remains separate and readable."
+    },
+    {
+      "path": "run-after-2026-12-05T08-36-30.305Z/320-spacing-focus.png",
+      "sha256": "8b631bdc27c4e8276b3008718e060382f4fc912242ce7c3f2443df3b5bed3a8d",
+      "observed": "The complete terracotta focus outline surrounds the essay link and counter with space before the viewport edge."
+    },
+    {
+      "path": "run-after-2026-12-05T08-36-30.305Z/320-spacing-three-references.png",
+      "sha256": "78c8225f94543ee80d7970afe467bd62a4f8f110168252e4ab89258a6f733176",
+      "observed": "After actual additions the counter reads 3, centered and fully visible beside the essay link."
+    },
+    {
+      "path": "run-after-2026-12-05T08-36-30.305Z/320-spacing-recovery-choice-1.png",
+      "sha256": "a285ad7b33dd603ae7e5ae2a6779893d4d0173aa5cadae10520c85b3b6936664",
+      "observed": "The first long conflict version wraps through its unbroken identifier; the first choice has a complete visible focus outline after native keyboard scrolling."
+    },
+    {
+      "path": "run-after-2026-12-05T08-36-30.305Z/320-spacing-recovery-choice-2.png",
+      "sha256": "5d1d826ffd40d516b2c7c7c2664970696b2ac9febf2da8bb4652405e215ea205",
+      "observed": "The second long conflict version wraps through its unbroken string; the second choice has a complete visible focus outline. The history heading remains below."
+    },
+    {
+      "path": "run-after-2026-12-05T08-36-30.305Z/1440-standard.png",
+      "sha256": "f819f181ec4e3f0be35908f3927f2a1e7589016edba10bcf45b4efbeaf315ff8",
+      "observed": "Desktop retains the 110 px header, brand at left, note in the middle and essay access at right. The landscape, typography and visual identity remain coherent with RC1."
+    }
+  ],
+  "limits": [
+    "Inspection is localized to the stated captures and finding.",
+    "No physical device, screen reader, user comprehension or comparative efficacy was tested.",
+    "Independent audit exercises remain separate evidence."
+  ]
+}

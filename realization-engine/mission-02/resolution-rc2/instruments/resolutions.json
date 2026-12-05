@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "candidate": "0.1.0-rc.2",
+      "baseline_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "status": "resolved-and-verified",
+      "source_hashes": {
+        "cases/pulso/capture-reconstruction.cjs": "699d5809122b3dce2009556d7b01f1293101970f63f365d6d371f19cc1e7a969",
+        "cases/pulso/verify-reconstruction.cjs": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+        "cases/pulso/probe-gesture-cancel.cjs": "8df0a2657d835df47e1d2fccdeb3f1f39b4e0c4347318926c75633127a9bc8b3",
+        "cases/pulso/probe-motion-preference.cjs": "2da7052b0bde98fb51d646078aac518f09f7d5cf6ecad77c82648350a5eb4ade",
+        "cases/pulso/probe-spacing-paint.cjs": "41a1a1119cdf7e934a1439a7002e005446f20abb2025e98787604c94d712015e",
+        "cases/pulso/probe-text-spacing.cjs": "1ce7796eba41d517a2e814205fe187852ae15a7cf0e2d978eefeadc9a37061dc",
+        "cases/pulso/verify-focus-reconstruction.cjs": "5989e2e28c84ef09b9d3d173693a02822ca4dc3ad373c925ab7b9b05fae3cf6b",
+        "scripts/browser.cjs": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+        "scripts/prepare-browser.cjs": "87f22d1438ccef249c36c9c48c7d31b71de874eb2451d4ece59ff224c8d77eb0",
+        "adapters/examples/motion-position.test.cjs": "0b13e546b39e16751e61224fca083a3b295f007f338dca59204c2903f93ccb02"
+      },
+      "final_source_hashes_match_verified_matrix": true,
+      "historical_application_evidence_changed": [],
+      "application_source_hashes": {
+        "cases/pulso/index.html": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+        "cases/pulso/app.js": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+        "cases/pulso/style.css": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+        "cases/pulso/domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+        "cases/pulso/initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019"
+      },
+      "application_sources_changed": false,
+      "evidence": {
+        "matrix": "verification-2026-12-05T08-28-49-767Z/summary.json",
+        "matrix_sha256": "f8854639db0da4dd5cc5c26a0ad6b9d892d7f572bcd71255020a7c8853e98ab4",
+        "auditor_replay": "auditor-replay-01/comparison.json",
+        "auditor_replay_sha256": "f6b362632449ee22db965b9ed4c2d64ae81eb71e68817ecd4397c93d399bdbb1"
+      },
+      "audit_source_identities": {
+        "technical/probe_launch_failure.py": {
+          "sha256": "37c2fe5144cf375d4e8ef4c5ca253ba92898f659abf4630ef6924d07013853bf"
+        },
+        "technical/runner-launch-failure.json": {
+          "sha256": "c6967256731bc51ffaa2d86a927cf52c32b7458ea46ae6070bb53cfe73c077a8"
+        },
+        "reports/technical-integrity.md": {
+          "sha256": "c0bbaacd261aafab0c5bb4db042977c47722e7a7d83ff8b439f3059194a6bf2b"
+        },
+        "reports/technical-integrity.json": {
+          "sha256": "a0e621eb30f6e5b780c426f84330bebfbd062da96367f15b7c0ed5781ec75f4d"
+        },
+        "deliverables/VALIRIS_M3_registro.json": {
+          "sha256": "524981571d80581c735d16632e32f968c208430ea4f4c5e6e7f9e4c4fe19796a"
+        },
+        "REPRODUCIR.md": {
+          "sha256": "7722e8bda51ff4679b09a51bb1642523cb8875eb36d204f040248e0822ede323"
+        }
+      },
+      "knowledge_treatment": "No se añadieron instrucciones intelectuales. Se corrige el uso inconsistente del helper y del ciclo de adquisición/limpieza en los instrumentos.",
+      "id": "TI-01",
+      "finding": "Siete runners fijaban /tmp/chromium e ignoraban BROWSER_EXECUTABLE.",
+      "cause": "Infraestructura duplicada en los runners; la resolución configurable del helper existente no se utilizaba.",
+      "change": "Resolvedor común con precedencia BROWSER_EXECUTABLE > VALIRIS_BROWSER_PATH > ruta gestionada Playwright; sin fallback después de un fallo explícito; ruta y versión registradas.",
+      "verified": [
+        "Siete recorridos normales con ruta alternativa que contiene espacios.",
+        "Siete rutas principales inválidas sin fallback a un alias válido.",
+        "Alias histórico, precedencia y caché gestionada controlada.",
+        "Hook exacto del auditor recibe /audit/configured/chromium en RC2."
+      ],
+      "documentation": "TI-01.md",
+      "limits": [
+        "Pruebas Linux con Chromium 158.0.8127.0; no todas las plataformas.",
+        "Caché gestionada y ruta alternativa son enlaces al mismo ejecutable; no acreditan otro navegador ni descarga."
+      ]
+    },
+    {
+      "candidate": "0.1.0-rc.2",
+      "baseline_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "status": "resolved-and-verified",
+      "source_hashes": {
+        "cases/pulso/capture-reconstruction.cjs": "699d5809122b3dce2009556d7b01f1293101970f63f365d6d371f19cc1e7a969",
+        "cases/pulso/verify-reconstruction.cjs": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+        "cases/pulso/probe-gesture-cancel.cjs": "8df0a2657d835df47e1d2fccdeb3f1f39b4e0c4347318926c75633127a9bc8b3",
+        "cases/pulso/probe-motion-preference.cjs": "2da7052b0bde98fb51d646078aac518f09f7d5cf6ecad77c82648350a5eb4ade",
+        "cases/pulso/probe-spacing-paint.cjs": "41a1a1119cdf7e934a1439a7002e005446f20abb2025e98787604c94d712015e",
+        "cases/pulso/probe-text-spacing.cjs": "1ce7796eba41d517a2e814205fe187852ae15a7cf0e2d978eefeadc9a37061dc",
+        "cases/pulso/verify-focus-reconstruction.cjs": "5989e2e28c84ef09b9d3d173693a02822ca4dc3ad373c925ab7b9b05fae3cf6b",
+        "scripts/browser.cjs": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+        "scripts/prepare-browser.cjs": "87f22d1438ccef249c36c9c48c7d31b71de874eb2451d4ece59ff224c8d77eb0",
+        "adapters/examples/motion-position.test.cjs": "0b13e546b39e16751e61224fca083a3b295f007f338dca59204c2903f93ccb02"
+      },
+      "final_source_hashes_match_verified_matrix": true,
+      "historical_application_evidence_changed": [],
+      "application_source_hashes": {
+        "cases/pulso/index.html": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+        "cases/pulso/app.js": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+        "cases/pulso/style.css": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+        "cases/pulso/domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+        "cases/pulso/initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019"
+      },
+      "application_sources_changed": false,
+      "evidence": {
+        "matrix": "verification-2026-12-05T08-28-49-767Z/summary.json",
+        "matrix_sha256": "f8854639db0da4dd5cc5c26a0ad6b9d892d7f572bcd71255020a7c8853e98ab4",
+        "auditor_replay": "auditor-replay-01/comparison.json",
+        "auditor_replay_sha256": "f6b362632449ee22db965b9ed4c2d64ae81eb71e68817ecd4397c93d399bdbb1"
+      },
+      "audit_source_identities": {
+        "technical/probe_launch_failure.py": {
+          "sha256": "37c2fe5144cf375d4e8ef4c5ca253ba92898f659abf4630ef6924d07013853bf"
+        },
+        "technical/runner-launch-failure.json": {
+          "sha256": "c6967256731bc51ffaa2d86a927cf52c32b7458ea46ae6070bb53cfe73c077a8"
+        },
+        "reports/technical-integrity.md": {
+          "sha256": "c0bbaacd261aafab0c5bb4db042977c47722e7a7d83ff8b439f3059194a6bf2b"
+        },
+        "reports/technical-integrity.json": {
+          "sha256": "a0e621eb30f6e5b780c426f84330bebfbd062da96367f15b7c0ed5781ec75f4d"
+        },
+        "deliverables/VALIRIS_M3_registro.json": {
+          "sha256": "524981571d80581c735d16632e32f968c208430ea4f4c5e6e7f9e4c4fe19796a"
+        },
+        "REPRODUCIR.md": {
+          "sha256": "7722e8bda51ff4679b09a51bb1642523cb8875eb36d204f040248e0822ede323"
+        }
+      },
+      "knowledge_treatment": "No se añadieron instrucciones intelectuales. Se corrige el uso inconsistente del helper y del ciclo de adquisición/limpieza en los instrumentos.",
+      "id": "TI-02",
+      "finding": "El rechazo de launch dejaba el servidor abierto y no producía resultado estructurado.",
+      "cause": "Adquisición de servidor y navegador anterior al try/finally de los runners.",
+      "change": "observe protege adquisición/observación; limpieza del servidor independiente del cierre del navegador; resultado estructurado incluso antes de la primera página.",
+      "verified": [
+        "Script original del auditor intacto reproduce RC1 con el mismo hash publicado y watchdog a 3 s.",
+        "Hook exacto del auditor aplicado a runner y helper RC2 intactos: código 1 sin watchdog, browser-launch, observationStarted false y puerto cerrado.",
+        "Siete fallos de lanzamiento real por ruta inexistente, siete recorridos normales y fallos de setup y cierre."
+      ],
+      "equivalent_instruments_reviewed": {
+        "remaining_six_pulso_runners": "Misma adquisición desprotegida; corregidos y comprobados.",
+        "motion_position_test": "Ya tenía finally para launch; ahora comparte cierre independiente y resolución coherente.",
+        "claros_and_integration_runners": "Consumen helper común actualizado; copias e informes históricos intactos. Sus resultados de aplicación anteriores no se reatribuyen a RC2.",
+        "archive_sources": "Preservados como evidencia histórica, no actualizados silenciosamente."
+      },
+      "documentation": "TI-02.md",
+      "limits": [
+        "El rechazo del auditor es sintético; no se afirma un crash real.",
+        "El rechazo de browser.close se induce después del cierre real, para comprobar que no se omita el cierre del servidor.",
+        "El estado completed del helper no significa que las aserciones del runner hayan pasado."
+      ]
+    }
+  ],
+  "regression": {
+    "matrix_scenarios": 23,
+    "matrix_status": "passed",
+    "auditor_comparison_checks": 10,
+    "auditor_comparison_status": "passed",
+    "pulso_main_groups_passed": 12,
+    "native_motion_example": "passed"
+  },
+  "preserved_reservations": [
+    "OBS-01",
+    "TI-03: acreditación tecnológica desigual",
+    "TI-04: anomalía histórica de captura sin causa aislada",
+    "activación nativa",
+    "eficacia comparativa",
+    "recepción humana y percepción audiovisual"
+  ]
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e6ff47">
+<title>PULSO · Taller de relaciones y movimiento</title>
+<link rel="stylesheet" href="style.css">
+<script src="initial-state.js"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#relation-title">Ir al instrumento</a>
+<div class="topline"><span>VALIRIS / REALIZATION ENGINE</span><span>LABORATORIO 02 <span aria-hidden="true">→</span></span></div>
+<header class="masthead">
+<h1>PULSO.</h1>
+<div class="masthead-note"><p>TALLER DE<br>RELACIONES<br>Y MOVIMIENTO</p><span>COMPOSICIÓN DE DEMOSTRACIÓN</span></div>
+</header>
+<main id="instrumento" aria-busy="true">
+<section class="relation" aria-labelledby="relation-title">
+<div class="section-bar"><h2 id="relation-title" tabindex="-1"><small>01</small> LA RELACIÓN</h2><p>T = 3w + 2g</p><button id="undo" type="button" disabled><span aria-hidden="true">↶</span> Deshacer <span id="undo-count"></span></button></div>
+<div class="workbench">
+<aside class="cause-panel">
+<fieldset><legend>¿Qué permanece?</legend>
+<label class="cause-choice"><input type="radio" name="keep" value="w" checked><span class="cause-letter">w</span><span><strong>El módulo</strong><small>Su ancho queda fijo</small></span><i aria-hidden="true"></i></label>
+<label class="cause-choice"><input type="radio" name="keep" value="g"><span class="cause-letter">g</span><span><strong>La separación</strong><small>El intervalo queda fijo</small></span><i aria-hidden="true"></i></label>
+</fieldset>
+<p id="cause-explanation">Conservas w = 280 u de la última adopción. Al cambiar T, se abre o se cierra la separación.</p>
+<dl class="quantities"><div><dt>Módulo <b>w</b></dt><dd id="w-value">280 <small>u · fijo</small></dd></div><div><dt>Separación <b>g</b></dt><dd id="g-value">60 <small>u</small></dd></div></dl>
+<p id="causal-formula">Causa editable: g = (T − 3w) / 2</p>
+<p class="domain-note">Dominio del taller <br>w: 60–320 u · g: 0–180 u <br>u = unidad de composición</p>
+</aside>
+<div class="scene">
+<div class="scene-caption"><strong id="canvas-state">VISTA ADOPTADA</strong><span>03 MÓDULOS / 02 INTERVALOS</span></div>
+<div id="drawing-area">
+<div id="total-track" title="Pulsa la regla para previsualizar un total">
+<div class="dimension"><span id="dimension-label">T = 960 u</span></div>
+<div class="rule-ticks" aria-hidden="true"></div>
+<div id="total-handle" class="total-handle" role="slider" tabindex="0" aria-label="Ancho total T" aria-orientation="horizontal" aria-valuemin="840" aria-valuemax="1200" aria-valuenow="960" aria-valuetext="960 unidades. Conserva el ancho de módulo." aria-describedby="gesture-help"><span aria-hidden="true">↔</span></div>
+</div>
+<div id="module-row" class="module-row" role="img" aria-label="Tres módulos de ancho 280 unidades y dos separaciones de 60 unidades. Total 960 unidades. Relación adoptada."><div class="module module-1"><span class="module-number">01</span><svg viewBox="0 0 240 280" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="motif" data-index="0" transform="translate(-26 -25) translate(120 140) rotate(-18) scale(1) translate(-120 -140)"><circle cx="120" cy="140" r="79" fill="none" stroke="var(--ink)" stroke-width="46"/><path d="M120 32V248" stroke="var(--acid)" stroke-width="8"/></g></svg><span class="module-name">ATRAER</span></div>
+<div class="module module-2"><span class="module-number">02</span><svg viewBox="0 0 240 280" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="motif" data-index="1" transform="translate(0 32) translate(120 140) rotate(15) scale(1) translate(-120 -140)"><path d="M-95 -80L335 235M-95 15L335 330M-95 110L335 425" fill="none" stroke="var(--ink)" stroke-width="48"/></g></svg><span class="module-name">CRUZAR</span></div>
+<div class="module module-3"><span class="module-number">03</span><svg viewBox="0 0 240 280" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="motif" data-index="2" transform="translate(26 -25) translate(120 140) rotate(18) scale(1) translate(-120 -140)"><path d="M10 140L120 25L230 140L120 255Z" fill="var(--paper)"/><circle cx="120" cy="140" r="46" fill="var(--violet)"/><path d="M0 140H240M120 0V280" stroke="var(--ink)" stroke-width="11"/></g></svg><span class="module-name">VOLVER</span></div></div>
+<div class="module-measures" aria-hidden="true"><span id="w-measure">w</span><span id="g-measure">g</span><span id="w2-measure">w</span><span id="g2-measure">g</span><span id="w3-measure">w</span></div>
+</div>
+<div class="total-controls">
+<label for="total-input">ANCHO<br>TOTAL <b>T</b></label>
+<div class="total-field"><input id="total-input" type="number" inputmode="numeric" min="840" max="1200" step="1" value="960" aria-describedby="total-limit total-error"><span aria-hidden="true">u</span></div>
+<div class="increments"><button id="less" type="button" aria-label="Disminuir total 12 unidades">−12</button><button id="more" type="button" aria-label="Aumentar total 12 unidades">+12</button></div>
+<p id="total-limit">T permitido: 840–1200 u. Enter adopta una prueba válida.</p>
+</div>
+<p id="total-error" class="total-error" hidden></p>
+<div class="equation-row"><strong id="equation">3 × 280 + 2 × 60 = 960 u</strong><span id="scale-note">Vista ajustada</span></div>
+<p id="gesture-help">Arrastra el extremo ↔, pulsa la regla o escribe T. Flechas: 1 u · Mayús + flechas: 12 u · Inicio/Fin: límites · Esc: cancelar.</p>
+</div>
+</div>
+<div class="commit-row" data-pending="false"><div><h3 id="operation-title">Relación adoptada · T 960 u</h3><p id="operation-detail">Modifica T sobre la composición. Previsualiza, adopta y deshaz cada operación como una unidad.</p></div><div class="commit-actions"><button id="cancel" type="button" disabled>Cancelar</button><button id="adopt" class="adopt" type="button" disabled>Adoptar <span aria-hidden="true">→</span></button></div></div>
+</section>
+<section class="score" aria-labelledby="score-title">
+<div class="score-heading"><p class="eyebrow">02 / LA PARTITURA</p><h2 id="score-title"><span>MISMA</span><span>RELACIÓN.</span><span>OTRO PULSO.</span></h2><p>El tiempo actúa dentro de los módulos.<br>Las medidas w, g y T permanecen.</p></div>
+<div class="score-controls">
+<div class="score-caption"><span>ELIGE UN OBJETIVO</span><span>BUCLE / 8 SEGUNDOS</span></div>
+<div class="monitor" aria-hidden="true"><div class="monitor-caption"><span>VISTA DE TIEMPO</span><span id="monitor-state">ADOPTADO · T = 960 u</span></div><div id="monitor-row"><div class="module module-1"><span class="module-number">01</span><svg viewBox="0 0 240 280" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="motif" data-index="0" transform="translate(-26 -25) translate(120 140) rotate(-18) scale(1) translate(-120 -140)"><circle cx="120" cy="140" r="79" fill="none" stroke="var(--ink)" stroke-width="46"/><path d="M120 32V248" stroke="var(--acid)" stroke-width="8"/></g></svg><span class="module-name">ATRAER</span></div>
+<div class="module module-2"><span class="module-number">02</span><svg viewBox="0 0 240 280" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="motif" data-index="1" transform="translate(0 32) translate(120 140) rotate(15) scale(1) translate(-120 -140)"><path d="M-95 -80L335 235M-95 15L335 330M-95 110L335 425" fill="none" stroke="var(--ink)" stroke-width="48"/></g></svg><span class="module-name">CRUZAR</span></div>
+<div class="module module-3"><span class="module-number">03</span><svg viewBox="0 0 240 280" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="motif" data-index="2" transform="translate(26 -25) translate(120 140) rotate(18) scale(1) translate(-120 -140)"><path d="M10 140L120 25L230 140L120 255Z" fill="var(--paper)"/><circle cx="120" cy="140" r="46" fill="var(--violet)"/><path d="M0 140H240M120 0V280" stroke="var(--ink)" stroke-width="11"/></g></svg><span class="module-name">VOLVER</span></div></div></div>
+<div class="targets" role="group" aria-label="Objetivo de la composición temporal">
+<button type="button" data-target="encuentro" aria-pressed="true"><svg viewBox="0 0 90 32" aria-hidden="true"><circle cx="14" cy="16" r="8"/><circle cx="30" cy="16" r="8"/><circle cx="46" cy="16" r="8"/></svg><span><small>01</small> Encuentro</span></button>
+<button type="button" data-target="relevo" aria-pressed="false"><svg viewBox="0 0 90 32" aria-hidden="true"><path d="M5 26L26 5M8 5H26V23M35 26L56 5M38 5H56V23M65 26L86 5M68 5H86V23" fill="none" stroke="currentColor" stroke-width="4"/></svg><span><small>02</small> Relevo</span></button>
+<button type="button" data-target="orbita" aria-pressed="false"><svg viewBox="0 0 90 32" aria-hidden="true"><path d="M30 7A13 13 0 1 1 19 4M19 4V17M19 4H32" fill="none" stroke="currentColor" stroke-width="4"/></svg><span><small>03</small> Órbita</span></button>
+</div>
+<p id="target-description">Tres voces se aproximan, comparten una pausa y regresan. El encuentro ocupa el centro del ciclo.</p>
+<div class="player"><button id="play" type="button" aria-label="Reproducir composición"><span class="play-icon" aria-hidden="true"></span> Reproducir</button><button id="previous" type="button" aria-label="Retroceder un paso de dos segundos">←</button><button id="next" type="button" aria-label="Avanzar un paso de dos segundos">→</button><output id="time-display">0,0 / 8,0 s</output></div>
+<div class="timeline-label"><label for="timeline">POSICIÓN EN LA SECUENCIA</label><span id="moment-name">Preparación</span></div>
+<input id="timeline" type="range" min="0" max="8000" step="100" value="0" aria-valuetext="0,0 segundos. Preparación.">
+<div class="time-labels" aria-hidden="true"><span>0 s / PREPARAR</span><span>2 s / ACERCAR</span><span>4 s / COINCIDIR</span><span>6 s / RETORNAR</span></div>
+<div class="motion-preferences"><label><input id="reduce-motion" type="checkbox"> Movimiento reducido</label><p id="motion-status">En pausa. Puedes explorar cualquier instante.</p></div>
+<p class="motion-help">Cambiar el objetivo durante la reproducción redirige el movimiento desde su posición y velocidad actuales. La línea de tiempo y los pasos permiten examinar el recorrido sin reproducirlo.</p>
+</div>
+</section>
+<section class="storage" aria-label="Guardado local"><div class="storage-copy"><p id="storage-status" tabindex="-1">Aún no hay una copia local. Al adoptar, se guardará en este navegador.</p><details><summary>Qué se conserva aquí</summary><p>Se guarda la relación adoptada, la causa que conservas, el objetivo temporal y tu preferencia de movimiento, sólo en este navegador y este origen. Las pruebas pendientes, el historial de deshacer y la reproducción no se guardan. No hay cuenta ni copia externa.</p></details></div><button id="storage-repair" type="button" hidden>Guardar esta sesión</button><h2><span aria-hidden="true">↓</span> LOCAL</h2></section>
+</main>
+<footer><span>PULSO / TALLER 02</span><span>DEMOSTRACIÓN GRÁFICA ORIGINAL · SIN SONIDO</span><span>VALIRIS — 2026</span><a href="../index.html">OTRAS REALIZACIONES →</a></footer>
+<div id="announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<noscript><p class="no-script">Activa JavaScript para operar este instrumento. La composición visible es la muestra inicial.</p></noscript>
+<script>globalThis.PulsoInitial.paint();</script>
+</body>
+</html>

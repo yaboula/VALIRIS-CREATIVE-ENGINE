@@ -1,34 +1,27 @@
 /* Narrow check after the visible timeline focus repair; distinct from verify-05. */
 const fs=require('node:fs/promises');
 const path=require('node:path');
-const http=require('node:http');
 const crypto=require('node:crypto');
 const assert=require('node:assert/strict');
 const {execFileSync}=require('node:child_process');
-const {chromium}=require('playwright');
+const {observe, observationOutput}=require('../../scripts/browser.cjs');
 const ROOT=path.resolve(__dirname,'../..');
-const OUT=path.join(ROOT,'evidence/pulso/reconstruction-01',(process.argv[2]||'focus-after').replace(/[^a-zA-Z0-9_-]/g,'-'));
+const OUT=observationOutput(process.argv[2]||`focus-${Date.now()}`);
 const files=['index.html','style.css','app.js','domain.mjs','initial-state.js'];
 const sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
 function luminance(c){return c.map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);}
 function contrast(a,b){const x=luminance(a),y=luminance(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);}
 (async()=>{
-  await fs.mkdir(OUT);
-  const report={revision:'reconstruction-01',purpose:'Post-verify-05 timeline focus repair only',startedAt:new Date().toISOString(),sourceHashes:{},errors:[],scenarios:[]};
+  await fs.mkdir(path.dirname(OUT), {recursive:true}); await fs.mkdir(OUT);
+  const report={revision:'0.1.0-rc.2',purpose:'Post-verify-05 timeline focus repair only',startedAt:new Date().toISOString(),sourceHashes:{},errors:[],scenarios:[]};
   for(const file of files) report.sourceHashes[file]=sha(await fs.readFile(path.join(__dirname,file)));
-  const server=http.createServer(async(req,res)=>{
-    let file=path.resolve(ROOT,'.'+new URL(req.url,'http://local').pathname);
-    if(!file.startsWith(ROOT+path.sep)){res.writeHead(403);res.end();return;}
-    try{if((await fs.stat(file)).isDirectory())file=path.join(file,'index.html');res.setHeader('content-type',({'.html':'text/html','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript'})[path.extname(file)]||'application/octet-stream');res.end(await fs.readFile(file));}catch{res.writeHead(404);res.end();}
-  });
-  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
-  const browser=await chromium.launch({executablePath:'/tmp/chromium',headless:true});
-  report.runtime={node:process.version,browser:await browser.version(),playwright:require('playwright/package.json').version,pixelReader:'Python Pillow; exact pixels from original PNG'};
+  await observe(async ({browser, baseURL, runtime}) => {
+  report.runtime={...runtime,node:process.version,browser:await browser.version(),playwright:require('playwright/package.json').version,pixelReader:'Python Pillow; exact pixels from original PNG'};
   try{
     for(const width of [1440,320]){
       const ctx=await browser.newContext({viewport:{width,height:width===320?740:1100},locale:'es-ES',deviceScaleFactor:1});
       const page=await ctx.newPage();page.on('pageerror',error=>report.errors.push(String(error)));
-      await page.goto(`http://127.0.0.1:${server.address().port}/cases/pulso/`);await page.waitForFunction(()=>window.PULSO);
+      await page.goto(baseURL + '/cases/pulso/');await page.waitForFunction(()=>window.PULSO);
       await page.locator('#next').focus();await page.keyboard.press('Tab');assert.equal(await page.locator('#timeline').evaluate(e=>e===document.activeElement),true);
       await page.keyboard.press('ArrowRight');assert.equal(await page.evaluate(()=>PULSO.snapshot().phase),100);assert.equal(await page.evaluate(()=>PULSO.snapshot().playing),false);
       const geometry=await page.locator('#timeline').evaluate(e=>{
@@ -47,5 +40,6 @@ function contrast(a,b){const x=luminance(a),y=luminance(b);return (Math.max(x,y)
     for(const file of files)assert.equal(sha(await fs.readFile(path.join(__dirname,file))),report.sourceHashes[file]);
     report.status='passed';
   }catch(error){report.status='failed';report.failure=String(error);process.exitCode=1;}
-  finally{report.finishedAt=new Date().toISOString();await fs.writeFile(path.join(OUT,'results.json'),JSON.stringify(report,null,2));await browser.close();await new Promise(resolve=>server.close(resolve));console.log(JSON.stringify(report,null,2));}
+  finally{report.finishedAt=new Date().toISOString();await fs.writeFile(path.join(OUT,'results.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));}
+  }, {root:ROOT, lifecyclePath:path.join(OUT, 'observation.json')});
 })().catch(error=>{console.error(error);process.exitCode=1;});

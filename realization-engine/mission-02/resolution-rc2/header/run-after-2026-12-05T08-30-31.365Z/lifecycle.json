@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-browser-observation",
+  "label": "verify-header.cjs",
+  "startedAt": "2026-12-05T08:30:31.368Z",
+  "stage": "observation",
+  "status": "failed",
+  "observationStarted": true,
+  "root": "/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02",
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/chromium",
+      "executablePath": "/tmp/chromium",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "helperSha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+  "cleanup": {
+    "browser": "closed",
+    "server": "closed",
+    "errors": [],
+    "serverListening": false
+  },
+  "baseURL": "http://127.0.0.1:44749",
+  "failure": {
+    "name": "TimeoutError",
+    "message": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#add-reference')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"add-reference\" class=\"ink-button\">Llevar a mi ensayo</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    58 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+    "stage": "observation"
+  },
+  "scope": "Observation started and may be partial; no complete application result is implied.",
+  "finishedAt": "2026-12-05T08:31:04.668Z"
+}

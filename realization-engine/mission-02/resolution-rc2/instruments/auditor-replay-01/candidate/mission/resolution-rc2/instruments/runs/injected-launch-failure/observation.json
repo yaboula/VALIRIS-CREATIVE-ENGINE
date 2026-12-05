@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-browser-observation",
+  "label": "verify-reconstruction.cjs",
+  "startedAt": "2026-12-05T08:30:44.113Z",
+  "stage": "browser-launch",
+  "status": "failed",
+  "observationStarted": false,
+  "root": "/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/candidate/mission",
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/audit/configured/chromium",
+      "executablePath": "/audit/configured/chromium",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": null
+  },
+  "helperSha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+  "cleanup": {
+    "browser": "not-created",
+    "server": "closed",
+    "errors": [],
+    "serverListening": false
+  },
+  "baseURL": "http://127.0.0.1:46547",
+  "failure": {
+    "name": "Error",
+    "message": "AUDIT_INJECTED_LAUNCH_FAILURE",
+    "stage": "browser-launch"
+  },
+  "scope": "Observation did not start; no application scenario or assertion ran.",
+  "finishedAt": "2026-12-05T08:30:44.123Z"
+}

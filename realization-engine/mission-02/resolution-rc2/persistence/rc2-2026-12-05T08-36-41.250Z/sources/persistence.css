@@ -1,0 +1,11 @@
+/* Recovery belongs to the writing sheet; it does not replace the landscape. */
+.writing-recovery { margin-block: 1.4rem; border-block: 1px solid currentColor; padding-block: .85rem; }
+.writing-recovery summary { cursor: pointer; font-size: .9rem; line-height: 1.5; }
+.writing-recovery p, .writing-recovery button { font-size: .9rem; line-height: 1.55; }
+.writing-version { padding-block: .8rem; border-block-end: 1px solid #28483b33; min-inline-size: 0; }
+.writing-version h4 { margin: 0 0 .4rem; font-size: .9rem; font-weight: 500; }
+.writing-version-text { font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; margin-block: .6rem; }
+.writing-recovery button { white-space: normal; text-align: start; max-inline-size: 100%; }
+.writing-conflict-status { font-size: .9rem; line-height: 1.55; padding: .8rem; border-inline-start: 3px solid currentColor; }
+.storage-warning button { display: block; margin-block: .6rem; white-space: normal; }
+.essay-topline output { overflow-wrap: anywhere; }

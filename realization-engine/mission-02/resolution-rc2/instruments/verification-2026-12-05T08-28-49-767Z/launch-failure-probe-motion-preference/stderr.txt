@@ -1,0 +1,38 @@
+{"event":"valiris-observation-result","schemaVersion":1,"kind":"local-browser-observation","label":"probe-motion-preference.cjs","startedAt":"2026-12-05T08:29:12.265Z","stage":"browser-launch","status":"failed","observationStarted":false,"root":"/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/cases/pulso","runtime":{"node":"v24.22.3","playwright":"1.62.1","launch":{"source":"BROWSER_EXECUTABLE","requested":"/tmp/valiris-instruments-9Z2OOr/absent-browser","executablePath":"/tmp/valiris-instruments-9Z2OOr/absent-browser","ignoredLegacyAlias":true,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":null},"helperSha256":"fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5","cleanup":{"browser":"not-created","server":"closed","errors":[],"serverListening":false},"baseURL":"http://127.0.0.1:43145","failure":{"name":"Error","message":"browserType.launch: Failed to launch chromium because executable doesn't exist at /tmp/valiris-instruments-9Z2OOr/absent-browser","stage":"browser-launch"},"scope":"Observation did not start; no application scenario or assertion ran.","finishedAt":"2026-12-05T08:29:12.282Z"}
+browserType.launch: Failed to launch chromium because executable doesn't exist at /tmp/valiris-instruments-9Z2OOr/absent-browser
+    at observe (/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/scripts/browser.cjs:83:30)
+    at async /workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/cases/pulso/probe-motion-preference.cjs:8:3 {
+  log: [],
+  name: 'Error',
+  observation: {
+    schemaVersion: 1,
+    kind: 'local-browser-observation',
+    label: 'probe-motion-preference.cjs',
+    startedAt: '2026-12-05T08:29:12.265Z',
+    stage: 'browser-launch',
+    status: 'failed',
+    observationStarted: false,
+    root: '/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/cases/pulso',
+    runtime: {
+      node: 'v24.22.3',
+      playwright: '1.62.1',
+      launch: [Object],
+      browser: null
+    },
+    helperSha256: 'fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5',
+    cleanup: {
+      browser: 'not-created',
+      server: 'closed',
+      errors: [],
+      serverListening: false
+    },
+    baseURL: 'http://127.0.0.1:43145',
+    failure: {
+      name: 'Error',
+      message: "browserType.launch: Failed to launch chromium because executable doesn't exist at /tmp/valiris-instruments-9Z2OOr/absent-browser",
+      stage: 'browser-launch'
+    },
+    scope: 'Observation did not start; no application scenario or assertion ran.',
+    finishedAt: '2026-12-05T08:29:12.282Z'
+  }
+}

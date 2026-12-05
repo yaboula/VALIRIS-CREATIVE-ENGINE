@@ -1,0 +1,212 @@
+{
+  "finding": "MAT-02",
+  "dossier": "VALIRIS_M3_expediente.zip / VALIRIS_M3",
+  "originals_mutated": false,
+  "originals_read": [
+    {
+      "path": "scripts/observe_candidates.py",
+      "sha256": "0fd1cd2f68fc9139db37226d33147c4d9015ff4fb88a41fb027007dfbf36c6c3"
+    },
+    {
+      "path": "scripts/focused_followup.py",
+      "sha256": "950cd60aea2ccc79789055edb6ce0ddf945aaa4b05c5e153c4a66330f8798c48"
+    },
+    {
+      "path": "evidence/candidate-observation-01/results.json",
+      "sha256": "edc5af1c14ee075a47d63394b9c15097d7aeff533f203626816fd324ff7e9ae6"
+    },
+    {
+      "path": "evidence/focused-followup-02/results.json",
+      "sha256": "b617f5a7e03b3ebd76302c06ff62a3768619961652390c5aeed743795175d5e5"
+    },
+    {
+      "path": "reports/material-baseline-before-refinement.md",
+      "sha256": "05c31c48ae1d2d73b11b4b46099d2b5ee40dfe94df517a48ef9dfa50f42235d9"
+    },
+    {
+      "path": "reports/material-second-read.md",
+      "sha256": "67168073ec454b8d95e0c8b4fedec306cddb33cb3811cf6f53d6d092706b4e0c"
+    },
+    {
+      "path": "exercises/claros-refinement/evidence/DELIVERY.md",
+      "sha256": "25450070f61fdfba167231007105fd27a16a62b16055c716f8c343da9d044c0e"
+    },
+    {
+      "path": "deliverables/VALIRIS_M3_registro.json",
+      "sha256": "524981571d80581c735d16632e32f968c208430ea4f4c5e6e7f9e4c4fe19796a"
+    }
+  ],
+  "conditions": {
+    "viewport": {
+      "width": 320,
+      "height": 720
+    },
+    "deviceScaleFactor": 1,
+    "chromium": "158.0.8127.0",
+    "spacingCSS": "*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}",
+    "temporaryPerturbation": ".masthead{flex-wrap:wrap}"
+  },
+  "auditor_causal_episode": {
+    "id": "MAT-02-cause",
+    "confirmed": true,
+    "before": {
+      "viewport": 320,
+      "scrollWidth": 340,
+      "items": [
+        {
+          "selector": "masthead",
+          "x": 13.4375,
+          "right": 306.5625,
+          "width": 293.125,
+          "whiteSpace": "normal",
+          "gap": "20px",
+          "flexWrap": "nowrap"
+        },
+        {
+          "selector": "brand",
+          "x": 13.4375,
+          "right": 216.5625,
+          "width": 203.125,
+          "whiteSpace": "nowrap",
+          "gap": "normal",
+          "flexWrap": "nowrap"
+        },
+        {
+          "selector": "notebook-link",
+          "x": 236.5625,
+          "right": 339.890625,
+          "width": 103.328125,
+          "whiteSpace": "normal",
+          "gap": "8px",
+          "flexWrap": "nowrap"
+        },
+        {
+          "selector": "count",
+          "x": 315.890625,
+          "right": 339.890625,
+          "width": 24,
+          "whiteSpace": "normal",
+          "gap": "normal",
+          "flexWrap": "nowrap"
+        }
+      ]
+    },
+    "temporary_wrap": {
+      "viewport": 320,
+      "scrollWidth": 320,
+      "items": [
+        {
+          "selector": "masthead",
+          "x": 13.4375,
+          "right": 306.5625,
+          "width": 293.125,
+          "whiteSpace": "normal",
+          "gap": "20px",
+          "flexWrap": "wrap"
+        },
+        {
+          "selector": "brand",
+          "x": 13.4375,
+          "right": 216.5625,
+          "width": 203.125,
+          "whiteSpace": "nowrap",
+          "gap": "normal",
+          "flexWrap": "nowrap"
+        },
+        {
+          "selector": "notebook-link",
+          "x": 13.4375,
+          "right": 139.015625,
+          "width": 125.578125,
+          "whiteSpace": "normal",
+          "gap": "8px",
+          "flexWrap": "nowrap"
+        },
+        {
+          "selector": "count",
+          "x": 115.015625,
+          "right": 139.015625,
+          "width": 24,
+          "whiteSpace": "normal",
+          "gap": "normal",
+          "flexWrap": "nowrap"
+        }
+      ]
+    },
+    "restored": {
+      "viewport": 320,
+      "scrollWidth": 340,
+      "items": [
+        {
+          "selector": "masthead",
+          "x": 13.4375,
+          "right": 306.5625,
+          "width": 293.125,
+          "whiteSpace": "normal",
+          "gap": "20px",
+          "flexWrap": "nowrap"
+        },
+        {
+          "selector": "brand",
+          "x": 13.4375,
+          "right": 216.5625,
+          "width": 203.125,
+          "whiteSpace": "nowrap",
+          "gap": "normal",
+          "flexWrap": "nowrap"
+        },
+        {
+          "selector": "notebook-link",
+          "x": 236.5625,
+          "right": 339.890625,
+          "width": 103.328125,
+          "whiteSpace": "normal",
+          "gap": "8px",
+          "flexWrap": "nowrap"
+        },
+        {
+          "selector": "count",
+          "x": 315.890625,
+          "right": 339.890625,
+          "width": 24,
+          "whiteSpace": "normal",
+          "gap": "normal",
+          "flexWrap": "nowrap"
+        }
+      ]
+    },
+    "interpretation": "Intrinsic header contents plus single flex row cause overflow under text spacing. Wrapping is a discriminating perturbation, not an adopted redesign."
+  },
+  "rc1_source_identity": {
+    "index.html": {
+      "auditor": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb",
+      "local_rc1": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb"
+    },
+    "style.css": {
+      "auditor": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85",
+      "local_rc1": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85"
+    },
+    "app.js": {
+      "auditor": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d",
+      "local_rc1": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d"
+    }
+  },
+  "all_rc1_sources_match_auditor": true,
+  "prior_probe_limit": "Initial local probes used height 900 before dossier arrived; retained as preliminary. The matched before run uses 720, repeats causal perturbation and preserves exact source identity.",
+  "independent_exercises": "No source imported from exercises/claros-refinement or LINTERNA; their results and material judgments remain independent evidence.",
+  "pending_at_creation": "Final RC2 run after integration of MAT-01.",
+  "pending_at_creation_resolved_by": "run-after-2026-12-05T08-36-30.305Z/results.json",
+  "final_attribution": {
+    "final_source_sha256": {
+      "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+      "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+      "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+      "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+      "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484"
+    },
+    "conditions_match_auditor": true,
+    "assertions_passed": 53,
+    "assertions_total": 53,
+    "constructor_verification_not_independent_audit": true
+  }
+}

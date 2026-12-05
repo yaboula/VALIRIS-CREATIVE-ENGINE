@@ -1,0 +1,102 @@
+{
+  "finding": "MAT-01",
+  "review_kind": "Source-grounded knowledge/use distinction; construction-team analysis",
+  "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "conclusion": "Relevant knowledge exists. The defect is insufficient application to Claros persistence, identity/revision, promises and regression coverage. No redundant doctrinal instruction is added.",
+  "sources": {
+    "app": {
+      "path": "realization-engine/mission-02/cases/claros/app.js",
+      "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "sha256": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d",
+      "bytes": 26428
+    },
+    "runner": {
+      "path": "realization-engine/mission-02/evidence/claros/recovered-run/verify-recovered.cjs",
+      "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "sha256": "df27a297499a76a084a6df00fb342c8a42caf3393a028f3926a2d0973c982e9d",
+      "bytes": 25701
+    },
+    "engineering": {
+      "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/SKILL.md",
+      "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "sha256": "9a8f68f7972fd4ff197f5520a44db15f543405a075634702d128ac9bd0d27194",
+      "bytes": 17562
+    },
+    "continuity": {
+      "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/state-and-recovery.md",
+      "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "sha256": "5497154635df79b883c21be36cccef4019be953cdff8a1b5fe8d7e491ac4d357",
+      "bytes": 14593
+    },
+    "authoring": {
+      "path": "realization-engine/mission-02/evidence/authoring-engineering.md",
+      "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "sha256": "c7ac58049120f718ef9397d957956967a9b50db20f508b200e68671ad54e7e40",
+      "bytes": 14146
+    },
+    "interaction": {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+      "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "sha256": "0e44c16b06071441113abe71e9fc4a5e6e5d978156d85c53b77be6f83f5a7b22",
+      "bytes": 15795
+    },
+    "diagnosis": {
+      "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "sha256": "a157e288ad53f1567a253b03aef77db3c58b1b8429e5db83a071b87ea52cd188",
+      "bytes": 10676
+    }
+  },
+  "evidence": [
+    {
+      "source": "continuity",
+      "section": "Persistencia que admite fallos",
+      "observation": "Explicitly states localStorage has no compare-and-swap, storage event does not resolve conflicts, and a transactional authority or honest restriction is needed; names IndexedDB local transactions.",
+      "interpretation": "The local concurrency risk and an applicable mechanism were available in RC1."
+    },
+    {
+      "source": "engineering",
+      "section": "E1, E2, E3, E4",
+      "observation": "Distinguishes entity identity, base revision, operation scope, appendable incorporation, competing changes and whole-snapshot undo risk.",
+      "interpretation": "A local editor with several tabs can use the distinctions without remote collaboration infrastructure."
+    },
+    {
+      "source": "app",
+      "section": "freshState/readState/bootstrap/save/scheduleSave/setFilter/addReferences",
+      "observation": "Schema 2 has intention, notes, references, source condition and filter but no document revision; bootstrap loads one localStorage snapshot. save() setItem serializes all state; filter and reference additions call save.",
+      "interpretation": "Ordinary non-text actions from an obsolete page can overwrite writing outside their own semantic scope."
+    },
+    {
+      "source": "app",
+      "section": "save and save-status",
+      "observation": "A successful setItem leads to Guardado en este navegador; no revision reconciliation with other pages sustains that assertion afterwards.",
+      "interpretation": "The sign is tied to successful snapshot replacement, not preservation of current user writing in a concurrent origin."
+    },
+    {
+      "source": "runner",
+      "section": "observe/trackedContext/desktop/mobile/fixtures",
+      "observation": "Desktop uses one page, closes its context, then creates a distinct mobile context and separate contexts for invalid/unknown/quota cases. No two live pages in one context save divergent document snapshots.",
+      "interpretation": "The runner observes useful single-page recovery but does not exercise the causal multi-tab relationship."
+    },
+    {
+      "source": "authoring",
+      "section": "Ejemplos de ingeniería ejecutados / Límites relevantes para auditoría",
+      "observation": "Reduced continuity example tests localized undo and item-revision conflict. The report states that these tests do not verify server or application UI.",
+      "interpretation": "Testing the separate example does not prove that the corresponding mechanism reached Claros."
+    },
+    {
+      "source": "diagnosis",
+      "section": "Elegir evidencia por la afirmación / Reexaminar y terminar",
+      "observation": "Requires evidence specific to the claim and nearby relations at risk of regression.",
+      "interpretation": "Correction belongs in the persistence and its actual application scenarios, not another statement in the skill."
+    }
+  ],
+  "causal_limits": [
+    "No claim about hidden reasoning, intent or what a prior agent read internally.",
+    "No claim that 26 historical checks were false; their scope did not include competing same-origin pages.",
+    "Reading this review does not itself establish that the RC2 implementation passes the auditor episode."
+  ],
+  "action": "Preserve constitutions. Implement revisioned local persistence and recovery, then execute ordinary UI operations in concurrent pages, source-withdrawal/undo and adverse storage countercases.",
+  "audit_concordance": "audit-concordance.json",
+  "independent_corroboration": "M3 intellectual-heritage.md section 8 explicitly states that a reproduced multi-window failure represents insufficient application of constituted knowledge, not absence of that knowledge. Original MAT-01 in the registry reports the material episodes separately."
+}

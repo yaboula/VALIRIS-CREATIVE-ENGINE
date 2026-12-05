@@ -1,0 +1,52 @@
+{
+  "output": "/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/rc1-fixture/evidence/pulso/reconstruction-01/configured-before",
+  "revision": "reconstruction-01",
+  "startedAt": "2026-12-05T08:29:19.349Z",
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1100,
+      "viewport": 1440,
+      "document": 1440,
+      "total": "960",
+      "ready": "true"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "viewport": 390,
+      "document": 390,
+      "total": "960",
+      "ready": "true"
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "viewport": 320,
+      "document": 320,
+      "total": "960",
+      "ready": "true"
+    }
+  ],
+  "sourceHashes": {
+    "index.html": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+    "style.css": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+    "app.js": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+    "domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+    "initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019"
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "browser": "158.0.8127.0",
+    "playwright": "1.62.1",
+    "server": "Same Node process; ephemeral loopback port",
+    "launch": {
+      "executablePath": "/tmp/chromium",
+      "headless": true
+    }
+  },
+  "smoke": "Preview +12, adopt and undo passed through UI.",
+  "status": "passed",
+  "finishedAt": "2026-12-05T08:29:20.139Z"
+}

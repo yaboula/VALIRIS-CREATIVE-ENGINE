@@ -1,0 +1,68 @@
+{
+  "id": "MAT-02",
+  "auditor_nature": "deficiencia comprobada",
+  "auditor_severity": "media",
+  "auditor_blocking": true,
+  "object": "Cabecera de Claros candidata",
+  "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "status": "resolved_verified_on_final_sources",
+  "cause": "Una fila flex sin wrap reúne marca nowrap, contenido intrínseco, gap y enlace con contador; el espaciado ampliado supera el espacio disponible.",
+  "decision": "Retícula de tres pistas en ancho; marca en primera fila y nota más acceso en segunda hasta 42 rem. Nota visible, enlace de 44 px mínimo, contador centrado. Sin ocultación, recorte ni reducción del texto.",
+  "modified_sources": [
+    "cases/claros/style.css"
+  ],
+  "source_sha256_at_checkpoint": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+  "original_formulations_preserved": true,
+  "independent_variant_imported": false,
+  "audit_concordance": "audit-concordance.json",
+  "matched_before": "run-before-2026-12-05T08-30-25.724Z/results.json",
+  "preliminary_after": "run-after-2026-12-05T08-28-54.876Z/results.json",
+  "incomplete_integration_run": "run-after-2026-12-05T08-30-31.365Z/results.json",
+  "final_after": "run-after-2026-12-05T08-36-30.305Z/results.json",
+  "preliminary_assertions_passed": 42,
+  "expected_before_failures": [
+    "320-spacing header fits without overlap",
+    "essay focus ring visible within viewport"
+  ],
+  "final_run_pending": [],
+  "nonblocking_opportunities": "material-opportunities.md",
+  "limits": [
+    "Chromium headless y teclado automatizado",
+    "Sin teléfono físico, lector de pantalla ni otros motores",
+    "Sin conformidad WCAG integral ni eficacia comparativa",
+    "Las corridas anteriores se atribuyen exclusivamente a sus fuentes y condiciones"
+  ],
+  "final_lifecycle": "run-after-2026-12-05T08-36-30.305Z/lifecycle.json",
+  "final_assertions_passed": 53,
+  "final_assertions_total": 53,
+  "final_conditions": 14,
+  "final_source_sha256": {
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484"
+  },
+  "final_sources_unchanged_during_execution": true,
+  "final_sources_match_delivery_checkpoint": true,
+  "visual_review": "visual-review.json",
+  "intermediate_focus_observation": {
+    "result": "run-after-2026-12-05T08-36-02.124Z/results.json",
+    "classification": "transient_observation_during_native_smooth_scroll",
+    "detail": "Header and recovery content checks passed. The two recovery focus checks sampled before native scrolling delivered the focused controls. The final runner waits for their actual viewport visibility before measuring and capturing; no programmatic scrolling or application change was made for this adjustment.",
+    "preserved": true
+  },
+  "adjacent_recovery_countercase": {
+    "setup": "Two ordinary pages and real field input create conflicting long writings, including unbroken strings.",
+    "viewport": {
+      "width": 320,
+      "height": 720
+    },
+    "spacingCSS": "*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}",
+    "both_versions_complete": true,
+    "document_scroll_width": 320,
+    "horizontal_outside_elements": [],
+    "two_choices_reached_by_tab_with_visible_focus": true,
+    "scope": "Presentation, complete reading and keyboard access. Functional conflict selection is covered by MAT-01."
+  }
+}

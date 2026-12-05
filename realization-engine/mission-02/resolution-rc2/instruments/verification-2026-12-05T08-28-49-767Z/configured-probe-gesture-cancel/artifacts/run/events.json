@@ -1,0 +1,896 @@
+{
+  "revision": "0.1.0-rc.2",
+  "date": "2026-12-05T08:29:05.845Z",
+  "browser": "158.0.8127.0",
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/valiris-instruments-9Z2OOr/browser with spaces",
+      "executablePath": "/tmp/valiris-instruments-9Z2OOr/browser with spaces",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "method": "Playwright browser mouse down/move, real keyboard Escape and mouse release; browser-generated trusted events",
+  "appSha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+  "before": {
+    "adopted": {
+      "w3": 840,
+      "g2": 120
+    },
+    "preview": {
+      "ok": true,
+      "document": {
+        "w3": 840,
+        "g2": 132
+      },
+      "pending": true
+    },
+    "request": "972",
+    "keep": "w",
+    "revision": 0,
+    "historyLength": 0,
+    "storageBlocked": null,
+    "target": "encuentro",
+    "reduced": false,
+    "motionPreference": null,
+    "systemReduced": false,
+    "phase": 0,
+    "playing": false,
+    "poses": [
+      [
+        -26,
+        -25,
+        -18,
+        1
+      ],
+      [
+        0,
+        32,
+        15,
+        1
+      ],
+      [
+        26,
+        -25,
+        18,
+        1
+      ]
+    ],
+    "velocities": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "activePointer": null
+  },
+  "afterCancel": {
+    "adopted": {
+      "w3": 840,
+      "g2": 120
+    },
+    "preview": null,
+    "request": null,
+    "keep": "w",
+    "revision": 0,
+    "historyLength": 0,
+    "storageBlocked": null,
+    "target": "encuentro",
+    "reduced": false,
+    "motionPreference": null,
+    "systemReduced": false,
+    "phase": 0,
+    "playing": false,
+    "poses": [
+      [
+        -26,
+        -25,
+        -18,
+        1
+      ],
+      [
+        0,
+        32,
+        15,
+        1
+      ],
+      [
+        26,
+        -25,
+        18,
+        1
+      ]
+    ],
+    "velocities": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "activePointer": null
+  },
+  "afterUp": {
+    "adopted": {
+      "w3": 840,
+      "g2": 120
+    },
+    "preview": null,
+    "request": null,
+    "keep": "w",
+    "revision": 0,
+    "historyLength": 0,
+    "storageBlocked": null,
+    "target": "encuentro",
+    "reduced": false,
+    "motionPreference": null,
+    "systemReduced": false,
+    "phase": 0,
+    "playing": false,
+    "poses": [
+      [
+        -26,
+        -25,
+        -18,
+        1
+      ],
+      [
+        0,
+        32,
+        15,
+        1
+      ],
+      [
+        26,
+        -25,
+        18,
+        1
+      ]
+    ],
+    "velocities": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "activePointer": null
+  },
+  "events": [
+    {
+      "type": "pointerdown",
+      "stage": "capture",
+      "target": "",
+      "pointerId": 1,
+      "trusted": true,
+      "clientX": 1110.40625,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": {
+          "ok": true,
+          "document": {
+            "w3": 840,
+            "g2": 132
+          },
+          "pending": true
+        },
+        "request": "972",
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 0,
+        "playing": false,
+        "poses": [
+          [
+            -26,
+            -25,
+            -18,
+            1
+          ],
+          [
+            0,
+            32,
+            15,
+            1
+          ],
+          [
+            26,
+            -25,
+            18,
+            1
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      }
+    },
+    {
+      "type": "pointerdown",
+      "stage": "bubble",
+      "target": "",
+      "pointerId": 1,
+      "trusted": true,
+      "clientX": 1110.40625,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": {
+          "ok": true,
+          "document": {
+            "w3": 840,
+            "g2": 132
+          },
+          "pending": true
+        },
+        "request": "972",
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 0,
+        "playing": false,
+        "poses": [
+          [
+            -26,
+            -25,
+            -18,
+            1
+          ],
+          [
+            0,
+            32,
+            15,
+            1
+          ],
+          [
+            26,
+            -25,
+            18,
+            1
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": 1
+      }
+    },
+    {
+      "type": "keydown",
+      "stage": "capture",
+      "target": "total-handle",
+      "trusted": true,
+      "key": "Escape",
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": {
+          "ok": true,
+          "document": {
+            "w3": 840,
+            "g2": 204
+          },
+          "pending": true
+        },
+        "request": "1044",
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 0,
+        "playing": false,
+        "poses": [
+          [
+            -26,
+            -25,
+            -18,
+            1
+          ],
+          [
+            0,
+            32,
+            15,
+            1
+          ],
+          [
+            26,
+            -25,
+            18,
+            1
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": 1
+      }
+    },
+    {
+      "type": "keydown",
+      "stage": "bubble",
+      "target": "total-handle",
+      "trusted": true,
+      "key": "Escape",
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 0,
+        "playing": false,
+        "poses": [
+          [
+            -26,
+            -25,
+            -18,
+            1
+          ],
+          [
+            0,
+            32,
+            15,
+            1
+          ],
+          [
+            26,
+            -25,
+            18,
+            1
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      }
+    },
+    {
+      "type": "lostpointercapture",
+      "stage": "capture",
+      "target": "total-handle",
+      "pointerId": 1,
+      "trusted": true,
+      "clientX": 1170.40625,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 0,
+        "playing": false,
+        "poses": [
+          [
+            -26,
+            -25,
+            -18,
+            1
+          ],
+          [
+            0,
+            32,
+            15,
+            1
+          ],
+          [
+            26,
+            -25,
+            18,
+            1
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      }
+    },
+    {
+      "type": "lostpointercapture",
+      "stage": "bubble",
+      "target": "total-handle",
+      "pointerId": 1,
+      "trusted": true,
+      "clientX": 1170.40625,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 0,
+        "playing": false,
+        "poses": [
+          [
+            -26,
+            -25,
+            -18,
+            1
+          ],
+          [
+            0,
+            32,
+            15,
+            1
+          ],
+          [
+            26,
+            -25,
+            18,
+            1
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      }
+    },
+    {
+      "type": "pointerup",
+      "stage": "capture",
+      "target": "total-track",
+      "pointerId": 1,
+      "trusted": true,
+      "clientX": 1170.40625,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 0,
+        "playing": false,
+        "poses": [
+          [
+            -26,
+            -25,
+            -18,
+            1
+          ],
+          [
+            0,
+            32,
+            15,
+            1
+          ],
+          [
+            26,
+            -25,
+            18,
+            1
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      }
+    },
+    {
+      "type": "pointerup",
+      "stage": "bubble",
+      "target": "total-track",
+      "pointerId": 1,
+      "trusted": true,
+      "clientX": 1170.40625,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 0,
+        "playing": false,
+        "poses": [
+          [
+            -26,
+            -25,
+            -18,
+            1
+          ],
+          [
+            0,
+            32,
+            15,
+            1
+          ],
+          [
+            26,
+            -25,
+            18,
+            1
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      }
+    },
+    {
+      "type": "click",
+      "stage": "capture",
+      "target": "total-track",
+      "pointerId": 1,
+      "trusted": true,
+      "clientX": 1170,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 0,
+        "playing": false,
+        "poses": [
+          [
+            -26,
+            -25,
+            -18,
+            1
+          ],
+          [
+            0,
+            32,
+            15,
+            1
+          ],
+          [
+            26,
+            -25,
+            18,
+            1
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      }
+    },
+    {
+      "type": "click",
+      "stage": "bubble",
+      "target": "total-track",
+      "pointerId": 1,
+      "trusted": true,
+      "clientX": 1170,
+      "state": {
+        "adopted": {
+          "w3": 840,
+          "g2": 120
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 0,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 0,
+        "playing": false,
+        "poses": [
+          [
+            -26,
+            -25,
+            -18,
+            1
+          ],
+          [
+            0,
+            32,
+            15,
+            1
+          ],
+          [
+            26,
+            -25,
+            18,
+            1
+          ]
+        ],
+        "velocities": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "activePointer": null
+      }
+    }
+  ]
+}

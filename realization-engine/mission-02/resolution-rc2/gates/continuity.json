@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "command": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "adapters/examples/continuity.test.mjs"
+  ],
+  "exit_code": 0,
+  "node": "v24.22.3",
+  "observed_at_utc": "2026-12-05T08:43:33.650350+00:00",
+  "source_sha256": "8cc361ddedeaaa60816fca2fd273ba74777b2cafbd3d71d7157e70dd37c4e419",
+  "stdout": "continuity.tap",
+  "stdout_sha256": "88175dd2d52361e67d88d8fa2a5b77478308bf6b20608d0ed5eb369a8d8dbb15",
+  "summary": [
+    "# Subtest: guardar localmente permite recuperar identidad y selección",
+    "# Subtest: formato desconocido e inválido se conservan y no se vuelven ausencia",
+    "# Subtest: rechazar identidades duplicadas y selecciones huérfanas",
+    "# Subtest: fallo de almacenamiento conserva borrador sin declarar guardado",
+    "# Subtest: consulta antigua no reaparece aunque ignore cancelación",
+    "# Subtest: un resultado resuelto deja de ser vigente antes de una aplicación diferida",
+    "# Subtest: cancelación y error vigente no se confunden con resultado",
+    "# Subtest: un error conserva su generación y no desplaza una consulta posterior con igual entrada",
+    "# Subtest: cancelar invalida también un error ya resuelto antes de presentarlo",
+    "# Subtest: deshacer A conserva una modificación posterior de B",
+    "# Subtest: deshacer detecta cambio posterior del mismo objeto y recibo de otro documento",
+    "# Subtest: residual conserva término conocido y operación pendiente",
+    "# Subtest: una regla resuelta conserva contexto diferente de cada instancia",
+    "# Subtest: cálculo no convierte ausencia, negativos ni lenguaje no admitido en duración",
+    "# Subtest: regla nueva conserva excepción y detecta origen cambiado",
+    "# tests 15",
+    "# suites 0",
+    "# pass 15",
+    "# fail 0",
+    "# cancelled 0",
+    "# skipped 0",
+    "# todo 0",
+    "# duration_ms 154.416463"
+  ]
+}

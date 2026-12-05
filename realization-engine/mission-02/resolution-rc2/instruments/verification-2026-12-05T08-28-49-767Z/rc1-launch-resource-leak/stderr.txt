@@ -1,0 +1,4 @@
+Error: Isolated intentional launch rejection
+    at require.chromium.launch (/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/rc1-launch-rejection.cjs:4:136)
+    at /workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/resolution-rc2/instruments/verification-2026-12-05T08-28-49-767Z/rc1-fixture/cases/pulso/capture-reconstruction.cjs:30:34
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)

@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "kind": "rc2-recovery-ui",
+  "checks": [
+    {
+      "id": "RUI-01",
+      "name": "Legado ilegible y journal ilegible conservan simultáneamente sus accesos de descarga al abrir",
+      "result": "passed"
+    },
+    {
+      "id": "RUI-02",
+      "name": "Reintentar con journal todavía ilegible mantiene también el acceso al legado original",
+      "result": "passed"
+    },
+    {
+      "id": "RUI-03",
+      "name": "Reintento completado conserva acceso al legado ilegible que sigue archivado",
+      "result": "passed"
+    },
+    {
+      "id": "RUI-04",
+      "name": "Reintentar desde la interfaz confirma la escritura pendiente cuando cesa un fallo de transacción",
+      "result": "passed"
+    },
+    {
+      "id": "RUI-05",
+      "name": "Fallo de lectura de historial se explica y permite descargar escritura visible; un reintento reabre versiones",
+      "result": "passed"
+    }
+  ],
+  "errors": [],
+  "sourceHashes": {
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484"
+  },
+  "limits": [
+    "Chromium headless en un origen local, con fixtures ficticias y fallos inyectados explícitamente.",
+    "No equivale a lector de pantalla, dispositivo físico ni prueba de fallo del disco o del proceso del navegador."
+  ],
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/chromium",
+      "executablePath": "/tmp/chromium",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "sourceHashesAfter": {
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484"
+  },
+  "sourcesStable": true
+}

@@ -1,0 +1,15 @@
+{
+  "source_revision": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "source_sha256": "2de2a15549f772dad46208a6c9bd49819ed6bf3fa1ca7028bd110cb97868ff92",
+  "copy_sha256": "2de2a15549f772dad46208a6c9bd49819ed6bf3fa1ca7028bd110cb97868ff92",
+  "method": "Unchanged runner, dependency-injected launch rejection; not an observed browser crash. Audited process terminated after 3s when still live.",
+  "configured_environment": {
+    "BROWSER_EXECUTABLE": "/audit/configured/chromium"
+  },
+  "process_remained_alive_after_launch_failure": true,
+  "observed_seconds": 3.0186765079999986,
+  "returncode_after_watchdog": -15,
+  "stdout": "{\"kind\":\"audit-injected-browser-failure\",\"configuredBrowser\":\"/audit/configured/chromium\",\"actualLaunchOptions\":{\"executablePath\":\"/tmp/chromium\",\"headless\":true},\"activeServers\":[{\"address\":\"127.0.0.1\",\"family\":\"IPv4\",\"port\":37169}]}\n",
+  "stderr": "Error: AUDIT_INJECTED_LAUNCH_FAILURE\n    at Object.launch (/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/baseline/runner-failure-lab/inject-launch-failure.cjs:6:11)\n    at /workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/resolution-rc2/instruments/auditor-replay-01/baseline/runner-failure-lab/mission/cases/pulso/verify-reconstruction.cjs:31:34\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n",
+  "structured_result_exists": false
+}

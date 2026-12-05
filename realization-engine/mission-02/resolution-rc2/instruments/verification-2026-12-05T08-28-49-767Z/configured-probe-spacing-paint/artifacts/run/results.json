@@ -1,0 +1,405 @@
+{
+  "at": "2026-12-05T08:29:07.626Z",
+  "sourceHashes": {
+    "index.html": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+    "style.css": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+    "app.js": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+    "domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+    "initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019"
+  },
+  "browser": "158.0.8127.0",
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/valiris-instruments-9Z2OOr/browser with spaces",
+      "executablePath": "/tmp/valiris-instruments-9Z2OOr/browser with spaces",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "errors": [],
+  "captures": [
+    {
+      "name": "immediate",
+      "geometry": {
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "nodes": [
+          {
+            "selector": ".commit-row h3",
+            "text": "Relación adoptada · T 960 u",
+            "x": 16,
+            "y": 1496.25,
+            "width": 358,
+            "height": 21,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": ".commit-row p",
+            "text": "Modifica T sobre la composición. Previsualiza, adopta y deshaz cada operación como una unidad.",
+            "x": 16,
+            "y": 1524.25,
+            "width": 358,
+            "height": 33,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": "#cancel",
+            "text": "Cancelar",
+            "x": 16,
+            "y": 1579.25,
+            "width": 152.171875,
+            "height": 52,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "0.35",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": "#adopt",
+            "text": "Adoptar →",
+            "x": 176.171875,
+            "y": 1579.25,
+            "width": 197.828125,
+            "height": 52,
+            "visibility": "visible",
+            "display": "flex",
+            "opacity": "0.35",
+            "color": "rgb(238, 234, 226)"
+          },
+          {
+            "selector": ".score-heading h2",
+            "text": "MISMARELACIÓN.OTRO PULSO.",
+            "x": 16,
+            "y": 1716.75,
+            "width": 358,
+            "height": 276.0625,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": ".eyebrow",
+            "text": "02 / LA PARTITURA",
+            "x": 16,
+            "y": 1678.25,
+            "width": 358,
+            "height": 16.5,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": ".score-heading>p:last-child",
+            "text": "El tiempo actúa dentro de los módulos.Las medidas w, g y T permanecen.",
+            "x": 16,
+            "y": 2012.8125,
+            "width": 358,
+            "height": 36,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          }
+        ]
+      },
+      "darkPixelCounts": [
+        {
+          "selector": ".commit-row h3",
+          "darkPixels": 592
+        },
+        {
+          "selector": ".commit-row p",
+          "darkPixels": 614
+        },
+        {
+          "selector": "#cancel",
+          "darkPixels": 0
+        },
+        {
+          "selector": "#adopt",
+          "darkPixels": 0
+        },
+        {
+          "selector": ".score-heading h2",
+          "darkPixels": 9379
+        },
+        {
+          "selector": ".eyebrow",
+          "darkPixels": 142
+        },
+        {
+          "selector": ".score-heading>p:last-child",
+          "darkPixels": 618
+        }
+      ],
+      "sha256": "d7cb71db1f50ce0baa01384d1aa67d4b80474dffb4a3a04ee38f1b134bdb0ae7"
+    },
+    {
+      "name": "two-frames",
+      "geometry": {
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "nodes": [
+          {
+            "selector": ".commit-row h3",
+            "text": "Relación adoptada · T 960 u",
+            "x": 16,
+            "y": 1496.25,
+            "width": 358,
+            "height": 21,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": ".commit-row p",
+            "text": "Modifica T sobre la composición. Previsualiza, adopta y deshaz cada operación como una unidad.",
+            "x": 16,
+            "y": 1524.25,
+            "width": 358,
+            "height": 33,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": "#cancel",
+            "text": "Cancelar",
+            "x": 16,
+            "y": 1579.25,
+            "width": 152.171875,
+            "height": 52,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "0.35",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": "#adopt",
+            "text": "Adoptar →",
+            "x": 176.171875,
+            "y": 1579.25,
+            "width": 197.828125,
+            "height": 52,
+            "visibility": "visible",
+            "display": "flex",
+            "opacity": "0.35",
+            "color": "rgb(238, 234, 226)"
+          },
+          {
+            "selector": ".score-heading h2",
+            "text": "MISMARELACIÓN.OTRO PULSO.",
+            "x": 16,
+            "y": 1716.75,
+            "width": 358,
+            "height": 276.0625,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": ".eyebrow",
+            "text": "02 / LA PARTITURA",
+            "x": 16,
+            "y": 1678.25,
+            "width": 358,
+            "height": 16.5,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": ".score-heading>p:last-child",
+            "text": "El tiempo actúa dentro de los módulos.Las medidas w, g y T permanecen.",
+            "x": 16,
+            "y": 2012.8125,
+            "width": 358,
+            "height": 36,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          }
+        ]
+      },
+      "darkPixelCounts": [
+        {
+          "selector": ".commit-row h3",
+          "darkPixels": 592
+        },
+        {
+          "selector": ".commit-row p",
+          "darkPixels": 614
+        },
+        {
+          "selector": "#cancel",
+          "darkPixels": 0
+        },
+        {
+          "selector": "#adopt",
+          "darkPixels": 0
+        },
+        {
+          "selector": ".score-heading h2",
+          "darkPixels": 9379
+        },
+        {
+          "selector": ".eyebrow",
+          "darkPixels": 142
+        },
+        {
+          "selector": ".score-heading>p:last-child",
+          "darkPixels": 618
+        }
+      ],
+      "sha256": "3ce37549fbfbabdd78f1f6da37db5023deec42d2f537cdb0c81e66e5e0b77746"
+    },
+    {
+      "name": "after-150ms",
+      "geometry": {
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "nodes": [
+          {
+            "selector": ".commit-row h3",
+            "text": "Relación adoptada · T 960 u",
+            "x": 16,
+            "y": 1496.25,
+            "width": 358,
+            "height": 21,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": ".commit-row p",
+            "text": "Modifica T sobre la composición. Previsualiza, adopta y deshaz cada operación como una unidad.",
+            "x": 16,
+            "y": 1524.25,
+            "width": 358,
+            "height": 33,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": "#cancel",
+            "text": "Cancelar",
+            "x": 16,
+            "y": 1579.25,
+            "width": 152.171875,
+            "height": 52,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "0.35",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": "#adopt",
+            "text": "Adoptar →",
+            "x": 176.171875,
+            "y": 1579.25,
+            "width": 197.828125,
+            "height": 52,
+            "visibility": "visible",
+            "display": "flex",
+            "opacity": "0.35",
+            "color": "rgb(238, 234, 226)"
+          },
+          {
+            "selector": ".score-heading h2",
+            "text": "MISMARELACIÓN.OTRO PULSO.",
+            "x": 16,
+            "y": 1716.75,
+            "width": 358,
+            "height": 276.0625,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": ".eyebrow",
+            "text": "02 / LA PARTITURA",
+            "x": 16,
+            "y": 1678.25,
+            "width": 358,
+            "height": 16.5,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          },
+          {
+            "selector": ".score-heading>p:last-child",
+            "text": "El tiempo actúa dentro de los módulos.Las medidas w, g y T permanecen.",
+            "x": 16,
+            "y": 2012.8125,
+            "width": 358,
+            "height": 36,
+            "visibility": "visible",
+            "display": "block",
+            "opacity": "1",
+            "color": "rgb(32, 34, 31)"
+          }
+        ]
+      },
+      "darkPixelCounts": [
+        {
+          "selector": ".commit-row h3",
+          "darkPixels": 592
+        },
+        {
+          "selector": ".commit-row p",
+          "darkPixels": 614
+        },
+        {
+          "selector": "#cancel",
+          "darkPixels": 0
+        },
+        {
+          "selector": "#adopt",
+          "darkPixels": 0
+        },
+        {
+          "selector": ".score-heading h2",
+          "darkPixels": 9379
+        },
+        {
+          "selector": ".eyebrow",
+          "darkPixels": 142
+        },
+        {
+          "selector": ".score-heading>p:last-child",
+          "darkPixels": 618
+        }
+      ],
+      "sha256": "3ce37549fbfbabdd78f1f6da37db5023deec42d2f537cdb0c81e66e5e0b77746"
+    }
+  ],
+  "axeViolations": 0,
+  "status": "completed"
+}

@@ -1,0 +1,1510 @@
+{
+  "finding": "MAT-02",
+  "phase": "after",
+  "startedAt": "2026-12-05T08:30:31.366Z",
+  "auditedCommit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "auditEpisodeStatus": "Matched to original M3 scripts/observe_candidates.py and scripts/focused_followup.py: Chromium 158, 320×720, identical spacing values; before run also repeats the temporary wrap perturbation and its removal.",
+  "scope": "Rendered local Chromium header geometry, full text visibility, keyboard route, essay navigation and reference count. No screen-reader, device or universal accessibility claim.",
+  "sourceHashes": {
+    "app.js": "2be4fe497999e361c66580538993bc1ffd1b55364d06ba752f7acf01fa19d03b",
+    "index.html": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb",
+    "persistence.js": "5322e6c32b898681e24a14c48ad46fb7e8105011decf558e437a548f463c7b77",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484"
+  },
+  "runnerHash": "7e27d21e29fd621e73364dc7e2cecc2229dc6f6fc97673b2ff0a2295b90bd3dd",
+  "conditions": [
+    {
+      "label": "320-standard",
+      "spacingCSS": null,
+      "syntheticContent": null,
+      "measured": {
+        "viewport": {
+          "width": 320,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 320,
+          "scrollWidth": 320
+        },
+        "header": {
+          "clientWidth": 293,
+          "scrollWidth": 293,
+          "rect": {
+            "x": 13.4375,
+            "y": 0,
+            "width": 293.125,
+            "height": 136,
+            "right": 306.5625,
+            "bottom": 136
+          }
+        },
+        "elements": [
+          {
+            "selector": ".masthead",
+            "rect": {
+              "x": 13.4375,
+              "y": 0,
+              "width": 293.125,
+              "height": 136,
+              "right": 306.5625,
+              "bottom": 136
+            },
+            "text": "claros.MEMORIA DE LO QUE HACEMOS JUNTOSMi ensayo 0",
+            "display": "grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "16px",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": ".brand",
+            "rect": {
+              "x": 13.4375,
+              "y": 20,
+              "width": 135.4375,
+              "height": 39,
+              "right": 148.875,
+              "bottom": 59
+            },
+            "text": "claros.",
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "39px",
+            "lineHeight": "39px",
+            "letterSpacing": "-3px",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": ".brand-mark",
+            "rect": {
+              "x": 13.4375,
+              "y": 20,
+              "width": 31,
+              "height": 31,
+              "right": 44.4375,
+              "bottom": 51
+            },
+            "text": "",
+            "display": "inline-block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "31px",
+            "lineHeight": "31px",
+            "letterSpacing": "normal",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": ".brand-stop",
+            "rect": {
+              "x": 142.125,
+              "y": 18,
+              "width": 6.75,
+              "height": 43,
+              "right": 148.875,
+              "bottom": 61
+            },
+            "text": ".",
+            "display": "inline",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "39px",
+            "lineHeight": "39px",
+            "letterSpacing": "-3px",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": ".masthead-note",
+            "rect": {
+              "x": 13.4375,
+              "y": 78,
+              "width": 155.71875,
+              "height": 30,
+              "right": 169.15625,
+              "bottom": 108
+            },
+            "text": "MEMORIA DE LO QUE HACEMOS JUNTOS",
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "10px",
+            "lineHeight": "15px",
+            "letterSpacing": "1.3px",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": ".notebook-link",
+            "rect": {
+              "x": 195.859375,
+              "y": 71,
+              "width": 110.703125,
+              "height": 44,
+              "right": 306.5625,
+              "bottom": 115
+            },
+            "text": "Mi ensayo 0",
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "12px",
+            "lineHeight": "18px",
+            "letterSpacing": "normal",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": "#reference-count",
+            "rect": {
+              "x": 282.5625,
+              "y": 81,
+              "width": 24,
+              "height": 24,
+              "right": 306.5625,
+              "bottom": 105
+            },
+            "text": "0",
+            "display": "grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "11px",
+            "lineHeight": "22px",
+            "letterSpacing": "normal",
+            "wordSpacing": "0px"
+          }
+        ],
+        "textRects": [
+          {
+            "text": "claros",
+            "rects": [
+              {
+                "x": 54.4375,
+                "y": 18,
+                "right": 142.125,
+                "bottom": 61,
+                "width": 87.6875,
+                "height": 43
+              }
+            ]
+          },
+          {
+            "text": ".",
+            "rects": [
+              {
+                "x": 142.125,
+                "y": 18,
+                "right": 148.875,
+                "bottom": 61,
+                "width": 6.75,
+                "height": 43
+              }
+            ]
+          },
+          {
+            "text": "MEMORIA DE LO QUE HACEMOS JUNTOS",
+            "rects": [
+              {
+                "x": 13.4375,
+                "y": 80,
+                "right": 140.015625,
+                "bottom": 91,
+                "width": 126.578125,
+                "height": 11
+              },
+              {
+                "x": 13.4375,
+                "y": 95,
+                "right": 124.796875,
+                "bottom": 106,
+                "width": 111.359375,
+                "height": 11
+              }
+            ]
+          },
+          {
+            "text": "Mi ensayo",
+            "rects": [
+              {
+                "x": 195.859375,
+                "y": 86,
+                "right": 250.5625,
+                "bottom": 100,
+                "width": 54.703125,
+                "height": 14
+              }
+            ]
+          },
+          {
+            "text": "0",
+            "rects": [
+              {
+                "x": 291.5,
+                "y": 87,
+                "right": 297.625,
+                "bottom": 99,
+                "width": 6.125,
+                "height": 12
+              }
+            ]
+          }
+        ],
+        "outsideHeader": [],
+        "outsideText": [],
+        "overlappingGroups": []
+      },
+      "screenshot": "320-standard.png"
+    },
+    {
+      "label": "320-spacing",
+      "spacingCSS": "*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}",
+      "syntheticContent": null,
+      "measured": {
+        "viewport": {
+          "width": 320,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 320,
+          "scrollWidth": 320
+        },
+        "header": {
+          "clientWidth": 293,
+          "scrollWidth": 293,
+          "rect": {
+            "x": 13.4375,
+            "y": 0,
+            "width": 293.125,
+            "height": 161.5,
+            "right": 306.5625,
+            "bottom": 161.5
+          }
+        },
+        "elements": [
+          {
+            "selector": ".masthead",
+            "rect": {
+              "x": 13.4375,
+              "y": 0,
+              "width": 293.125,
+              "height": 161.5,
+              "right": 306.5625,
+              "bottom": 161.5
+            },
+            "text": "claros.MEMORIA DE LO QUE HACEMOS JUNTOSMi ensayo 0",
+            "display": "grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "16px",
+            "lineHeight": "24px",
+            "letterSpacing": "1.92px",
+            "wordSpacing": "2.56px"
+          },
+          {
+            "selector": ".brand",
+            "rect": {
+              "x": 13.4375,
+              "y": 20,
+              "width": 203.125,
+              "height": 58.5,
+              "right": 216.5625,
+              "bottom": 78.5
+            },
+            "text": "claros.",
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "39px",
+            "lineHeight": "58.5px",
+            "letterSpacing": "4.68px",
+            "wordSpacing": "6.24px"
+          },
+          {
+            "selector": ".brand-mark",
+            "rect": {
+              "x": 13.4375,
+              "y": 27,
+              "width": 31,
+              "height": 31,
+              "right": 44.4375,
+              "bottom": 58
+            },
+            "text": "",
+            "display": "inline-block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "31px",
+            "lineHeight": "46.5px",
+            "letterSpacing": "3.72px",
+            "wordSpacing": "4.96px"
+          },
+          {
+            "selector": ".brand-stop",
+            "rect": {
+              "x": 202.125,
+              "y": 27,
+              "width": 14.4375,
+              "height": 43,
+              "right": 216.5625,
+              "bottom": 70
+            },
+            "text": ".",
+            "display": "inline",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "39px",
+            "lineHeight": "58.5px",
+            "letterSpacing": "4.68px",
+            "wordSpacing": "6.24px"
+          },
+          {
+            "selector": ".masthead-note",
+            "rect": {
+              "x": 13.4375,
+              "y": 90.5,
+              "width": 147.546875,
+              "height": 30,
+              "right": 160.984375,
+              "bottom": 120.5
+            },
+            "text": "MEMORIA DE LO QUE HACEMOS JUNTOS",
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "10px",
+            "lineHeight": "15px",
+            "letterSpacing": "1.2px",
+            "wordSpacing": "1.6px"
+          },
+          {
+            "selector": ".notebook-link",
+            "rect": {
+              "x": 180.984375,
+              "y": 93.5,
+              "width": 125.578125,
+              "height": 44,
+              "right": 306.5625,
+              "bottom": 137.5
+            },
+            "text": "Mi ensayo 0",
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "12px",
+            "lineHeight": "18px",
+            "letterSpacing": "1.44px",
+            "wordSpacing": "1.92px"
+          },
+          {
+            "selector": "#reference-count",
+            "rect": {
+              "x": 282.5625,
+              "y": 103.5,
+              "width": 24,
+              "height": 24,
+              "right": 306.5625,
+              "bottom": 127.5
+            },
+            "text": "0",
+            "display": "grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "11px",
+            "lineHeight": "16.5px",
+            "letterSpacing": "1.32px",
+            "wordSpacing": "1.76px"
+          }
+        ],
+        "textRects": [
+          {
+            "text": "claros",
+            "rects": [
+              {
+                "x": 54.4375,
+                "y": 27,
+                "right": 202.125,
+                "bottom": 70,
+                "width": 147.6875,
+                "height": 43
+              }
+            ]
+          },
+          {
+            "text": ".",
+            "rects": [
+              {
+                "x": 202.125,
+                "y": 27,
+                "right": 216.5625,
+                "bottom": 70,
+                "width": 14.4375,
+                "height": 43
+              }
+            ]
+          },
+          {
+            "text": "MEMORIA DE LO QUE HACEMOS JUNTOS",
+            "rects": [
+              {
+                "x": 13.4375,
+                "y": 92.5,
+                "right": 143.109375,
+                "bottom": 103.5,
+                "width": 129.671875,
+                "height": 11
+              },
+              {
+                "x": 13.4375,
+                "y": 107.5,
+                "right": 125,
+                "bottom": 118.5,
+                "width": 111.5625,
+                "height": 11
+              }
+            ]
+          },
+          {
+            "text": "Mi ensayo",
+            "rects": [
+              {
+                "x": 180.984375,
+                "y": 108.5,
+                "right": 250.5625,
+                "bottom": 122.5,
+                "width": 69.578125,
+                "height": 14
+              }
+            ]
+          },
+          {
+            "text": "0",
+            "rects": [
+              {
+                "x": 290.828125,
+                "y": 109.25,
+                "right": 298.28125,
+                "bottom": 121.25,
+                "width": 7.453125,
+                "height": 12
+              }
+            ]
+          }
+        ],
+        "outsideHeader": [],
+        "outsideText": [],
+        "overlappingGroups": []
+      },
+      "screenshot": "320-spacing.png"
+    }
+  ],
+  "checks": [
+    {
+      "name": "320-standard header fits without overlap",
+      "passed": true,
+      "detail": {
+        "viewport": {
+          "width": 320,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 320,
+          "scrollWidth": 320
+        },
+        "header": {
+          "clientWidth": 293,
+          "scrollWidth": 293,
+          "rect": {
+            "x": 13.4375,
+            "y": 0,
+            "width": 293.125,
+            "height": 136,
+            "right": 306.5625,
+            "bottom": 136
+          }
+        },
+        "elements": [
+          {
+            "selector": ".masthead",
+            "rect": {
+              "x": 13.4375,
+              "y": 0,
+              "width": 293.125,
+              "height": 136,
+              "right": 306.5625,
+              "bottom": 136
+            },
+            "text": "claros.MEMORIA DE LO QUE HACEMOS JUNTOSMi ensayo 0",
+            "display": "grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "16px",
+            "lineHeight": "24px",
+            "letterSpacing": "normal",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": ".brand",
+            "rect": {
+              "x": 13.4375,
+              "y": 20,
+              "width": 135.4375,
+              "height": 39,
+              "right": 148.875,
+              "bottom": 59
+            },
+            "text": "claros.",
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "39px",
+            "lineHeight": "39px",
+            "letterSpacing": "-3px",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": ".brand-mark",
+            "rect": {
+              "x": 13.4375,
+              "y": 20,
+              "width": 31,
+              "height": 31,
+              "right": 44.4375,
+              "bottom": 51
+            },
+            "text": "",
+            "display": "inline-block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "31px",
+            "lineHeight": "31px",
+            "letterSpacing": "normal",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": ".brand-stop",
+            "rect": {
+              "x": 142.125,
+              "y": 18,
+              "width": 6.75,
+              "height": 43,
+              "right": 148.875,
+              "bottom": 61
+            },
+            "text": ".",
+            "display": "inline",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "39px",
+            "lineHeight": "39px",
+            "letterSpacing": "-3px",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": ".masthead-note",
+            "rect": {
+              "x": 13.4375,
+              "y": 78,
+              "width": 155.71875,
+              "height": 30,
+              "right": 169.15625,
+              "bottom": 108
+            },
+            "text": "MEMORIA DE LO QUE HACEMOS JUNTOS",
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "10px",
+            "lineHeight": "15px",
+            "letterSpacing": "1.3px",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": ".notebook-link",
+            "rect": {
+              "x": 195.859375,
+              "y": 71,
+              "width": 110.703125,
+              "height": 44,
+              "right": 306.5625,
+              "bottom": 115
+            },
+            "text": "Mi ensayo 0",
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "12px",
+            "lineHeight": "18px",
+            "letterSpacing": "normal",
+            "wordSpacing": "0px"
+          },
+          {
+            "selector": "#reference-count",
+            "rect": {
+              "x": 282.5625,
+              "y": 81,
+              "width": 24,
+              "height": 24,
+              "right": 306.5625,
+              "bottom": 105
+            },
+            "text": "0",
+            "display": "grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "11px",
+            "lineHeight": "22px",
+            "letterSpacing": "normal",
+            "wordSpacing": "0px"
+          }
+        ],
+        "textRects": [
+          {
+            "text": "claros",
+            "rects": [
+              {
+                "x": 54.4375,
+                "y": 18,
+                "right": 142.125,
+                "bottom": 61,
+                "width": 87.6875,
+                "height": 43
+              }
+            ]
+          },
+          {
+            "text": ".",
+            "rects": [
+              {
+                "x": 142.125,
+                "y": 18,
+                "right": 148.875,
+                "bottom": 61,
+                "width": 6.75,
+                "height": 43
+              }
+            ]
+          },
+          {
+            "text": "MEMORIA DE LO QUE HACEMOS JUNTOS",
+            "rects": [
+              {
+                "x": 13.4375,
+                "y": 80,
+                "right": 140.015625,
+                "bottom": 91,
+                "width": 126.578125,
+                "height": 11
+              },
+              {
+                "x": 13.4375,
+                "y": 95,
+                "right": 124.796875,
+                "bottom": 106,
+                "width": 111.359375,
+                "height": 11
+              }
+            ]
+          },
+          {
+            "text": "Mi ensayo",
+            "rects": [
+              {
+                "x": 195.859375,
+                "y": 86,
+                "right": 250.5625,
+                "bottom": 100,
+                "width": 54.703125,
+                "height": 14
+              }
+            ]
+          },
+          {
+            "text": "0",
+            "rects": [
+              {
+                "x": 291.5,
+                "y": 87,
+                "right": 297.625,
+                "bottom": 99,
+                "width": 6.125,
+                "height": 12
+              }
+            ]
+          }
+        ],
+        "outsideHeader": [],
+        "outsideText": [],
+        "overlappingGroups": []
+      }
+    },
+    {
+      "name": "320-standard all content remains visible",
+      "passed": true,
+      "detail": [
+        {
+          "selector": ".masthead",
+          "rect": {
+            "x": 13.4375,
+            "y": 0,
+            "width": 293.125,
+            "height": 136,
+            "right": 306.5625,
+            "bottom": 136
+          },
+          "text": "claros.MEMORIA DE LO QUE HACEMOS JUNTOSMi ensayo 0",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "letterSpacing": "normal",
+          "wordSpacing": "0px"
+        },
+        {
+          "selector": ".brand",
+          "rect": {
+            "x": 13.4375,
+            "y": 20,
+            "width": 135.4375,
+            "height": 39,
+            "right": 148.875,
+            "bottom": 59
+          },
+          "text": "claros.",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "39px",
+          "lineHeight": "39px",
+          "letterSpacing": "-3px",
+          "wordSpacing": "0px"
+        },
+        {
+          "selector": ".brand-mark",
+          "rect": {
+            "x": 13.4375,
+            "y": 20,
+            "width": 31,
+            "height": 31,
+            "right": 44.4375,
+            "bottom": 51
+          },
+          "text": "",
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "31px",
+          "lineHeight": "31px",
+          "letterSpacing": "normal",
+          "wordSpacing": "0px"
+        },
+        {
+          "selector": ".brand-stop",
+          "rect": {
+            "x": 142.125,
+            "y": 18,
+            "width": 6.75,
+            "height": 43,
+            "right": 148.875,
+            "bottom": 61
+          },
+          "text": ".",
+          "display": "inline",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "39px",
+          "lineHeight": "39px",
+          "letterSpacing": "-3px",
+          "wordSpacing": "0px"
+        },
+        {
+          "selector": ".masthead-note",
+          "rect": {
+            "x": 13.4375,
+            "y": 78,
+            "width": 155.71875,
+            "height": 30,
+            "right": 169.15625,
+            "bottom": 108
+          },
+          "text": "MEMORIA DE LO QUE HACEMOS JUNTOS",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "10px",
+          "lineHeight": "15px",
+          "letterSpacing": "1.3px",
+          "wordSpacing": "0px"
+        },
+        {
+          "selector": ".notebook-link",
+          "rect": {
+            "x": 195.859375,
+            "y": 71,
+            "width": 110.703125,
+            "height": 44,
+            "right": 306.5625,
+            "bottom": 115
+          },
+          "text": "Mi ensayo 0",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "12px",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "wordSpacing": "0px"
+        },
+        {
+          "selector": "#reference-count",
+          "rect": {
+            "x": 282.5625,
+            "y": 81,
+            "width": 24,
+            "height": 24,
+            "right": 306.5625,
+            "bottom": 105
+          },
+          "text": "0",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "11px",
+          "lineHeight": "22px",
+          "letterSpacing": "normal",
+          "wordSpacing": "0px"
+        }
+      ]
+    },
+    {
+      "name": "320-standard page has no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "clientWidth": 320,
+        "scrollWidth": 320
+      }
+    },
+    {
+      "name": "320-spacing header fits without overlap",
+      "passed": true,
+      "detail": {
+        "viewport": {
+          "width": 320,
+          "height": 720
+        },
+        "document": {
+          "clientWidth": 320,
+          "scrollWidth": 320
+        },
+        "header": {
+          "clientWidth": 293,
+          "scrollWidth": 293,
+          "rect": {
+            "x": 13.4375,
+            "y": 0,
+            "width": 293.125,
+            "height": 161.5,
+            "right": 306.5625,
+            "bottom": 161.5
+          }
+        },
+        "elements": [
+          {
+            "selector": ".masthead",
+            "rect": {
+              "x": 13.4375,
+              "y": 0,
+              "width": 293.125,
+              "height": 161.5,
+              "right": 306.5625,
+              "bottom": 161.5
+            },
+            "text": "claros.MEMORIA DE LO QUE HACEMOS JUNTOSMi ensayo 0",
+            "display": "grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "16px",
+            "lineHeight": "24px",
+            "letterSpacing": "1.92px",
+            "wordSpacing": "2.56px"
+          },
+          {
+            "selector": ".brand",
+            "rect": {
+              "x": 13.4375,
+              "y": 20,
+              "width": 203.125,
+              "height": 58.5,
+              "right": 216.5625,
+              "bottom": 78.5
+            },
+            "text": "claros.",
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "39px",
+            "lineHeight": "58.5px",
+            "letterSpacing": "4.68px",
+            "wordSpacing": "6.24px"
+          },
+          {
+            "selector": ".brand-mark",
+            "rect": {
+              "x": 13.4375,
+              "y": 27,
+              "width": 31,
+              "height": 31,
+              "right": 44.4375,
+              "bottom": 58
+            },
+            "text": "",
+            "display": "inline-block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "31px",
+            "lineHeight": "46.5px",
+            "letterSpacing": "3.72px",
+            "wordSpacing": "4.96px"
+          },
+          {
+            "selector": ".brand-stop",
+            "rect": {
+              "x": 202.125,
+              "y": 27,
+              "width": 14.4375,
+              "height": 43,
+              "right": 216.5625,
+              "bottom": 70
+            },
+            "text": ".",
+            "display": "inline",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "39px",
+            "lineHeight": "58.5px",
+            "letterSpacing": "4.68px",
+            "wordSpacing": "6.24px"
+          },
+          {
+            "selector": ".masthead-note",
+            "rect": {
+              "x": 13.4375,
+              "y": 90.5,
+              "width": 147.546875,
+              "height": 30,
+              "right": 160.984375,
+              "bottom": 120.5
+            },
+            "text": "MEMORIA DE LO QUE HACEMOS JUNTOS",
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "10px",
+            "lineHeight": "15px",
+            "letterSpacing": "1.2px",
+            "wordSpacing": "1.6px"
+          },
+          {
+            "selector": ".notebook-link",
+            "rect": {
+              "x": 180.984375,
+              "y": 93.5,
+              "width": 125.578125,
+              "height": 44,
+              "right": 306.5625,
+              "bottom": 137.5
+            },
+            "text": "Mi ensayo 0",
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "12px",
+            "lineHeight": "18px",
+            "letterSpacing": "1.44px",
+            "wordSpacing": "1.92px"
+          },
+          {
+            "selector": "#reference-count",
+            "rect": {
+              "x": 282.5625,
+              "y": 103.5,
+              "width": 24,
+              "height": 24,
+              "right": 306.5625,
+              "bottom": 127.5
+            },
+            "text": "0",
+            "display": "grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflowX": "visible",
+            "textOverflow": "clip",
+            "fontSize": "11px",
+            "lineHeight": "16.5px",
+            "letterSpacing": "1.32px",
+            "wordSpacing": "1.76px"
+          }
+        ],
+        "textRects": [
+          {
+            "text": "claros",
+            "rects": [
+              {
+                "x": 54.4375,
+                "y": 27,
+                "right": 202.125,
+                "bottom": 70,
+                "width": 147.6875,
+                "height": 43
+              }
+            ]
+          },
+          {
+            "text": ".",
+            "rects": [
+              {
+                "x": 202.125,
+                "y": 27,
+                "right": 216.5625,
+                "bottom": 70,
+                "width": 14.4375,
+                "height": 43
+              }
+            ]
+          },
+          {
+            "text": "MEMORIA DE LO QUE HACEMOS JUNTOS",
+            "rects": [
+              {
+                "x": 13.4375,
+                "y": 92.5,
+                "right": 143.109375,
+                "bottom": 103.5,
+                "width": 129.671875,
+                "height": 11
+              },
+              {
+                "x": 13.4375,
+                "y": 107.5,
+                "right": 125,
+                "bottom": 118.5,
+                "width": 111.5625,
+                "height": 11
+              }
+            ]
+          },
+          {
+            "text": "Mi ensayo",
+            "rects": [
+              {
+                "x": 180.984375,
+                "y": 108.5,
+                "right": 250.5625,
+                "bottom": 122.5,
+                "width": 69.578125,
+                "height": 14
+              }
+            ]
+          },
+          {
+            "text": "0",
+            "rects": [
+              {
+                "x": 290.828125,
+                "y": 109.25,
+                "right": 298.28125,
+                "bottom": 121.25,
+                "width": 7.453125,
+                "height": 12
+              }
+            ]
+          }
+        ],
+        "outsideHeader": [],
+        "outsideText": [],
+        "overlappingGroups": []
+      }
+    },
+    {
+      "name": "320-spacing all content remains visible",
+      "passed": true,
+      "detail": [
+        {
+          "selector": ".masthead",
+          "rect": {
+            "x": 13.4375,
+            "y": 0,
+            "width": 293.125,
+            "height": 161.5,
+            "right": 306.5625,
+            "bottom": 161.5
+          },
+          "text": "claros.MEMORIA DE LO QUE HACEMOS JUNTOSMi ensayo 0",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "letterSpacing": "1.92px",
+          "wordSpacing": "2.56px"
+        },
+        {
+          "selector": ".brand",
+          "rect": {
+            "x": 13.4375,
+            "y": 20,
+            "width": 203.125,
+            "height": 58.5,
+            "right": 216.5625,
+            "bottom": 78.5
+          },
+          "text": "claros.",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "39px",
+          "lineHeight": "58.5px",
+          "letterSpacing": "4.68px",
+          "wordSpacing": "6.24px"
+        },
+        {
+          "selector": ".brand-mark",
+          "rect": {
+            "x": 13.4375,
+            "y": 27,
+            "width": 31,
+            "height": 31,
+            "right": 44.4375,
+            "bottom": 58
+          },
+          "text": "",
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "31px",
+          "lineHeight": "46.5px",
+          "letterSpacing": "3.72px",
+          "wordSpacing": "4.96px"
+        },
+        {
+          "selector": ".brand-stop",
+          "rect": {
+            "x": 202.125,
+            "y": 27,
+            "width": 14.4375,
+            "height": 43,
+            "right": 216.5625,
+            "bottom": 70
+          },
+          "text": ".",
+          "display": "inline",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "39px",
+          "lineHeight": "58.5px",
+          "letterSpacing": "4.68px",
+          "wordSpacing": "6.24px"
+        },
+        {
+          "selector": ".masthead-note",
+          "rect": {
+            "x": 13.4375,
+            "y": 90.5,
+            "width": 147.546875,
+            "height": 30,
+            "right": 160.984375,
+            "bottom": 120.5
+          },
+          "text": "MEMORIA DE LO QUE HACEMOS JUNTOS",
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "10px",
+          "lineHeight": "15px",
+          "letterSpacing": "1.2px",
+          "wordSpacing": "1.6px"
+        },
+        {
+          "selector": ".notebook-link",
+          "rect": {
+            "x": 180.984375,
+            "y": 93.5,
+            "width": 125.578125,
+            "height": 44,
+            "right": 306.5625,
+            "bottom": 137.5
+          },
+          "text": "Mi ensayo 0",
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "12px",
+          "lineHeight": "18px",
+          "letterSpacing": "1.44px",
+          "wordSpacing": "1.92px"
+        },
+        {
+          "selector": "#reference-count",
+          "rect": {
+            "x": 282.5625,
+            "y": 103.5,
+            "width": 24,
+            "height": 24,
+            "right": 306.5625,
+            "bottom": 127.5
+          },
+          "text": "0",
+          "display": "grid",
+          "visibility": "visible",
+          "opacity": "1",
+          "overflowX": "visible",
+          "textOverflow": "clip",
+          "fontSize": "11px",
+          "lineHeight": "16.5px",
+          "letterSpacing": "1.32px",
+          "wordSpacing": "1.76px"
+        }
+      ]
+    },
+    {
+      "name": "320-spacing page has no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "clientWidth": 320,
+        "scrollWidth": 320
+      }
+    },
+    {
+      "name": "keyboard order is skip, identity, essay",
+      "passed": true,
+      "detail": [
+        {
+          "className": "skip",
+          "text": "Ir a los trabajos",
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineOffset": "5px",
+          "rect": {
+            "x": 20,
+            "y": 12,
+            "right": 201.703125,
+            "bottom": 68
+          }
+        },
+        {
+          "className": "brand",
+          "text": "claros.",
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineOffset": "5px",
+          "rect": {
+            "x": 13.4375,
+            "y": 20,
+            "right": 216.5625,
+            "bottom": 78.5
+          }
+        },
+        {
+          "className": "notebook-link",
+          "text": "Mi ensayo 0",
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineOffset": "5px",
+          "rect": {
+            "x": 180.984375,
+            "y": 93.5,
+            "right": 306.5625,
+            "bottom": 137.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "essay focus ring visible within viewport",
+      "passed": true,
+      "detail": {
+        "className": "notebook-link",
+        "text": "Mi ensayo 0",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineOffset": "5px",
+        "rect": {
+          "x": 180.984375,
+          "y": 93.5,
+          "right": 306.5625,
+          "bottom": 137.5
+        }
+      }
+    },
+    {
+      "name": "essay link reaches the real essay section",
+      "passed": true,
+      "detail": {
+        "hash": "#ensayo",
+        "rect": {
+          "x": 13.4375,
+          "y": 656.5,
+          "width": 293.125,
+          "height": 1222,
+          "top": 656.5,
+          "right": 306.5625,
+          "bottom": 1878.5,
+          "left": 13.4375
+        }
+      }
+    }
+  ],
+  "errors": [
+    {
+      "case": "320-standard",
+      "message": "ClarosStore is not defined"
+    },
+    {
+      "case": "320-spacing",
+      "message": "ClarosStore is not defined"
+    }
+  ],
+  "runtime": {
+    "browser": "158.0.8127.0",
+    "playwright": "1.62.1",
+    "node": "v24.22.3",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/chromium",
+      "executablePath": "/tmp/chromium",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    }
+  },
+  "keyboard": {
+    "route": [
+      {
+        "className": "skip",
+        "text": "Ir a los trabajos",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineOffset": "5px",
+        "rect": {
+          "x": 20,
+          "y": 12,
+          "right": 201.703125,
+          "bottom": 68
+        }
+      },
+      {
+        "className": "brand",
+        "text": "claros.",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineOffset": "5px",
+        "rect": {
+          "x": 13.4375,
+          "y": 20,
+          "right": 216.5625,
+          "bottom": 78.5
+        }
+      },
+      {
+        "className": "notebook-link",
+        "text": "Mi ensayo 0",
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "outlineOffset": "5px",
+        "rect": {
+          "x": 180.984375,
+          "y": 93.5,
+          "right": 306.5625,
+          "bottom": 137.5
+        }
+      }
+    ]
+  },
+  "status": "execution_failed",
+  "failure": {
+    "name": "TimeoutError",
+    "message": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#add-reference')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"add-reference\" class=\"ink-button\">Llevar a mi ensayo</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    58 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+    "stack": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#add-reference')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"add-reference\" class=\"ink-button\">Llevar a mi ensayo</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    58 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at /workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/resolution-rc2/header/verify-header.cjs:116:48\n    at async observe (/workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/scripts/browser.cjs:88:13)\n    at async /workspace/scratch/2d22d739a845/valiris-engine/realization-engine/mission-02/resolution-rc2/header/verify-header.cjs:55:3"
+  },
+  "finishedAt": "2026-12-05T08:31:04.669Z"
+}

@@ -1,0 +1,70 @@
+{
+  "format": "valiris-archive-parts-v1",
+  "output": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip",
+  "bytes": 76388204,
+  "sha256": "cd1a7561f9cb10d63f282d1106c57ec3590ce2af231b03c54ebe937dda5e443d",
+  "parts": [
+    {
+      "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-01",
+      "bytes": 8388608,
+      "sha256": "b23c14a21e71e9186f58e2349c698e897d71b8ba3c00eb766063c7ae46096419"
+    },
+    {
+      "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-02",
+      "bytes": 8388608,
+      "sha256": "252a5b0d34e144713d861b135014c9d83584f04e313e42117d0638ce4f51a1fc"
+    },
+    {
+      "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-03",
+      "bytes": 8388608,
+      "sha256": "671ae8a5ee2d000783dd3350428b113dc0aec8d6c9b24674f6146255a47eff79"
+    },
+    {
+      "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-04",
+      "bytes": 8388608,
+      "sha256": "bb79f6d55a479447fc13c25d1bd2c1f11730350498d52b89a094091374eb5cec"
+    },
+    {
+      "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-05",
+      "bytes": 8388608,
+      "sha256": "b286b41a4967df379e75b6908d2bc4b7b34ff20f80fe6c6a2f4333a43e6785e4"
+    },
+    {
+      "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-06",
+      "bytes": 8388608,
+      "sha256": "2de3753b8a93bd80e3bf1936846210c1aece525138b6ce4c6df437e66fef2b83"
+    },
+    {
+      "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-07",
+      "bytes": 8388608,
+      "sha256": "242f71117bee4e48681578574785992d21366355c221f5f8f619c5b194e7a57c"
+    },
+    {
+      "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-08",
+      "bytes": 8388608,
+      "sha256": "9f1fe59ee5d5f91eb4a6341ca4000d919403e43f8fe73bf096cc3c59b9099e8a"
+    },
+    {
+      "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-09",
+      "bytes": 8388608,
+      "sha256": "a9f3daac9c07c881f7dcec7005a17ee01a04678ed2fe417b51f0a22ef916d5b7"
+    },
+    {
+      "path": "resolution-rc2/audit-original/VALIRIS_M3_expediente.zip.part-10",
+      "bytes": 890732,
+      "sha256": "7e0f02302e2ad2869d79546e5918a431d4434f549a652acb7af7d467b71df29e"
+    }
+  ],
+  "provenance": {
+    "kind": "lossless-split-of-owner-supplied-independent-audit",
+    "original_unchanged": true,
+    "uploaded_name": "VALIRIS_M3_expediente.zip",
+    "audit_candidate_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+    "independent_exercises": [
+      "VALIRIS_M3/exercises/linterna/",
+      "VALIRIS_M3/exercises/claros-refinement/"
+    ],
+    "exercises_incorporated_in_candidate": false
+  },
+  "materialize": "python3 scripts/materialize_archive.py resolution-rc2/audit-original/manifest.json"
+}

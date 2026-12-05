@@ -1,0 +1,198 @@
+{
+  "status": "MATCHED",
+  "review_kind": "Focused corroboration of independent M3 source records against original RC1 sources and RC2 route correction",
+  "candidate_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "sources": [
+    {
+      "audit_path": "reports/intellectual-heritage.md",
+      "sha256": "aab039fbf3c519a68e198a0e5a067f1c8566bc5bc0ea7acd4a8613f502177913",
+      "bytes": 149294
+    },
+    {
+      "audit_path": "reports/intellectual-heritage.json",
+      "sha256": "16951d844485a51c3aaba5555ad19b82912c641204ec3b0b7dfb6bcc44d0f604",
+      "bytes": 166444
+    },
+    {
+      "audit_path": "reports/VALIRIS_M3_informe.md",
+      "sha256": "62f6308a965ea4c787ca31ad0d6cf9fcf878e731b225edf5d8835e4da14a30c4",
+      "bytes": 229589
+    },
+    {
+      "audit_path": "deliverables/VALIRIS_M3_registro.json",
+      "sha256": "524981571d80581c735d16632e32f968c208430ea4f4c5e6e7f9e4c4fe19796a",
+      "bytes": 458703
+    }
+  ],
+  "IH-02": {
+    "original_record": {
+      "id": "IH-02",
+      "title": "Dos rutas de recuperación no señalan el desarrollo aplicado más pertinente",
+      "kind": "confirmed_deficiency",
+      "severity": "low",
+      "blocking": false,
+      "observed": "RE-O07 en HI:41 y HJ:272–283 omite IO:155–163, donde se desarrolla oportunidad/memoria/recomposición. Sus destinos no tienen ese desarrollo específico. M06 dirige su único próximo a tipografía; microcopy vive en I/IA. El JSON M06 sí incluye I.",
+      "implication": "Puede provocar lectura adicional improductiva. No es pérdida intelectual: ruta general de interacción sí llega a IO.",
+      "action": "Añadir IO para O07 y dirigir microcopy a I/IA o M102. Comprobar correspondencia semántica, no sólo enlace resoluble.",
+      "evidence": [
+        {
+          "path": "realization-engine/mission-02/shared/heritage-index.md",
+          "start_line": 27,
+          "end_line": 27,
+          "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+        },
+        {
+          "path": "realization-engine/mission-02/shared/heritage-index.md",
+          "start_line": 41,
+          "end_line": 41,
+          "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+        },
+        {
+          "path": "realization-engine/mission-02/evidence/heritage-correspondence.json",
+          "start_line": 74,
+          "end_line": 85,
+          "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+        },
+        {
+          "path": "realization-engine/mission-02/evidence/heritage-correspondence.json",
+          "start_line": 272,
+          "end_line": 283,
+          "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+          "start_line": 155,
+          "end_line": 163,
+          "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+          "start_line": 72,
+          "end_line": 76,
+          "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md",
+          "start_line": 100,
+          "end_line": 118,
+          "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+        }
+      ],
+      "evidence_specs": "HI:27,HI:41,HJ:74-85,HJ:272-283,IO:155-163,I:72-76,IA:100-118"
+    },
+    "registry_origin_equals_report_record": true,
+    "registry_explanation_matches": true,
+    "constructor_resolution_matches_auditor_scope": true,
+    "resolution": "RE-O07 now reaches IO opportunity/memory/recomposition directly; RE-M06 exposes IA operative writing and M102 microcopy while retaining typography. No original formulation changed."
+  },
+  "MAT-01": {
+    "original_record": {
+      "id": "MAT-01",
+      "title": "Claros sobrescribe escritura guardada desde una pestaña obsoleta",
+      "nature": "deficiencia comprobada",
+      "severity": "alta",
+      "object": "Claros candidata; heredada por ejercicio B",
+      "blocking": true,
+      "locations": [
+        {
+          "path": "realization-engine/mission-02/cases/claros/app.js",
+          "start_line": 104,
+          "end_line": 126,
+          "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+        },
+        {
+          "path": "realization-engine/mission-02/cases/claros/app.js",
+          "start_line": 198,
+          "end_line": 200,
+          "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+        }
+      ],
+      "evidence": [
+        "evidence/candidate-observation-01/results.json",
+        "evidence/focused-followup-02/results.json",
+        "evidence/claros-refinement-independent-01/results.json"
+      ],
+      "explanation": "save serializa todo state. La segunda pestaña conserva notas anteriores y las vuelve a escribir al filtrar o adoptar otra referencia. La primera aún anuncia guardado hasta recargar.",
+      "consequence": "Pérdida de trabajo propio confirmado por la interfaz; bloquea aceptar Claros como muestra fiable de persistencia. No demuestra ausencia del conocimiento de continuidad en la colección.",
+      "scope": "Claros candidata; heredada por ejercicio B",
+      "reproducibility": "Dos episodios ordinarios distintos en candidata, repetido en B. No inyección de fallo de storage.",
+      "resolution": "Conservar trabajo/revisión ante escritura obsoleta, resolver o presentar conflicto y ofrecer recuperación. Reproducir filtro y adopción desde una segunda pestaña, sin pérdida ni mensaje falso. No se prescribe una falsa transacción localStorage."
+    },
+    "intellectual_report_location": "reports/intellectual-heritage.md, section 8, paragraph at line 347",
+    "agreement": "The auditor explicitly identifies inadequate application of already-constituted concurrency knowledge, with GS:97 and Claros full-state writes as source evidence. This corroborates the construction-team source analysis.",
+    "runtime_attribution": "The record reports two ordinary episodes on RC1 and a repetition on independent exercise B. Those are auditor observations, not executions by this knowledge reviewer; RC2 executions must be recorded separately."
+  },
+  "source_locations_verified": [
+    {
+      "path": "realization-engine/mission-02/shared/heritage-index.md",
+      "start_line": 27,
+      "end_line": 27,
+      "commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "source_sha256": "636e101f473c09d6ea85674f5b1478e20bec4f16205a7d297373747a8c7181b1",
+      "passage_sha256": "2f62aaf533d5a83de08adac2812929177a86d97d84476f37d7de1d88b95fbc66",
+      "passage": "| [RE-M06 · La escritura materializa acción, voz y condición de conocimiento](../../../research/piece-08/consolidated/realization/01-material-form-and-identity.md#re-m06) | Escribir etiquetas y mensajes desde efecto y autoridad reales, manteniendo voz y condición de conocimiento. | [Oficio aplicado](../skills/valiris-realizacion-visual/references/composition-and-type.md) |"
+    },
+    {
+      "path": "realization-engine/mission-02/shared/heritage-index.md",
+      "start_line": 41,
+      "end_line": 41,
+      "commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "source_sha256": "636e101f473c09d6ea85674f5b1478e20bec4f16205a7d297373747a8c7181b1",
+      "passage_sha256": "1c1ceceb9329b1faaf3d0404cb93fc3a005627537703214a552aa263906a2468",
+      "passage": "| [RE-O07 · Oportunidades y memoria se realizan conservando sus causas, no fabricando actividad continua](../../../research/piece-08/consolidated/realization/03-operations-state-and-continuity.md#re-o07) | Derivar oportunidades de hechos y alcance de memoria; distinguir ausencia, desconocido y actividad real sin fabricar continuidad. | [Oficio aplicado](../skills/valiris-ingenieria-realizacion/references/state-and-recovery.md) |"
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/heritage-correspondence.json",
+      "start_line": 74,
+      "end_line": 85,
+      "commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "source_sha256": "105618a00f9d8c663364b8b61e8e15230233e054ab6a43c833ed8e0cb622d4f9",
+      "passage_sha256": "e195a6bc168bf21aa9f59a94f804873875faa51115228a88b4dbcf977fa6ed80",
+      "passage": "      \"id\": \"RE-M06\",\n      \"title\": \"La escritura materializa acción, voz y condición de conocimiento\",\n      \"source_path\": \"research/piece-08/consolidated/realization/01-material-form-and-identity.md\",\n      \"source_blob_sha\": \"78cd79db0345a410fc887040cae0329f2b1a6ee6\",\n      \"canonical_commit\": \"71834e4b155cb9f1bed11a95738e2a6b25c3ee2c\",\n      \"constitutive_resources\": [\n        \"skills/valiris-interaccion-acceso/SKILL.md\",\n        \"skills/valiris-realizacion-visual/references/composition-and-type.md\"\n      ],\n      \"material_decision\": \"Escribir etiquetas y mensajes desde efecto y autoridad reales, manteniendo voz y condición de conocimiento.\",\n      \"historical_limit\": \"No atribuir investigación, éxito o recepción sin hechos; apertura artística no justifica opacidad sobre guardar o publicar.\",\n      \"evidence_status\": \"Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised.\""
+    },
+    {
+      "path": "realization-engine/mission-02/evidence/heritage-correspondence.json",
+      "start_line": 272,
+      "end_line": 283,
+      "commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "source_sha256": "105618a00f9d8c663364b8b61e8e15230233e054ab6a43c833ed8e0cb622d4f9",
+      "passage_sha256": "d6d64b40104d3330c923db5585e0c36b3edfb8315802f4e883e3eeabfdc48fc9",
+      "passage": "      \"id\": \"RE-O07\",\n      \"title\": \"Oportunidades y memoria se realizan conservando sus causas, no fabricando actividad continua\",\n      \"source_path\": \"research/piece-08/consolidated/realization/03-operations-state-and-continuity.md\",\n      \"source_blob_sha\": \"6225d40b5f551880de7cdabefd8f3f0c3075f687\",\n      \"canonical_commit\": \"71834e4b155cb9f1bed11a95738e2a6b25c3ee2c\",\n      \"constitutive_resources\": [\n        \"skills/valiris-interaccion-acceso/SKILL.md\",\n        \"skills/valiris-ingenieria-realizacion/references/state-and-recovery.md\"\n      ],\n      \"material_decision\": \"Derivar oportunidades de hechos y alcance de memoria; distinguir ausencia, desconocido y actividad real sin fabricar continuidad.\",\n      \"historical_limit\": \"Visitas no prueban comprensión; actividad de relleno no aporta valor ni toda rama convergente transmite la misma evidencia.\",\n      \"evidence_status\": \"Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised.\""
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "start_line": 155,
+      "end_line": 163,
+      "commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "source_sha256": "5481b9c1781072460bdf1105ae5517df30f078a43de838c025dd5a9791b9bb1a",
+      "passage_sha256": "5ed117eaa6483b6b6f7a5e8416fe6516cdbd7b731810a5ca70c88f5bd252774f",
+      "passage": "## Oportunidades, memoria y recomposición\n\nUna oportunidad puede estar disponible sin estar sugerida ni elegida. Separar esas condiciones en datos y señales. Dos oportunidades válidas aisladamente pueden consumir el mismo recurso; verificar en el compromiso que las condiciones siguen vigentes. No deducir comprensión o consentimiento de tiempo de permanencia, apertura o clic.\n\nCuando una memoria explica un regreso, conservar el antecedente que la hace pertinente y permitir rectificación cuando corresponda. Si una autorización se retira, revisar qué comparación sigue disponible. Si una rama opcional contenía una evidencia, no suponer que quien llega al encuentro común la recibió. Una ausencia de oportunidad puede ser un estado completo; no generar actividad de relleno para mantener atención.\n\nAl separar ensayo y publicación, diseñar la recomposición: qué cambios pasan, qué versión ve cada participante, qué queda vinculado y cómo se comparan. Una receta conserva decisiones y ahorra copias, pero quizá no reconstruya el resultado si depende de aleatoriedad sin semilla, un servicio mutable, una fuente retirada o una decisión humana no registrada. Si la entrega necesita una obra autónoma, conservar sólo la receta incumple esa capacidad.\n\nNo confundir aproximación con resultado exacto, convergencia eventual con simultaneidad compartida o una muestra con cobertura completa. Realizar la promesa que permanece y nombrar la pérdida que introduce la solución. Esta es una decisión de oficio integrada, no un permiso para ocultarla en documentación técnica."
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+      "start_line": 72,
+      "end_line": 76,
+      "commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "source_sha256": "0e44c16b06071441113abe71e9fc4a5e6e5d978156d85c53b77be6f83f5a7b22",
+      "passage_sha256": "dda47b7323dd62335f1406e22598900de37c7941364988361d37bbaf1165add2",
+      "passage": "Conservar entradas válidas y el contexto del error. Separar dato inválido, condición de negocio, fallo de transporte y conflicto de versión. Validar cuando el dato se compromete o cuando una restricción temprana realmente ayuda; una expresión a medio escribir no es necesariamente un error. Mantener etiquetas y requisitos después de escribir, asociar explicación y campo y llevar a los errores pertinentes sin producir saltos repetidos mientras se teclea.\n\nEscribir desde la operación: «Guardar copia», «Publicar cambios» y «Reintentar» necesitan efectos distintos. Un nombre accesible debe sostener la intención del visible; no ocultar una contradicción tras `aria-label`. El tono puede conservar humor o poesía, pero debe explicar con precisión pérdida, destinatario y recuperación cuando importen.\n\nAgrupar recuperación por acciones comprensibles. Un arrastre suele ser una operación, no cada evento de movimiento; una revisión completa puede ser una unidad demasiado grande. Para deshacer, conservar el referente y una inversa válida o detectar que el contexto cambió. Restaurar una instantánea completa puede borrar cambios posteriores. La reversión local no retira mensajes ya leídos ni efectos externos. Aplicar protección proporcional a la consecuencia y recuperabilidad; no pedir confirmaciones rutinarias para gestos reversibles."
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md",
+      "start_line": 100,
+      "end_line": 118,
+      "commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "source_sha256": "1e08d6a3c4b425f5dd0b717ada1467fc4ec233beba24dbcfcd55d02c93592167",
+      "passage_sha256": "2430e1b3109d282f04612ffa6a3793f7a86bc93f72d7d601ee8ec39fd48118f2",
+      "passage": "Preguntar sólo lo necesario para la operación. Separar dato requerido de preferencia y permitir formatos legítimos. Una expresión regular cómoda no representa todos los nombres, direcciones o idiomas. No convertir silenciosamente un valor cuando cambie significado; una normalización inocua del formato puede ser razonable si conserva el dato y se aplica consistentemente.\n\nMantener etiquetas visibles; el placeholder puede ejemplificar, pero desaparece cuando más interesa saber qué se está editando. Vincular ayuda y error sin sobrescribir una de las relaciones. Ejemplo estructural, con IDs únicos en la página:\n\n```html\n<label for=\"piece-title\">Título de la pieza</label>\n<p id=\"piece-title-help\">Se mostrará junto a la pieza publicada.</p>\n<input id=\"piece-title\" name=\"title\"\n       aria-describedby=\"piece-title-help piece-title-error\">\n<p id=\"piece-title-error\" hidden></p>\n```\n\nAl aparecer error, escribir la explicación, mostrar el nodo y establecer `aria-invalid=\"true\"`; al resolverlo, retirar esa condición. Mantener el ID si se conserva el nodo. Si se usan ayudas y errores dinámicos, actualizar la lista completa de referencias, no reemplazarla accidentalmente. Elegir una política de anuncio coherente; no combinar foco, alerta global y varios live regions para repetir tres veces el mismo error.\n\nPara un envío fallido con varios campos, un resumen con enlaces puede orientar; asociar cada error también a su campo. Mantener las respuestas y llevar foco al resumen o al primer error según el recorrido elegido. No saltar automáticamente en cada pulsación. Tras corregir, conservar contexto y permitir reenviar sin repetir trabajo válido.\n\nEscribir problema y reparación con el dato realmente conocido. «La selección sigue aquí» exige que siga. «Archivo demasiado grande» necesita límite real y, cuando ayude, su medida. «Reintentar» exige una operación segura y disponible; un estado incierto puede requerir comprobar resultado antes. El tono elegido puede mantenerse en ayudas y éxitos; en pérdida de trabajo, hacer explícita la consecuencia antes del juego verbal. [Guías de errores](https://design-system.service.gov.uk/components/error-message/) y [recuperación](https://design-system.service.gov.uk/patterns/validation/) de GOV.UK aportan mecanismos, no una voz universal para VALIRIS.\n\nPermitir pegar y usar gestores en autenticación cuando el mecanismo lo admita. Un código dividido en casillas puede dificultar pegado completo y navegación; comprobar la operación completa o preferir un campo único con presentación adecuada. WCAG 3.3.8 tiene condiciones y alternativas concretas; no inferir conformidad de un atributo `autocomplete`. [Autenticación accesible](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html)."
+    }
+  ],
+  "scope_limits": [
+    "No additional audit findings are promoted from evidence reservations to defects.",
+    "IH-03/IH-04 remain non-blocking reservations; native activation and comparative efficacy remain unproved.",
+    "This focused corroboration is not an independent closure opinion or a new integral audit."
+  ],
+  "original_preservation_manifest": "../audit-original/manifest.json",
+  "original_integrity_receipt": "../audit-original/integrity.json",
+  "audit_internal_root": "VALIRIS_M3"
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "kind": "distribution-profile-preflight-not-final-package",
+  "source_hashes": {
+    "build_operational.py": "31290138264efa3925a7769a70a654c19f2ccacd3008826004e9ff6956510c6a",
+    "verify_profiles.py": "b79453ae3e9a0d242ad73bf42f108a57b835a9396b95cbe28e86c9df5cbd50b9",
+    "test_profile_guards.py": "49607dc605de1338641e259757d777d0a4dcf0d9bf0b4f2e38d11ded9f4b5b05",
+    "README.md": "a999410886ddc3fdca7aaf2f51e20b64815a04d9f3012534b139a4462aeac8e4",
+    "FREEZE.md": "8561acde00d8a271fc2304a2542b3053a9496488852ea324e2baa278e8ada252"
+  },
+  "unchanged_original_builder_sha256": "45d21ef2d14a843e8a0d178daefbb589079f220c085b64013d0dfb59532f8d9b",
+  "selection": {
+    "coverage": {
+      "applications": [
+        "Claros",
+        "PULSO"
+      ],
+      "applied_mission01_chapters": 6,
+      "complete_protected_files": 279,
+      "historical_units": 42,
+      "proximal_references": 12,
+      "specializations": 5
+    },
+    "development_administrative_records_outside_profile": {
+      "closure_record": "resolution-rc2/resolutions.json",
+      "owner_report": "resolution-rc2/REPORT.md",
+      "resolution": "resolution-rc2/README.md"
+    },
+    "excluded_materialized_archives": [
+      "resolution-rc2/audit-original/manifest.json"
+    ],
+    "policy": {
+      "development_profile": "Use scripts/build.py from the complete source repository for the full development dossier. The operational profile cannot reconstruct omitted development evidence.",
+      "historical_context_is_current_evidence": false,
+      "independent_m3_exercises_adopted_as_candidate": false,
+      "intellectual_sources_edited": false,
+      "links_redirected_to_network": false,
+      "local_markdown_destinations_closed": true,
+      "reason_referenced_traces_remain": "Their indexes or files are actual local Markdown dependencies of the unchanged knowledge/case resources. Keeping them avoids a broken or silently remote path.",
+      "unreferenced_mission02_and_rc2_results_included": false
+    },
+    "profile": "operational",
+    "schemaVersion": 1,
+    "selected_materialized_archives": [
+      "evidence/claros/main-journey-trace.parts.json"
+    ],
+    "selection": {
+      "bytes": 66382025,
+      "files": 570,
+      "groups": {
+        "mission02-operational": {
+          "bytes": 876230,
+          "files": 80
+        },
+        "mission02-referenced-evidence": {
+          "bytes": 34314064,
+          "files": 50
+        },
+        "other-local-foundations": {
+          "bytes": 3935050,
+          "files": 190
+        },
+        "protected-P08": {
+          "bytes": 27256681,
+          "files": 250
+        }
+      }
+    },
+    "source_base": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+    "source_git_head_at_selection": "0d09e2304643aa68a915efd847db874b6105bddd",
+    "source_manifest_sha256": "250b2ba666591599a5228ea7305f869aa559f3a5f25fbbb5a1e5aed7189409e4",
+    "version": "0.1.0-rc.2"
+  },
+  "selection_deterministic_across_hash_seeds": {
+    "tested": [
+      "0",
+      "1"
+    ],
+    "passed": true,
+    "full_profile_sha256": "38117ab9e1be2467269a3998701be1703cc4cfabde76abc0919245558a723c5a"
+  },
+  "output_protection_tests": {
+    "command": "python3 realization-engine/mission-02/resolution-rc2/distribution/test_profile_guards.py",
+    "passed": 3,
+    "failed": 0,
+    "observed_result": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.002s\n\nOK"
+  },
+  "final_build_performed": false,
+  "pending": "Wait for final source/document freeze and source commit C1, then build, extract and run verify_profiles.py on the actual deliverables."
+}

@@ -1,0 +1,679 @@
+{
+  "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "preservation_scope": "Five specializations and all their Markdown references; the two historical chapters containing RE-M06 and RE-O07; applied microcopy chapter of Mission 1. This is a focused check, not a new heritage audit.",
+  "files": [
+    {
+      "path": "realization-engine/knowledge/02-experience-and-accessibility.md",
+      "sha256": "8da6ae582c573c901c9171cc72dc9acf5073e8d581deac6547c3c78489548e00"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "sha256": "a157e288ad53f1567a253b03aef77db3c58b1b8429e5db83a071b87ea52cd188"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md",
+      "sha256": "060ec56143802684c17f84c7223404ece605416d80a7ab30781ab0cec70a67ef"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md",
+      "sha256": "270e5a115c435d684505f5af977d85f39caa4aba29d1b34e3a21dc4e82f7159c"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/SKILL.md",
+      "sha256": "9a8f68f7972fd4ff197f5520a44db15f543405a075634702d128ac9bd0d27194"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "sha256": "412ff231a1bea58b0bd870a15e167fca2f2857ebfbe4eb499938f2401f434d16"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/rendering-and-performance.md",
+      "sha256": "8d959b6e367ca17a99d8b7780ed8cbf29c80ec6baa57f8f3ce09a13214bd89d3"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/state-and-recovery.md",
+      "sha256": "5497154635df79b883c21be36cccef4019be953cdff8a1b5fe8d7e491ac4d357"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+      "sha256": "0e44c16b06071441113abe71e9fc4a5e6e5d978156d85c53b77be6f83f5a7b22"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md",
+      "sha256": "1e08d6a3c4b425f5dd0b717ada1467fc4ec233beba24dbcfcd55d02c93592167"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "sha256": "5481b9c1781072460bdf1105ae5517df30f078a43de838c025dd5a9791b9bb1a"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/SKILL.md",
+      "sha256": "639f4d5c673cddf056a91a4babb43914462dfa478491b642fa2ce227aa9d08f1"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/references/composition-and-media.md",
+      "sha256": "b071426f2e69d9c533d966df5a27cddb6b16d26124a2fa9a5825d29289b0e15d"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/references/temporal-mechanics.md",
+      "sha256": "64395dc41bb5833a3e9aec026c30efabe9e816dbfd457b1e7ab5cbaf9f3eb6b7"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/SKILL.md",
+      "sha256": "7e6520b925069a19b665af46008e3ee8bf23b6f0b38eb98cc544ffbac48f3e46"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/color-image-and-matter.md",
+      "sha256": "40620c2046b6d285f98b843269789610bbe11be5f4a671d165887b43c321b69d"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/composition-and-type.md",
+      "sha256": "390db76191caeea0984da6a5a28ccc9f3fc5128adb4dee91c2f3400ed0902d37"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/responsive-craft.md",
+      "sha256": "08d6bbdb612443e212dcd806efcaf85ac8bc3b863c7e104a4f6a81b99531273b"
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "sha256": "af4ee59e36512b33fa24cf507cc72893805775f499ceebe39492331fdd683d81"
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "sha256": "fab90a63697cb0165f636e395f1c372a11e86500baeab054ff26d2b21cba1ccc"
+    }
+  ],
+  "correspondence": {
+    "method": "42 canonical identities preserved; concrete authored destinations and decisions. Runtime evidence is reported separately.",
+    "units": [
+      {
+        "id": "RE-M01",
+        "title": "La tipografía se realiza como relación, no como una lista de tamaños",
+        "source_path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+        "source_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-realizacion-visual/SKILL.md",
+          "skills/valiris-realizacion-visual/references/composition-and-type.md"
+        ],
+        "material_decision": "Calibrar cuerpo, medida, interlineado, métricas reales y saltos; usar texto del producto y observar carga y reflujo.",
+        "historical_limit": "No corregir ópticamente posiciones que codifican cantidades; una escala o captura ideal no demuestra estabilidad.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-M02",
+        "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+        "source_path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+        "source_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-realizacion-visual/SKILL.md",
+          "skills/valiris-interaccion-acceso/references/access-and-input.md"
+        ],
+        "material_decision": "Separar caja, masa óptica, área operable y posición cuantitativa; corregir dibujo sin falsear valor ni colisionar objetivos.",
+        "historical_limit": "Expandir hit areas puede provocar colisiones; anchura de pantalla no identifica la modalidad usada.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-M03",
+        "title": "Color, luz, profundidad y textura componen relaciones antes de convertirse en recetas",
+        "source_path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+        "source_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-realizacion-visual/SKILL.md",
+          "skills/valiris-realizacion-visual/references/color-image-and-matter.md"
+        ],
+        "material_decision": "Resolver jerarquía y legibilidad sobre capas compuestas; intervenir localmente en fondo, recorte o luminancia conservando materialidad.",
+        "historical_limit": "Nombres de tokens o espacios cromáticos no garantizan contraste ni recepción; los cálculos heredados sólo cubren colores opacos concretos.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-M04",
+        "title": "Una imagen debe conservar su condición, y una familia necesita algo más que un estilo repetido",
+        "source_path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+        "source_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-realizacion-visual/references/color-image-and-matter.md"
+        ],
+        "material_decision": "Construir familias por relaciones de forma, trazo y papel; mantener la condición documental o ficticia de cada activo.",
+        "historical_limit": "Licencia no convierte una foto en evidencia de otro objeto; estilo repetido no acredita pertinencia o recepción.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-M05",
+        "title": "La identidad puede ser continua aunque cambien composición y protagonismo",
+        "source_path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+        "source_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-realizacion-visual/SKILL.md",
+          "skills/valiris-realizacion-visual/references/responsive-craft.md"
+        ],
+        "material_decision": "Recomponer por anclajes y relaciones de identidad; permitir otra densidad y protagonismo sin copiar coordenadas.",
+        "historical_limit": "Una comp aprobada no resuelve todos los estados; mezclar atributos de alternativas puede destruir sus relaciones.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-M06",
+        "title": "La escritura materializa acción, voz y condición de conocimiento",
+        "source_path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+        "source_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/SKILL.md",
+          "skills/valiris-realizacion-visual/references/composition-and-type.md"
+        ],
+        "material_decision": "Escribir etiquetas y mensajes desde efecto y autoridad reales, manteniendo voz y condición de conocimiento.",
+        "historical_limit": "No atribuir investigación, éxito o recepción sin hechos; apertura artística no justifica opacidad sobre guardar o publicar.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-M07",
+        "title": "El encuentro con un material puede abrir otra intención, si se desarrolla lo que efectivamente aparece",
+        "source_path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+        "source_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-realizacion-visual/SKILL.md",
+          "skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md"
+        ],
+        "material_decision": "Desarrollar una relación material emergente, comparar su contribución y ejercer sólo la autoridad concedida para adoptarla.",
+        "historical_limit": "Accidente de render no acredita hallazgo; la nueva dirección no sustituye silenciosamente lo aprobado.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-T01",
+        "title": "El comportamiento temporal tiene significado antes de tener una curva expresiva",
+        "source_path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+        "source_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-movimiento-medios/SKILL.md",
+          "skills/valiris-movimiento-medios/references/temporal-mechanics.md"
+        ],
+        "material_decision": "Separar tiempo operativo y presentación; interpolar desde estado mostrado y atender interrupción sin fingir confirmación.",
+        "historical_limit": "Una captura estática no acredita transición; una demora expresiva no debe fingir duración operativa.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-T02",
+        "title": "Trabajar el sonido exige atender a su material y a sus relaciones de escucha",
+        "source_path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+        "source_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-movimiento-medios/SKILL.md",
+          "skills/valiris-movimiento-medios/references/composition-and-media.md"
+        ],
+        "material_decision": "Componer material sonoro, envolvente, espacio, motivos y silencio con reloj y observación sonora pertinentes; no inferir escucha.",
+        "historical_limit": "Partitura o waveform no son escucha; parámetros de producción no contrastados quedaron excluidos.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-T03",
+        "title": "Desarrollar una identidad significa decidir qué sigue siendo reconocible y qué cambia de papel",
+        "source_path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+        "source_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-movimiento-medios/references/composition-and-media.md",
+          "skills/valiris-realizacion-visual/references/color-image-and-matter.md"
+        ],
+        "material_decision": "Variar función, registro y contexto de un motivo manteniendo relaciones reconocibles; evitar repetición mecánica de preset.",
+        "historical_limit": "Variar más no es mejor; recuperar un elemento no restaura el conjunto previo.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-T04",
+        "title": "Componer varias líneas requiere trabajar sus encuentros, no solo su coexistencia",
+        "source_path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+        "source_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-movimiento-medios/SKILL.md",
+          "skills/valiris-movimiento-medios/references/composition-and-media.md"
+        ],
+        "material_decision": "Componer encuentros, superposición y pausas entre líneas; controlar jerarquía y conflicto, no sólo disparar varias animaciones.",
+        "historical_limit": "Superposición o ciclos independientes no producen contrapunto; analogía audiovisual no garantiza equivalencia.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-T05",
+        "title": "Una forma abierta se realiza en relaciones posibles y en encuentros concretos",
+        "source_path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+        "source_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-movimiento-medios/references/composition-and-media.md"
+        ],
+        "material_decision": "Definir invariantes y grados de libertad de una forma variable; observar encuentros concretos y distinguirlos de cobertura universal.",
+        "historical_limit": "Fragmentos valiosos no garantizan combinaciones valiosas; cumplir reglas no prueba presencia artística.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-T06",
+        "title": "Dar acceso al tiempo significa preservar la posibilidad pertinente de recorrerlo",
+        "source_path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+        "source_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-movimiento-medios/SKILL.md",
+          "skills/valiris-interaccion-acceso/references/access-and-input.md"
+        ],
+        "material_decision": "Preservar acceso al recorrido y control bajo reducción de movimiento, pausa y modalidad alternativa; no reducir toda trayectoria al extremo.",
+        "historical_limit": "Mismo valor final no conserva trayectoria; transcripción no promete timbre equivalente.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-O01",
+        "title": "Un estado se realiza desde su causa y su alcance, no desde su apariencia",
+        "source_path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "source_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/SKILL.md",
+          "skills/valiris-ingenieria-realizacion/SKILL.md",
+          "skills/valiris-ingenieria-realizacion/references/state-and-recovery.md"
+        ],
+        "material_decision": "Realizar transiciones desde evento, referente, condición y efecto permitido; distinguir foco, selección, borrador, pendiente y confirmado.",
+        "historical_limit": "Capturas etiquetadas no demuestran estados alcanzables; respuesta optimista no es confirmación remota.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-O02",
+        "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+        "source_path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "source_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/SKILL.md",
+          "skills/valiris-ingenieria-realizacion/SKILL.md",
+          "skills/valiris-realizacion-visual/references/responsive-craft.md"
+        ],
+        "material_decision": "Conservar identidad, contexto y duración de estado al cambiar vista, ancho o modalidad; comprobar retorno, no sólo apariencia.",
+        "historical_limit": "URL o componente no define ámbito; cerrar, cancelar, guardar y deshacer no son equivalentes.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-O03",
+        "title": "Recuperar exige una unidad comprensible y un efecto realmente recuperable",
+        "source_path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "source_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+          "skills/valiris-ingenieria-realizacion/references/state-and-recovery.md"
+        ],
+        "material_decision": "Agrupar undo por intención, conservar inversas válidas y límites de efectos externos; no recuperar permisos mediante instantáneas.",
+        "historical_limit": "Restaurar bytes no retira efectos humanos ni autoriza borrar trabajo posterior de otra persona.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-O04",
+        "title": "Transferir contenido decide qué sobrevive y quién controla los cambios futuros",
+        "source_path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "source_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+          "skills/valiris-ingenieria-realizacion/references/state-and-recovery.md"
+        ],
+        "material_decision": "Distinguir referencia viva, copia y derivación; conservar versión, procedencia y autoridad de actualización al transferir.",
+        "historical_limit": "Igual aspecto no conserva editabilidad; retirar acceso no recupera una copia ya entregada.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-O05",
+        "title": "Una operación persistente conserva la deliberación local mientras cambia el criterio general",
+        "source_path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "source_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+          "skills/valiris-interaccion-acceso/references/operations-and-continuity.md"
+        ],
+        "material_decision": "Representar operación, conjunto y decisiones locales con identidad; revalidar anclajes y no autorizar nuevos miembros por pertenencia.",
+        "historical_limit": "Añadir material no autoriza procesarlo; una excepción por posición puede invalidarse al editar el origen.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-O06",
+        "title": "Las relaciones mantenidas y los controles continuos necesitan fijaciones explícitas",
+        "source_path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "source_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/SKILL.md",
+          "skills/valiris-ingenieria-realizacion/SKILL.md",
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Mostrar fijaciones y grados de libertad del control; detectar incompatibilidades y ofrecer acciones que comparten el mismo modelo.",
+        "historical_limit": "Más grados de libertad no acreditan control; resolver geometría no modifica compromisos humanos.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-O07",
+        "title": "Oportunidades y memoria se realizan conservando sus causas, no fabricando actividad continua",
+        "source_path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "source_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/SKILL.md",
+          "skills/valiris-ingenieria-realizacion/references/state-and-recovery.md"
+        ],
+        "material_decision": "Derivar oportunidades de hechos y alcance de memoria; distinguir ausencia, desconocido y actividad real sin fabricar continuidad.",
+        "historical_limit": "Visitas no prueban comprensión; actividad de relleno no aporta valor ni toda rama convergente transmite la misma evidencia.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-O08",
+        "title": "Separar regímenes o reutilizar recursos conserva beneficios solo si la recomposición sostiene su significado",
+        "source_path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+        "source_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+          "skills/valiris-ingenieria-realizacion/references/rendering-and-performance.md"
+        ],
+        "material_decision": "Separar edición, consulta y reproducción cuando lo pida la actividad; comprobar la recomposición del significado al reusar recursos.",
+        "historical_limit": "Receta sin fuentes/azar/servicios estables puede no reconstruir; traza de custodia no prueba funcionamiento.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-C01",
+        "title": "Una representación distribuye trabajo entre persona y medio",
+        "source_path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "source_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-ingenieria-realizacion/SKILL.md",
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Elegir representación por trabajo que permite realizar y repartir entre persona y medio; conservar unidades y significado espacial.",
+        "historical_limit": "Mismos datos no preservan operaciones; proximidad algorítmica no demuestra relación semántica.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-C02",
+        "title": "Granularidad, actualización y acceso deben preservar la pregunta relevante",
+        "source_path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "source_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-ingenieria-realizacion/SKILL.md",
+          "skills/valiris-realizacion-visual/references/responsive-craft.md",
+          "skills/valiris-interaccion-acceso/references/access-and-input.md"
+        ],
+        "material_decision": "Cambiar granularidad, detalle o medio sin perder pregunta, referentes y operación; verificar accesibilidad de la comparación.",
+        "historical_limit": "Umbrales SVG/Canvas/WebGL heredados no son benchmarks universales; conservar filas no evita ocultación perceptiva.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-C03",
+        "title": "Evidencia, interpretación y posición requieren continuidad propia",
+        "source_path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "source_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+          "skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md"
+        ],
+        "material_decision": "Separar fuente, interpretación y posición propia con versiones y vigencia; un cambio de fuente no reescribe las notas.",
+        "historical_limit": "Compartir no respalda; mayoría no determina verdad; visita no acredita comprensión.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-C04",
+        "title": "Un argumento explorable necesita que texto, supuestos y consecuencias pertenezcan a la misma versión",
+        "source_path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "source_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Derivar texto, supuestos y consecuencias de una misma revisión; mantener las limitaciones del modelo visibles.",
+        "historical_limit": "Un slider no cuestiona estructura del modelo; cálculo correcto no demuestra causalidad externa.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-C05",
+        "title": "Las situaciones conjuntas necesitan conservar dependencias, no solo rangos individuales",
+        "source_path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "source_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-ingenieria-realizacion/SKILL.md",
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Conservar dependencias de escenarios y pares conjuntos al muestrear; no combinar marginales como si fueran independientes.",
+        "historical_limit": "Condicionar no es intervenir causalmente; muestras no inventan probabilidades ni garantizan casos raros.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-C06",
+        "title": "Comparar decisiones entre modelos exige conservar qué explica cada uno y qué se valora",
+        "source_path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "source_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Conservar alcance explicativo y criterio de valor por modelo antes de comparar decisiones; no sumar métricas incompatibles.",
+        "historical_limit": "Contar modelos redundantes infla apoyo; robustez examinada no es garantía universal ni consentimiento.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-C07",
+        "title": "Una construcción se vuelve operación cuando se eligen su frontera, sus entradas y sus relaciones",
+        "source_path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "source_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Extraer una operación explicitando entradas, fijaciones, referencias y ámbito; un preset no adquiere por sí solo esa semántica.",
+        "historical_limit": "Preset no es nueva operación; abstracción válida en primer caso puede capturar referencias equivocadas.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-C08",
+        "title": "El cálculo incompleto conserva operaciones pendientes, no solo una etiqueta de ausencia",
+        "source_path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "source_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-ingenieria-realizacion/SKILL.md",
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Representar expresión residual con huecos y contextos; conservar ramas y no ejecutar efectos externos por completar una parte.",
+        "historical_limit": "Hueco no equivale a cero, probabilidad o error; semántica funcional pura no autoriza efectos externos.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-C09",
+        "title": "Editar un resultado abre una elección entre causas modificables",
+        "source_path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+        "source_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/SKILL.md",
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+          "skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md"
+        ],
+        "material_decision": "Al editar un resultado elegir explícitamente causa o fijación; mostrar alternativas y rechazar un objetivo incompatible.",
+        "historical_limit": "Inversión no es única ni recupera intención; imagen final no permite reconstruir verdadero procedimiento.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-A01",
+        "title": "Conservar una referencia permite reparar el sentido de una respuesta",
+        "source_path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+        "source_blob_sha": "2dc0dfdaab6efac2f6593daa29e6533107a8118f",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Vincular respuesta a objeto, versión, fragmento y alcance; mantener reparable el referente tras cambios.",
+        "historical_limit": "Comprender, apoyar y comprometer difieren; ausencia de respuesta no significa aceptación o rechazo.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-A02",
+        "title": "Una respuesta a un paquete pertenece a sus relaciones, no a una colección de preferencias sueltas",
+        "source_path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+        "source_blob_sha": "2dc0dfdaab6efac2f6593daa29e6533107a8118f",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/SKILL.md",
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Distinguir aceptación de un paquete de preferencias aisladas; convergencia de réplicas no constituye acuerdo.",
+        "historical_limit": "Convergencia técnica puede conservar conflicto; aceptar parte no acepta cualquier recombinación.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-A03",
+        "title": "Un compromiso contingente separa expectativa, condición observable y consecuencia asumida",
+        "source_path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+        "source_blob_sha": "2dc0dfdaab6efac2f6593daa29e6533107a8118f",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Separar expectativa, condición observable y consecuencia autorizada; no disparar efectos por una mera predicción.",
+        "historical_limit": "Cálculo no crea obligación; cambiar umbral o fuente puede alterar acuerdo aunque datos sean válidos.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-A04",
+        "title": "Una mediación compartida puede conservar diferencias y cambiar de función",
+        "source_path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+        "source_blob_sha": "2dc0dfdaab6efac2f6593daa29e6533107a8118f",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Mantener perspectivas y funciones de mediación diferenciadas; no convertir contribución en asignación de responsabilidades.",
+        "historical_limit": "Identificador consistente no legitima asignaciones; uso como referencia no convierte material en autoridad.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-A05",
+        "title": "Una práctica nueva necesita continuidad para las obras y sostenimiento por personas",
+        "source_path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+        "source_blob_sha": "2dc0dfdaab6efac2f6593daa29e6533107a8118f",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+          "skills/valiris-ingenieria-realizacion/references/computational-representations.md"
+        ],
+        "material_decision": "Conservar obras y prácticas existentes al introducir operaciones nuevas; modelar autoridad y sostén humano sin inventar gobernanza.",
+        "historical_limit": "Capacidad de extender no autoriza adopción colectiva; compatibilidad técnica puede perder el sentido de una invitación.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-E01",
+        "title": "La evidencia debe corresponder a la afirmación que se quiere sostener",
+        "source_path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "source_blob_sha": "e777c1e2c60a33c88ca1fe5f30a668a5833a63b6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+          "skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md"
+        ],
+        "material_decision": "Elegir instrumento por afirmación, conservar condición y resultado, separar código, render, interacción y recepción.",
+        "historical_limit": "Código, captura, secuencia ejecutada y recepción investigada no son escalones automáticamente acreditados.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-E02",
+        "title": "Comparar exige conservar la pregunta, y distintas preguntas admiten comparaciones diferentes",
+        "source_path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "source_blob_sha": "e777c1e2c60a33c88ca1fe5f30a668a5833a63b6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+          "skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md"
+        ],
+        "material_decision": "Distinguir atribución causal de elección artística; conservar condiciones comparables o declarar cambios de conjunto.",
+        "historical_limit": "Madurez, contenido, orden y herramientas pueden sesgar; evaluar con el mismo modelo no crea independencia.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-E03",
+        "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+        "source_path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "source_blob_sha": "e777c1e2c60a33c88ca1fe5f30a668a5833a63b6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+          "skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md"
+        ],
+        "material_decision": "Identificar virtud material y radio de consecuencias, corregir causa y volver al conjunto afectado.",
+        "historical_limit": "Eliminar avisos no prueba reparar; ausencia de fallos no produce excelencia; cambios locales pueden romper relaciones globales.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-E04",
+        "title": "Un registro material conserva la posibilidad de volver a juzgar, no una experiencia equivalente",
+        "source_path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "source_blob_sha": "e777c1e2c60a33c88ca1fe5f30a668a5833a63b6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+          "skills/valiris-movimiento-medios/references/composition-and-media.md"
+        ],
+        "material_decision": "Registrar originales, revisión, medio y condiciones; no convertir fotogramas o notación en experiencia temporal o escucha.",
+        "historical_limit": "Hash no demuestra experiencia, derechos o belleza; fotogramas no son ritmo continuo ni notación escucha.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-E05",
+        "title": "Un detector conserva la semántica de lo que lee, o solo produce indicios",
+        "source_path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "source_blob_sha": "e777c1e2c60a33c88ca1fe5f30a668a5833a63b6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+          "skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md"
+        ],
+        "material_decision": "Auditar denominador y semántica del detector; conservar errores, exclusiones y diferencia entre PASS acotado y calidad.",
+        "historical_limit": "Regex no reconstruye cascada/DOM; PASS de gate parcial no cubre checks omitidos; score no es calidad estética.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-E06",
+        "title": "Procedencia, autenticidad y reparación tienen objetos distintos que deben permanecer localizables",
+        "source_path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "source_blob_sha": "e777c1e2c60a33c88ca1fe5f30a668a5833a63b6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md",
+          "skills/valiris-realizacion-visual/references/color-image-and-matter.md"
+        ],
+        "material_decision": "Mantener fuente, transformación y condición del material donde circula; reparar distribución y representación sin borrar historia.",
+        "historical_limit": "Licencia de código no cubre activos; cambiar bytes no prueba originalidad; borrar historia no es reparación.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      },
+      {
+        "id": "RE-E07",
+        "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+        "source_path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "source_blob_sha": "e777c1e2c60a33c88ca1fe5f30a668a5833a63b6",
+        "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+        "constitutive_resources": [
+          "skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+          "shared/continuity.md"
+        ],
+        "material_decision": "Cerrar con alcance resuelto, límites concretos, revisión y continuación recuperable; no transformar ausencia de prueba en fallo o éxito.",
+        "historical_limit": "Lectura de expediente no completa fuentes externas; cierre operativo no demuestra eficacia causal.",
+        "evidence_status": "Constituted in authored resources. This mapping is not an execution or a claim that every mechanism was exercised."
+      }
+    ]
+  }
+}

@@ -1,35 +1,24 @@
 /* New verification for reconstruction-01; does not reuse historical test claims. */
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const http = require('node:http');
 const crypto = require('node:crypto');
 const assert = require('node:assert/strict');
-const { chromium } = require('playwright');
+const { observe, observationOutput } = require('../../scripts/browser.cjs');
 const ROOT = path.resolve(__dirname, '../..');
 const KEY = 'valiris.pulso.v1';
 const name = (process.argv[2] || `verify-${Date.now()}`).replace(/[^a-zA-Z0-9_-]/g, '-');
-const OUT = path.join(ROOT, 'evidence/pulso/reconstruction-01', name);
-const report = { revision: 'reconstruction-01', startedAt: new Date().toISOString(), checks: [], errors: [], observations: {} };
+const OUT = observationOutput(name);
+const report = { revision: '0.1.0-rc.2' , startedAt: new Date().toISOString(), checks: [], errors: [], observations: {} };
 function pass(name, detail) { report.checks.push({ name, result: 'passed', detail }); console.log('PASS ' + name); }
-async function serve() {
-  const server = http.createServer(async (req, res) => {
-    let file = path.resolve(ROOT, '.' + decodeURIComponent(new URL(req.url, 'http://local').pathname));
-    if (!file.startsWith(ROOT + path.sep)) { res.writeHead(403); res.end(); return; }
-    try { if ((await fs.stat(file)).isDirectory()) file = path.join(file, 'index.html'); const bytes = await fs.readFile(file); res.setHeader('content-type', ({ '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.mjs': 'text/javascript', '.png': 'image/png' })[path.extname(file)] || 'application/octet-stream'); res.setHeader('cache-control', 'no-store'); res.end(bytes); }
-    catch { res.writeHead(404); res.end(); }
-  });
-  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
-  return { server, url: `http://127.0.0.1:${server.address().port}/cases/pulso/` };
-}
 (async () => {
-  await fs.mkdir(path.dirname(OUT), { recursive: true }); await fs.mkdir(OUT);
+  await fs.mkdir(path.dirname(OUT), {recursive:true}); await fs.mkdir(OUT);
   const sources = ['index.html', 'style.css', 'app.js', 'domain.mjs', 'initial-state.js'];
   report.sourceHashes = {};
   for (const file of sources) report.sourceHashes[file] = crypto.createHash('sha256').update(await fs.readFile(path.join(__dirname, file))).digest('hex');
   assert.equal(report.sourceHashes['initial-state.js'], '5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019');
-  const { server, url } = await serve();
-  const browser = await chromium.launch({ executablePath: '/tmp/chromium', headless: true });
-  report.runtime = { node: process.version, browser: await browser.version(), playwright: require('playwright/package.json').version, axe: require('axe-core/package.json').version, locale: 'es-ES', transport: 'Same-process loopback HTTP, no-store, no CPU throttling', launch: { executablePath: '/tmp/chromium', headless: true } };
+  await observe(async ({browser, baseURL, runtime}) => {
+  const url = baseURL + '/cases/pulso/';
+  report.runtime = { node: process.version, browser: await browser.version(), playwright: require('playwright/package.json').version, axe: require('axe-core/package.json').version, locale: 'es-ES', transport: 'Same-process loopback HTTP, no-store, no CPU throttling', launch: runtime.launch };
   const contexts = [];
   const fresh = async options => { const ctx = await browser.newContext({ viewport: { width: 1440, height: 1100 }, locale: 'es-ES', reducedMotion: 'no-preference', ...options }); contexts.push(ctx); const page = await ctx.newPage(); page.on('pageerror', e => report.errors.push(String(e))); return { ctx, page }; };
   const ready = async p => { await p.goto(url); await p.waitForFunction(() => window.PULSO); };
@@ -183,6 +172,7 @@ async function serve() {
   } finally {
     if (traced) await traced.tracing.stop({ path: path.join(OUT, 'interaction-trace.zip') }).catch(() => {});
     report.finishedAt = new Date().toISOString(); await fs.writeFile(path.join(OUT, 'results.json'), JSON.stringify(report, null, 2));
-    for (const context of contexts) await context.close().catch(() => {}); await browser.close(); await new Promise(resolve => server.close(resolve)); console.log('RESULT ' + report.status + ' ' + OUT);
+    for (const context of contexts) await context.close().catch(() => {});   console.log('RESULT ' + report.status + ' ' + OUT);
   }
+  }, {root:ROOT, lifecyclePath:path.join(OUT, 'observation.json')});
 })().catch(error => { console.error(error); process.exitCode = 1; });
