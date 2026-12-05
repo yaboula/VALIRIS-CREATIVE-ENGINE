@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "key": "valiris.claros.recovery.v3.malformed-only",
+      "raw": "{no es JSON"
+    }
+  ],
+  "pending": [],
+  "issues": [
+    {
+      "key": "valiris.claros.recovery.v3.malformed-only",
+      "error": "Expected property name or '}' in JSON at position 1 (line 1 column 2)"
+    }
+  ]
+}

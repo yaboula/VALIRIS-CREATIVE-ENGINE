@@ -1,0 +1,35 @@
+{
+  "entries": [
+    {
+      "key": "valiris.claros.recovery.v3.rc2-foreign-writing",
+      "raw": "{\"kind\":\"write\",\"id\":\"rc2-foreign-writing\",\"essayId\":\"otro-ensayo\",\"field\":\"notes\",\"value\":\"Escritura ajena conservada separada\",\"base\":\"c1dfe66e-22a7-4b54-af9c-209957437125\",\"writer\":\"other-fixture\",\"sequence\":1,\"createdAt\":\"2026-12-05T11:00:00.000Z\"}"
+    },
+    {
+      "key": "valiris.claros.recovery.v3.rc2-malformed-writing",
+      "raw": "{\"kind\":\"write\",\"id\":\"rc2-malformed-writing\",\"field\":\"notes\",\"value\":\"Bytes de recuperación parcialmente ilegibles\",\"base\":\"c1dfe66e-22a7-4b54-af9c-209957437125\"}"
+    }
+  ],
+  "pending": [
+    {
+      "kind": "write",
+      "id": "rc2-foreign-writing",
+      "essayId": "otro-ensayo",
+      "field": "notes",
+      "value": "Escritura ajena conservada separada",
+      "base": "c1dfe66e-22a7-4b54-af9c-209957437125",
+      "writer": "other-fixture",
+      "sequence": 1,
+      "createdAt": "2026-12-05T11:00:00.000Z"
+    }
+  ],
+  "issues": [
+    {
+      "key": "valiris.claros.recovery.v3.rc2-malformed-writing",
+      "error": "Formato de recuperación no reconocido."
+    },
+    {
+      "key": "valiris.claros.recovery.v3.rc2-foreign-writing",
+      "error": "La operación pertenece a otro ensayo. Conserva su copia de recuperación."
+    }
+  ]
+}
