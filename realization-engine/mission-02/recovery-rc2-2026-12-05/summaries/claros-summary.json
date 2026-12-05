@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "kind": "new-recovery-verification-evidence",
+  "status": "PASS",
+  "candidate_source_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "candidate_source_tree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+  "baseline_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "generated_at": "2026-12-05T11:51:37.858019+00:00",
+  "interpretation": "Targeted internal recovery verification on exact original source, not a new implementation and not independent auditor approval.",
+  "source_hashes": {
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06"
+  },
+  "all_five_sources_unchanged": true,
+  "all_tracked_files_unchanged": true,
+  "original_runners_unchanged": true,
+  "findings": {
+    "MAT-01": {
+      "status": "PASS",
+      "scenarios": 18,
+      "passed": 18,
+      "evidence": "claros/mat01/rc2-2026-12-05T11-48-47.966Z/results.json",
+      "baseline": {
+        "episodes": 2,
+        "loss_reproduced": true,
+        "interpretation": "Original defects reproduced, not passing RC1 behavior.",
+        "evidence": "claros/mat01/rc1-2026-12-05T11-48-44.878Z/results.json"
+      }
+    },
+    "MAT-02": {
+      "status": "PASS",
+      "assertions": 53,
+      "passed": 53,
+      "conditions": 14,
+      "evidence": "claros/mat02/run-after-2026-12-05T11-49-26.151Z/results.json",
+      "width_320_conditions": [
+        {
+          "label": "320-standard",
+          "document_width": 320,
+          "header_height": 136
+        },
+        {
+          "label": "320-spacing",
+          "document_width": 320,
+          "header_height": 161.5
+        },
+        {
+          "label": "320-spacing-long-note",
+          "document_width": 320,
+          "header_height": 206.5
+        }
+      ],
+      "baseline": {
+        "status": "baseline_observed",
+        "observed_defects": [
+          "320-spacing header fits without overlap",
+          "essay focus ring visible within viewport"
+        ],
+        "causal_widths": [
+          340,
+          320,
+          340
+        ],
+        "evidence": "claros/mat02/run-before-2026-12-05T11-49-21.283Z/results.json"
+      }
+    }
+  },
+  "regressions": {
+    "functional": {
+      "status": "passed",
+      "groups": 32,
+      "javascript_errors": [],
+      "console_errors": [],
+      "failed_requests": [],
+      "http_errors": [],
+      "evidence": "claros/regression/run-2026-12-05T11-49-56-939Z/verification.json"
+    },
+    "recovery_ui": {
+      "status": "passed",
+      "countercases": 5,
+      "checks": [
+        {
+          "id": "RUI-01",
+          "result": "passed"
+        },
+        {
+          "id": "RUI-02",
+          "result": "passed"
+        },
+        {
+          "id": "RUI-03",
+          "result": "passed"
+        },
+        {
+          "id": "RUI-04",
+          "result": "passed"
+        },
+        {
+          "id": "RUI-05",
+          "result": "passed"
+        }
+      ],
+      "evidence": "claros/recovery-ui/recovery-ui-2026-12-05T11-50-44-178Z/verification.json"
+    },
+    "recovery_envelope": {
+      "status": "PASS",
+      "cases": 2,
+      "scope": "Original recover() method evaluated with an in-memory localStorage and submit boundary. This isolates enumeration/validation/error propagation; it does not execute IndexedDB or the rendered UI.",
+      "evidence": "claros/recovery-ui/recovery-envelope.json"
+    },
+    "accessibility": {
+      "tool": "axe-core 4.14.1",
+      "states": [
+        {
+          "state": "desktop-base",
+          "version": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21aa",
+            "wcag22aa"
+          ],
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "passes": 25
+        },
+        {
+          "state": "desktop-comparison",
+          "version": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21aa",
+            "wcag22aa"
+          ],
+          "violations": [],
+          "incomplete": [],
+          "passes": 13
+        },
+        {
+          "state": "changed-references",
+          "version": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21aa",
+            "wcag22aa"
+          ],
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "passes": 26
+        },
+        {
+          "state": "mobile-comparison",
+          "version": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21aa",
+            "wcag22aa"
+          ],
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "passes": 14
+        },
+        {
+          "state": "writing-history",
+          "version": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21aa",
+            "wcag22aa"
+          ],
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "passes": 25
+        }
+      ],
+      "automatic_violations": 0,
+      "incomplete_color_contrast_states": 4
+    }
+  },
+  "lifecycle": [
+    {
+      "path": "claros/mat01/rc1-2026-12-05T11-48-44.878Z/observation.json",
+      "status": "completed",
+      "runtime": {
+        "node": "v24.22.3",
+        "playwright": "1.62.1",
+        "launch": {
+          "source": "BROWSER_EXECUTABLE",
+          "requested": "/tmp/chromium",
+          "executablePath": "/tmp/chromium",
+          "ignoredLegacyAlias": false,
+          "playwrightBrowsersPath": null,
+          "headless": true,
+          "fallbackOnLaunchFailure": false
+        },
+        "browser": "158.0.8127.0"
+      },
+      "cleanup": {
+        "browser": "closed",
+        "server": "closed",
+        "errors": [],
+        "serverListening": false
+      },
+      "pass": true
+    },
+    {
+      "path": "claros/mat01/rc2-2026-12-05T11-48-47.966Z/observation.json",
+      "status": "completed",
+      "runtime": {
+        "node": "v24.22.3",
+        "playwright": "1.62.1",
+        "launch": {
+          "source": "BROWSER_EXECUTABLE",
+          "requested": "/tmp/chromium",
+          "executablePath": "/tmp/chromium",
+          "ignoredLegacyAlias": false,
+          "playwrightBrowsersPath": null,
+          "headless": true,
+          "fallbackOnLaunchFailure": false
+        },
+        "browser": "158.0.8127.0"
+      },
+      "cleanup": {
+        "browser": "closed",
+        "server": "closed",
+        "errors": [],
+        "serverListening": false
+      },
+      "pass": true
+    },
+    {
+      "path": "claros/mat02/run-after-2026-12-05T11-49-26.151Z/lifecycle.json",
+      "status": "completed",
+      "runtime": {
+        "node": "v24.22.3",
+        "playwright": "1.62.1",
+        "launch": {
+          "source": "BROWSER_EXECUTABLE",
+          "requested": "/tmp/chromium",
+          "executablePath": "/tmp/chromium",
+          "ignoredLegacyAlias": false,
+          "playwrightBrowsersPath": null,
+          "headless": true,
+          "fallbackOnLaunchFailure": false
+        },
+        "browser": "158.0.8127.0"
+      },
+      "cleanup": {
+        "browser": "closed",
+        "server": "closed",
+        "errors": [],
+        "serverListening": false
+      },
+      "pass": true
+    },
+    {
+      "path": "claros/mat02/run-before-2026-12-05T11-49-21.283Z/lifecycle.json",
+      "status": "completed",
+      "runtime": {
+        "node": "v24.22.3",
+        "playwright": "1.62.1",
+        "launch": {
+          "source": "BROWSER_EXECUTABLE",
+          "requested": "/tmp/chromium",
+          "executablePath": "/tmp/chromium",
+          "ignoredLegacyAlias": false,
+          "playwrightBrowsersPath": null,
+          "headless": true,
+          "fallbackOnLaunchFailure": false
+        },
+        "browser": "158.0.8127.0"
+      },
+      "cleanup": {
+        "browser": "closed",
+        "server": "closed",
+        "errors": [],
+        "serverListening": false
+      },
+      "pass": true
+    },
+    {
+      "path": "claros/recovery-ui/recovery-ui-2026-12-05T11-50-44-178Z/lifecycle.json",
+      "status": "completed",
+      "runtime": {
+        "node": "v24.22.3",
+        "playwright": "1.62.1",
+        "launch": {
+          "source": "BROWSER_EXECUTABLE",
+          "requested": "/tmp/chromium",
+          "executablePath": "/tmp/chromium",
+          "ignoredLegacyAlias": false,
+          "playwrightBrowsersPath": null,
+          "headless": true,
+          "fallbackOnLaunchFailure": false
+        },
+        "browser": "158.0.8127.0"
+      },
+      "cleanup": {
+        "browser": "closed",
+        "server": "closed",
+        "errors": [],
+        "serverListening": false
+      },
+      "pass": true
+    },
+    {
+      "path": "claros/regression/run-2026-12-05T11-49-56-939Z/lifecycle.json",
+      "status": "completed",
+      "runtime": {
+        "node": "v24.22.3",
+        "playwright": "1.62.1",
+        "launch": {
+          "source": "BROWSER_EXECUTABLE",
+          "requested": "/tmp/chromium",
+          "executablePath": "/tmp/chromium",
+          "ignoredLegacyAlias": false,
+          "playwrightBrowsersPath": null,
+          "headless": true,
+          "fallbackOnLaunchFailure": false
+        },
+        "browser": "158.0.8127.0"
+      },
+      "cleanup": {
+        "browser": "closed",
+        "server": "closed",
+        "errors": [],
+        "serverListening": false
+      },
+      "pass": true
+    }
+  ],
+  "all_resource_cleanup_pass": true,
+  "visual_review": "claros/visual-review.json",
+  "incremental_drive_backups": [
+    {
+      "battery": "mat01",
+      "id": "1HVK6tOgqCxemyTch1CTe_ysiQ_s6L1CO",
+      "url": "https://drive.google.com/file/d/1HVK6tOgqCxemyTch1CTe_ysiQ_s6L1CO/view?usp=drivesdk",
+      "bytes": 769660,
+      "sha256": "53d6e3e4ff03a6213c70aeb07d42f8a45344bb07f429ffc89fdafeea4d179552",
+      "remote_checksum_and_size_verified": true
+    },
+    {
+      "battery": "mat02",
+      "id": "1qDwg-4uRv4Zu04flV_wybMR73YxiGRBc",
+      "url": "https://drive.google.com/file/d/1qDwg-4uRv4Zu04flV_wybMR73YxiGRBc/view?usp=drivesdk",
+      "bytes": 2090095,
+      "sha256": "b0f832d56b4a8f8912411ad348c73f000f5def28c1b55e44611ae9061314a3f7",
+      "remote_checksum_and_size_verified": true
+    },
+    {
+      "battery": "regression",
+      "id": "1KvVQ2EgxCteFIcr5OWQQSzIxBcwkFt-W",
+      "url": "https://drive.google.com/file/d/1KvVQ2EgxCteFIcr5OWQQSzIxBcwkFt-W/view?usp=drivesdk",
+      "bytes": 3342998,
+      "sha256": "d6b72b63c091a9b7985abe4d4591c2fcbb8d36267f3fa50be70cfba28763a215",
+      "remote_checksum_and_size_verified": true
+    },
+    {
+      "battery": "recovery-ui",
+      "id": "1j-YM4mpdJ7sjt9XhDJFS8PWrUjgQGowo",
+      "url": "https://drive.google.com/file/d/1j-YM4mpdJ7sjt9XhDJFS8PWrUjgQGowo/view?usp=drivesdk",
+      "bytes": 178319,
+      "sha256": "56bbca21f7168b4ca1e0abaffa2e417950c37ae45fcc65857353b466d3fe016e",
+      "remote_checksum_and_size_verified": true
+    }
+  ],
+  "limits": [
+    "Chromium headless 158.0.8127.0; Node v24.22.3; Playwright 1.62.1.",
+    "No physical device, real screen reader, other browser engine, user reception, physical-disk failure or remote synchronization claim.",
+    "Five source hashes recorded independently around each battery. Original general/UI runners record four; no fifth hash is attributed retroactively to their original reports.",
+    "Baseline expected failures are kept separate from RC2 pass results; different units are not added into a global score.",
+    "Independent closure judgement remains the auditor's responsibility."
+  ],
+  "complete_archive_receipt": "Maintained externally to avoid a self-referential archive hash."
+}

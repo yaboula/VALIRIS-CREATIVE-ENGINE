@@ -1,0 +1,318 @@
+{
+  "schema": "valiris.rc2-recovery.github-independent-bundle-readback.v1",
+  "kind": "new verification evidence",
+  "recorded_utc": "2026-12-05T12:24:46.707889+00:00",
+  "status": "PASS",
+  "repository": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE.git",
+  "fetched_commit": "80c7e86f00b07ebd876583188c0c464f91d33b25",
+  "fetched_tree": "77e6ba9e515267d609ad4135377c687d204849db",
+  "fetch_command": [
+    "git",
+    "-c",
+    "credential.interactive=false",
+    "fetch",
+    "--no-tags",
+    "origin",
+    "80c7e86f00b07ebd876583188c0c464f91d33b25"
+  ],
+  "fetch_result": "Completed exit0 via authorized public HTTPS GitHub.",
+  "data_origin": "All bundle and part bytes restored exclusively from the independent GitHub clone. Local transport plan used only for expected identities; no local_path value was read as content. No Drive or historical original supplied restored bytes.",
+  "transport_reference": {
+    "sha256": "b885cd76377052112f9e16b8482b8e8c9b8a667d4f1f268a52526862e30d58ad",
+    "checked_entries": 14
+  },
+  "files": [
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-01",
+      "bytes": 8388608,
+      "sha256": "87387b5791be1fe7dbe4c123e9a24b2b591fd31c7dbcd37c5627b59bd97ffb88",
+      "git_blob": "5d4b29eda942df1ca286b2498707e19997d4bc1f",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-02",
+      "bytes": 8388608,
+      "sha256": "f434e5edb6ae71ed97004cd4ed6b8e3dc16e724f295a94f050c350217f13a994",
+      "git_blob": "619c5d07da8f73f95d20bb75e4a3eb3fc6742c0c",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-03",
+      "bytes": 8388608,
+      "sha256": "b5e783ef1aa1b3fff84b451bee7ae899b4904467a6a6c59f0d3446951c17dc32",
+      "git_blob": "b0674e2b71fb70467bd2808c8b78f60b6ff137fe",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-04",
+      "bytes": 8388608,
+      "sha256": "6d39711e993ffb2f74a00afbd777a0fc85270b324df0cd0968bb2d492b75297d",
+      "git_blob": "920dc43085704054f2433950e1c548d414d84b27",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-05",
+      "bytes": 8388608,
+      "sha256": "845aeb6e815a335159b0eb781a79822911ab8fe5df31d920e0a36dda2d5840ac",
+      "git_blob": "65f60b546f99e016fe9cadc8c0001b90572c748c",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-06",
+      "bytes": 8388608,
+      "sha256": "de00ceb8120087bf9b7bc59103b0c508d0e49dd60fb9a8a8f4c1758d9b1ad250",
+      "git_blob": "e8ae17664df5812af579ed7b52b955344ab3507a",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-07",
+      "bytes": 8388608,
+      "sha256": "48bba3200bab4dbcefc62e3d1fe087150764cf886e391fab3208b24b8de0939a",
+      "git_blob": "3b82ec11b9bbf7ca0dd357860f1df825f24c08ff",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-08",
+      "bytes": 8388608,
+      "sha256": "3df9290b9e9198153ba9da34a9d3f46db9c6a458548c53cb5d26ed67b352ffe7",
+      "git_blob": "f7a81f483dbec03b1ad57af2777cdb89c0d17acf",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-09",
+      "bytes": 8388608,
+      "sha256": "199552e39faf850c8c171c151b129434cdb8a31579b1572b3013dc77ed01c064",
+      "git_blob": "143afab79daa49168244a3983d160152fab2e934",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-10",
+      "bytes": 8388608,
+      "sha256": "e76f1f98172eed938f24fa446e71391e211658758ebe627131a936bc5228d202",
+      "git_blob": "33cefb55f533765074ee9910e3f10418161f9a47",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-11",
+      "bytes": 8388608,
+      "sha256": "c4024a0ab56ee3b7f7cd77088fda76e8989c7d4b755683169c4c636162d5a5fd",
+      "git_blob": "4bbe701e96f7f92a528dcb423750818a4389f32d",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-12",
+      "bytes": 8388608,
+      "sha256": "88eeb2880806c32191f60a8044f4faf74f7a2bf213b103386d80767a691a2021",
+      "git_blob": "3d125b831b57b46b36017c34611e18889f165969",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-13",
+      "bytes": 3015649,
+      "sha256": "a557dfce3e6ba584819c91d265d039dd5155f754c263999df15f05dada9dcef0",
+      "git_blob": "1cbf2b430b75f0d8b4baec29466c3715cbdf7354",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/source-bundle.parts.json",
+      "bytes": 3528,
+      "sha256": "ad97b6d03b2042f7e29dab2ec7f8730e8174e1bccc705e88a7c95ead51983a84",
+      "git_blob": "a268ee91b866f46744c2fac1cef2ffc890f78a77",
+      "mode": "100644",
+      "pass": true
+    }
+  ],
+  "bundle": {
+    "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle",
+    "output_path": "/workspace/scratch/ebcc00607451/github-transport-materialized/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle",
+    "bytes": 103678945,
+    "sha256": "82d2cef4b4f358c24fd0f27b4a00b5464b5d6987f9d8479137e9fa3237806c83",
+    "parts": [
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-01",
+        "bytes": 8388608,
+        "sha256": "87387b5791be1fe7dbe4c123e9a24b2b591fd31c7dbcd37c5627b59bd97ffb88",
+        "git_blob": "5d4b29eda942df1ca286b2498707e19997d4bc1f",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-02",
+        "bytes": 8388608,
+        "sha256": "f434e5edb6ae71ed97004cd4ed6b8e3dc16e724f295a94f050c350217f13a994",
+        "git_blob": "619c5d07da8f73f95d20bb75e4a3eb3fc6742c0c",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-03",
+        "bytes": 8388608,
+        "sha256": "b5e783ef1aa1b3fff84b451bee7ae899b4904467a6a6c59f0d3446951c17dc32",
+        "git_blob": "b0674e2b71fb70467bd2808c8b78f60b6ff137fe",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-04",
+        "bytes": 8388608,
+        "sha256": "6d39711e993ffb2f74a00afbd777a0fc85270b324df0cd0968bb2d492b75297d",
+        "git_blob": "920dc43085704054f2433950e1c548d414d84b27",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-05",
+        "bytes": 8388608,
+        "sha256": "845aeb6e815a335159b0eb781a79822911ab8fe5df31d920e0a36dda2d5840ac",
+        "git_blob": "65f60b546f99e016fe9cadc8c0001b90572c748c",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-06",
+        "bytes": 8388608,
+        "sha256": "de00ceb8120087bf9b7bc59103b0c508d0e49dd60fb9a8a8f4c1758d9b1ad250",
+        "git_blob": "e8ae17664df5812af579ed7b52b955344ab3507a",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-07",
+        "bytes": 8388608,
+        "sha256": "48bba3200bab4dbcefc62e3d1fe087150764cf886e391fab3208b24b8de0939a",
+        "git_blob": "3b82ec11b9bbf7ca0dd357860f1df825f24c08ff",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-08",
+        "bytes": 8388608,
+        "sha256": "3df9290b9e9198153ba9da34a9d3f46db9c6a458548c53cb5d26ed67b352ffe7",
+        "git_blob": "f7a81f483dbec03b1ad57af2777cdb89c0d17acf",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-09",
+        "bytes": 8388608,
+        "sha256": "199552e39faf850c8c171c151b129434cdb8a31579b1572b3013dc77ed01c064",
+        "git_blob": "143afab79daa49168244a3983d160152fab2e934",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-10",
+        "bytes": 8388608,
+        "sha256": "e76f1f98172eed938f24fa446e71391e211658758ebe627131a936bc5228d202",
+        "git_blob": "33cefb55f533765074ee9910e3f10418161f9a47",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-11",
+        "bytes": 8388608,
+        "sha256": "c4024a0ab56ee3b7f7cd77088fda76e8989c7d4b755683169c4c636162d5a5fd",
+        "git_blob": "4bbe701e96f7f92a528dcb423750818a4389f32d",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-12",
+        "bytes": 8388608,
+        "sha256": "88eeb2880806c32191f60a8044f4faf74f7a2bf213b103386d80767a691a2021",
+        "git_blob": "3d125b831b57b46b36017c34611e18889f165969",
+        "pass": true
+      },
+      {
+        "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle.part-13",
+        "bytes": 3015649,
+        "sha256": "a557dfce3e6ba584819c91d265d039dd5155f754c263999df15f05dada9dcef0",
+        "git_blob": "1cbf2b430b75f0d8b4baec29466c3715cbdf7354",
+        "pass": true
+      }
+    ],
+    "manifest_sha256": "ad97b6d03b2042f7e29dab2ec7f8730e8174e1bccc705e88a7c95ead51983a84",
+    "method": "Exact concatenation in manifest order without modification, recompression or Git bundle regeneration.",
+    "header": "# v2 git bundle\n-0d09e2304643aa68a915efd847db874b6105bddd Misión 2: registrar publicación y cotejo final de la candidata\n1e4ca6a85953f81e9f392e3cadf8a293d7acfed7 refs/heads/realization/rc2-audit-resolution",
+    "verify": {
+      "exit_code": 0,
+      "stdout": "The bundle contains this ref:\n1e4ca6a85953f81e9f392e3cadf8a293d7acfed7 refs/heads/realization/rc2-audit-resolution\nThe bundle requires this ref:\n0d09e2304643aa68a915efd847db874b6105bddd \nThe bundle uses this hash algorithm: sha1\n",
+      "stderr": "/workspace/scratch/ebcc00607451/github-transport-materialized/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle is okay\n"
+    },
+    "list_heads": {
+      "exit_code": 0,
+      "stdout": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7 refs/heads/realization/rc2-audit-resolution\n",
+      "stderr": ""
+    },
+    "scope": "The historical original source bundle contains source commit1e4ca6 and requires RC1; the later delivery identity is restored by the separately verified original metadata pack."
+  },
+  "independence": {
+    "alternates_present": false,
+    "alternate_environment_set": false,
+    "object_directory_override_set": false,
+    "shallow": false
+  },
+  "checks": [
+    {
+      "check": "Exact requested bundle publication checked out",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Exact published tree",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Only14 authorized bundle additions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "All14 entries match independent identity plan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Thirteen parts reproduce exact original bundle bytes",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "git bundle verify",
+      "pass": true,
+      "detail": {
+        "returncode": 0,
+        "stdout": "The bundle contains this ref:\n1e4ca6a85953f81e9f392e3cadf8a293d7acfed7 refs/heads/realization/rc2-audit-resolution\nThe bundle requires this ref:\n0d09e2304643aa68a915efd847db874b6105bddd \nThe bundle uses this hash algorithm: sha1\n",
+        "stderr": "/workspace/scratch/ebcc00607451/github-transport-materialized/VALIRIS_Realization_Engine_0.1.0-rc.2.bundle is okay\n"
+      }
+    },
+    {
+      "check": "Bundle advertises exact original source commit",
+      "pass": true,
+      "detail": {
+        "returncode": 0,
+        "stdout": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7 refs/heads/realization/rc2-audit-resolution\n",
+        "stderr": ""
+      }
+    },
+    {
+      "check": "Bundle explicitly requires original RC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Verification preserves HEAD refs and clean worktree",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Independent complete clone without alternate stores",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "scope": "Bundle transport integrity only. No application verification suites repeated."
+}

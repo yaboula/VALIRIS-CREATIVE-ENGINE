@@ -1,0 +1,314 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Fuentes RC2 identificadas por hash y preservadas para esta ejecución; los resultados RC1 permanecen históricos",
+      "result": "passed"
+    },
+    {
+      "name": "Paisaje de escritorio sin desbordamiento horizontal",
+      "result": "passed",
+      "inner": 1440,
+      "document": 1440,
+      "client": 1440,
+      "dialogs": []
+    },
+    {
+      "name": "Seguir T-04 conserva dos referentes, foco y legibilidad de la tercera historia",
+      "result": "passed"
+    },
+    {
+      "name": "Explorar y salir con teclado no crea referencias; Escape devuelve foco al banco",
+      "result": "passed"
+    },
+    {
+      "name": "La aguja genérica no se fusiona con otra herramienta",
+      "result": "passed"
+    },
+    {
+      "name": "Comparación mantiene las diferencias; elección de ambos relatos es explícita e idempotente",
+      "result": "passed"
+    },
+    {
+      "name": "Volver a la escritura conserva campo, texto y selección del cursor",
+      "result": "passed"
+    },
+    {
+      "name": "Recarga recupera intención, notas, referencias y huella seguida",
+      "result": "passed"
+    },
+    {
+      "name": "Corregir la fuente actualiza las proyecciones sin actualizar por lectura la consulta elegida",
+      "result": "passed"
+    },
+    {
+      "name": "Vincular, deshacer y mantener la consulta tienen efectos locales precisos y persistentes",
+      "result": "passed"
+    },
+    {
+      "name": "No comprobado conserva consulta histórica sin declarar retirada ni datos actuales",
+      "result": "passed"
+    },
+    {
+      "name": "Retirada retira citas de todas las superficies; deshacer, exportar y recargar no las restauran",
+      "result": "passed"
+    },
+    {
+      "name": "Reapertura de la muestra requiere una consulta nueva para recuperar un extracto",
+      "result": "passed"
+    },
+    {
+      "name": "Volver tras salir a about:blank recupera la escritura en el mismo perfil y origen de aplicación",
+      "result": "passed"
+    },
+    {
+      "name": "Paisaje a 390 CSS px sin desbordamiento horizontal",
+      "result": "passed",
+      "inner": 390,
+      "document": 390,
+      "client": 390,
+      "dialogs": []
+    },
+    {
+      "name": "Comparación a 390 CSS px mantiene los dos términos",
+      "result": "passed",
+      "inner": 390,
+      "document": 390,
+      "client": 390,
+      "dialogs": [
+        {
+          "width": 356,
+          "scroll": 356
+        }
+      ]
+    },
+    {
+      "name": "Ensayo largo a 320 CSS px sin pérdida lateral",
+      "result": "passed",
+      "inner": 320,
+      "document": 320,
+      "client": 320,
+      "dialogs": []
+    },
+    {
+      "name": "Comparación a 320 CSS px sin pérdida lateral",
+      "result": "passed",
+      "inner": 320,
+      "document": 320,
+      "client": 320,
+      "dialogs": [
+        {
+          "width": 286,
+          "scroll": 286
+        }
+      ]
+    },
+    {
+      "name": "Recorrido móvil emulado: seguir S-02, comparar, elegir, escribir y revisar fuente",
+      "result": "passed"
+    },
+    {
+      "name": "Guardado inválido no se sobrescribe y la escritura nueva puede exportarse",
+      "result": "passed"
+    },
+    {
+      "name": "El journal localStorage puede fallar sin impedir la confirmación IndexedDB ni la exportación o recuperación de escritura",
+      "result": "passed"
+    },
+    {
+      "name": "Guardado v1 migra sin perder escritura, fecha ni fragmento",
+      "result": "passed"
+    },
+    {
+      "name": "Formato desconocido conserva bytes y descarga exacta; escritura nueva se guarda separadamente y el original no se reemplaza",
+      "result": "passed"
+    },
+    {
+      "name": "Vaciar la última nota y recargar inmediatamente también persiste el cambio",
+      "result": "passed"
+    },
+    {
+      "name": "Con una fuente retirada, comparar sólo permite añadir el relato consultable y lo nombra",
+      "result": "passed"
+    },
+    {
+      "name": "Esquema 2 migra manteniendo identidad posterior, referencia histórica, revisión elegida, filtro y condición; el legado conserva bytes",
+      "result": "passed"
+    },
+    {
+      "name": "Historial accesible con teclado: restaurar notas devuelve foco y conserva la escritura posterior y la intención",
+      "result": "passed"
+    },
+    {
+      "name": "Más versiones muestra el historial anterior sin truncarlo ni borrar la recuperación",
+      "result": "passed"
+    },
+    {
+      "name": "Descarga del historial conserva sólo escritura propia, no extractos de fuentes; retirada y recarga permanecen vigentes",
+      "result": "passed"
+    },
+    {
+      "name": "Journal dañado o de otra identidad no bloquea escritura válida; conserva y permite descargar originales sin ejecutarlos",
+      "result": "passed"
+    },
+    {
+      "name": "Una edición válida posterior conserva el acceso visible al journal que sigue sin interpretarse",
+      "result": "passed"
+    },
+    {
+      "name": "Fuentes sin cambios; sin errores JS, de consola o de red registrados en todos los contextos",
+      "result": "passed"
+    }
+  ],
+  "errors": [],
+  "accessibility": [
+    {
+      "state": "desktop-base",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    },
+    {
+      "state": "desktop-comparison",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [],
+      "passes": 13
+    },
+    {
+      "state": "changed-references",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 26
+    },
+    {
+      "state": "mobile-comparison",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 14
+    },
+    {
+      "state": "writing-history",
+      "version": "4.14.1",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    }
+  ],
+  "conditions": {
+    "runtime": {
+      "node": "v24.22.3",
+      "playwright": "1.62.1",
+      "launch": {
+        "source": "BROWSER_EXECUTABLE",
+        "requested": "/tmp/chromium",
+        "executablePath": "/tmp/chromium",
+        "ignoredLegacyAlias": false,
+        "playwrightBrowsersPath": null,
+        "headless": true,
+        "fallbackOnLaunchFailure": false
+      },
+      "browser": "158.0.8127.0"
+    },
+    "browser": "158.0.8127.0",
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "locale": "es-ES",
+    "scale": 1,
+    "desktop": [
+      1440,
+      1100
+    ],
+    "mobileEmulation": [
+      390,
+      844
+    ],
+    "narrow": [
+      320,
+      740
+    ],
+    "reducedMotion": "no-preference",
+    "sources": {
+      "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+      "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+      "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+      "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484"
+    },
+    "sourcesAfter": {
+      "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+      "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+      "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+      "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484"
+    }
+  },
+  "provenance": {
+    "kind": "rc2-persistence-regression",
+    "adaptedFrom": "evidence/claros/recovered-run/verify-recovered.cjs",
+    "auditedCommit": "0d09e2304643aa68a915efd847db874b6105bddd",
+    "inheritedResults": false,
+    "traceScreenshots": false,
+    "fixtures": [
+      "known schema 1",
+      "known schema 2",
+      "unknown schema 99",
+      "invalid saved JSON",
+      "localStorage write unavailable with IndexedDB operational",
+      "isolated invalid/foreign recovery journal"
+    ]
+  },
+  "consoleErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "limits": [
+    "Chromium headless; no dispositivo táctil físico, lector de pantalla ni participantes.",
+    "Datos ficticios y persistencia local: no prueba de servicio remoto.",
+    "Deshacer de referencias: última operación, durante esta página."
+  ],
+  "browserDialogs": [
+    {
+      "type": "beforeunload",
+      "message": ""
+    }
+  ]
+}

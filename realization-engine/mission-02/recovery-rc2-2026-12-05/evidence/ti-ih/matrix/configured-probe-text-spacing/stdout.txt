@@ -1,0 +1,68 @@
+{"event":"valiris-browser-launch","label":"probe-text-spacing.cjs","node":"v24.22.3","playwright":"1.62.1","launch":{"source":"BROWSER_EXECUTABLE","requested":"/tmp/valiris-instruments-K10Ghn/browser with spaces","executablePath":"/tmp/valiris-instruments-K10Ghn/browser with spaces","ignoredLegacyAlias":false,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":null}
+{
+  "at": "2026-12-05T11:49:12.771Z",
+  "hashes": {
+    "index.html": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+    "style.css": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+    "app.js": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+    "domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+    "initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+    "verify-reconstruction.cjs": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba"
+  },
+  "browser": "158.0.8127.0",
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/valiris-instruments-K10Ghn/browser with spaces",
+      "executablePath": "/tmp/valiris-instruments-K10Ghn/browser with spaces",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "scenarios": [
+    {
+      "requestedWidth": 390,
+      "baseline": {
+        "requested": null,
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "visualViewport": 390,
+        "overflow": []
+      },
+      "spacing": {
+        "requested": null,
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "visualViewport": 390,
+        "overflow": []
+      }
+    },
+    {
+      "requestedWidth": 320,
+      "baseline": {
+        "requested": null,
+        "innerWidth": 320,
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "visualViewport": 320,
+        "overflow": []
+      },
+      "spacing": {
+        "requested": null,
+        "innerWidth": 320,
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "visualViewport": 320,
+        "overflow": []
+      }
+    }
+  ]
+}
+{"event":"valiris-observation-result","schemaVersion":1,"kind":"local-browser-observation","label":"probe-text-spacing.cjs","startedAt":"2026-12-05T11:49:12.725Z","stage":"observation","status":"completed","observationStarted":true,"root":"/workspace/scratch/ebcc00607451/verification-ti/realization-engine/mission-02","runtime":{"node":"v24.22.3","playwright":"1.62.1","launch":{"source":"BROWSER_EXECUTABLE","requested":"/tmp/valiris-instruments-K10Ghn/browser with spaces","executablePath":"/tmp/valiris-instruments-K10Ghn/browser with spaces","ignoredLegacyAlias":false,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":"158.0.8127.0"},"helperSha256":"fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5","cleanup":{"browser":"closed","server":"closed","errors":[],"serverListening":false},"baseURL":"http://127.0.0.1:35531","scope":"Observation callback completed; application assertions are recorded by its runner.","finishedAt":"2026-12-05T11:49:13.238Z"}

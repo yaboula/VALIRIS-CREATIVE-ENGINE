@@ -1,0 +1,849 @@
+{
+  "finding": "IH-02",
+  "status": "PASS",
+  "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "checks": [
+    {
+      "name": "Preserved: realization-engine/knowledge/02-experience-and-accessibility.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-ingenieria-realizacion/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/rendering-and-performance.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/state-and-recovery.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-movimiento-medios/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-movimiento-medios/references/composition-and-media.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-movimiento-medios/references/temporal-mechanics.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-realizacion-visual/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-realizacion-visual/references/color-image-and-matter.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-realizacion-visual/references/composition-and-type.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: realization-engine/mission-02/skills/valiris-realizacion-visual/references/responsive-craft.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Preserved: research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "All 42 canonical identities preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-M01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M01: skills/valiris-realizacion-visual/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M01: skills/valiris-realizacion-visual/references/composition-and-type.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-M02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M02: skills/valiris-realizacion-visual/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M02: skills/valiris-interaccion-acceso/references/access-and-input.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-M03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M03: skills/valiris-realizacion-visual/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M03: skills/valiris-realizacion-visual/references/color-image-and-matter.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-M04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M04: skills/valiris-realizacion-visual/references/color-image-and-matter.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-M05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M05: skills/valiris-realizacion-visual/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M05: skills/valiris-realizacion-visual/references/responsive-craft.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-M06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M06: skills/valiris-interaccion-acceso/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M06: skills/valiris-realizacion-visual/references/composition-and-type.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M06: skills/valiris-interaccion-acceso/references/access-and-input.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M06: ../knowledge/02-experience-and-accessibility.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-M07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M07: skills/valiris-realizacion-visual/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-M07: skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-T01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-T01: skills/valiris-movimiento-medios/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-T01: skills/valiris-movimiento-medios/references/temporal-mechanics.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-T02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-T02: skills/valiris-movimiento-medios/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-T02: skills/valiris-movimiento-medios/references/composition-and-media.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-T03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-T03: skills/valiris-movimiento-medios/references/composition-and-media.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-T03: skills/valiris-realizacion-visual/references/color-image-and-matter.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-T04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-T04: skills/valiris-movimiento-medios/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-T04: skills/valiris-movimiento-medios/references/composition-and-media.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-T05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-T05: skills/valiris-movimiento-medios/references/composition-and-media.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-T06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-T06: skills/valiris-movimiento-medios/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-T06: skills/valiris-interaccion-acceso/references/access-and-input.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-O01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O01: skills/valiris-interaccion-acceso/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O01: skills/valiris-ingenieria-realizacion/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O01: skills/valiris-ingenieria-realizacion/references/state-and-recovery.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-O02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O02: skills/valiris-interaccion-acceso/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O02: skills/valiris-ingenieria-realizacion/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O02: skills/valiris-realizacion-visual/references/responsive-craft.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-O03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O03: skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O03: skills/valiris-ingenieria-realizacion/references/state-and-recovery.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-O04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O04: skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O04: skills/valiris-ingenieria-realizacion/references/state-and-recovery.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-O05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O05: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O05: skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-O06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O06: skills/valiris-interaccion-acceso/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O06: skills/valiris-ingenieria-realizacion/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O06: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-O07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O07: skills/valiris-interaccion-acceso/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O07: skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-O08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O08: skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-O08: skills/valiris-ingenieria-realizacion/references/rendering-and-performance.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-C01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C01: skills/valiris-ingenieria-realizacion/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C01: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-C02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C02: skills/valiris-ingenieria-realizacion/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C02: skills/valiris-realizacion-visual/references/responsive-craft.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C02: skills/valiris-interaccion-acceso/references/access-and-input.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-C03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C03: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C03: skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-C04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C04: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-C05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C05: skills/valiris-ingenieria-realizacion/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C05: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-C06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C06: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-C07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C07: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-C08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C08: skills/valiris-ingenieria-realizacion/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C08: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-C09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C09: skills/valiris-interaccion-acceso/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C09: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-C09: skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-A01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-A01: skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-A01: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-A02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-A02: skills/valiris-interaccion-acceso/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-A02: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-A03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-A03: skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-A03: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-A04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-A04: skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-A04: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-A05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-A05: skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-A05: skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-E01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E01: skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E01: skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-E02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E02: skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E02: skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-E03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E03: skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E03: skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-E04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E04: skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E04: skills/valiris-movimiento-medios/references/composition-and-media.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-E05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E05: skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E05: skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-E06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E06: skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E06: skills/valiris-realizacion-visual/references/color-image-and-matter.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Canonical formulation and limits: RE-E07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E07: skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Resource exists: RE-E07: shared/continuity.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Only the two authorized correspondences changed",
+      "pass": true,
+      "detail": [
+        "RE-M06",
+        "RE-O07"
+      ]
+    },
+    {
+      "name": "Index row exists: RE-M06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Index destination resolves: RE-M06: ../../../research/piece-08/consolidated/realization/01-material-form-and-identity.md#re-m06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Index destination resolves: RE-M06: ../../knowledge/02-experience-and-accessibility.md#5-escritura-operativa-y-microcopy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Index destination resolves: RE-M06: ../skills/valiris-interaccion-acceso/references/access-and-input.md#formularios-y-escritura-operativa",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Index destination resolves: RE-M06: ../skills/valiris-realizacion-visual/references/composition-and-type.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Index row exists: RE-O07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Index destination resolves: RE-O07: ../../../research/piece-08/consolidated/realization/03-operations-state-and-continuity.md#re-o07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Index destination resolves: RE-O07: ../skills/valiris-interaccion-acceso/references/operations-and-continuity.md#oportunidades-memoria-y-recomposición",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "RE-M06 exposes microcopy, operative writing and typography together",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "RE-O07 directly opens the semantic development",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Semantic reading is attached to unchanged bytes: realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md#oportunidades-memoria-y-recomposición",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Semantic reading heading is addressable: Oportunidades, memoria y recomposición",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Semantic reading is attached to unchanged bytes: realization-engine/knowledge/02-experience-and-accessibility.md#5-escritura-operativa-y-microcopy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Semantic reading heading is addressable: 5. Escritura operativa y microcopy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Semantic reading is attached to unchanged bytes: realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md#formularios-y-escritura-operativa",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Semantic reading heading is addressable: Formularios y escritura operativa",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "check_count": 166,
+  "errors": [],
+  "semantic_review": "semantic-review.json",
+  "sources": {
+    "realization-engine/mission-02/scripts/heritage.py": "f4987d5ac39a792471280977627686ba74a1dfa4df858e01773efa495442a923",
+    "realization-engine/mission-02/shared/heritage-index.md": "ecb4d6c2db10599f2151011a26edc133b578496e503bc9780fb14952dfd45813",
+    "realization-engine/mission-02/evidence/heritage-correspondence.json": "55f7094426a08bb4c7184ad2c942103f8dbc3432c0843a6ecc77c6bb23087c6b"
+  },
+  "scope": "Canonical wording and limits, exact preserved files, focused routes, anchors and source identity supporting the explicit semantic reading. This program does not infer semantic quality from link resolution."
+}

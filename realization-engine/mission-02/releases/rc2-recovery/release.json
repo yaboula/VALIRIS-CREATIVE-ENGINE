@@ -1,0 +1,27 @@
+{
+  "kind": "new reduced closure archive build and local validation",
+  "file": "VALIRIS_RC2_recuperada_cierre_reducido.zip",
+  "bytes": 1145804,
+  "sha256": "4c9fca5d8a6f569f5af7e685f83f48fd580eb5d22cefff736a0bc8bcf5aee272",
+  "git_blob": "67759a2b3c8f8b6c2300732585ccea19dc191003",
+  "archive_members": 192,
+  "payload_files": 190,
+  "checksum_entries": 191,
+  "checksum_validation_exit": 0,
+  "selected_evidence_validation": {
+    "status": "PASS",
+    "checked_files": 176,
+    "errors": [],
+    "scope": "Selected bytes only; does not execute apps, validate publication or replace auditor judgement."
+  },
+  "zip_crc": "PASS",
+  "dossier_manifest_sha256": "12b9005c00c20008dafb1a32aeabb45f9141917d9073bbafe7a3d32dad12b278",
+  "original_files_modified": 0,
+  "classification": "new reduced recovery closure, not the historical closure ZIP",
+  "source_publication_commit": "0ce24e52b3db0aeadeb46c0ad795f4a844b023dd",
+  "delivery_publication_commit": "b1701dcc9f62a1cca6eddfc4c40550711d9d9a91",
+  "transport_publication_commit": "80c7e86f00b07ebd876583188c0c464f91d33b25",
+  "drive_file_id": "1_gXh05HugfKx8XH6jcRAmQ2oFj1c0G8s",
+  "drive_url": "https://drive.google.com/file/d/1_gXh05HugfKx8XH6jcRAmQ2oFj1c0G8s/view?usp=drivesdk",
+  "external_final_publication_receipt": "https://drive.google.com/file/d/1jwZ-biCwE0zwZ4aNw9h5vGDmr9mjZv92/view?usp=drivesdk"
+}

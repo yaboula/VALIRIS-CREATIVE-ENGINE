@@ -1,0 +1,31 @@
+{
+  "original_name": "RC2_delivery_original_delta.bundle",
+  "kind": "New lossless Git backup of exact original delivery commit; not a historical artifact",
+  "commit": "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef",
+  "requires": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "size": 211033198,
+  "sha256": "06370ad5d8a72a9dcc4a3c49338e2d5bebc7a77c0f63ddc264c6f8e6120f9816",
+  "parts": [
+    {
+      "name": "RC2_delivery_original_delta.bundle.part001",
+      "size": 67108864,
+      "sha256": "0bb0bd17c49674b67177fd71afa8861b0e80fe5d3fd7a5dc946da639ee7f30f4"
+    },
+    {
+      "name": "RC2_delivery_original_delta.bundle.part002",
+      "size": 67108864,
+      "sha256": "1684458e8c456d47a21927a56a56a0cccc159599fac8228d8aecd349d94952a8"
+    },
+    {
+      "name": "RC2_delivery_original_delta.bundle.part003",
+      "size": 67108864,
+      "sha256": "7fc6cfae53bbbcc81e4f79152410be85d8456b95a080da07e5ec4471c4d21ab2"
+    },
+    {
+      "name": "RC2_delivery_original_delta.bundle.part004",
+      "size": 9706606,
+      "sha256": "5f03551e43989d3b3df85fa44cae402d5c851cbb3ab90b66eb2b66caf53d9818"
+    }
+  ],
+  "recovery": "Concatenate parts in numerical order, verify whole size and SHA-256, then git bundle verify and git fetch."
+}

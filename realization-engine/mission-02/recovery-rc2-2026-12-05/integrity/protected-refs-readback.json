@@ -1,0 +1,34 @@
+{
+  "kind": "new protection verification during RC2 recovery",
+  "observed_at": "2026-12-05T12:24:06.015725+00:00",
+  "method": "git ls-remote --heads HTTPS GitHub; compared with original publication receipt",
+  "protected_refs": [
+    {
+      "ref": "refs/heads/audit/independent-rc1-2026-12-03",
+      "sha": "0b480053e4c03fd69d428c2c364fccea16ea0686",
+      "observed_sha": "0b480053e4c03fd69d428c2c364fccea16ea0686",
+      "unchanged": true
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "observed_sha": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "unchanged": true
+    },
+    {
+      "ref": "refs/heads/realization/mission-01",
+      "sha": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+      "observed_sha": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+      "unchanged": true
+    },
+    {
+      "ref": "refs/heads/realization/mission-02",
+      "sha": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "observed_sha": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "unchanged": true
+    }
+  ],
+  "all_existing_refs_unchanged": true,
+  "authorized_recovery_ref": "refs/heads/realization/rc2-audit-resolution",
+  "recovery_ref_at_observation": "80c7e86f00b07ebd876583188c0c464f91d33b25"
+}

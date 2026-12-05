@@ -1,0 +1,1394 @@
+{
+  "schema": "valiris.rc2-recovery.reduced-evidence.v1",
+  "kind": "new selection manifest",
+  "complete_archives": "ARTIFACTS.json",
+  "selection_policy": "Decisive raw JSON, logs, lifecycle receipts, four observed screenshots and exact relevant source copies. Large traces and complete historical packages remain available through ARTIFACTS.json.",
+  "files": [
+    {
+      "path": "evidence/claros/mat01/baseline.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat01/baseline.stderr.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat01/baseline.stdout.log",
+      "bytes": 1498,
+      "sha256": "b0581cea54e453b840219bbfc4e453a3c3bc47d2e42329ea77c4a7290ec593ed",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat01/baseline.stdout.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat01/candidate.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat01/candidate.stderr.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat01/candidate.stdout.log",
+      "bytes": 1488,
+      "sha256": "53a02bf3cbe67b408f48be61dc50976bed49cf4238f12777889f8e453820c7ef",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat01/candidate.stdout.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat01/execution.json",
+      "bytes": 3811,
+      "sha256": "c65468c0f94d6480274c9a3d7b26a27e6d379d8589b209c5c83abeb928c2b656",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat01/execution.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat01/rc1-2026-12-05T11-48-44.878Z/observation.json",
+      "bytes": 1115,
+      "sha256": "1981648792ebef9f38f574c73b653ac13369e0d8646f10191010186d33897246",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat01/rc1-2026-12-05T11-48-44.878Z/observation.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat01/rc1-2026-12-05T11-48-44.878Z/results.json",
+      "bytes": 4437,
+      "sha256": "504751a902f30a23d44838497383d5ef209db6239be35ae9a3542e5e444829c7",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat01/rc1-2026-12-05T11-48-44.878Z/results.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat01/rc2-2026-12-05T11-48-47.966Z/conflict-both-versions.png",
+      "bytes": 154718,
+      "sha256": "88781fbee5f3a5a40a8e82e10973894e0c989a8b4218b23ab101c71f8db08899",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat01/rc2-2026-12-05T11-48-47.966Z/conflict-both-versions.png",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat01/rc2-2026-12-05T11-48-47.966Z/observation.json",
+      "bytes": 1099,
+      "sha256": "b051292a7d4b934c1ae1c8e644533249929a702b3ccad9dba75a028e4b5e6b0b",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat01/rc2-2026-12-05T11-48-47.966Z/observation.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat01/rc2-2026-12-05T11-48-47.966Z/results.json",
+      "bytes": 76458,
+      "sha256": "a559c2d6171194f5d4d735e1567b3644a2909320554037bce143898e6f71eb71",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat01/rc2-2026-12-05T11-48-47.966Z/results.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat02/baseline.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat02/baseline.stderr.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat02/baseline.stdout.log",
+      "bytes": 1582,
+      "sha256": "c11d8bb944f9ed4d90e27f0ffe1d48ec1115675838c7a35ab9ee73d3c98d0e03",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat02/baseline.stdout.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat02/candidate.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat02/candidate.stderr.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat02/candidate.stdout.log",
+      "bytes": 1474,
+      "sha256": "1e0f55cd6ff6ce79e75c319c23c8a5565bf5aa246cf9582b81f45b242e3f1e77",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat02/candidate.stdout.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat02/execution.json",
+      "bytes": 3841,
+      "sha256": "adc00384630ae90c304d8bc0b78b5d67adf4364ec049118c4d5dfb7708f0b68b",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat02/execution.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat02/run-after-2026-12-05T11-49-26.151Z/320-spacing-focus.png",
+      "bytes": 40688,
+      "sha256": "8b631bdc27c4e8276b3008718e060382f4fc912242ce7c3f2443df3b5bed3a8d",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat02/run-after-2026-12-05T11-49-26.151Z/320-spacing-focus.png",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat02/run-after-2026-12-05T11-49-26.151Z/320-spacing.png",
+      "bytes": 40629,
+      "sha256": "c3be66b1114ad17c8c7c0706c4a5bc6f9463d478b23039ea1ff2a23d3d761a7a",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat02/run-after-2026-12-05T11-49-26.151Z/320-spacing.png",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat02/run-after-2026-12-05T11-49-26.151Z/lifecycle.json",
+      "bytes": 1073,
+      "sha256": "49fdf03220e36aed2e8c26b29a2e56b8b190c6e9192815f3e557472efa58b177",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat02/run-after-2026-12-05T11-49-26.151Z/lifecycle.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat02/run-after-2026-12-05T11-49-26.151Z/results.json",
+      "bytes": 278586,
+      "sha256": "0b89242bd1dedd801bb54c18871ab239d4eb24d8b6499d194391932dc8a3d729",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat02/run-after-2026-12-05T11-49-26.151Z/results.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat02/run-before-2026-12-05T11-49-21.283Z/lifecycle.json",
+      "bytes": 1073,
+      "sha256": "85ddd83fbc457bbef5419a01378087eee32227c5877669f92e7d4535a06ae10e",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat02/run-before-2026-12-05T11-49-21.283Z/lifecycle.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/mat02/run-before-2026-12-05T11-49-21.283Z/results.json",
+      "bytes": 93862,
+      "sha256": "688a657f66d334ee95aa471af57d891d547c13336128c5f4b3c0a7c7de7dd907",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/mat02/run-before-2026-12-05T11-49-21.283Z/results.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/recovery-ui/execution.json",
+      "bytes": 3713,
+      "sha256": "0287384b97030b060329a2f5dff424760bfc7936e72bf775f3bc4cc64394d399",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/recovery-ui/execution.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/recovery-ui/recovery-envelope.json",
+      "bytes": 1195,
+      "sha256": "48473de5fc09577272d3affb1e22fa4b744f11cb615918d950d2ff12dee9474c",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/recovery-ui/recovery-envelope.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/recovery-ui/recovery-envelope.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/recovery-ui/recovery-envelope.stderr.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/recovery-ui/recovery-envelope.stdout.log",
+      "bytes": 1195,
+      "sha256": "48473de5fc09577272d3affb1e22fa4b744f11cb615918d950d2ff12dee9474c",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/recovery-ui/recovery-envelope.stdout.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/recovery-ui/recovery-ui-2026-12-05T11-50-44-178Z/combined-unread-warning.png",
+      "bytes": 62108,
+      "sha256": "29c529f365f2cbbab51d54c60190d81d68db98e4282a37c28f051a0e69d452aa",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/recovery-ui/recovery-ui-2026-12-05T11-50-44-178Z/combined-unread-warning.png",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/recovery-ui/recovery-ui-2026-12-05T11-50-44-178Z/lifecycle.json",
+      "bytes": 1078,
+      "sha256": "4712a4a6c34ef183a3ce760af8aa5892eec31c27f6dc9ed4c30075796ec026e1",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/recovery-ui/recovery-ui-2026-12-05T11-50-44-178Z/lifecycle.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/recovery-ui/recovery-ui-2026-12-05T11-50-44-178Z/verification.json",
+      "bytes": 2321,
+      "sha256": "8643de789dd5ad566900b2b3bc9ec0fe8d01d29802514e970f92803b5f01da43",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/recovery-ui/recovery-ui-2026-12-05T11-50-44-178Z/verification.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/recovery-ui/recovery-ui.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/recovery-ui/recovery-ui.stderr.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/recovery-ui/recovery-ui.stdout.log",
+      "bytes": 1663,
+      "sha256": "aaf0b204bb2dfa67e300b992dbd4997bfb2368426820577bb254e5f75faf5971",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/recovery-ui/recovery-ui.stdout.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/regression/execution.json",
+      "bytes": 2791,
+      "sha256": "0abee4b0cb7aed671437dc5f3351cf5113e42808ee0047a628782297e6be3607",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/regression/execution.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/regression/regression.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/regression/regression.stderr.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/regression/regression.stdout.log",
+      "bytes": 1900,
+      "sha256": "4b3ff4a980a8c9f2de5c77bedcc3f87374d7ade6fcb44a4fd18f09b7a6b10724",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/regression/regression.stdout.log",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/regression/run-2026-12-05T11-49-56-939Z/lifecycle.json",
+      "bytes": 1077,
+      "sha256": "2a0ffcee4a530e346c7bb2211aa67525328890e2d72ec0e1a062291a187f1a2a",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/regression/run-2026-12-05T11-49-56-939Z/lifecycle.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/claros/regression/run-2026-12-05T11-49-56-939Z/verification.json",
+      "bytes": 8913,
+      "sha256": "5a6e49ee347bf311e363a03724cb5faff29883dc844cb0077199e66ea5fdc908",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros/regression/run-2026-12-05T11-49-56-939Z/verification.json",
+      "complete_evidence_archive": "claros-complete"
+    },
+    {
+      "path": "evidence/ti-ih/auditor-execution.json",
+      "bytes": 520,
+      "sha256": "6b4786605ad55fe146c4f14fa3d2a6b502ff3e1afda3c8ba376b3f8a6af85bf7",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-execution.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/auditor-replay/baseline/probe-stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay/baseline/probe-stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/auditor-replay/baseline/probe-stdout.txt",
+      "bytes": 1375,
+      "sha256": "c63f37f1f737d7e16a8e55610391663a950e7ce775bba6b9ae2fd65163cc2e7f",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay/baseline/probe-stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/auditor-replay/baseline/runner-launch-failure.json",
+      "bytes": 1374,
+      "sha256": "674054dd9f420d2db8e4448ea877585e0f4253ec4c6a0862af907fc2de7c4316",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay/baseline/runner-launch-failure.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/auditor-replay/candidate/mission/resolution-rc2/instruments/runs/injected-launch-failure/observation.json",
+      "bytes": 1210,
+      "sha256": "cd4f7e41e731391309d3df2f2a12ccf896f9adfa5a39ef2c6495b733ff91c591",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay/candidate/mission/resolution-rc2/instruments/runs/injected-launch-failure/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/auditor-replay/candidate/stderr.txt",
+      "bytes": 2528,
+      "sha256": "cb65060df744a614f0602fa53a2ee467294b60aa61edcd9f735acf79466ce356",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay/candidate/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/auditor-replay/candidate/stdout.txt",
+      "bytes": 607,
+      "sha256": "fec7e318c16d70e6b56cf7bd37f67b455bf1ee1a9229757b8ea0e23acb112727",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay/candidate/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/auditor-replay/comparison.json",
+      "bytes": 5994,
+      "sha256": "8d82c106ef9d1127e4fcab24e716c2f6c9c4c38ccd636723b09a0425e65e7e7a",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay/comparison.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/auditor-stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/auditor-stdout.txt",
+      "bytes": 594,
+      "sha256": "41687742ec0d85aa8ebd7a0e4784b3682ec10733481108a6882497225ac529df",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/ih02-focused-reading.json",
+      "bytes": 2672,
+      "sha256": "ab7eb3c8f94d8ffb2da40a8441ce98e6a4f08427de30d870b8e9eaff8c819189",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/ih02-focused-reading.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/ih02-stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/ih02-stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/ih02-stdout.txt",
+      "bytes": 73,
+      "sha256": "6d7df261fd972f06776fa7b1547c1b69e1fca129876152841663ac21ccc2d79a",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/ih02-stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/ih02-verification.json",
+      "bytes": 25878,
+      "sha256": "7c20681256c22dc86239af44f1f371fe6a9c1be68c37c3133379728b83eafbaf",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/ih02-verification.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/browser-close-failure/artifacts/fixture/observation.json",
+      "bytes": 1271,
+      "sha256": "b489c7e343dea7116f49af87c4932e78d1e2dccadcdcf77f6c69ba3ccb61fb23",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/browser-close-failure/artifacts/fixture/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/browser-close-failure/stderr.txt",
+      "bytes": 1097,
+      "sha256": "0dcd5a1f780df21a06f47fd2bdfeaae3f0c8b33627a7325a5b0705d7739313f5",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/browser-close-failure/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/browser-close-failure/stdout.txt",
+      "bytes": 403,
+      "sha256": "96b39c5b62173d84ccb43bc62c1d85f990660664970423845199c903f2bd160f",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/browser-close-failure/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/canonical-precedence/artifacts/run/observation.json",
+      "bytes": 1153,
+      "sha256": "d58efc649ac08a8443ef3228f4682ff9b767468fc913fcd9e030881bae437051",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/canonical-precedence/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/canonical-precedence/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/canonical-precedence/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/canonical-precedence/stdout.txt",
+      "bytes": 3175,
+      "sha256": "88d6ba8c1dadfe1a57c864047b965a0adf88d4122f2f8aff3670ab9c6b1d2b86",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/canonical-precedence/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-capture-reconstruction/artifacts/run/observation.json",
+      "bytes": 1154,
+      "sha256": "70d0a7590d50c33b7468dbd396764e04837f951581ce7659bb54c50d998a0704",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-capture-reconstruction/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-capture-reconstruction/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-capture-reconstruction/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-capture-reconstruction/stdout.txt",
+      "bytes": 3191,
+      "sha256": "8c7e883d199d6426b13e84514fda3da3f4b532f782c6f4f25f89892ce36dcc06",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-capture-reconstruction/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-gesture-cancel/artifacts/run/observation.json",
+      "bytes": 1164,
+      "sha256": "8ee2c8fe6a2ebe67177b1d1354db0bad535c7ad34667e2409ef228a69af84898",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-gesture-cancel/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-gesture-cancel/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-gesture-cancel/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-gesture-cancel/stdout.txt",
+      "bytes": 3049,
+      "sha256": "313619f36daa62388f2d3e2e1cbb7e8f6a4150e0439f0a6a9ad64c9290d6d9ed",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-gesture-cancel/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-motion-preference/artifacts/motion-preference-run/observation.json",
+      "bytes": 1167,
+      "sha256": "2f0eb43d2a93a02ff85a4ccbf53a7737c5ec44855d3d8d55f8d02750a6e25522",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-motion-preference/artifacts/motion-preference-run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-motion-preference/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-motion-preference/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-motion-preference/stdout.txt",
+      "bytes": 2667,
+      "sha256": "5d5828ac65eaa65f8da1c7da05076d090e995f3776b73c80852299340662671a",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-motion-preference/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-spacing-paint/artifacts/run/observation.json",
+      "bytes": 1151,
+      "sha256": "ffc403ba1806abd3367f7839239d4d9e4fad663aff2c45314537cf9e31ba174e",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-spacing-paint/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-spacing-paint/artifacts/run/results.json",
+      "bytes": 11521,
+      "sha256": "a8d454651c1677c1b258f8652e7d27d014b5c737615ae1fa38e781b54e383e4b",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-spacing-paint/artifacts/run/results.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-spacing-paint/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-spacing-paint/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-spacing-paint/stdout.txt",
+      "bytes": 3554,
+      "sha256": "a5d30ae80288f280033eb21805ae72ac9bd0cf5e3560c8c57df556389f45e39b",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-spacing-paint/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-text-spacing/artifacts/run/observation.json",
+      "bytes": 1150,
+      "sha256": "a3e261e5184c380b785bb60ba2944038405f853a5021ce7b9d2079cc416489ee",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-text-spacing/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-text-spacing/artifacts/run/results.json",
+      "bytes": 1942,
+      "sha256": "cce71ece61eaed17e00242f07e9ee91308f23b23dff483f2bc0a2cd5fe199f33",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-text-spacing/artifacts/run/results.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-text-spacing/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-text-spacing/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-probe-text-spacing/stdout.txt",
+      "bytes": 3364,
+      "sha256": "05f0b259f0fa899c02d77429b44d3fd64e54bceaeaa7ea8a5a1625e857901e6f",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-probe-text-spacing/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-verify-focus-reconstruction/artifacts/run/observation.json",
+      "bytes": 1159,
+      "sha256": "4216c884e080983a13274cdf69cde0e25fee72192eb6d60c599a86f10cba7749",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-verify-focus-reconstruction/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-verify-focus-reconstruction/artifacts/run/results.json",
+      "bytes": 3147,
+      "sha256": "77a0eea05d4573beee5a35139903c185c4a3c39b4e14d64c5553dd08240ef39f",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-verify-focus-reconstruction/artifacts/run/results.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-verify-focus-reconstruction/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-verify-focus-reconstruction/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-verify-focus-reconstruction/stdout.txt",
+      "bytes": 4587,
+      "sha256": "95d921cd089b27f1aba3f780a3a9c232aa6287378e3e0cb8172ce97554884922",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-verify-focus-reconstruction/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-verify-reconstruction/artifacts/run/axe-desktop.json",
+      "bytes": 274802,
+      "sha256": "b9d15bcf2a403f913f3355138d5f466b878967b8d8478c256480f9e9b8368405",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-verify-reconstruction/artifacts/run/axe-desktop.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-verify-reconstruction/artifacts/run/axe-mobile.json",
+      "bytes": 280085,
+      "sha256": "8099c91e9709cc7ad7d4b8b7b4f21d76207d0de6ff73ead7867dd292ae37f47f",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-verify-reconstruction/artifacts/run/axe-mobile.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-verify-reconstruction/artifacts/run/observation.json",
+      "bytes": 1153,
+      "sha256": "374e0124be03a54ead99b7b8dd9f02d391bb43f7d6afcc41aa14cacad7fcd433",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-verify-reconstruction/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-verify-reconstruction/artifacts/run/results.json",
+      "bytes": 138088,
+      "sha256": "b8cdca18406e97b39f6f1399f1cd6577af80270822e768ff0dce11ab1e0b7e08",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-verify-reconstruction/artifacts/run/results.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-verify-reconstruction/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-verify-reconstruction/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/configured-verify-reconstruction/stdout.txt",
+      "bytes": 2965,
+      "sha256": "fa3f6b877969ff807a2256e4f80414538375d6ee4b41f9649e296693c88c2287",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/configured-verify-reconstruction/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-capture-reconstruction/artifacts/run/observation.json",
+      "bytes": 1343,
+      "sha256": "d28874b0a1bed11416cffac55b385e083af8529d67cf57717d7296f129aa9c24",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-capture-reconstruction/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-capture-reconstruction/stderr.txt",
+      "bytes": 2651,
+      "sha256": "c5f7cfaebf1276184447244e7a189563d4cde91ced1c3911764ae83ef2656e25",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-capture-reconstruction/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-capture-reconstruction/stdout.txt",
+      "bytes": 399,
+      "sha256": "a3b8a2975151603d41d5b1ee70023bb773e2c7d874c4f70cb25736c75070ea29",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-capture-reconstruction/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-gesture-cancel/artifacts/run/observation.json",
+      "bytes": 1353,
+      "sha256": "45b700ef7769c578f5d0777c6b50e00c0fffcb07133fc5b92e048d88a1797694",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-gesture-cancel/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-gesture-cancel/stderr.txt",
+      "bytes": 2669,
+      "sha256": "3444dc0c3056a6c82021fd8c184ea2b8eb1fbb9be8aa56be63d623e16610007c",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-gesture-cancel/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-gesture-cancel/stdout.txt",
+      "bytes": 397,
+      "sha256": "496b975c6eb305f840c9fc07fda455df63ca6d9edfc945b08214b9ad8e22cce6",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-gesture-cancel/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-motion-preference/artifacts/motion-preference-run/observation.json",
+      "bytes": 1356,
+      "sha256": "32f02eb2b38a1c150c679b117efe33c4c37de8e516e5f60effccca29a433a61f",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-motion-preference/artifacts/motion-preference-run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-motion-preference/stderr.txt",
+      "bytes": 2677,
+      "sha256": "1e1b9ba0cf7e299d6706c0bcc4acdf877b6d33acc3fe65dfe55ee7b85465fdab",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-motion-preference/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-motion-preference/stdout.txt",
+      "bytes": 400,
+      "sha256": "d763cacf6e9ed24e468c3b6ff56d11854deef633cfb1db05a07f227bdea1e506",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-motion-preference/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-spacing-paint/artifacts/run/observation.json",
+      "bytes": 1340,
+      "sha256": "1e5339f573dd2bb117d7011ea85f2b1af4f1627a6d6eac5f5e30e8de114a5c53",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-spacing-paint/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-spacing-paint/stderr.txt",
+      "bytes": 2641,
+      "sha256": "47210b31c287f42f29c593ea352539fb8c3ffdc89a0882a30f2031af1fd40065",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-spacing-paint/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-spacing-paint/stdout.txt",
+      "bytes": 396,
+      "sha256": "420124b6a5c6dcf8c2f2565afb7fec2eb456b86b29c5e7abbbcfde81af5d41b1",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-spacing-paint/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-text-spacing/artifacts/run/observation.json",
+      "bytes": 1339,
+      "sha256": "e8cb9dea845c53516aa57c41126d6df0b0a05f51ef61ba12f508415081ffd934",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-text-spacing/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-text-spacing/stderr.txt",
+      "bytes": 2639,
+      "sha256": "ec72fa9405fa755a39fd851fea5e8fda24025d6e3835095a77aa2094078b806c",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-text-spacing/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-probe-text-spacing/stdout.txt",
+      "bytes": 395,
+      "sha256": "848f0966caeece53d4db70cfd768a9cb1ecedb30dc54ba30e7016020cee6ea7a",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-probe-text-spacing/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-verify-focus-reconstruction/artifacts/run/observation.json",
+      "bytes": 1348,
+      "sha256": "6d3d5bf4cf0ad4561083b634bb5ecc862bc5c77aab51a63cc3b606a4e4ff66ca",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-verify-focus-reconstruction/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-verify-focus-reconstruction/stderr.txt",
+      "bytes": 2666,
+      "sha256": "ea8eb70523fa52c3817a15f8a4e56ba948b14984f2f5006f21239cbf2c9410b2",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-verify-focus-reconstruction/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-verify-focus-reconstruction/stdout.txt",
+      "bytes": 404,
+      "sha256": "83b7872d0ccc673f1d631159db163c3da1a7da1a60a31259d1e5fb9877545dfb",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-verify-focus-reconstruction/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-verify-reconstruction/artifacts/run/observation.json",
+      "bytes": 1342,
+      "sha256": "2f06578b3eba05780732382a2ae5d48f578b935afae9a44574adb20489857fc1",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-verify-reconstruction/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-verify-reconstruction/stderr.txt",
+      "bytes": 2648,
+      "sha256": "8919f61c24713af2cb1f55e67ec7d2945f30f96e7bf6ff5a09bc9dbbd9d3526b",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-verify-reconstruction/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/launch-failure-verify-reconstruction/stdout.txt",
+      "bytes": 398,
+      "sha256": "80826338c3b16bc743fdd96e1f36197bc7fb75bf425284ac4a00e90ee51f5afa",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/launch-failure-verify-reconstruction/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/legacy-alias/artifacts/run/observation.json",
+      "bytes": 1156,
+      "sha256": "41b6d4b5038afa94f3d881f6dd55a12c2af0270e8bde09a5557fe5ea09f8c563",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/legacy-alias/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/legacy-alias/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/legacy-alias/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/legacy-alias/stdout.txt",
+      "bytes": 3176,
+      "sha256": "ecc9b68cff4f454704cfbef3ab04e1aad3d9cccf6be9bb3f6896c76c59a2ab95",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/legacy-alias/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/managed-resolution/artifacts/run/observation.json",
+      "bytes": 1257,
+      "sha256": "3f5b48a79d3c853942daa6947ff40f4c01df226796bc21f78e3e5bf8bb5d4532",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/managed-resolution/artifacts/run/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/managed-resolution/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/managed-resolution/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/managed-resolution/stdout.txt",
+      "bytes": 3485,
+      "sha256": "90861123fbcab9d9aa0903d1f48530393a841f3e6d4dc213e388ac180c8b4946",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/managed-resolution/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/motion-example-alias/artifacts/motion-position-1796471361079/observation.json",
+      "bytes": 1154,
+      "sha256": "99cd1312b2d03532693414802901c28a7aaf2de1a6a5527b90538c64a7e523e3",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/motion-example-alias/artifacts/motion-position-1796471361079/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/motion-example-alias/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/motion-example-alias/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/motion-example-alias/stdout.txt",
+      "bytes": 2267,
+      "sha256": "41a03519207add226679ec8a5734efc27bc1d54d524d6b6b502e7e2c4dae666b",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/motion-example-alias/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/motion-example-launch-failure/artifacts/motion-position-1796471361783/observation.json",
+      "bytes": 1342,
+      "sha256": "96e1bea6500fd9906385b911076ce63038a257913fe7145070edc19c230cf3a6",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/motion-example-launch-failure/artifacts/motion-position-1796471361783/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/motion-example-launch-failure/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/motion-example-launch-failure/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/motion-example-launch-failure/stdout.txt",
+      "bytes": 3349,
+      "sha256": "38bafc063696072d1b3556a1f23ae7a161cee29de49a2ed81bd9243fbf6601c7",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/motion-example-launch-failure/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/observation-setup-failure/artifacts/fixture/observation.json",
+      "bytes": 1267,
+      "sha256": "f4c684885109127fe74d48c514e91a7ee3b36843a3137350b3b066d980cb8363",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/observation-setup-failure/artifacts/fixture/observation.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/observation-setup-failure/stderr.txt",
+      "bytes": 1107,
+      "sha256": "8ec2238a8fc2307a5470b4112e9db4245a501b811c0a457859aab1572b7322d2",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/observation-setup-failure/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/observation-setup-failure/stdout.txt",
+      "bytes": 403,
+      "sha256": "96b39c5b62173d84ccb43bc62c1d85f990660664970423845199c903f2bd160f",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/observation-setup-failure/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/rc1-configuration-ignored/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/rc1-configuration-ignored/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/rc1-configuration-ignored/stdout.txt",
+      "bytes": 1521,
+      "sha256": "882b8e16c3ea9e7e5fc9bedd0aed1a1ad293dffcccd71fc6648b81850fb21a20",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/rc1-configuration-ignored/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/rc1-launch-resource-leak/stderr.txt",
+      "bytes": 372,
+      "sha256": "7289f19fcc9aa5fb909851c59715143b7c9e21024241c425c21c8d2906a4e47f",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/rc1-launch-resource-leak/stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/rc1-launch-resource-leak/stdout.txt",
+      "bytes": 145,
+      "sha256": "415a3d5f9c99025ef54d9862e6e9329a3f1e12e864a481ba1721394bd8947af3",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/rc1-launch-resource-leak/stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix/summary.json",
+      "bytes": 41971,
+      "sha256": "d786270e33d7f28d5038e461baf52da9a1efb6bd3aa403ad8735f8660f1ee4dd",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/summary.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix-execution.json",
+      "bytes": 495,
+      "sha256": "3755247a39e72117c42c9421c005f9d5385c90bad6e159b92ab8dc5ffcfea012",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix-execution.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix-stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix-stderr.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/matrix-stdout.txt",
+      "bytes": 2472,
+      "sha256": "45020f2e1a5ae50b6d144040a1bb67383d7f1d7ae73202363a398971907d4db2",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix-stdout.txt",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "evidence/ti-ih/runtime.json",
+      "bytes": 405,
+      "sha256": "3fa30df894fd9cf6d1dee1d9482a5724b42f8741afaa94fbfe052be57ef2031e",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/runtime.json",
+      "complete_evidence_archive": "ti-ih-complete"
+    },
+    {
+      "path": "integrity/claros-complete-readback.json",
+      "bytes": 567,
+      "sha256": "27c76dd44478cca97a0824e5c1cad667d816c88b4bc81f912e34a27495b4cae3",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros-complete-readback.json"
+    },
+    {
+      "path": "integrity/drive-initial-verification.json",
+      "bytes": 24257,
+      "sha256": "b813e6d0d7fd23f116a2c9c6c200dd2d3fa5d5df55b9a87d7a38741dfccbcfcb",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/drive-restoration-02/drive-initial-verification.json"
+    },
+    {
+      "path": "integrity/independent-drive-restoration-persistence.json",
+      "bytes": 1002,
+      "sha256": "d90da6cb529c3629cbb40ba096db6bbe60f05aa26ca2d3c5792b032c2f58fed4",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/independent-drive-restoration-persistence.json"
+    },
+    {
+      "path": "integrity/independent-drive-restoration.json",
+      "bytes": 287764,
+      "sha256": "accb659dbca193be09f14b539c423b0e074a07ac2b9d5787dadf9ae7cbfff08a",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/independent-drive-restoration.json"
+    },
+    {
+      "path": "integrity/reconciliation.json",
+      "bytes": 412317,
+      "sha256": "eb0d428128cf5e1a6ff3868414ed22382def8eef409e1c403a64935dcd30ed30",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/manifest-reconciliation/reconciliation.json"
+    },
+    {
+      "path": "original-source/cases/claros/app.js",
+      "bytes": 36086,
+      "sha256": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/cases/claros/app.js",
+      "original_repository_path": "realization-engine/mission-02/cases/claros/app.js"
+    },
+    {
+      "path": "original-source/cases/claros/index.html",
+      "bytes": 12114,
+      "sha256": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/cases/claros/index.html",
+      "original_repository_path": "realization-engine/mission-02/cases/claros/index.html"
+    },
+    {
+      "path": "original-source/cases/claros/persistence.css",
+      "bytes": 1002,
+      "sha256": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/cases/claros/persistence.css",
+      "original_repository_path": "realization-engine/mission-02/cases/claros/persistence.css"
+    },
+    {
+      "path": "original-source/cases/claros/persistence.js",
+      "bytes": 18307,
+      "sha256": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/cases/claros/persistence.js",
+      "original_repository_path": "realization-engine/mission-02/cases/claros/persistence.js"
+    },
+    {
+      "path": "original-source/cases/claros/style.css",
+      "bytes": 19689,
+      "sha256": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/cases/claros/style.css",
+      "original_repository_path": "realization-engine/mission-02/cases/claros/style.css"
+    },
+    {
+      "path": "original-source/evidence/heritage-correspondence.json",
+      "bytes": 42526,
+      "sha256": "55f7094426a08bb4c7184ad2c942103f8dbc3432c0843a6ecc77c6bb23087c6b",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/evidence/heritage-correspondence.json",
+      "original_repository_path": "realization-engine/mission-02/evidence/heritage-correspondence.json"
+    },
+    {
+      "path": "original-source/resolution-rc2/header/verify-header.cjs",
+      "bytes": 17013,
+      "sha256": "2b1a861029559ff30f16594bea477474d2c67617c81fa32fd2b037ab29a6b361",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/resolution-rc2/header/verify-header.cjs",
+      "original_repository_path": "realization-engine/mission-02/resolution-rc2/header/verify-header.cjs"
+    },
+    {
+      "path": "original-source/resolution-rc2/instruments/replay-auditor-launch.py",
+      "bytes": 7668,
+      "sha256": "f6756c1e60c6b62a46ac0e36afa13b309c7417869b2f2438c7cc6311b33e2388",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/resolution-rc2/instruments/replay-auditor-launch.py",
+      "original_repository_path": "realization-engine/mission-02/resolution-rc2/instruments/replay-auditor-launch.py"
+    },
+    {
+      "path": "original-source/resolution-rc2/instruments/verify-instruments.cjs",
+      "bytes": 12729,
+      "sha256": "83692a2088f7a525557fbb5962b28c9ab47ffe020a8635dc0d30855b7e3172d7",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/resolution-rc2/instruments/verify-instruments.cjs",
+      "original_repository_path": "realization-engine/mission-02/resolution-rc2/instruments/verify-instruments.cjs"
+    },
+    {
+      "path": "original-source/resolution-rc2/knowledge/verify_knowledge.py",
+      "bytes": 5082,
+      "sha256": "778239f4efd573a536d8f9b1d3ba8cecd8777c1a5a0aac3f44ebe5e410afb2aa",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/resolution-rc2/knowledge/verify_knowledge.py",
+      "original_repository_path": "realization-engine/mission-02/resolution-rc2/knowledge/verify_knowledge.py"
+    },
+    {
+      "path": "original-source/resolution-rc2/persistence/verify.cjs",
+      "bytes": 22810,
+      "sha256": "3125f08f5ed96c410fb1fc74d28b8a8c24a60e4b6f9c3143af3f3cf41f9ca556",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/resolution-rc2/persistence/verify.cjs",
+      "original_repository_path": "realization-engine/mission-02/resolution-rc2/persistence/verify.cjs"
+    },
+    {
+      "path": "original-source/resolution-rc2/persistence-regression/probe-recovery-envelope.cjs",
+      "bytes": 3200,
+      "sha256": "e65aaf5696570960d0629c952380af35c6d03fc53feb584a6fe71471d225b2f8",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/resolution-rc2/persistence-regression/probe-recovery-envelope.cjs",
+      "original_repository_path": "realization-engine/mission-02/resolution-rc2/persistence-regression/probe-recovery-envelope.cjs"
+    },
+    {
+      "path": "original-source/resolution-rc2/persistence-regression/verify-recovery-ui.cjs",
+      "bytes": 10423,
+      "sha256": "d0deb93e49cb52e3d214881bc0f8e767aae1f3328724f66acc054b9565e66043",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/resolution-rc2/persistence-regression/verify-recovery-ui.cjs",
+      "original_repository_path": "realization-engine/mission-02/resolution-rc2/persistence-regression/verify-recovery-ui.cjs"
+    },
+    {
+      "path": "original-source/resolution-rc2/persistence-regression/verify.cjs",
+      "bytes": 37651,
+      "sha256": "98e625b1a18a9c72949c8957312bb9aac9860dd5d92703f428bd41dd452033d8",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/resolution-rc2/persistence-regression/verify.cjs",
+      "original_repository_path": "realization-engine/mission-02/resolution-rc2/persistence-regression/verify.cjs"
+    },
+    {
+      "path": "original-source/scripts/browser.cjs",
+      "bytes": 6119,
+      "sha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/scripts/browser.cjs",
+      "original_repository_path": "realization-engine/mission-02/scripts/browser.cjs"
+    },
+    {
+      "path": "original-source/scripts/heritage.py",
+      "bytes": 13624,
+      "sha256": "f4987d5ac39a792471280977627686ba74a1dfa4df858e01773efa495442a923",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/scripts/heritage.py",
+      "original_repository_path": "realization-engine/mission-02/scripts/heritage.py"
+    },
+    {
+      "path": "original-source/scripts/prepare-browser.cjs",
+      "bytes": 750,
+      "sha256": "87f22d1438ccef249c36c9c48c7d31b71de874eb2451d4ece59ff224c8d77eb0",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/scripts/prepare-browser.cjs",
+      "original_repository_path": "realization-engine/mission-02/scripts/prepare-browser.cjs"
+    },
+    {
+      "path": "original-source/shared/heritage-index.md.txt",
+      "bytes": 20895,
+      "sha256": "ecb4d6c2db10599f2151011a26edc133b578496e503bc9780fb14952dfd45813",
+      "classification": "original_recuperado",
+      "source_path": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/shared/heritage-index.md",
+      "original_repository_path": "realization-engine/mission-02/shared/heritage-index.md",
+      "copy_note": ".txt suffix prevents relocation from changing the meaning of original relative Markdown links; bytes unchanged."
+    },
+    {
+      "path": "summaries/claros-summary.json",
+      "bytes": 12041,
+      "sha256": "34d9345f590241725845b1f8cbf1e3719787ef7b3446dc97f07e56790ad27c97",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/claros-summary.json"
+    },
+    {
+      "path": "summaries/ti-ih-summary.json",
+      "bytes": 7244,
+      "sha256": "b61b7691f78766aa875804ec46c0b8f7c1c0c6a0ad7f598dad399649d3899916",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih-summary.json"
+    },
+    {
+      "path": "integrity/distribution-readback.json",
+      "bytes": 1392,
+      "sha256": "8dd9fa1ce68aa955c880443d0954011a8bc3089dd4d33db2eebb54daf571bdfb",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/distribution-readback.json"
+    },
+    {
+      "path": "integrity/original-profiles-reverification.json",
+      "bytes": 509284,
+      "sha256": "d8dcbd30d1d8a5a869a011cc4bcfdc8b7e2716e90f66ee70e8c49c170c7a102f",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/original-profiles-reverification.json"
+    },
+    {
+      "path": "integrity/original-closure-reverification.json",
+      "bytes": 499656,
+      "sha256": "8562581e405ee361311cff2b62bdaa1c787c322ff60ae6208138f6b2c8a523a2",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/original-closure-reverification.json"
+    },
+    {
+      "path": "integrity/VALIRIS_RC2_original_distribution_reverification.zip",
+      "bytes": 51760,
+      "sha256": "bfb714f90b12a60e5d331803ddc34ef8fe65c49dbaf1fee5a00dcc7d5faa56d4",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/VALIRIS_RC2_original_distribution_reverification.zip"
+    },
+    {
+      "path": "integrity/distribution-reverification-drive-readback.json",
+      "bytes": 1023,
+      "sha256": "871ef9ef361211c9d60e198d71a3f1ba381a3924c64bf3c9093deb658a5d3584",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/delivery-staging/distribution-reverification-drive-readback.json"
+    },
+    {
+      "path": "integrity/backup-manifests/rc1-base.parts.json",
+      "bytes": 795,
+      "sha256": "d53d346643f33442dca3ed695631be02af00ed20da755038dc7be17ee2df161a",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/drive-restoration-02/downloads/rc1-base.parts.json"
+    },
+    {
+      "path": "integrity/backup-manifests/delivery-delta.parts.json",
+      "bytes": 1233,
+      "sha256": "0add912a47b5f59e37a265d22c60490000786dfbcdda087bc5ef7d2210464407",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/drive-restoration-02/downloads/delivery-delta.parts.json"
+    },
+    {
+      "path": "integrity/ti-ih-complete-readback.json",
+      "bytes": 69949,
+      "sha256": "0099e779d11591383990978651fd80fdf14d159495f1f2f25181fbc8c7815692",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih-complete-readback.json"
+    },
+    {
+      "path": "integrity/ti-ih-complete-readback-persistence.json",
+      "bytes": 1118,
+      "sha256": "5f8a5d0b7ae18aabedb225f016cb6fbabcc6e40d792bedb6c230c67361e75d7c",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih-complete-readback-persistence.json"
+    },
+    {
+      "path": "integrity/original-git/metadata.json",
+      "bytes": 448,
+      "sha256": "e905fb525c6ec931048c8cb989b84128cd17c7ad779905730124bb8a68eeadf3",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/github-persistence/original-git-metadata/metadata.json"
+    },
+    {
+      "path": "integrity/exact-source-publication.json",
+      "bytes": 280,
+      "sha256": "91ad1a4bd87dd1d58d70f997a2d5c9a942e9701876e13a0a2d2305c0237df113",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/github-persistence/exact-source-publication.json"
+    },
+    {
+      "path": "integrity/independent-github-source-readback.json",
+      "bytes": 1035225,
+      "sha256": "cc9a01a18f56a8e80a1aa56851c00b78c21faa20fea0ed59e17ae789ee0bddb9",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/independent-github-source-readback.json"
+    },
+    {
+      "path": "integrity/github-source-readback-drive-readback.json",
+      "bytes": 1144,
+      "sha256": "f96fc0d9a81d5cd1269451b19d32ff80b8668665e38c37539e1b7a355c022a17",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/github-source-readback-drive-readback.json"
+    },
+    {
+      "path": "integrity/independent-github-delivery-readback.json",
+      "bytes": 953804,
+      "sha256": "e0d50ef65579a9934ef01715b6363f1a02b36d63cc6d96d04e7c110a2572cb3b",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/independent-github-delivery-readback.json"
+    },
+    {
+      "path": "integrity/independent-github-delivery-readback.drive-receipt.json",
+      "bytes": 1351,
+      "sha256": "11ceb481e5f808a0926b2177d1e84db585af01daa1324818811390e7c4105f93",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/independent-github-delivery-readback.drive-receipt.json"
+    },
+    {
+      "path": "integrity/independent-github-source-readback.drive-receipt.json",
+      "bytes": 1312,
+      "sha256": "b637ffe7136d048c22af617b63219828662fb09af82395a5b1de41e7e7c99f55",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/independent-github-source-readback.drive-receipt.json"
+    },
+    {
+      "path": "integrity/independent-github-transport-readback.json",
+      "bytes": 18776,
+      "sha256": "053719c7aad9f95db11b0291875854e60ca9de0672349f99c2ad502a53e95fb3",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/independent-github-transport-readback.json"
+    },
+    {
+      "path": "integrity/independent-github-transport-readback.drive-receipt.json",
+      "bytes": 1407,
+      "sha256": "87ed54fad86bbff5891a2819014a17ca3eb0226f055760da5beeeb35f1d3903d",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/independent-github-transport-readback.drive-receipt.json"
+    },
+    {
+      "path": "integrity/original-git-restoration-tool-receipt.json",
+      "bytes": 4848,
+      "sha256": "2cf61adb86a69775e4e167fa2f208685375c7b9bd90656aa991b7c1bf337c665",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/original-git-restoration-tool-receipt.json"
+    },
+    {
+      "path": "integrity/original-git-restoration-tool-receipt.drive-receipt.json",
+      "bytes": 1406,
+      "sha256": "c760cbbff7e56392442df4a265e16f05984087fd53152b6a1f5f3ba7695e05e5",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/original-git-restoration-tool-receipt.drive-receipt.json"
+    },
+    {
+      "path": "integrity/protected-refs-readback.json",
+      "bytes": 1261,
+      "sha256": "a1b11785469c53536e28d734ab7f20651192d7a79c074c8bd97147f2b3f1d21b",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/protected-refs-readback.json"
+    },
+    {
+      "path": "integrity/independent-github-bundle-readback.json",
+      "bytes": 13376,
+      "sha256": "615e934a6197f8fd8bd36f40fa60f6afd68a5357a932820bf0a7a1113d96d50a",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/independent-github-bundle-readback.json"
+    },
+    {
+      "path": "integrity/independent-github-bundle-readback.drive-receipt.json",
+      "bytes": 1348,
+      "sha256": "4abf953bd89752841a9107c516936ed03def1cfa7d068d02094c7b0a9f8d96d6",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/new-evidence/independent-github-bundle-readback.drive-receipt.json"
+    },
+    {
+      "path": "integrity/backup-manifests/github-source-bundle.parts.json",
+      "bytes": 3528,
+      "sha256": "ad97b6d03b2042f7e29dab2ec7f8730e8174e1bccc705e88a7c95ead51983a84",
+      "classification": "nueva_evidencia",
+      "source_path": "/workspace/scratch/ebcc00607451/github-independent-readback/realization-engine/mission-02/recovery-rc2-transport/source-bundle/source-bundle.parts.json"
+    }
+  ],
+  "not_included_categories": [
+    "Browser trace ZIPs and media not needed for the targeted closure reading",
+    "Complete historical source and delivery archives, preserved in verified external backups",
+    "Unselected screenshots and duplicate source snapshots",
+    "Full intermediate historical run directories already preserved in the original tree"
+  ],
+  "historical_missing_files": 0,
+  "reconstructed_original_files": 0
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "purpose": "TI-01 / TI-02: exact auditor episode and bounded RC2 counterpart",
+  "method_limit": "Dependency-injected launch rejection; not an observed browser crash.",
+  "audit_sources": {
+    "technical/probe_launch_failure.py": {
+      "sha256": "37c2fe5144cf375d4e8ef4c5ca253ba92898f659abf4630ef6924d07013853bf"
+    },
+    "technical/runner-launch-failure.json": {
+      "sha256": "c6967256731bc51ffaa2d86a927cf52c32b7458ea46ae6070bb53cfe73c077a8"
+    },
+    "reports/technical-integrity.md": {
+      "sha256": "c0bbaacd261aafab0c5bb4db042977c47722e7a7d83ff8b439f3059194a6bf2b"
+    },
+    "reports/technical-integrity.json": {
+      "sha256": "a0e621eb30f6e5b780c426f84330bebfbd062da96367f15b7c0ed5781ec75f4d"
+    },
+    "deliverables/VALIRIS_M3_registro.json": {
+      "sha256": "524981571d80581c735d16632e32f968c208430ea4f4c5e6e7f9e4c4fe19796a"
+    },
+    "REPRODUCIR.md": {
+      "sha256": "7722e8bda51ff4679b09a51bb1642523cb8875eb36d204f040248e0822ede323"
+    }
+  },
+  "baseline_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "expected_original_runner_sha256": "2de2a15549f772dad46208a6c9bd49819ed6bf3fa1ca7028bd110cb97868ff92",
+  "rc1": {
+    "source_revision": "0d09e2304643aa68a915efd847db874b6105bddd",
+    "source_sha256": "2de2a15549f772dad46208a6c9bd49819ed6bf3fa1ca7028bd110cb97868ff92",
+    "copy_sha256": "2de2a15549f772dad46208a6c9bd49819ed6bf3fa1ca7028bd110cb97868ff92",
+    "method": "Unchanged runner, dependency-injected launch rejection; not an observed browser crash. Audited process terminated after 3s when still live.",
+    "configured_environment": {
+      "BROWSER_EXECUTABLE": "/audit/configured/chromium"
+    },
+    "process_remained_alive_after_launch_failure": true,
+    "observed_seconds": 3.005782652999983,
+    "returncode_after_watchdog": -15,
+    "stdout": "{\"kind\":\"audit-injected-browser-failure\",\"configuredBrowser\":\"/audit/configured/chromium\",\"actualLaunchOptions\":{\"executablePath\":\"/tmp/chromium\",\"headless\":true},\"activeServers\":[{\"address\":\"127.0.0.1\",\"family\":\"IPv4\",\"port\":40427}]}\n",
+    "stderr": "Error: AUDIT_INJECTED_LAUNCH_FAILURE\n    at Object.launch (/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay/baseline/runner-failure-lab/inject-launch-failure.cjs:6:11)\n    at /workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay/baseline/runner-failure-lab/mission/cases/pulso/verify-reconstruction.cjs:31:34\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n",
+    "structured_result_exists": false
+  },
+  "rc2": {
+    "source_revision": "RC2 working tree, identified by exact source hashes below",
+    "runner_source_sha256": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+    "runner_copy_sha256": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+    "helper_source_sha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+    "helper_copy_sha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+    "hook_sha256": "3a6bcf6ffd2b53fb4ce1ae464a09d3f23287723ade92e854abbf3f5a893dc431",
+    "same_hook_as_exact_auditor_replay": true,
+    "fixture_adaptation": "Copy the new shared helper, and resolve real package metadata via NODE_PATH. Runner, helper and auditor injection bytes remain unchanged.",
+    "injection": {
+      "kind": "audit-injected-browser-failure",
+      "configuredBrowser": "/audit/configured/chromium",
+      "actualLaunchOptions": {
+        "headless": true,
+        "executablePath": "/audit/configured/chromium"
+      },
+      "activeServers": [
+        {
+          "address": "127.0.0.1",
+          "family": "IPv4",
+          "port": 39179
+        }
+      ]
+    },
+    "process_remained_alive_after_launch_failure": false,
+    "observed_seconds": 0.12234507200003009,
+    "returncode": 1,
+    "port_after_exit": "connection-refused",
+    "structured_result_exists": true,
+    "structured_result_relative_path": "candidate/mission/resolution-rc2/instruments/runs/injected-launch-failure/observation.json",
+    "structured_result": {
+      "schemaVersion": 1,
+      "kind": "local-browser-observation",
+      "label": "verify-reconstruction.cjs",
+      "startedAt": "2026-12-05T11:49:14.314Z",
+      "stage": "browser-launch",
+      "status": "failed",
+      "observationStarted": false,
+      "root": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay/candidate/mission",
+      "runtime": {
+        "node": "v24.22.3",
+        "playwright": "1.62.1",
+        "launch": {
+          "source": "BROWSER_EXECUTABLE",
+          "requested": "/audit/configured/chromium",
+          "executablePath": "/audit/configured/chromium",
+          "ignoredLegacyAlias": false,
+          "playwrightBrowsersPath": null,
+          "headless": true,
+          "fallbackOnLaunchFailure": false
+        },
+        "browser": null
+      },
+      "helperSha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+      "cleanup": {
+        "browser": "not-created",
+        "server": "closed",
+        "errors": [],
+        "serverListening": false
+      },
+      "baseURL": "http://127.0.0.1:39179",
+      "failure": {
+        "name": "Error",
+        "message": "AUDIT_INJECTED_LAUNCH_FAILURE",
+        "stage": "browser-launch"
+      },
+      "scope": "Observation did not start; no application scenario or assertion ran.",
+      "finishedAt": "2026-12-05T11:49:14.324Z"
+    }
+  },
+  "checks": {
+    "original_script_replayed_unchanged": true,
+    "original_runner_matches_auditor_sha256": true,
+    "rc1_ignores_configured_executable": true,
+    "rc1_requires_watchdog_and_has_no_result": true,
+    "rc2_fixture_uses_exact_candidate_sources": true,
+    "rc2_uses_exact_auditor_injection": true,
+    "rc2_respects_configured_executable": true,
+    "rc2_exits_1_without_watchdog": true,
+    "rc2_records_pre_observation_failure": true,
+    "rc2_closes_server": true
+  },
+  "status": "passed"
+}

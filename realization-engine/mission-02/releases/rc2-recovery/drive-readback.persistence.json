@@ -1,0 +1,40 @@
+{
+  "kind": "new Drive metadata readback receipt",
+  "observed_utc": "2026-12-05T12:29:15.977Z",
+  "tool": "google_drive_get_file_metadata",
+  "arguments": {
+    "fileId": "1itC3Vp0RnensbbLJvrOA24txyMMBrUJ5",
+    "fields": "id,name,mimeType,size,sha256Checksum,parents,webViewLink"
+  },
+  "raw_response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "id": "1itC3Vp0RnensbbLJvrOA24txyMMBrUJ5",
+      "title": "final-closure-drive-readback.json",
+      "mime_type": "application/json",
+      "size": "99349",
+      "url": "https://drive.google.com/file/d/1itC3Vp0RnensbbLJvrOA24txyMMBrUJ5/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1itC3Vp0RnensbbLJvrOA24txyMMBrUJ5/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": null,
+      "parent_ids": [
+        "1nmkbiHE3dU6bUtuo0KDI0JI5WJk6x17r"
+      ],
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "sha256_checksum": "2081f458b6ddbe90dd38d4869ea77377e766629c3313a7cd15e9abfab6d9ac7a"
+    },
+    "isError": false
+  },
+  "verified_local_size_sha256": true
+}

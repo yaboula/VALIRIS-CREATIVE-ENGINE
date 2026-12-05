@@ -1,0 +1,20 @@
+{
+  "original_name": "RC1_base_original.bundle",
+  "kind": "New complete Git backup of exact RC1 and all required history; not a historical artifact",
+  "commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "size": 124311667,
+  "sha256": "683f97b473e37c1d6e2d4186a60da7a297b8065ecb8a627b0205489df35e54a1",
+  "parts": [
+    {
+      "name": "RC1_base_original.bundle.part001",
+      "size": 67108864,
+      "sha256": "4a43d5b7dece51a4b0c3575468bee3269a374022b38f578e7f0f2524186dff0c"
+    },
+    {
+      "name": "RC1_base_original.bundle.part002",
+      "size": 57202803,
+      "sha256": "9144b4bbc4b5db1fd5078bbfa021389e66855b55c93b0932980f3df85553b1c4"
+    }
+  ],
+  "recovery": "Concatenate parts in numerical order, verify whole size and SHA-256, then git clone or fetch. No prerequisites."
+}

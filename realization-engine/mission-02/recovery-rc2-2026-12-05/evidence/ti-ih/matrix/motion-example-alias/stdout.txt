@@ -1,0 +1,12 @@
+{"event":"valiris-browser-launch","label":"motion-position.test.cjs","node":"v24.22.3","playwright":"1.62.1","launch":{"source":"VALIRIS_BROWSER_PATH","requested":"/tmp/valiris-instruments-K10Ghn/browser with spaces","executablePath":"/tmp/valiris-instruments-K10Ghn/browser with spaces","ignoredLegacyAlias":false,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":null}
+{"runtime":{"node":"v24.22.3","playwright":"1.62.1","launch":{"source":"VALIRIS_BROWSER_PATH","requested":"/tmp/valiris-instruments-K10Ghn/browser with spaces","executablePath":"/tmp/valiris-instruments-K10Ghn/browser with spaces","ignoredLegacyAlias":false,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":"158.0.8127.0"},"interruption":{"before":{"target":200,"renderedX":20.1955,"active":true,"reduced":false},"after":{"target":30,"renderedX":20.1955,"active":true,"reduced":false}},"reduced":{"target":90,"renderedX":90,"active":false,"reduced":true},"disposal":"disposed"}
+{"event":"valiris-observation-result","schemaVersion":1,"kind":"local-browser-observation","label":"motion-position.test.cjs","startedAt":"2026-12-05T11:49:21.080Z","stage":"observation","status":"completed","observationStarted":true,"root":"/workspace/scratch/ebcc00607451/verification-ti/realization-engine/mission-02","runtime":{"node":"v24.22.3","playwright":"1.62.1","launch":{"source":"VALIRIS_BROWSER_PATH","requested":"/tmp/valiris-instruments-K10Ghn/browser with spaces","executablePath":"/tmp/valiris-instruments-K10Ghn/browser with spaces","ignoredLegacyAlias":false,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":"158.0.8127.0"},"helperSha256":"fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5","cleanup":{"browser":"closed","server":"closed","errors":[],"serverListening":false},"baseURL":"http://127.0.0.1:40145","scope":"Observation callback completed; application assertions are recorded by its runner.","finishedAt":"2026-12-05T11:49:21.370Z"}
+✔ presentación nativa: trayectoria, retarget continuo, reducción dinámica y limpieza (292.734091ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 730.136848

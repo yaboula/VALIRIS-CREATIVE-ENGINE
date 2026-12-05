@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "kind": "new-recovery-verification-evidence",
+  "recorded_utc": "2026-12-05T11:50:10.195180+00:00",
+  "status": "PASS",
+  "source_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "source_tree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+  "source_preservation": {
+    "tracked_files": 1501,
+    "changed_files": [],
+    "git_status": "",
+    "matrix_hashes_unchanged": true
+  },
+  "findings": {
+    "TI-01": {
+      "status": "PASS",
+      "configured_runners": 7,
+      "explicit_invalid_path_no_fallback": 7,
+      "alias_precedence_managed_cache": "PASS"
+    },
+    "TI-02": {
+      "status": "PASS",
+      "failed_launch_runners": 7,
+      "actual_process_exit_server_cleanup_receipts": "PASS",
+      "setup_and_browser_close_failures": "PASS",
+      "exact_auditor_replay_checks": 10,
+      "exact_auditor_replay_passed": 10
+    },
+    "IH-02": {
+      "status": "PASS",
+      "checks": 166,
+      "errors": [],
+      "semantic_reading": "ih02-focused-reading.json"
+    }
+  },
+  "instrument_matrix": {
+    "status": "passed",
+    "scenarios": 23,
+    "failures": []
+  },
+  "pulso_regression": {
+    "status": "passed",
+    "groups": 12,
+    "checks": [
+      {
+        "name": "Both inverse causes, exact thirds, provisional/adopted separation, cancel focus, adopt/undo and incompatible cause",
+        "result": "passed"
+      },
+      {
+        "name": "Keyboard and pointer without dragging share exact candidates; Home/End obey cause; ruler click operates result",
+        "result": "passed"
+      },
+      {
+        "name": "Single gesture owner under mixed mouse/CDP touch; foreign cancellation ignored; owner cancellation restores prior preview; real Escape plus release does not create a ruler command",
+        "result": "passed",
+        "detail": "Foreign cancel/lostcapture and owner cancel additionally use identified synthetic DOM events. Escape and mouse release are browser-generated inputs."
+      },
+      {
+        "name": "Reload restores adopted relation and preferences while pending preview/history/playback are session-only",
+        "result": "passed"
+      },
+      {
+        "name": "Playback, same-instant position/velocity retargeting, latest objective, pause freeze, eight-second wrap and keyboard seeking; geometry invariant",
+        "result": "passed"
+      },
+      {
+        "name": "Reduced mode preserves objectives, steps and exact seeking; scoped axe rules on reduced desktop",
+        "result": "passed",
+        "detail": {
+          "violations": 0,
+          "incomplete": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ],
+          "passes": 30
+        }
+      },
+      {
+        "name": "Future schema and corrupt JSON are preserved; explicit replacement restores focus; denied writes retain adoption in memory",
+        "result": "passed"
+      },
+      {
+        "name": "Other-tab change prevents silent overwrite; local work continues; deliberate replacement is effective",
+        "result": "passed"
+      },
+      {
+        "name": "Initial and dynamically changed system motion preference pauses continuous movement without an explicit override",
+        "result": "passed"
+      },
+      {
+        "name": "Touch preview/adopt/undo; five widths; timeline focus separation; scoped mobile axe and increased text spacing",
+        "result": "passed"
+      },
+      {
+        "name": "First geometry stable in fresh/restored/narrow loads and a separately identified 250ms module-delay diagnostic",
+        "result": "passed",
+        "detail": "Local frame/layout-shift observations only; not field performance metrics."
+      },
+      {
+        "name": "No uncaught page errors across tested contexts",
+        "result": "passed"
+      }
+    ],
+    "errors": []
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "python": "3.12.16",
+    "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "playwright": "1.62.1",
+      "axe-core": "4.14.1",
+      "@sparticuz/chromium": "158.0.0"
+    },
+    "browser": {
+      "path": "/tmp/chromium",
+      "bytes": 227736800,
+      "sha256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+      "version": "Chromium 158.0.8127.0"
+    }
+  },
+  "evidence": {
+    "instrument_matrix": "matrix/summary.json",
+    "exact_auditor_replay": "auditor-replay/comparison.json",
+    "ih02": "ih02-verification.json",
+    "sources_before": "source-identity-before.json",
+    "sources_after": "source-identity-after.json"
+  },
+  "limits": [
+    "Nuevas ejecuciones sobre los bytes del commit fuente original; no son las evidencias históricas.",
+    "Selección de navegador y gestión de recursos comprobadas en este entorno Linux; alias y caché gestionada apuntan al mismo ejecutable, no acreditan otro navegador ni una descarga.",
+    "El episodio exacto del auditor inyecta rechazo de dependencia; no acredita un crash real.",
+    "El rechazo de cierre se induce después del cierre real; comprueba el intento independiente de cerrar el servidor.",
+    "Lectura IH-02 limitada a las dos correspondencias y preservación de las42 unidades; no sustituye la auditoría independiente.",
+    "No se cambió ninguna implementación ni fuente histórica."
+  ],
+  "delivery": {
+    "all_evidence_zip": {
+      "file": "VALIRIS_RC2_new_TI_IH_all_evidence.zip",
+      "bytes": 21207934,
+      "sha256": "2e0249a665ace2231644e68e8a04024cc7d60ddb92a69994883be45704bf0d91",
+      "drive_id": "16R_9CnLMRCRZKg1_bcDFsVn7PTgPXoo6",
+      "drive_url": "https://drive.google.com/file/d/16R_9CnLMRCRZKg1_bcDFsVn7PTgPXoo6/view?usp=drivesdk",
+      "parent_id": "1nmkbiHE3dU6bUtuo0KDI0JI5WJk6x17r",
+      "verified_remote_size_sha256": true,
+      "zip_crc_verified": true,
+      "artifact_entries": 184
+    },
+    "increments": [
+      {
+        "file": "VALIRIS_RC2_new_IH02_verification.zip",
+        "id": "1thNdjb-tNvl36aDVbRCNyZEuaDrXd76x",
+        "bytes": 112549,
+        "sha256": "7dfd9cd596f8fac964db259a18383dc5928c9d9cfe2e03ea4af8a98959242728",
+        "url": "https://drive.google.com/file/d/1thNdjb-tNvl36aDVbRCNyZEuaDrXd76x/view?usp=drivesdk",
+        "verification": "Remote Drive metadata size and SHA-256 equal local bytes",
+        "parent_id": "1nmkbiHE3dU6bUtuo0KDI0JI5WJk6x17r"
+      },
+      {
+        "file": "VALIRIS_RC2_new_TI_auditor_replay.zip",
+        "id": "1qU8Aekc5z4P0o_NCc8YHlAyLD1gUm4v0",
+        "bytes": 199674,
+        "sha256": "092ca42c0255ac8ab0ccb6629119a9f4cda3582bca1c526d05437f838969e948",
+        "url": "https://drive.google.com/file/d/1qU8Aekc5z4P0o_NCc8YHlAyLD1gUm4v0/view?usp=drivesdk",
+        "verification": "Remote Drive metadata size and SHA-256 equal local bytes",
+        "parent_id": "1nmkbiHE3dU6bUtuo0KDI0JI5WJk6x17r"
+      },
+      {
+        "file": "VALIRIS_RC2_new_TI_matrix.zip",
+        "id": "1_K9-DvEFYFt1q5esZ_JWnJnnl1AsrIuO",
+        "bytes": 21098157,
+        "sha256": "e36117e6ce1d36a182e4eb3a933733c0b9c19b734cb749080a5acf58a4ffe88d",
+        "url": "https://drive.google.com/file/d/1_K9-DvEFYFt1q5esZ_JWnJnnl1AsrIuO/view?usp=drivesdk",
+        "verification": "Remote Drive metadata size and SHA-256 equal local bytes",
+        "parent_id": "1nmkbiHE3dU6bUtuo0KDI0JI5WJk6x17r"
+      }
+    ]
+  }
+}

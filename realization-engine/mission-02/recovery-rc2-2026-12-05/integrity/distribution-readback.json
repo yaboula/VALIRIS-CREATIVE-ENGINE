@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "archives": [
+    {
+      "profile": "operational",
+      "archive": "/workspace/scratch/ebcc00607451/distribution-readback/VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip",
+      "bytes": 46128147,
+      "sha256": "26b4ba98c58776c2a63e7f94cf70e47a07dc4ee6b36bd746ed54158932aca604",
+      "entries": 597,
+      "crc": "PASS",
+      "provenance": "Exact original archive losslessly concatenated from delivery Git objects restored only from Google Drive"
+    },
+    {
+      "profile": "development",
+      "archive": "/workspace/scratch/ebcc00607451/distribution-readback/VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip",
+      "bytes": 187100007,
+      "sha256": "74f6645296a311dac0b2eb44c8965fad51ddae0951036f0a313288e8660672b9",
+      "entries": 1358,
+      "crc": "PASS",
+      "provenance": "Exact original archive losslessly concatenated from delivery Git objects restored only from Google Drive"
+    },
+    {
+      "profile": "closure",
+      "archive": "/workspace/scratch/ebcc00607451/distribution-readback/VALIRIS_Realization_Engine_0.1.0-rc.2_closure.zip",
+      "bytes": 3688260,
+      "sha256": "201d431ed4bca2ede3cf05d10d04538ebe5c8f952d30151b3b69d60a47637fcd",
+      "entries": 306,
+      "crc": "PASS",
+      "provenance": "Exact original archive losslessly concatenated from delivery Git objects restored only from Google Drive"
+    }
+  ]
+}

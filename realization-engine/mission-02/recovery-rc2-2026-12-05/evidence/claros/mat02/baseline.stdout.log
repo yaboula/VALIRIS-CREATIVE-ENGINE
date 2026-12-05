@@ -1,0 +1,11 @@
+{"event":"valiris-browser-launch","label":"verify-header.cjs","node":"v24.22.3","playwright":"1.62.1","launch":{"source":"BROWSER_EXECUTABLE","requested":"/tmp/chromium","executablePath":"/tmp/chromium","ignoredLegacyAlias":false,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":null}
+{"event":"valiris-observation-result","schemaVersion":1,"kind":"local-browser-observation","label":"verify-header.cjs","startedAt":"2026-12-05T11:49:21.286Z","stage":"observation","status":"completed","observationStarted":true,"root":"/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02","runtime":{"node":"v24.22.3","playwright":"1.62.1","launch":{"source":"BROWSER_EXECUTABLE","requested":"/tmp/chromium","executablePath":"/tmp/chromium","ignoredLegacyAlias":false,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":"158.0.8127.0"},"helperSha256":"fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5","cleanup":{"browser":"closed","server":"closed","errors":[],"serverListening":false},"baseURL":"http://127.0.0.1:40083","scope":"Observation callback completed; application assertions are recorded by its runner.","finishedAt":"2026-12-05T11:49:25.787Z"}
+{
+  "output": "/workspace/scratch/ebcc00607451/verification-claros/realization-engine/mission-02/resolution-rc2/header/run-before-2026-12-05T11-49-21.283Z",
+  "status": "baseline_observed",
+  "checks": 9,
+  "failed": [
+    "320-spacing header fits without overlap",
+    "essay focus ring visible within viewport"
+  ]
+}

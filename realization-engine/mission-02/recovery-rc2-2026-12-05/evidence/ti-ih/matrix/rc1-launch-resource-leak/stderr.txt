@@ -1,0 +1,4 @@
+Error: Isolated intentional launch rejection
+    at require.chromium.launch (/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/rc1-launch-rejection.cjs:4:136)
+    at /workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/rc1-fixture/cases/pulso/capture-reconstruction.cjs:30:34
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)

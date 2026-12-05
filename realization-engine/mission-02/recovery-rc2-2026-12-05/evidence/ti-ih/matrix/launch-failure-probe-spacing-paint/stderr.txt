@@ -1,0 +1,38 @@
+{"event":"valiris-observation-result","schemaVersion":1,"kind":"local-browser-observation","label":"probe-spacing-paint.cjs","startedAt":"2026-12-05T11:49:16.120Z","stage":"browser-launch","status":"failed","observationStarted":false,"root":"/workspace/scratch/ebcc00607451/verification-ti/realization-engine/mission-02","runtime":{"node":"v24.22.3","playwright":"1.62.1","launch":{"source":"BROWSER_EXECUTABLE","requested":"/tmp/valiris-instruments-K10Ghn/absent-browser","executablePath":"/tmp/valiris-instruments-K10Ghn/absent-browser","ignoredLegacyAlias":true,"playwrightBrowsersPath":null,"headless":true,"fallbackOnLaunchFailure":false},"browser":null},"helperSha256":"fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5","cleanup":{"browser":"not-created","server":"closed","errors":[],"serverListening":false},"baseURL":"http://127.0.0.1:44655","failure":{"name":"Error","message":"browserType.launch: Failed to launch chromium because executable doesn't exist at /tmp/valiris-instruments-K10Ghn/absent-browser","stage":"browser-launch"},"scope":"Observation did not start; no application scenario or assertion ran.","finishedAt":"2026-12-05T11:49:16.138Z"}
+browserType.launch: Failed to launch chromium because executable doesn't exist at /tmp/valiris-instruments-K10Ghn/absent-browser
+    at observe (/workspace/scratch/ebcc00607451/verification-ti/realization-engine/mission-02/scripts/browser.cjs:83:30)
+    at async /workspace/scratch/ebcc00607451/verification-ti/realization-engine/mission-02/cases/pulso/probe-spacing-paint.cjs:9:2 {
+  log: [],
+  name: 'Error',
+  observation: {
+    schemaVersion: 1,
+    kind: 'local-browser-observation',
+    label: 'probe-spacing-paint.cjs',
+    startedAt: '2026-12-05T11:49:16.120Z',
+    stage: 'browser-launch',
+    status: 'failed',
+    observationStarted: false,
+    root: '/workspace/scratch/ebcc00607451/verification-ti/realization-engine/mission-02',
+    runtime: {
+      node: 'v24.22.3',
+      playwright: '1.62.1',
+      launch: [Object],
+      browser: null
+    },
+    helperSha256: 'fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5',
+    cleanup: {
+      browser: 'not-created',
+      server: 'closed',
+      errors: [],
+      serverListening: false
+    },
+    baseURL: 'http://127.0.0.1:44655',
+    failure: {
+      name: 'Error',
+      message: "browserType.launch: Failed to launch chromium because executable doesn't exist at /tmp/valiris-instruments-K10Ghn/absent-browser",
+      stage: 'browser-launch'
+    },
+    scope: 'Observation did not start; no application scenario or assertion ran.',
+    finishedAt: '2026-12-05T11:49:16.138Z'
+  }
+}

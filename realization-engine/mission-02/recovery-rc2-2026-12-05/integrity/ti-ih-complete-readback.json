@@ -1,0 +1,1682 @@
+{
+  "kind": "remote-restoration-verification",
+  "classification": "nueva_evidencia",
+  "id": "16R_9CnLMRCRZKg1_bcDFsVn7PTgPXoo6",
+  "url": "https://drive.google.com/file/d/16R_9CnLMRCRZKg1_bcDFsVn7PTgPXoo6/view?usp=drivesdk",
+  "file_name": "VALIRIS_RC2_new_TI_IH_all_evidence.zip",
+  "retrieval_method": "Complete raw download through authorized Google Drive connector into a fresh path; all checks below read those downloaded bytes, without copying the preexisting local archive.",
+  "bytes": 21207934,
+  "expected_bytes": 21207934,
+  "size_matches": true,
+  "sha256": "2e0249a665ace2231644e68e8a04024cc7d60ddb92a69994883be45704bf0d91",
+  "expected_sha256": "2e0249a665ace2231644e68e8a04024cc7d60ddb92a69994883be45704bf0d91",
+  "sha256_matches": true,
+  "remote_metadata_size": 21207934,
+  "remote_metadata_sha256": "2e0249a665ace2231644e68e8a04024cc7d60ddb92a69994883be45704bf0d91",
+  "remote_metadata_matches_download": true,
+  "zip_members": 184,
+  "zip_files": 184,
+  "zip_crc_pass": true,
+  "zip_first_bad_crc_member": null,
+  "duplicate_zip_names": [],
+  "inventory_name": "evidence-manifest.json",
+  "inventory_sha256": "eea87d8d157458ac30780bf8738e7c18d925125f41f6461e93ef014c75ac3485",
+  "inventory_source_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "manifest_files_checked": 183,
+  "duplicate_inventory_paths": [],
+  "missing_inventory_files": [],
+  "unmanifested_files_except_inventory": [],
+  "all_manifest_hashes_match": true,
+  "observed_at": "2026-12-05T12:02:23.096939+00:00",
+  "scope": "Archive transport/recoverability and inventoried byte integrity. This receipt does not rerun application tests or change their recorded results.",
+  "files": [
+    {
+      "path": "auditor-execution.json",
+      "expected_bytes": 520,
+      "actual_bytes": 520,
+      "expected_sha256": "6b4786605ad55fe146c4f14fa3d2a6b502ff3e1afda3c8ba376b3f8a6af85bf7",
+      "actual_sha256": "6b4786605ad55fe146c4f14fa3d2a6b502ff3e1afda3c8ba376b3f8a6af85bf7",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/baseline/probe-stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/baseline/probe-stdout.txt",
+      "expected_bytes": 1375,
+      "actual_bytes": 1375,
+      "expected_sha256": "c63f37f1f737d7e16a8e55610391663a950e7ce775bba6b9ae2fd65163cc2e7f",
+      "actual_sha256": "c63f37f1f737d7e16a8e55610391663a950e7ce775bba6b9ae2fd65163cc2e7f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/baseline/runner-failure-lab/inject-launch-failure.cjs",
+      "expected_bytes": 579,
+      "actual_bytes": 579,
+      "expected_sha256": "3a6bcf6ffd2b53fb4ce1ae464a09d3f23287723ade92e854abbf3f5a893dc431",
+      "actual_sha256": "3a6bcf6ffd2b53fb4ce1ae464a09d3f23287723ade92e854abbf3f5a893dc431",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/baseline/runner-failure-lab/mission/cases/pulso/app.js",
+      "expected_bytes": 14416,
+      "actual_bytes": 14416,
+      "expected_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "actual_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/baseline/runner-failure-lab/mission/cases/pulso/domain.mjs",
+      "expected_bytes": 418,
+      "actual_bytes": 418,
+      "expected_sha256": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+      "actual_sha256": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/baseline/runner-failure-lab/mission/cases/pulso/index.html",
+      "expected_bytes": 11562,
+      "actual_bytes": 11562,
+      "expected_sha256": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+      "actual_sha256": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/baseline/runner-failure-lab/mission/cases/pulso/initial-state.js",
+      "expected_bytes": 14656,
+      "actual_bytes": 14656,
+      "expected_sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+      "actual_sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/baseline/runner-failure-lab/mission/cases/pulso/style.css",
+      "expected_bytes": 17334,
+      "actual_bytes": 17334,
+      "expected_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "actual_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/baseline/runner-failure-lab/mission/cases/pulso/verify-reconstruction.cjs",
+      "expected_bytes": 25387,
+      "actual_bytes": 25387,
+      "expected_sha256": "2de2a15549f772dad46208a6c9bd49819ed6bf3fa1ca7028bd110cb97868ff92",
+      "actual_sha256": "2de2a15549f772dad46208a6c9bd49819ed6bf3fa1ca7028bd110cb97868ff92",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/baseline/runner-launch-failure.json",
+      "expected_bytes": 1374,
+      "actual_bytes": 1374,
+      "expected_sha256": "674054dd9f420d2db8e4448ea877585e0f4253ec4c6a0862af907fc2de7c4316",
+      "actual_sha256": "674054dd9f420d2db8e4448ea877585e0f4253ec4c6a0862af907fc2de7c4316",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/candidate/inject-launch-failure.cjs",
+      "expected_bytes": 579,
+      "actual_bytes": 579,
+      "expected_sha256": "3a6bcf6ffd2b53fb4ce1ae464a09d3f23287723ade92e854abbf3f5a893dc431",
+      "actual_sha256": "3a6bcf6ffd2b53fb4ce1ae464a09d3f23287723ade92e854abbf3f5a893dc431",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/candidate/mission/cases/pulso/app.js",
+      "expected_bytes": 14416,
+      "actual_bytes": 14416,
+      "expected_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "actual_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/candidate/mission/cases/pulso/domain.mjs",
+      "expected_bytes": 418,
+      "actual_bytes": 418,
+      "expected_sha256": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+      "actual_sha256": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/candidate/mission/cases/pulso/index.html",
+      "expected_bytes": 11562,
+      "actual_bytes": 11562,
+      "expected_sha256": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+      "actual_sha256": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/candidate/mission/cases/pulso/initial-state.js",
+      "expected_bytes": 14656,
+      "actual_bytes": 14656,
+      "expected_sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+      "actual_sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/candidate/mission/cases/pulso/style.css",
+      "expected_bytes": 17334,
+      "actual_bytes": 17334,
+      "expected_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "actual_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/candidate/mission/cases/pulso/verify-reconstruction.cjs",
+      "expected_bytes": 24389,
+      "actual_bytes": 24389,
+      "expected_sha256": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+      "actual_sha256": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/candidate/mission/resolution-rc2/instruments/runs/injected-launch-failure/observation.json",
+      "expected_bytes": 1210,
+      "actual_bytes": 1210,
+      "expected_sha256": "cd4f7e41e731391309d3df2f2a12ccf896f9adfa5a39ef2c6495b733ff91c591",
+      "actual_sha256": "cd4f7e41e731391309d3df2f2a12ccf896f9adfa5a39ef2c6495b733ff91c591",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/candidate/mission/scripts/browser.cjs",
+      "expected_bytes": 6119,
+      "actual_bytes": 6119,
+      "expected_sha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+      "actual_sha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/candidate/stderr.txt",
+      "expected_bytes": 2528,
+      "actual_bytes": 2528,
+      "expected_sha256": "cb65060df744a614f0602fa53a2ee467294b60aa61edcd9f735acf79466ce356",
+      "actual_sha256": "cb65060df744a614f0602fa53a2ee467294b60aa61edcd9f735acf79466ce356",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/candidate/stdout.txt",
+      "expected_bytes": 607,
+      "actual_bytes": 607,
+      "expected_sha256": "fec7e318c16d70e6b56cf7bd37f67b455bf1ee1a9229757b8ea0e23acb112727",
+      "actual_sha256": "fec7e318c16d70e6b56cf7bd37f67b455bf1ee1a9229757b8ea0e23acb112727",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/comparison.json",
+      "expected_bytes": 5994,
+      "actual_bytes": 5994,
+      "expected_sha256": "8d82c106ef9d1127e4fcab24e716c2f6c9c4c38ccd636723b09a0425e65e7e7a",
+      "actual_sha256": "8d82c106ef9d1127e4fcab24e716c2f6c9c4c38ccd636723b09a0425e65e7e7a",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/rc1-source/realization-engine/mission-02/cases/pulso/app.js",
+      "expected_bytes": 14416,
+      "actual_bytes": 14416,
+      "expected_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "actual_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/rc1-source/realization-engine/mission-02/cases/pulso/domain.mjs",
+      "expected_bytes": 418,
+      "actual_bytes": 418,
+      "expected_sha256": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+      "actual_sha256": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/rc1-source/realization-engine/mission-02/cases/pulso/index.html",
+      "expected_bytes": 11562,
+      "actual_bytes": 11562,
+      "expected_sha256": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+      "actual_sha256": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/rc1-source/realization-engine/mission-02/cases/pulso/initial-state.js",
+      "expected_bytes": 14656,
+      "actual_bytes": 14656,
+      "expected_sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+      "actual_sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/rc1-source/realization-engine/mission-02/cases/pulso/style.css",
+      "expected_bytes": 17334,
+      "actual_bytes": 17334,
+      "expected_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "actual_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-replay/rc1-source/realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs",
+      "expected_bytes": 25387,
+      "actual_bytes": 25387,
+      "expected_sha256": "2de2a15549f772dad46208a6c9bd49819ed6bf3fa1ca7028bd110cb97868ff92",
+      "actual_sha256": "2de2a15549f772dad46208a6c9bd49819ed6bf3fa1ca7028bd110cb97868ff92",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "auditor-stdout.txt",
+      "expected_bytes": 594,
+      "actual_bytes": 594,
+      "expected_sha256": "41687742ec0d85aa8ebd7a0e4784b3682ec10733481108a6882497225ac529df",
+      "actual_sha256": "41687742ec0d85aa8ebd7a0e4784b3682ec10733481108a6882497225ac529df",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "browser-preparation.json",
+      "expected_bytes": 314,
+      "actual_bytes": 314,
+      "expected_sha256": "19cd3ae43481bd5254d0a0196c3f44a91589c479c4b1d57019bdf9a87d265ea0",
+      "actual_sha256": "19cd3ae43481bd5254d0a0196c3f44a91589c479c4b1d57019bdf9a87d265ea0",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "browser-preparation.stderr",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "ih02-focused-reading.json",
+      "expected_bytes": 2672,
+      "actual_bytes": 2672,
+      "expected_sha256": "ab7eb3c8f94d8ffb2da40a8441ce98e6a4f08427de30d870b8e9eaff8c819189",
+      "actual_sha256": "ab7eb3c8f94d8ffb2da40a8441ce98e6a4f08427de30d870b8e9eaff8c819189",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "ih02-stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "ih02-stdout.txt",
+      "expected_bytes": 73,
+      "actual_bytes": 73,
+      "expected_sha256": "6d7df261fd972f06776fa7b1547c1b69e1fca129876152841663ac21ccc2d79a",
+      "actual_sha256": "6d7df261fd972f06776fa7b1547c1b69e1fca129876152841663ac21ccc2d79a",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "ih02-verification.json",
+      "expected_bytes": 25878,
+      "actual_bytes": 25878,
+      "expected_sha256": "7c20681256c22dc86239af44f1f371fe6a9c1be68c37c3133379728b83eafbaf",
+      "actual_sha256": "7c20681256c22dc86239af44f1f371fe6a9c1be68c37c3133379728b83eafbaf",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "incremental-persistence.json",
+      "expected_bytes": 1451,
+      "actual_bytes": 1451,
+      "expected_sha256": "5be52d57f7439433e73ff21556483ebb0e21e0601c5d9f1173c4dbb855c6135f",
+      "actual_sha256": "5be52d57f7439433e73ff21556483ebb0e21e0601c5d9f1173c4dbb855c6135f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/browser-close-failure/artifacts/fixture/observation.json",
+      "expected_bytes": 1271,
+      "actual_bytes": 1271,
+      "expected_sha256": "b489c7e343dea7116f49af87c4932e78d1e2dccadcdcf77f6c69ba3ccb61fb23",
+      "actual_sha256": "b489c7e343dea7116f49af87c4932e78d1e2dccadcdcf77f6c69ba3ccb61fb23",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/browser-close-failure/stderr.txt",
+      "expected_bytes": 1097,
+      "actual_bytes": 1097,
+      "expected_sha256": "0dcd5a1f780df21a06f47fd2bdfeaae3f0c8b33627a7325a5b0705d7739313f5",
+      "actual_sha256": "0dcd5a1f780df21a06f47fd2bdfeaae3f0c8b33627a7325a5b0705d7739313f5",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/browser-close-failure/stdout.txt",
+      "expected_bytes": 403,
+      "actual_bytes": 403,
+      "expected_sha256": "96b39c5b62173d84ccb43bc62c1d85f990660664970423845199c903f2bd160f",
+      "actual_sha256": "96b39c5b62173d84ccb43bc62c1d85f990660664970423845199c903f2bd160f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/canonical-precedence/artifacts/run/capture.json",
+      "expected_bytes": 1639,
+      "actual_bytes": 1639,
+      "expected_sha256": "3f5fdaab15a464aabd4cdbb46f1a21913daff0d1c74c80a34758c8f8a35982be",
+      "actual_sha256": "3f5fdaab15a464aabd4cdbb46f1a21913daff0d1c74c80a34758c8f8a35982be",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/canonical-precedence/artifacts/run/desktop.png",
+      "expected_bytes": 229687,
+      "actual_bytes": 229687,
+      "expected_sha256": "c7a622d10a6b7f486388877931383f18da4cce0d567979e7cecb49b82721ac95",
+      "actual_sha256": "c7a622d10a6b7f486388877931383f18da4cce0d567979e7cecb49b82721ac95",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/canonical-precedence/artifacts/run/mobile.png",
+      "expected_bytes": 155728,
+      "actual_bytes": 155728,
+      "expected_sha256": "98868f9f9a9b9a677c6636029bedd3a089c67feab1033018c3d7a57cc8a9533d",
+      "actual_sha256": "98868f9f9a9b9a677c6636029bedd3a089c67feab1033018c3d7a57cc8a9533d",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/canonical-precedence/artifacts/run/narrow.png",
+      "expected_bytes": 148939,
+      "actual_bytes": 148939,
+      "expected_sha256": "efea8a2c27a4205790907f4b6e84fd5e89ecc79d85d7a5207416b3eb753d6369",
+      "actual_sha256": "efea8a2c27a4205790907f4b6e84fd5e89ecc79d85d7a5207416b3eb753d6369",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/canonical-precedence/artifacts/run/observation.json",
+      "expected_bytes": 1153,
+      "actual_bytes": 1153,
+      "expected_sha256": "d58efc649ac08a8443ef3228f4682ff9b767468fc913fcd9e030881bae437051",
+      "actual_sha256": "d58efc649ac08a8443ef3228f4682ff9b767468fc913fcd9e030881bae437051",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/canonical-precedence/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/canonical-precedence/stdout.txt",
+      "expected_bytes": 3175,
+      "actual_bytes": 3175,
+      "expected_sha256": "88d6ba8c1dadfe1a57c864047b965a0adf88d4122f2f8aff3670ab9c6b1d2b86",
+      "actual_sha256": "88d6ba8c1dadfe1a57c864047b965a0adf88d4122f2f8aff3670ab9c6b1d2b86",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-capture-reconstruction/artifacts/run/capture.json",
+      "expected_bytes": 1640,
+      "actual_bytes": 1640,
+      "expected_sha256": "ef6926b1f8bba64340f385d01918a2602f34b8d261cef8e4d9c13a42f6a82cab",
+      "actual_sha256": "ef6926b1f8bba64340f385d01918a2602f34b8d261cef8e4d9c13a42f6a82cab",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-capture-reconstruction/artifacts/run/desktop.png",
+      "expected_bytes": 229687,
+      "actual_bytes": 229687,
+      "expected_sha256": "c7a622d10a6b7f486388877931383f18da4cce0d567979e7cecb49b82721ac95",
+      "actual_sha256": "c7a622d10a6b7f486388877931383f18da4cce0d567979e7cecb49b82721ac95",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-capture-reconstruction/artifacts/run/mobile.png",
+      "expected_bytes": 155728,
+      "actual_bytes": 155728,
+      "expected_sha256": "98868f9f9a9b9a677c6636029bedd3a089c67feab1033018c3d7a57cc8a9533d",
+      "actual_sha256": "98868f9f9a9b9a677c6636029bedd3a089c67feab1033018c3d7a57cc8a9533d",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-capture-reconstruction/artifacts/run/narrow.png",
+      "expected_bytes": 148939,
+      "actual_bytes": 148939,
+      "expected_sha256": "efea8a2c27a4205790907f4b6e84fd5e89ecc79d85d7a5207416b3eb753d6369",
+      "actual_sha256": "efea8a2c27a4205790907f4b6e84fd5e89ecc79d85d7a5207416b3eb753d6369",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-capture-reconstruction/artifacts/run/observation.json",
+      "expected_bytes": 1154,
+      "actual_bytes": 1154,
+      "expected_sha256": "70d0a7590d50c33b7468dbd396764e04837f951581ce7659bb54c50d998a0704",
+      "actual_sha256": "70d0a7590d50c33b7468dbd396764e04837f951581ce7659bb54c50d998a0704",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-capture-reconstruction/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-capture-reconstruction/stdout.txt",
+      "expected_bytes": 3191,
+      "actual_bytes": 3191,
+      "expected_sha256": "8c7e883d199d6426b13e84514fda3da3f4b532f782c6f4f25f89892ce36dcc06",
+      "actual_sha256": "8c7e883d199d6426b13e84514fda3da3f4b532f782c6f4f25f89892ce36dcc06",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-gesture-cancel/artifacts/run/after-release.png",
+      "expected_bytes": 229956,
+      "actual_bytes": 229956,
+      "expected_sha256": "d4bad5a881462542e749a6a9b75266a086a522d351bd5943e4c7569747530412",
+      "actual_sha256": "d4bad5a881462542e749a6a9b75266a086a522d351bd5943e4c7569747530412",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-gesture-cancel/artifacts/run/app.js",
+      "expected_bytes": 14416,
+      "actual_bytes": 14416,
+      "expected_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "actual_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-gesture-cancel/artifacts/run/events.json",
+      "expected_bytes": 15616,
+      "actual_bytes": 15616,
+      "expected_sha256": "2f243e8c4e5b830a801f0453ac188e55d4e93339f825417fa2317b1324013c0c",
+      "actual_sha256": "2f243e8c4e5b830a801f0453ac188e55d4e93339f825417fa2317b1324013c0c",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-gesture-cancel/artifacts/run/observation.json",
+      "expected_bytes": 1164,
+      "actual_bytes": 1164,
+      "expected_sha256": "8ee2c8fe6a2ebe67177b1d1354db0bad535c7ad34667e2409ef228a69af84898",
+      "actual_sha256": "8ee2c8fe6a2ebe67177b1d1354db0bad535c7ad34667e2409ef228a69af84898",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-gesture-cancel/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-gesture-cancel/stdout.txt",
+      "expected_bytes": 3049,
+      "actual_bytes": 3049,
+      "expected_sha256": "313619f36daa62388f2d3e2e1cbb7e8f6a4150e0439f0a6a9ad64c9290d6d9ed",
+      "actual_sha256": "313619f36daa62388f2d3e2e1cbb7e8f6a4150e0439f0a6a9ad64c9290d6d9ed",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-motion-preference/artifacts/motion-preference-run/observation.json",
+      "expected_bytes": 1167,
+      "actual_bytes": 1167,
+      "expected_sha256": "2f0eb43d2a93a02ff85a4ccbf53a7737c5ec44855d3d8d55f8d02750a6e25522",
+      "actual_sha256": "2f0eb43d2a93a02ff85a4ccbf53a7737c5ec44855d3d8d55f8d02750a6e25522",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-motion-preference/artifacts/motion-preference-run/results.json",
+      "expected_bytes": 7635,
+      "actual_bytes": 7635,
+      "expected_sha256": "8373e549045ca40354e472e97ef6d66f422854aed4b007fa23c80756f5da714c",
+      "actual_sha256": "8373e549045ca40354e472e97ef6d66f422854aed4b007fa23c80756f5da714c",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-motion-preference/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-motion-preference/stdout.txt",
+      "expected_bytes": 2667,
+      "actual_bytes": 2667,
+      "expected_sha256": "5d5828ac65eaa65f8da1c7da05076d090e995f3776b73c80852299340662671a",
+      "actual_sha256": "5d5828ac65eaa65f8da1c7da05076d090e995f3776b73c80852299340662671a",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-spacing-paint/artifacts/run/after-150ms.png",
+      "expected_bytes": 163377,
+      "actual_bytes": 163377,
+      "expected_sha256": "3ce37549fbfbabdd78f1f6da37db5023deec42d2f537cdb0c81e66e5e0b77746",
+      "actual_sha256": "3ce37549fbfbabdd78f1f6da37db5023deec42d2f537cdb0c81e66e5e0b77746",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-spacing-paint/artifacts/run/immediate.png",
+      "expected_bytes": 163403,
+      "actual_bytes": 163403,
+      "expected_sha256": "d7cb71db1f50ce0baa01384d1aa67d4b80474dffb4a3a04ee38f1b134bdb0ae7",
+      "actual_sha256": "d7cb71db1f50ce0baa01384d1aa67d4b80474dffb4a3a04ee38f1b134bdb0ae7",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-spacing-paint/artifacts/run/observation.json",
+      "expected_bytes": 1151,
+      "actual_bytes": 1151,
+      "expected_sha256": "ffc403ba1806abd3367f7839239d4d9e4fad663aff2c45314537cf9e31ba174e",
+      "actual_sha256": "ffc403ba1806abd3367f7839239d4d9e4fad663aff2c45314537cf9e31ba174e",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-spacing-paint/artifacts/run/results.json",
+      "expected_bytes": 11521,
+      "actual_bytes": 11521,
+      "expected_sha256": "a8d454651c1677c1b258f8652e7d27d014b5c737615ae1fa38e781b54e383e4b",
+      "actual_sha256": "a8d454651c1677c1b258f8652e7d27d014b5c737615ae1fa38e781b54e383e4b",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-spacing-paint/artifacts/run/two-frames.png",
+      "expected_bytes": 163377,
+      "actual_bytes": 163377,
+      "expected_sha256": "3ce37549fbfbabdd78f1f6da37db5023deec42d2f537cdb0c81e66e5e0b77746",
+      "actual_sha256": "3ce37549fbfbabdd78f1f6da37db5023deec42d2f537cdb0c81e66e5e0b77746",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-spacing-paint/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-spacing-paint/stdout.txt",
+      "expected_bytes": 3554,
+      "actual_bytes": 3554,
+      "expected_sha256": "a5d30ae80288f280033eb21805ae72ac9bd0cf5e3560c8c57df556389f45e39b",
+      "actual_sha256": "a5d30ae80288f280033eb21805ae72ac9bd0cf5e3560c8c57df556389f45e39b",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-text-spacing/artifacts/run/observation.json",
+      "expected_bytes": 1150,
+      "actual_bytes": 1150,
+      "expected_sha256": "a3e261e5184c380b785bb60ba2944038405f853a5021ce7b9d2079cc416489ee",
+      "actual_sha256": "a3e261e5184c380b785bb60ba2944038405f853a5021ce7b9d2079cc416489ee",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-text-spacing/artifacts/run/results.json",
+      "expected_bytes": 1942,
+      "actual_bytes": 1942,
+      "expected_sha256": "cce71ece61eaed17e00242f07e9ee91308f23b23dff483f2bc0a2cd5fe199f33",
+      "actual_sha256": "cce71ece61eaed17e00242f07e9ee91308f23b23dff483f2bc0a2cd5fe199f33",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-text-spacing/artifacts/run/spacing-320.png",
+      "expected_bytes": 158074,
+      "actual_bytes": 158074,
+      "expected_sha256": "f3d00a2bb317f9ac3717547561cc444d0b893337d7a45d053f10fe552698b547",
+      "actual_sha256": "f3d00a2bb317f9ac3717547561cc444d0b893337d7a45d053f10fe552698b547",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-text-spacing/artifacts/run/spacing-390.png",
+      "expected_bytes": 162615,
+      "actual_bytes": 162615,
+      "expected_sha256": "34f507beb33bb776a150184b07793dbe8c803824511ba12907d1ba821c7cf597",
+      "actual_sha256": "34f507beb33bb776a150184b07793dbe8c803824511ba12907d1ba821c7cf597",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-text-spacing/artifacts/run/style.css",
+      "expected_bytes": 17334,
+      "actual_bytes": 17334,
+      "expected_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "actual_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-text-spacing/artifacts/run/verify-reconstruction.cjs",
+      "expected_bytes": 24389,
+      "actual_bytes": 24389,
+      "expected_sha256": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+      "actual_sha256": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-text-spacing/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-probe-text-spacing/stdout.txt",
+      "expected_bytes": 3364,
+      "actual_bytes": 3364,
+      "expected_sha256": "05f0b259f0fa899c02d77429b44d3fd64e54bceaeaa7ea8a5a1625e857901e6f",
+      "actual_sha256": "05f0b259f0fa899c02d77429b44d3fd64e54bceaeaa7ea8a5a1625e857901e6f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-focus-reconstruction/artifacts/run/observation.json",
+      "expected_bytes": 1159,
+      "actual_bytes": 1159,
+      "expected_sha256": "4216c884e080983a13274cdf69cde0e25fee72192eb6d60c599a86f10cba7749",
+      "actual_sha256": "4216c884e080983a13274cdf69cde0e25fee72192eb6d60c599a86f10cba7749",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-focus-reconstruction/artifacts/run/results.json",
+      "expected_bytes": 3147,
+      "actual_bytes": 3147,
+      "expected_sha256": "77a0eea05d4573beee5a35139903c185c4a3c39b4e14d64c5553dd08240ef39f",
+      "actual_sha256": "77a0eea05d4573beee5a35139903c185c4a3c39b4e14d64c5553dd08240ef39f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-focus-reconstruction/artifacts/run/timeline-1440.png",
+      "expected_bytes": 84590,
+      "actual_bytes": 84590,
+      "expected_sha256": "2d180ae65dfbd54c25a91536dc7fc9adac55a37fc8a58a86b9e760be4ac47cdf",
+      "actual_sha256": "2d180ae65dfbd54c25a91536dc7fc9adac55a37fc8a58a86b9e760be4ac47cdf",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-focus-reconstruction/artifacts/run/timeline-320.png",
+      "expected_bytes": 58905,
+      "actual_bytes": 58905,
+      "expected_sha256": "9a95942ec599b1d74f904619a661e6841f9d1899bc92058a66dc2dc2d96fabb4",
+      "actual_sha256": "9a95942ec599b1d74f904619a661e6841f9d1899bc92058a66dc2dc2d96fabb4",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-focus-reconstruction/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-focus-reconstruction/stdout.txt",
+      "expected_bytes": 4587,
+      "actual_bytes": 4587,
+      "expected_sha256": "95d921cd089b27f1aba3f780a3a9c232aa6287378e3e0cb8172ce97554884922",
+      "actual_sha256": "95d921cd089b27f1aba3f780a3a9c232aa6287378e3e0cb8172ce97554884922",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/axe-desktop.json",
+      "expected_bytes": 274802,
+      "actual_bytes": 274802,
+      "expected_sha256": "b9d15bcf2a403f913f3355138d5f466b878967b8d8478c256480f9e9b8368405",
+      "actual_sha256": "b9d15bcf2a403f913f3355138d5f466b878967b8d8478c256480f9e9b8368405",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/axe-mobile.json",
+      "expected_bytes": 280085,
+      "actual_bytes": 280085,
+      "expected_sha256": "8099c91e9709cc7ad7d4b8b7b4f21d76207d0de6ff73ead7867dd292ae37f47f",
+      "actual_sha256": "8099c91e9709cc7ad7d4b8b7b4f21d76207d0de6ff73ead7867dd292ae37f47f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/corrupt-json.png",
+      "expected_bytes": 232318,
+      "actual_bytes": 232318,
+      "expected_sha256": "189acc07a5e801690684738e28b58b051e72770c3f1529a5ecca86f8a8cdf7e2",
+      "actual_sha256": "189acc07a5e801690684738e28b58b051e72770c3f1529a5ecca86f8a8cdf7e2",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/future-schema.png",
+      "expected_bytes": 232318,
+      "actual_bytes": 232318,
+      "expected_sha256": "189acc07a5e801690684738e28b58b051e72770c3f1529a5ecca86f8a8cdf7e2",
+      "actual_sha256": "189acc07a5e801690684738e28b58b051e72770c3f1529a5ecca86f8a8cdf7e2",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/incompatible-cause.png",
+      "expected_bytes": 236274,
+      "actual_bytes": 236274,
+      "expected_sha256": "1d99104438a8a924232c321f6bfdc456d9cf61d9d39647a585023e7aa9adf91d",
+      "actual_sha256": "1d99104438a8a924232c321f6bfdc456d9cf61d9d39647a585023e7aa9adf91d",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/interaction-trace.zip",
+      "expected_bytes": 15010471,
+      "actual_bytes": 15010471,
+      "expected_sha256": "425b203a2a412f4f6d3d1e1513c71d72705bf5e5d251854dd6a84a086ea16e90",
+      "actual_sha256": "425b203a2a412f4f6d3d1e1513c71d72705bf5e5d251854dd6a84a086ea16e90",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/mobile-320.png",
+      "expected_bytes": 149568,
+      "actual_bytes": 149568,
+      "expected_sha256": "01bc5be5eb582eab40d76da44539b5fca441a6a81f93d5461dc3af8c97903dfa",
+      "actual_sha256": "01bc5be5eb582eab40d76da44539b5fca441a6a81f93d5461dc3af8c97903dfa",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/mobile-390.png",
+      "expected_bytes": 156964,
+      "actual_bytes": 156964,
+      "expected_sha256": "2f720d668bb32263e4df7df3d4884a9c1d9a4242e7377d06e61ca84e070ff589",
+      "actual_sha256": "2f720d668bb32263e4df7df3d4884a9c1d9a4242e7377d06e61ca84e070ff589",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/mobile-timeline-focus.png",
+      "expected_bytes": 58905,
+      "actual_bytes": 58905,
+      "expected_sha256": "9a95942ec599b1d74f904619a661e6841f9d1899bc92058a66dc2dc2d96fabb4",
+      "actual_sha256": "9a95942ec599b1d74f904619a661e6841f9d1899bc92058a66dc2dc2d96fabb4",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/motion-samples.json",
+      "expected_bytes": 89801,
+      "actual_bytes": 89801,
+      "expected_sha256": "7f8f0a51b64a09b0d42567d483ba8a292a7dc75c46876ca5db03259dd56965cb",
+      "actual_sha256": "7f8f0a51b64a09b0d42567d483ba8a292a7dc75c46876ca5db03259dd56965cb",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/observation.json",
+      "expected_bytes": 1153,
+      "actual_bytes": 1153,
+      "expected_sha256": "374e0124be03a54ead99b7b8dd9f02d391bb43f7d6afcc41aa14cacad7fcd433",
+      "actual_sha256": "374e0124be03a54ead99b7b8dd9f02d391bb43f7d6afcc41aa14cacad7fcd433",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/preview-w.png",
+      "expected_bytes": 229110,
+      "actual_bytes": 229110,
+      "expected_sha256": "c7e932ea1f06ec0b0b9640957a4f077d8f9c14ab6f0f2c5a771c3a067daa2cfd",
+      "actual_sha256": "c7e932ea1f06ec0b0b9640957a4f077d8f9c14ab6f0f2c5a771c3a067daa2cfd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/results.json",
+      "expected_bytes": 138088,
+      "actual_bytes": 138088,
+      "expected_sha256": "b8cdca18406e97b39f6f1399f1cd6577af80270822e768ff0dce11ab1e0b7e08",
+      "actual_sha256": "b8cdca18406e97b39f6f1399f1cd6577af80270822e768ff0dce11ab1e0b7e08",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/score-00.png",
+      "expected_bytes": 84314,
+      "actual_bytes": 84314,
+      "expected_sha256": "18c606a84fe8f815cd4e5dce79407643e3f633468a64edbc7acd77de5f60dab7",
+      "actual_sha256": "18c606a84fe8f815cd4e5dce79407643e3f633468a64edbc7acd77de5f60dab7",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/score-02.png",
+      "expected_bytes": 84702,
+      "actual_bytes": 84702,
+      "expected_sha256": "e2a9eee53b8a94a07dc1360feffeb0a8babd7d3ef81ecaaccf617e60600529ac",
+      "actual_sha256": "e2a9eee53b8a94a07dc1360feffeb0a8babd7d3ef81ecaaccf617e60600529ac",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/score-04.png",
+      "expected_bytes": 81835,
+      "actual_bytes": 81835,
+      "expected_sha256": "57416cc5855c980723244d268b9744c4ec131743dff5cc5ef5f400923856478b",
+      "actual_sha256": "57416cc5855c980723244d268b9744c4ec131743dff5cc5ef5f400923856478b",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/score-06.png",
+      "expected_bytes": 84351,
+      "actual_bytes": 84351,
+      "expected_sha256": "901b162779c28278b9c2e4f87f496413474c950174803917e8839e9c4b0d03a1",
+      "actual_sha256": "901b162779c28278b9c2e4f87f496413474c950174803917e8839e9c4b0d03a1",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/score-reduced.png",
+      "expected_bytes": 85370,
+      "actual_bytes": 85370,
+      "expected_sha256": "b09823d9d18bbf6475a7cc2f8941a627a777da49324fa770226fa341df12cb12",
+      "actual_sha256": "b09823d9d18bbf6475a7cc2f8941a627a777da49324fa770226fa341df12cb12",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/storage-denied.png",
+      "expected_bytes": 232627,
+      "actual_bytes": 232627,
+      "expected_sha256": "586bf37da61a7273daadae909fc5dd20640618560fd01b517f9dede8d694e053",
+      "actual_sha256": "586bf37da61a7273daadae909fc5dd20640618560fd01b517f9dede8d694e053",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/text-spacing-320.png",
+      "expected_bytes": 102113,
+      "actual_bytes": 102113,
+      "expected_sha256": "cf5288fd6742d8db8719b37801f8d3b8096886dfb960db9b03936444534a4ae3",
+      "actual_sha256": "cf5288fd6742d8db8719b37801f8d3b8096886dfb960db9b03936444534a4ae3",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/artifacts/run/text-spacing-390.png",
+      "expected_bytes": 142286,
+      "actual_bytes": 142286,
+      "expected_sha256": "f231826c62fe9e31f4f7098ef90c0dacbd0cd3b7a005e2ed20e6457ec12b7987",
+      "actual_sha256": "f231826c62fe9e31f4f7098ef90c0dacbd0cd3b7a005e2ed20e6457ec12b7987",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/configured-verify-reconstruction/stdout.txt",
+      "expected_bytes": 2965,
+      "actual_bytes": 2965,
+      "expected_sha256": "fa3f6b877969ff807a2256e4f80414538375d6ee4b41f9649e296693c88c2287",
+      "actual_sha256": "fa3f6b877969ff807a2256e4f80414538375d6ee4b41f9649e296693c88c2287",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/failure-fixture.cjs",
+      "expected_bytes": 523,
+      "actual_bytes": 523,
+      "expected_sha256": "1881c2be89a0176b72e5dbe5bfdd1c17d8bdd4257f16bf11c3968b30d2a243f0",
+      "actual_sha256": "1881c2be89a0176b72e5dbe5bfdd1c17d8bdd4257f16bf11c3968b30d2a243f0",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-capture-reconstruction/artifacts/run/observation.json",
+      "expected_bytes": 1343,
+      "actual_bytes": 1343,
+      "expected_sha256": "d28874b0a1bed11416cffac55b385e083af8529d67cf57717d7296f129aa9c24",
+      "actual_sha256": "d28874b0a1bed11416cffac55b385e083af8529d67cf57717d7296f129aa9c24",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-capture-reconstruction/stderr.txt",
+      "expected_bytes": 2651,
+      "actual_bytes": 2651,
+      "expected_sha256": "c5f7cfaebf1276184447244e7a189563d4cde91ced1c3911764ae83ef2656e25",
+      "actual_sha256": "c5f7cfaebf1276184447244e7a189563d4cde91ced1c3911764ae83ef2656e25",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-capture-reconstruction/stdout.txt",
+      "expected_bytes": 399,
+      "actual_bytes": 399,
+      "expected_sha256": "a3b8a2975151603d41d5b1ee70023bb773e2c7d874c4f70cb25736c75070ea29",
+      "actual_sha256": "a3b8a2975151603d41d5b1ee70023bb773e2c7d874c4f70cb25736c75070ea29",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-gesture-cancel/artifacts/run/app.js",
+      "expected_bytes": 14416,
+      "actual_bytes": 14416,
+      "expected_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "actual_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-gesture-cancel/artifacts/run/observation.json",
+      "expected_bytes": 1353,
+      "actual_bytes": 1353,
+      "expected_sha256": "45b700ef7769c578f5d0777c6b50e00c0fffcb07133fc5b92e048d88a1797694",
+      "actual_sha256": "45b700ef7769c578f5d0777c6b50e00c0fffcb07133fc5b92e048d88a1797694",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-gesture-cancel/stderr.txt",
+      "expected_bytes": 2669,
+      "actual_bytes": 2669,
+      "expected_sha256": "3444dc0c3056a6c82021fd8c184ea2b8eb1fbb9be8aa56be63d623e16610007c",
+      "actual_sha256": "3444dc0c3056a6c82021fd8c184ea2b8eb1fbb9be8aa56be63d623e16610007c",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-gesture-cancel/stdout.txt",
+      "expected_bytes": 397,
+      "actual_bytes": 397,
+      "expected_sha256": "496b975c6eb305f840c9fc07fda455df63ca6d9edfc945b08214b9ad8e22cce6",
+      "actual_sha256": "496b975c6eb305f840c9fc07fda455df63ca6d9edfc945b08214b9ad8e22cce6",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-motion-preference/artifacts/motion-preference-run/observation.json",
+      "expected_bytes": 1356,
+      "actual_bytes": 1356,
+      "expected_sha256": "32f02eb2b38a1c150c679b117efe33c4c37de8e516e5f60effccca29a433a61f",
+      "actual_sha256": "32f02eb2b38a1c150c679b117efe33c4c37de8e516e5f60effccca29a433a61f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-motion-preference/stderr.txt",
+      "expected_bytes": 2677,
+      "actual_bytes": 2677,
+      "expected_sha256": "1e1b9ba0cf7e299d6706c0bcc4acdf877b6d33acc3fe65dfe55ee7b85465fdab",
+      "actual_sha256": "1e1b9ba0cf7e299d6706c0bcc4acdf877b6d33acc3fe65dfe55ee7b85465fdab",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-motion-preference/stdout.txt",
+      "expected_bytes": 400,
+      "actual_bytes": 400,
+      "expected_sha256": "d763cacf6e9ed24e468c3b6ff56d11854deef633cfb1db05a07f227bdea1e506",
+      "actual_sha256": "d763cacf6e9ed24e468c3b6ff56d11854deef633cfb1db05a07f227bdea1e506",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-spacing-paint/artifacts/run/observation.json",
+      "expected_bytes": 1340,
+      "actual_bytes": 1340,
+      "expected_sha256": "1e5339f573dd2bb117d7011ea85f2b1af4f1627a6d6eac5f5e30e8de114a5c53",
+      "actual_sha256": "1e5339f573dd2bb117d7011ea85f2b1af4f1627a6d6eac5f5e30e8de114a5c53",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-spacing-paint/stderr.txt",
+      "expected_bytes": 2641,
+      "actual_bytes": 2641,
+      "expected_sha256": "47210b31c287f42f29c593ea352539fb8c3ffdc89a0882a30f2031af1fd40065",
+      "actual_sha256": "47210b31c287f42f29c593ea352539fb8c3ffdc89a0882a30f2031af1fd40065",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-spacing-paint/stdout.txt",
+      "expected_bytes": 396,
+      "actual_bytes": 396,
+      "expected_sha256": "420124b6a5c6dcf8c2f2565afb7fec2eb456b86b29c5e7abbbcfde81af5d41b1",
+      "actual_sha256": "420124b6a5c6dcf8c2f2565afb7fec2eb456b86b29c5e7abbbcfde81af5d41b1",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-text-spacing/artifacts/run/observation.json",
+      "expected_bytes": 1339,
+      "actual_bytes": 1339,
+      "expected_sha256": "e8cb9dea845c53516aa57c41126d6df0b0a05f51ef61ba12f508415081ffd934",
+      "actual_sha256": "e8cb9dea845c53516aa57c41126d6df0b0a05f51ef61ba12f508415081ffd934",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-text-spacing/artifacts/run/style.css",
+      "expected_bytes": 17334,
+      "actual_bytes": 17334,
+      "expected_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "actual_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-text-spacing/artifacts/run/verify-reconstruction.cjs",
+      "expected_bytes": 24389,
+      "actual_bytes": 24389,
+      "expected_sha256": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+      "actual_sha256": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-text-spacing/stderr.txt",
+      "expected_bytes": 2639,
+      "actual_bytes": 2639,
+      "expected_sha256": "ec72fa9405fa755a39fd851fea5e8fda24025d6e3835095a77aa2094078b806c",
+      "actual_sha256": "ec72fa9405fa755a39fd851fea5e8fda24025d6e3835095a77aa2094078b806c",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-probe-text-spacing/stdout.txt",
+      "expected_bytes": 395,
+      "actual_bytes": 395,
+      "expected_sha256": "848f0966caeece53d4db70cfd768a9cb1ecedb30dc54ba30e7016020cee6ea7a",
+      "actual_sha256": "848f0966caeece53d4db70cfd768a9cb1ecedb30dc54ba30e7016020cee6ea7a",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-verify-focus-reconstruction/artifacts/run/observation.json",
+      "expected_bytes": 1348,
+      "actual_bytes": 1348,
+      "expected_sha256": "6d3d5bf4cf0ad4561083b634bb5ecc862bc5c77aab51a63cc3b606a4e4ff66ca",
+      "actual_sha256": "6d3d5bf4cf0ad4561083b634bb5ecc862bc5c77aab51a63cc3b606a4e4ff66ca",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-verify-focus-reconstruction/stderr.txt",
+      "expected_bytes": 2666,
+      "actual_bytes": 2666,
+      "expected_sha256": "ea8eb70523fa52c3817a15f8a4e56ba948b14984f2f5006f21239cbf2c9410b2",
+      "actual_sha256": "ea8eb70523fa52c3817a15f8a4e56ba948b14984f2f5006f21239cbf2c9410b2",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-verify-focus-reconstruction/stdout.txt",
+      "expected_bytes": 404,
+      "actual_bytes": 404,
+      "expected_sha256": "83b7872d0ccc673f1d631159db163c3da1a7da1a60a31259d1e5fb9877545dfb",
+      "actual_sha256": "83b7872d0ccc673f1d631159db163c3da1a7da1a60a31259d1e5fb9877545dfb",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-verify-reconstruction/artifacts/run/observation.json",
+      "expected_bytes": 1342,
+      "actual_bytes": 1342,
+      "expected_sha256": "2f06578b3eba05780732382a2ae5d48f578b935afae9a44574adb20489857fc1",
+      "actual_sha256": "2f06578b3eba05780732382a2ae5d48f578b935afae9a44574adb20489857fc1",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-verify-reconstruction/stderr.txt",
+      "expected_bytes": 2648,
+      "actual_bytes": 2648,
+      "expected_sha256": "8919f61c24713af2cb1f55e67ec7d2945f30f96e7bf6ff5a09bc9dbbd9d3526b",
+      "actual_sha256": "8919f61c24713af2cb1f55e67ec7d2945f30f96e7bf6ff5a09bc9dbbd9d3526b",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/launch-failure-verify-reconstruction/stdout.txt",
+      "expected_bytes": 398,
+      "actual_bytes": 398,
+      "expected_sha256": "80826338c3b16bc743fdd96e1f36197bc7fb75bf425284ac4a00e90ee51f5afa",
+      "actual_sha256": "80826338c3b16bc743fdd96e1f36197bc7fb75bf425284ac4a00e90ee51f5afa",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/legacy-alias/artifacts/run/capture.json",
+      "expected_bytes": 1642,
+      "actual_bytes": 1642,
+      "expected_sha256": "8920bfd4c075ba8f1bca264c3652065946df4cb5c9e2143ef630710ae0304f99",
+      "actual_sha256": "8920bfd4c075ba8f1bca264c3652065946df4cb5c9e2143ef630710ae0304f99",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/legacy-alias/artifacts/run/desktop.png",
+      "expected_bytes": 229687,
+      "actual_bytes": 229687,
+      "expected_sha256": "c7a622d10a6b7f486388877931383f18da4cce0d567979e7cecb49b82721ac95",
+      "actual_sha256": "c7a622d10a6b7f486388877931383f18da4cce0d567979e7cecb49b82721ac95",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/legacy-alias/artifacts/run/mobile.png",
+      "expected_bytes": 155728,
+      "actual_bytes": 155728,
+      "expected_sha256": "98868f9f9a9b9a677c6636029bedd3a089c67feab1033018c3d7a57cc8a9533d",
+      "actual_sha256": "98868f9f9a9b9a677c6636029bedd3a089c67feab1033018c3d7a57cc8a9533d",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/legacy-alias/artifacts/run/narrow.png",
+      "expected_bytes": 148939,
+      "actual_bytes": 148939,
+      "expected_sha256": "efea8a2c27a4205790907f4b6e84fd5e89ecc79d85d7a5207416b3eb753d6369",
+      "actual_sha256": "efea8a2c27a4205790907f4b6e84fd5e89ecc79d85d7a5207416b3eb753d6369",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/legacy-alias/artifacts/run/observation.json",
+      "expected_bytes": 1156,
+      "actual_bytes": 1156,
+      "expected_sha256": "41b6d4b5038afa94f3d881f6dd55a12c2af0270e8bde09a5557fe5ea09f8c563",
+      "actual_sha256": "41b6d4b5038afa94f3d881f6dd55a12c2af0270e8bde09a5557fe5ea09f8c563",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/legacy-alias/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/legacy-alias/stdout.txt",
+      "expected_bytes": 3176,
+      "actual_bytes": 3176,
+      "expected_sha256": "ecc9b68cff4f454704cfbef3ab04e1aad3d9cccf6be9bb3f6896c76c59a2ab95",
+      "actual_sha256": "ecc9b68cff4f454704cfbef3ab04e1aad3d9cccf6be9bb3f6896c76c59a2ab95",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/managed-resolution/artifacts/run/capture.json",
+      "expected_bytes": 1743,
+      "actual_bytes": 1743,
+      "expected_sha256": "4f4eb15c47d0ece4fbd0050d392e809320de9bf46b3ba692c566b20d950843b0",
+      "actual_sha256": "4f4eb15c47d0ece4fbd0050d392e809320de9bf46b3ba692c566b20d950843b0",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/managed-resolution/artifacts/run/desktop.png",
+      "expected_bytes": 229687,
+      "actual_bytes": 229687,
+      "expected_sha256": "c7a622d10a6b7f486388877931383f18da4cce0d567979e7cecb49b82721ac95",
+      "actual_sha256": "c7a622d10a6b7f486388877931383f18da4cce0d567979e7cecb49b82721ac95",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/managed-resolution/artifacts/run/mobile.png",
+      "expected_bytes": 155728,
+      "actual_bytes": 155728,
+      "expected_sha256": "98868f9f9a9b9a677c6636029bedd3a089c67feab1033018c3d7a57cc8a9533d",
+      "actual_sha256": "98868f9f9a9b9a677c6636029bedd3a089c67feab1033018c3d7a57cc8a9533d",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/managed-resolution/artifacts/run/narrow.png",
+      "expected_bytes": 148939,
+      "actual_bytes": 148939,
+      "expected_sha256": "efea8a2c27a4205790907f4b6e84fd5e89ecc79d85d7a5207416b3eb753d6369",
+      "actual_sha256": "efea8a2c27a4205790907f4b6e84fd5e89ecc79d85d7a5207416b3eb753d6369",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/managed-resolution/artifacts/run/observation.json",
+      "expected_bytes": 1257,
+      "actual_bytes": 1257,
+      "expected_sha256": "3f5b48a79d3c853942daa6947ff40f4c01df226796bc21f78e3e5bf8bb5d4532",
+      "actual_sha256": "3f5b48a79d3c853942daa6947ff40f4c01df226796bc21f78e3e5bf8bb5d4532",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/managed-resolution/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/managed-resolution/stdout.txt",
+      "expected_bytes": 3485,
+      "actual_bytes": 3485,
+      "expected_sha256": "90861123fbcab9d9aa0903d1f48530393a841f3e6d4dc213e388ac180c8b4946",
+      "actual_sha256": "90861123fbcab9d9aa0903d1f48530393a841f3e6d4dc213e388ac180c8b4946",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/motion-example-alias/artifacts/motion-position-1796471361079/observation.json",
+      "expected_bytes": 1154,
+      "actual_bytes": 1154,
+      "expected_sha256": "99cd1312b2d03532693414802901c28a7aaf2de1a6a5527b90538c64a7e523e3",
+      "actual_sha256": "99cd1312b2d03532693414802901c28a7aaf2de1a6a5527b90538c64a7e523e3",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/motion-example-alias/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/motion-example-alias/stdout.txt",
+      "expected_bytes": 2267,
+      "actual_bytes": 2267,
+      "expected_sha256": "41a03519207add226679ec8a5734efc27bc1d54d524d6b6b502e7e2c4dae666b",
+      "actual_sha256": "41a03519207add226679ec8a5734efc27bc1d54d524d6b6b502e7e2c4dae666b",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/motion-example-launch-failure/artifacts/motion-position-1796471361783/observation.json",
+      "expected_bytes": 1342,
+      "actual_bytes": 1342,
+      "expected_sha256": "96e1bea6500fd9906385b911076ce63038a257913fe7145070edc19c230cf3a6",
+      "actual_sha256": "96e1bea6500fd9906385b911076ce63038a257913fe7145070edc19c230cf3a6",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/motion-example-launch-failure/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/motion-example-launch-failure/stdout.txt",
+      "expected_bytes": 3349,
+      "actual_bytes": 3349,
+      "expected_sha256": "38bafc063696072d1b3556a1f23ae7a161cee29de49a2ed81bd9243fbf6601c7",
+      "actual_sha256": "38bafc063696072d1b3556a1f23ae7a161cee29de49a2ed81bd9243fbf6601c7",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/observation-setup-failure/artifacts/fixture/observation.json",
+      "expected_bytes": 1267,
+      "actual_bytes": 1267,
+      "expected_sha256": "f4c684885109127fe74d48c514e91a7ee3b36843a3137350b3b066d980cb8363",
+      "actual_sha256": "f4c684885109127fe74d48c514e91a7ee3b36843a3137350b3b066d980cb8363",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/observation-setup-failure/stderr.txt",
+      "expected_bytes": 1107,
+      "actual_bytes": 1107,
+      "expected_sha256": "8ec2238a8fc2307a5470b4112e9db4245a501b811c0a457859aab1572b7322d2",
+      "actual_sha256": "8ec2238a8fc2307a5470b4112e9db4245a501b811c0a457859aab1572b7322d2",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/observation-setup-failure/stdout.txt",
+      "expected_bytes": 403,
+      "actual_bytes": 403,
+      "expected_sha256": "96b39c5b62173d84ccb43bc62c1d85f990660664970423845199c903f2bd160f",
+      "actual_sha256": "96b39c5b62173d84ccb43bc62c1d85f990660664970423845199c903f2bd160f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-configuration-ignored/stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-configuration-ignored/stdout.txt",
+      "expected_bytes": 1521,
+      "actual_bytes": 1521,
+      "expected_sha256": "882b8e16c3ea9e7e5fc9bedd0aed1a1ad293dffcccd71fc6648b81850fb21a20",
+      "actual_sha256": "882b8e16c3ea9e7e5fc9bedd0aed1a1ad293dffcccd71fc6648b81850fb21a20",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-fixture/cases/pulso/app.js",
+      "expected_bytes": 14416,
+      "actual_bytes": 14416,
+      "expected_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "actual_sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-fixture/cases/pulso/capture-reconstruction.cjs",
+      "expected_bytes": 4264,
+      "actual_bytes": 4264,
+      "expected_sha256": "1d88423b2dc8d858471734941b7e8727a76898dcdd1756469a9ea156ffc08f07",
+      "actual_sha256": "1d88423b2dc8d858471734941b7e8727a76898dcdd1756469a9ea156ffc08f07",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-fixture/cases/pulso/domain.mjs",
+      "expected_bytes": 418,
+      "actual_bytes": 418,
+      "expected_sha256": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+      "actual_sha256": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-fixture/cases/pulso/index.html",
+      "expected_bytes": 11562,
+      "actual_bytes": 11562,
+      "expected_sha256": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+      "actual_sha256": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-fixture/cases/pulso/initial-state.js",
+      "expected_bytes": 14656,
+      "actual_bytes": 14656,
+      "expected_sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+      "actual_sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-fixture/cases/pulso/style.css",
+      "expected_bytes": 17334,
+      "actual_bytes": 17334,
+      "expected_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "actual_sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-fixture/evidence/pulso/reconstruction-01/configured-before/capture.json",
+      "expected_bytes": 1384,
+      "actual_bytes": 1384,
+      "expected_sha256": "27a5bcf9d5d772cde5d13d4b2cfb52fc42bc3dfd4642734a016ff84b62ee0e1f",
+      "actual_sha256": "27a5bcf9d5d772cde5d13d4b2cfb52fc42bc3dfd4642734a016ff84b62ee0e1f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-fixture/evidence/pulso/reconstruction-01/configured-before/desktop.png",
+      "expected_bytes": 229687,
+      "actual_bytes": 229687,
+      "expected_sha256": "c7a622d10a6b7f486388877931383f18da4cce0d567979e7cecb49b82721ac95",
+      "actual_sha256": "c7a622d10a6b7f486388877931383f18da4cce0d567979e7cecb49b82721ac95",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-fixture/evidence/pulso/reconstruction-01/configured-before/mobile.png",
+      "expected_bytes": 155728,
+      "actual_bytes": 155728,
+      "expected_sha256": "98868f9f9a9b9a677c6636029bedd3a089c67feab1033018c3d7a57cc8a9533d",
+      "actual_sha256": "98868f9f9a9b9a677c6636029bedd3a089c67feab1033018c3d7a57cc8a9533d",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-fixture/evidence/pulso/reconstruction-01/configured-before/narrow.png",
+      "expected_bytes": 148939,
+      "actual_bytes": 148939,
+      "expected_sha256": "efea8a2c27a4205790907f4b6e84fd5e89ecc79d85d7a5207416b3eb753d6369",
+      "actual_sha256": "efea8a2c27a4205790907f4b6e84fd5e89ecc79d85d7a5207416b3eb753d6369",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-launch-rejection.cjs",
+      "expected_bytes": 456,
+      "actual_bytes": 456,
+      "expected_sha256": "9ae6525165acd89f302bef9f89d6fdad7ebea3bbc9cfa0ee6487ea282530466a",
+      "actual_sha256": "9ae6525165acd89f302bef9f89d6fdad7ebea3bbc9cfa0ee6487ea282530466a",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-launch-resource-leak/stderr.txt",
+      "expected_bytes": 372,
+      "actual_bytes": 372,
+      "expected_sha256": "7289f19fcc9aa5fb909851c59715143b7c9e21024241c425c21c8d2906a4e47f",
+      "actual_sha256": "7289f19fcc9aa5fb909851c59715143b7c9e21024241c425c21c8d2906a4e47f",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/rc1-launch-resource-leak/stdout.txt",
+      "expected_bytes": 145,
+      "actual_bytes": 145,
+      "expected_sha256": "415a3d5f9c99025ef54d9862e6e9329a3f1e12e864a481ba1721394bd8947af3",
+      "actual_sha256": "415a3d5f9c99025ef54d9862e6e9329a3f1e12e864a481ba1721394bd8947af3",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix/summary.json",
+      "expected_bytes": 41971,
+      "actual_bytes": 41971,
+      "expected_sha256": "d786270e33d7f28d5038e461baf52da9a1efb6bd3aa403ad8735f8660f1ee4dd",
+      "actual_sha256": "d786270e33d7f28d5038e461baf52da9a1efb6bd3aa403ad8735f8660f1ee4dd",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix-execution.json",
+      "expected_bytes": 495,
+      "actual_bytes": 495,
+      "expected_sha256": "3755247a39e72117c42c9421c005f9d5385c90bad6e159b92ab8dc5ffcfea012",
+      "actual_sha256": "3755247a39e72117c42c9421c005f9d5385c90bad6e159b92ab8dc5ffcfea012",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix-stderr.txt",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "matrix-stdout.txt",
+      "expected_bytes": 2472,
+      "actual_bytes": 2472,
+      "expected_sha256": "45020f2e1a5ae50b6d144040a1bb67383d7f1d7ae73202363a398971907d4db2",
+      "actual_sha256": "45020f2e1a5ae50b6d144040a1bb67383d7f1d7ae73202363a398971907d4db2",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "original-tools/replay-auditor-launch.py",
+      "expected_bytes": 7668,
+      "actual_bytes": 7668,
+      "expected_sha256": "f6756c1e60c6b62a46ac0e36afa13b309c7417869b2f2438c7cc6311b33e2388",
+      "actual_sha256": "f6756c1e60c6b62a46ac0e36afa13b309c7417869b2f2438c7cc6311b33e2388",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "original-tools/verify-instruments.cjs",
+      "expected_bytes": 12729,
+      "actual_bytes": 12729,
+      "expected_sha256": "83692a2088f7a525557fbb5962b28c9ab47ffe020a8635dc0d30855b7e3172d7",
+      "actual_sha256": "83692a2088f7a525557fbb5962b28c9ab47ffe020a8635dc0d30855b7e3172d7",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "original-tools/verify_knowledge.py",
+      "expected_bytes": 5082,
+      "actual_bytes": 5082,
+      "expected_sha256": "778239f4efd573a536d8f9b1d3ba8cecd8777c1a5a0aac3f44ebe5e410afb2aa",
+      "actual_sha256": "778239f4efd573a536d8f9b1d3ba8cecd8777c1a5a0aac3f44ebe5e410afb2aa",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "results.json",
+      "expected_bytes": 5247,
+      "actual_bytes": 5247,
+      "expected_sha256": "6a397fb7a6d5f009bffcafa8c7e7869ca24ac89cc229f37bb744fce3f210bf31",
+      "actual_sha256": "6a397fb7a6d5f009bffcafa8c7e7869ca24ac89cc229f37bb744fce3f210bf31",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "runtime.json",
+      "expected_bytes": 405,
+      "actual_bytes": 405,
+      "expected_sha256": "3fa30df894fd9cf6d1dee1d9482a5724b42f8741afaa94fbfe052be57ef2031e",
+      "actual_sha256": "3fa30df894fd9cf6d1dee1d9482a5724b42f8741afaa94fbfe052be57ef2031e",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "source-identity-after.json",
+      "expected_bytes": 329728,
+      "actual_bytes": 329728,
+      "expected_sha256": "a105d6104851dedbd7dd58b8034cee567e802a63ce86b4a28087d6595ab43b53",
+      "actual_sha256": "a105d6104851dedbd7dd58b8034cee567e802a63ce86b4a28087d6595ab43b53",
+      "path_safe": true,
+      "pass": true
+    },
+    {
+      "path": "source-identity-before.json",
+      "expected_bytes": 506823,
+      "actual_bytes": 506823,
+      "expected_sha256": "27d6b89fd5920479490cb1dbae21a66a68788dd6d3a18694baab1e09433ff03a",
+      "actual_sha256": "27d6b89fd5920479490cb1dbae21a66a68788dd6d3a18694baab1e09433ff03a",
+      "path_safe": true,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

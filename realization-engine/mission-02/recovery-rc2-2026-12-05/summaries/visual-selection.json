@@ -1,0 +1,29 @@
+{
+  "kind": "new selected visual review",
+  "method": "Direct inspection of original new PNG outputs using view_image; no edited or generated images.",
+  "limits": [
+    "Static screenshots do not prove motion, screen-reader use or human reception."
+  ],
+  "images": [
+    {
+      "path": "evidence/claros/mat01/rc2-2026-12-05T11-48-47.966Z/conflict-both-versions.png",
+      "sha256": "88781fbee5f3a5a40a8e82e10973894e0c989a8b4218b23ab101c71f8db08899",
+      "observation": "Two distinct versions and their actions are visible; the warning explains preservation and choosing; history and empty revisions remain accessible."
+    },
+    {
+      "path": "evidence/claros/mat02/run-after-2026-12-05T11-49-26.151Z/320-spacing.png",
+      "sha256": "c3be66b1114ad17c8c7c0706c4a5bc6f9463d478b23039ea1ff2a23d3d761a7a",
+      "observation": "At 320 CSS px with the auditor spacing, the note, essay link and counter remain visible and separated; no lateral clipping is visible."
+    },
+    {
+      "path": "evidence/claros/mat02/run-after-2026-12-05T11-49-26.151Z/320-spacing-focus.png",
+      "sha256": "8b631bdc27c4e8276b3008718e060382f4fc912242ce7c3f2443df3b5bed3a8d",
+      "observation": "The complete terracotta focus outline encloses the essay link and counter within the viewport."
+    },
+    {
+      "path": "evidence/claros/recovery-ui/recovery-ui-2026-12-05T11-50-44-178Z/combined-unread-warning.png",
+      "sha256": "29c529f365f2cbbab51d54c60190d81d68db98e4282a37c28f051a0e69d452aa",
+      "observation": "Separate pending-copy and unreadable-legacy warnings and downloads appear simultaneously; status is Guardado sin confirmar."
+    }
+  ]
+}

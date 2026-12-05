@@ -1,0 +1,507 @@
+{
+  "schema": "valiris.rc2-recovery.github-independent-transport-readback.v1",
+  "kind": "new verification evidence",
+  "recorded_utc": "2026-12-05T12:21:31.012525+00:00",
+  "status": "PASS",
+  "fetched_commit": "8620891d36d289da17e66e69f9685784a3973401",
+  "fetched_tree": "a347886f68dbfc7961c2b69e9619f45529a6328a",
+  "repository": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE.git",
+  "fetch_command": [
+    "git",
+    "-c",
+    "credential.interactive=false",
+    "fetch",
+    "--no-tags",
+    "origin",
+    "8620891d36d289da17e66e69f9685784a3973401"
+  ],
+  "fetch_result": "Completed exit0 via authorized public HTTPS GitHub.",
+  "data_origin": "All restored object/archive bytes are read exclusively from the independent GitHub clone. No local original or Drive bytes were imported. The externally staged restoration program is code only, identified by SHA256. The transport plan provides expected hashes only; its local_path fields were not opened.",
+  "transport_reference": {
+    "sha256": "b885cd76377052112f9e16b8482b8e8c9b8a667d4f1f268a52526862e30d58ad",
+    "entries_total": 27,
+    "checked_entries": 13,
+    "excluded": "source-bundle not yet published in this checkpoint"
+  },
+  "files": [
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/new-evidence/VALIRIS_RC2_new_TI_IH_all_evidence.zip.part-01",
+      "bytes": 8388608,
+      "sha256": "5836d9d12b4e2f48ea6615a4004c7af1e792b2893f796d71f373bae8b9619875",
+      "git_blob": "4058efc241b4d9b13c51b90fdab8a77bf7bb6b46",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/new-evidence/VALIRIS_RC2_new_TI_IH_all_evidence.zip.part-02",
+      "bytes": 8388608,
+      "sha256": "360b0157ad866e2e5af452070ec251205d9275ead6f5c2b22b012f8296c71baf",
+      "git_blob": "eb14b9142bbc0160e70321dd2d31c87fc2f7337d",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/new-evidence/VALIRIS_RC2_new_TI_IH_all_evidence.zip.part-03",
+      "bytes": 4430718,
+      "sha256": "0f0bc220673edd1722186509d3c11ccc65cbcbfb024b420f8966606c78b5a145",
+      "git_blob": "1ff010e2bc7dce95ee3050875c64fd7faa84645e",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/new-evidence/VALIRIS_RC2_new_TI_IH_all_evidence.zip.parts.json",
+      "bytes": 978,
+      "sha256": "9a23293dbf653ac53cbe0da69c6ccbcfb27faaa9c72eea2bfe25b2b9c7f18bc1",
+      "git_blob": "ba0b0f283a7d989e0f48dd53b51bef783bd357aa",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/new-evidence/VALIRIS_RC2_new_evidence_claros_complete.zip.part-01",
+      "bytes": 6401724,
+      "sha256": "0a2c2d4661f676f28c6e63c14e24c3863d3853fa1496bea0e57b4af212f1c052",
+      "git_blob": "03a00c4fb5a27c7bc28036668fd215eacd06bf16",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/new-evidence/VALIRIS_RC2_new_evidence_claros_complete.zip.parts.json",
+      "bytes": 499,
+      "sha256": "38e720b44089b1ab609c73b29f74292ee2d23377e9b1727fc8139dfa619f41c7",
+      "git_blob": "3450b3c92a1adbcef73f1d732a9fa38f0ed70839",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/original-git/14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef.commit",
+      "bytes": 556,
+      "sha256": "6e526f16fe1498539e1dbfdcc844d7ed895ef4f2c56847454af8af848b987cb3",
+      "git_blob": "c30f7cda3c1427d5fc8b23e7c4c74d04c4c5cf97",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/original-git/1e4ca6a85953f81e9f392e3cadf8a293d7acfed7.commit",
+      "bytes": 564,
+      "sha256": "4d2c60972c65d20e551959ac627c36c586300d75838749b5f4cb09f023b9a8a9",
+      "git_blob": "0da90dcaf41c455e519159a34752ae69d3b27d19",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/original-git/metadata.json",
+      "bytes": 448,
+      "sha256": "e905fb525c6ec931048c8cb989b84128cd17c7ad779905730124bb8a68eeadf3",
+      "git_blob": "b22b0bb22ca7ad637c5bf685cf75e146d0917564",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/original-git/original-commits-and-trees.pack",
+      "bytes": 63428,
+      "sha256": "1641623da0cb18aeb77050bfdd5db3ae6d8e3b3124c8c725f2e66b3f1cd08ea6",
+      "git_blob": "5d90f03abc0bce283fe2990b211010c94c430071",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/original-inputs/VALIRIS_RC2_recuperacion_exacta.zip",
+      "bytes": 6797168,
+      "sha256": "f3423c76d09acf17ace5313074993d4032cdcd071cb4487b6581a0cca5996949",
+      "git_blob": "bb679534d54b2e04d8a9a533bf0f435694638a6d",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/original-inputs/agente-perdido.zip",
+      "bytes": 3870229,
+      "sha256": "d438d44925f753436a8f3fb844bc5c31b668d3857e5150b65c5807fe5c4d96d1",
+      "git_blob": "e33a0183181487bf9bb97f592a7f6012f7fa8d51",
+      "mode": "100644",
+      "pass": true
+    },
+    {
+      "path": "realization-engine/mission-02/recovery-rc2-transport/original-packages/VALIRIS_Realization_Engine_0.1.0-rc.2_receipts.zip",
+      "bytes": 112137,
+      "sha256": "4879326b3df3bff047f807213db6f19a51fa789fca61616a202e4429e9049990",
+      "git_blob": "c09f48d1dbb9c5c80a5897484273e0bec40c7b51",
+      "mode": "100644",
+      "pass": true
+    }
+  ],
+  "archives": [
+    {
+      "kind": "original recovered archive",
+      "file": "original-inputs/agente-perdido.zip",
+      "source": "GitHub transport checkout",
+      "bytes": 3870229,
+      "sha256": "d438d44925f753436a8f3fb844bc5c31b668d3857e5150b65c5807fe5c4d96d1",
+      "zip_members": 16,
+      "crc_pass": true
+    },
+    {
+      "kind": "original recovered archive",
+      "file": "original-inputs/VALIRIS_RC2_recuperacion_exacta.zip",
+      "source": "GitHub transport checkout",
+      "bytes": 6797168,
+      "sha256": "f3423c76d09acf17ace5313074993d4032cdcd071cb4487b6581a0cca5996949",
+      "zip_members": 329,
+      "crc_pass": true
+    },
+    {
+      "kind": "original recovered archive",
+      "file": "original-packages/VALIRIS_Realization_Engine_0.1.0-rc.2_receipts.zip",
+      "source": "GitHub transport checkout",
+      "bytes": 112137,
+      "sha256": "4879326b3df3bff047f807213db6f19a51fa789fca61616a202e4429e9049990",
+      "zip_members": 30,
+      "crc_pass": true
+    },
+    {
+      "kind": "new verification evidence archive",
+      "file": "VALIRIS_RC2_new_TI_IH_all_evidence.zip",
+      "source": "Concatenated GitHub parts only, no recompression",
+      "output_path": "/workspace/scratch/ebcc00607451/github-transport-materialized/VALIRIS_RC2_new_TI_IH_all_evidence.zip",
+      "bytes": 21207934,
+      "sha256": "2e0249a665ace2231644e68e8a04024cc7d60ddb92a69994883be45704bf0d91",
+      "zip_members": 184,
+      "crc_pass": true,
+      "manifest_matches": true,
+      "parts": [
+        {
+          "name": "VALIRIS_RC2_new_TI_IH_all_evidence.zip.part-01",
+          "bytes": 8388608,
+          "sha256": "5836d9d12b4e2f48ea6615a4004c7af1e792b2893f796d71f373bae8b9619875"
+        },
+        {
+          "name": "VALIRIS_RC2_new_TI_IH_all_evidence.zip.part-02",
+          "bytes": 8388608,
+          "sha256": "360b0157ad866e2e5af452070ec251205d9275ead6f5c2b22b012f8296c71baf"
+        },
+        {
+          "name": "VALIRIS_RC2_new_TI_IH_all_evidence.zip.part-03",
+          "bytes": 4430718,
+          "sha256": "0f0bc220673edd1722186509d3c11ccc65cbcbfb024b420f8966606c78b5a145"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "kind": "new verification evidence archive",
+      "file": "VALIRIS_RC2_new_evidence_claros_complete.zip",
+      "source": "Concatenated GitHub parts only, no recompression",
+      "output_path": "/workspace/scratch/ebcc00607451/github-transport-materialized/VALIRIS_RC2_new_evidence_claros_complete.zip",
+      "bytes": 6401724,
+      "sha256": "0a2c2d4661f676f28c6e63c14e24c3863d3853fa1496bea0e57b4af212f1c052",
+      "zip_members": 148,
+      "crc_pass": true,
+      "manifest_matches": true,
+      "parts": [
+        {
+          "name": "VALIRIS_RC2_new_evidence_claros_complete.zip.part-01",
+          "bytes": 6401724,
+          "sha256": "0a2c2d4661f676f28c6e63c14e24c3863d3853fa1496bea0e57b4af212f1c052"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "kind": "original M3 audit archive",
+      "file": "VALIRIS_M3_expediente.zip",
+      "source": "Concatenated ten GitHub source-tree parts, no recompression",
+      "bytes": 76388204,
+      "sha256": "cd1a7561f9cb10d63f282d1106c57ec3590ce2af231b03c54ebe937dda5e443d",
+      "zip_members": 444,
+      "crc_pass": true,
+      "parts": 10,
+      "pass": true
+    }
+  ],
+  "restore_tool": {
+    "path": "/workspace/scratch/ebcc00607451/delivery-staging/recovery-rc2-2026-12-05/tools/restore_original_git.py",
+    "sha256": "44a34f7792a11be5051fde0940e0f7bb3225745538c7aeae2449ba7d9b6a0df7",
+    "command": [
+      "python3",
+      "/workspace/scratch/ebcc00607451/delivery-staging/recovery-rc2-2026-12-05/tools/restore_original_git.py",
+      "--repository",
+      "/workspace/scratch/ebcc00607451/github-independent-readback",
+      "--pack",
+      "/workspace/scratch/ebcc00607451/github-independent-readback/realization-engine/mission-02/recovery-rc2-transport/original-git/original-commits-and-trees.pack",
+      "--metadata",
+      "/workspace/scratch/ebcc00607451/github-independent-readback/realization-engine/mission-02/recovery-rc2-transport/original-git/metadata.json"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "receipt_path": "/workspace/scratch/ebcc00607451/new-evidence/original-git-restoration-tool-receipt.json",
+    "receipt_bytes": 4848,
+    "receipt_sha256": "2cf61adb86a69775e4e167fa2f208685375c7b9bd90656aa991b7c1bf337c665",
+    "receipt": {
+      "kind": "local-exact-original-git-object-restoration",
+      "classification": "nueva_evidencia",
+      "observed_at": "2026-12-05T12:21:28.471199+00:00",
+      "repository": "/workspace/scratch/ebcc00607451/github-independent-readback",
+      "pack_path": "/workspace/scratch/ebcc00607451/github-independent-readback/realization-engine/mission-02/recovery-rc2-transport/original-git/original-commits-and-trees.pack",
+      "metadata_path": "/workspace/scratch/ebcc00607451/github-independent-readback/realization-engine/mission-02/recovery-rc2-transport/original-git/metadata.json",
+      "scope": "Index exact recovered commit/tree objects, then verify both original identities, trees, parents and full Git object integrity.",
+      "writes_requested": "Git object store only, through git index-pack --stdin.",
+      "ref_worktree_or_network_actions_requested": false,
+      "commands": [
+        {
+          "arguments": [
+            "rev-parse",
+            "--absolute-git-dir"
+          ],
+          "exit_code": 0,
+          "stdout": "/workspace/scratch/ebcc00607451/github-independent-readback/.git\n",
+          "stderr": ""
+        },
+        {
+          "arguments": [
+            "rev-parse",
+            "--is-shallow-repository"
+          ],
+          "exit_code": 0,
+          "stdout": "false\n",
+          "stderr": ""
+        },
+        {
+          "arguments": [
+            "config",
+            "--get-regexp",
+            "^(extensions\\.partialclone|remote\\..*\\.promisor)$"
+          ],
+          "exit_code": 1,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "arguments": [
+            "index-pack",
+            "--stdin"
+          ],
+          "exit_code": 0,
+          "stdout": "pack\td904796fa42c2ae7b8089acca4f0c2b5ac016ae3\n",
+          "stderr": ""
+        },
+        {
+          "arguments": [
+            "cat-file",
+            "-t",
+            "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7"
+          ],
+          "exit_code": 0,
+          "stdout": "commit\n",
+          "stderr": ""
+        },
+        {
+          "arguments": [
+            "rev-parse",
+            "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7^{tree}"
+          ],
+          "exit_code": 0,
+          "stdout": "49ade3105e04833af7fa31660dd05f4e19faa45c\n",
+          "stderr": ""
+        },
+        {
+          "arguments": [
+            "rev-list",
+            "--parents",
+            "-n",
+            "1",
+            "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7"
+          ],
+          "exit_code": 0,
+          "stdout": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7 0d09e2304643aa68a915efd847db874b6105bddd\n",
+          "stderr": ""
+        },
+        {
+          "arguments": [
+            "cat-file",
+            "-t",
+            "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef"
+          ],
+          "exit_code": 0,
+          "stdout": "commit\n",
+          "stderr": ""
+        },
+        {
+          "arguments": [
+            "rev-parse",
+            "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef^{tree}"
+          ],
+          "exit_code": 0,
+          "stdout": "1ae4a9f0245408ff53a9f41eeb5f6f1740f613c9\n",
+          "stderr": ""
+        },
+        {
+          "arguments": [
+            "rev-list",
+            "--parents",
+            "-n",
+            "1",
+            "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef"
+          ],
+          "exit_code": 0,
+          "stdout": "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef 1e4ca6a85953f81e9f392e3cadf8a293d7acfed7\n",
+          "stderr": ""
+        },
+        {
+          "arguments": [
+            "fsck",
+            "--full",
+            "--no-reflogs",
+            "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+            "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef"
+          ],
+          "exit_code": 0,
+          "stdout": "dangling commit 8620891d36d289da17e66e69f9685784a3973401\n",
+          "stderr": ""
+        }
+      ],
+      "identities": [
+        {
+          "commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+          "object_type": "commit",
+          "tree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+          "parents": [
+            "0d09e2304643aa68a915efd847db874b6105bddd"
+          ],
+          "expected": {
+            "commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+            "tree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+            "parent": "0d09e2304643aa68a915efd847db874b6105bddd"
+          },
+          "pass": true
+        },
+        {
+          "commit": "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef",
+          "object_type": "commit",
+          "tree": "1ae4a9f0245408ff53a9f41eeb5f6f1740f613c9",
+          "parents": [
+            "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7"
+          ],
+          "expected": {
+            "commit": "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef",
+            "tree": "1ae4a9f0245408ff53a9f41eeb5f6f1740f613c9",
+            "parent": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7"
+          },
+          "pass": true
+        }
+      ],
+      "status": "PASS",
+      "pack": {
+        "bytes": 63428,
+        "sha256": "1641623da0cb18aeb77050bfdd5db3ae6d8e3b3124c8c725f2e66b3f1cd08ea6",
+        "objects": 271,
+        "metadata_sha256": "e905fb525c6ec931048c8cb989b84128cd17c7ad779905730124bb8a68eeadf3",
+        "verified": true
+      },
+      "git_directory": "/workspace/scratch/ebcc00607451/github-independent-readback/.git",
+      "index_pack_result": "pack\td904796fa42c2ae7b8089acca4f0c2b5ac016ae3",
+      "fsck_pass": true
+    }
+  },
+  "original_objects_before": {
+    "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7": {
+      "present": false,
+      "type": null
+    },
+    "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef": {
+      "present": false,
+      "type": null
+    }
+  },
+  "refs_before": "refs/heads/realization/rc2-audit-resolution 20272d39c50a50451a6adc98416c3c65f5561f14\nrefs/remotes/origin/realization/rc2-audit-resolution 20272d39c50a50451a6adc98416c3c65f5561f14\n",
+  "refs_after": "refs/heads/realization/rc2-audit-resolution 20272d39c50a50451a6adc98416c3c65f5561f14\nrefs/remotes/origin/realization/rc2-audit-resolution 20272d39c50a50451a6adc98416c3c65f5561f14\n",
+  "head_before": "8620891d36d289da17e66e69f9685784a3973401",
+  "head_after": "8620891d36d289da17e66e69f9685784a3973401",
+  "independence": {
+    "alternates_present": false,
+    "alternate_environment_set": false,
+    "object_directory_override_set": false,
+    "shallow": false
+  },
+  "checks": [
+    {
+      "check": "Exact requested transport revision",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Exact transport tree",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Only13 authorized transport additions over exact delivery",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "All13 transport blobs modes sizes and SHA256 match",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Original archive CRC: original-inputs/agente-perdido.zip",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Original archive CRC: original-inputs/VALIRIS_RC2_recuperacion_exacta.zip",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Original archive CRC: original-packages/VALIRIS_Realization_Engine_0.1.0-rc.2_receipts.zip",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "New evidence archive recovered exactly: VALIRIS_RC2_new_TI_IH_all_evidence.zip",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "New evidence archive recovered exactly: VALIRIS_RC2_new_evidence_claros_complete.zip",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Original M3 archive recovered exactly from GitHub source parts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Restoration tool exact reviewed source hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Exact original Git identities trees parents and fsck restored",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Restoration left all refs unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Restoration left checkout HEAD unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Restoration left clean worktree unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "No alternate or redirected object store and full clone",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "scope": "Original Git object identities and archive recovery only; no application test suites repeated."
+}

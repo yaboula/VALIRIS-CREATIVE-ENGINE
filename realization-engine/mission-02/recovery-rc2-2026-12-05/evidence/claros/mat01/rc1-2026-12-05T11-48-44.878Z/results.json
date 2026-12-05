@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "startedAt": "2026-12-05T11:48:44.881Z",
+  "candidate": "RC1 exacta",
+  "sourceBefore": {
+    "app.js": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d",
+    "index.html": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb",
+    "style.css": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85"
+  },
+  "runnerSha256": "3125f08f5ed96c410fb1fc74d28b8a8c24a60e4b6f9c3143af3f3cf41f9ca556",
+  "helperSha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+  "audit": {
+    "commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+    "archiveSha256": "cd1a7561f9cb10d63f282d1106c57ec3590ce2af231b03c54ebe937dda5e443d",
+    "originals": [
+      "VALIRIS_M3/scripts/observe_candidates.py",
+      "VALIRIS_M3/scripts/focused_followup.py"
+    ],
+    "firstTwoEpisodes": "Mismos textos, viewport 1280×800, pestañas ordinarias, acciones y esperas 250/100 ms; sólo se añade espera de apertura para la autoridad async de RC2. Sin inyección de storage."
+  },
+  "checks": [
+    {
+      "name": "Auditor MAT-01: filter",
+      "passed": true,
+      "injection": "none",
+      "detail": {
+        "before": {
+          "document": {
+            "schema": 2,
+            "intention": "",
+            "notes": "Texto propio guardado desde pestaña A.",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all"
+          },
+          "revisions": [],
+          "operations": []
+        },
+        "after": {
+          "document": {
+            "schema": 2,
+            "intention": "",
+            "notes": "",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "t04"
+          },
+          "revisions": [],
+          "operations": []
+        },
+        "status": "Guardado en este navegador",
+        "visible": "Texto propio guardado desde pestaña A.",
+        "reloaded": "",
+        "expected": "Original defect reproduced"
+      }
+    },
+    {
+      "name": "Auditor MAT-01: reference",
+      "passed": true,
+      "injection": "none",
+      "detail": {
+        "before": {
+          "document": {
+            "schema": 2,
+            "intention": "",
+            "notes": "SEGUNDO ENSAYO: texto guardado A.",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all"
+          },
+          "revisions": [],
+          "operations": []
+        },
+        "after": {
+          "document": {
+            "schema": 2,
+            "intention": "",
+            "notes": "",
+            "references": [
+              {
+                "id": "garden",
+                "version": 1,
+                "excerpt": "El sargento S-02 nos dejó las manos libres. Sujetamos las piezas antes de perforar con el taladro T-04. El relato no indica si el procedimiento sirve para otros materiales.",
+                "consultedAt": "2026-12-05",
+                "reviewedVersion": null
+              }
+            ],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all"
+          },
+          "revisions": [],
+          "operations": []
+        },
+        "status": "Guardado en este navegador",
+        "visible": "SEGUNDO ENSAYO: texto guardado A.",
+        "reloaded": "",
+        "expected": "Original defect reproduced"
+      }
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Chromium headless local; no nube, otros dispositivos ni supervivencia al borrado del almacenamiento.",
+    "Las inyecciones se identifican por escenario y no equivalen a fallos naturales observados."
+  ],
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/chromium",
+      "executablePath": "/tmp/chromium",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "sourceAfter": {
+    "app.js": "eb7ea4d84ba6bb299628baa9583f8ed67c59301bf94cb599ccd2194fb3083a7d",
+    "index.html": "4d7e775f9e9b5e7bd2b6d6def72bbb050537091cd5bece3426738c7fda91f0cb",
+    "style.css": "7b4606f324efb0eb9c468efb47d6f3a1a68ceaa9f3f57276f53bfd5ff1df8a85"
+  },
+  "sourcesStable": true,
+  "finishedAt": "2026-12-05T11:48:47.629Z",
+  "passed": true
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "new-recovery-verification-evidence",
+  "command": [
+    "node",
+    "resolution-rc2/instruments/verify-instruments.cjs",
+    "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix"
+  ],
+  "cwd": "/workspace/scratch/ebcc00607451/verification-ti/realization-engine/mission-02",
+  "selected_environment": {
+    "BROWSER_EXECUTABLE": "/tmp/chromium"
+  },
+  "started_utc": "2026-12-05T11:48:51.740062+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-05T11:49:27.438993+00:00"
+}

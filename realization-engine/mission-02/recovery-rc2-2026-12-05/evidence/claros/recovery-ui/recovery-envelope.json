@@ -1,0 +1,39 @@
+{
+  "source": "cases/claros/persistence.js",
+  "sourceSha256": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+  "scope": "Original recover() method evaluated with an in-memory localStorage and submit boundary. This isolates enumeration/validation/error propagation; it does not execute IndexedDB or the rendered UI.",
+  "cases": [
+    {
+      "name": "Malformed recovery envelope must not block valid writing",
+      "submitted": [
+        "valid-writing"
+      ],
+      "error": null,
+      "validWritingReachedSubmit": true,
+      "recoveryIssues": [
+        {
+          "key": "valiris.claros.recovery.v3.malformed-envelope",
+          "error": "Formato de recuperación no reconocido."
+        }
+      ],
+      "pass": true
+    },
+    {
+      "name": "Rejected foreign identity must not block later valid writing",
+      "submitted": [
+        "foreign-writing",
+        "valid-writing"
+      ],
+      "error": null,
+      "validWritingReachedSubmit": true,
+      "recoveryIssues": [
+        {
+          "key": "valiris.claros.recovery.v3.foreign-writing",
+          "error": "IdentityError fixture"
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,41 @@
+{
+  "file": "independent-github-transport-readback.json",
+  "kind": "new Drive metadata readback receipt",
+  "observed_utc": "2026-12-05T12:22:11.739Z",
+  "tool": "google_drive_get_file_metadata",
+  "arguments": {
+    "fileId": "1XTHSTI7cE3gNNnJRb6yDyWdm3apd50aL",
+    "fields": "id,name,mimeType,size,sha256Checksum,parents,webViewLink"
+  },
+  "raw_response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "id": "1XTHSTI7cE3gNNnJRb6yDyWdm3apd50aL",
+      "title": "independent-github-transport-readback.json",
+      "mime_type": "application/json",
+      "size": "18776",
+      "url": "https://drive.google.com/file/d/1XTHSTI7cE3gNNnJRb6yDyWdm3apd50aL/view?usp=drivesdk",
+      "display_url": "https://drive.google.com/file/d/1XTHSTI7cE3gNNnJRb6yDyWdm3apd50aL/view?usp=drivesdk",
+      "file_or_folder": "file",
+      "created_time": null,
+      "modified_time": null,
+      "parent_ids": [
+        "1nmkbiHE3dU6bUtuo0KDI0JI5WJk6x17r"
+      ],
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": null,
+      "permissions": null,
+      "source_visibility_status": "access_not_verified",
+      "sha256_checksum": "053719c7aad9f95db11b0291875854e60ca9de0672349f99c2ad502a53e95fb3"
+    },
+    "isError": false
+  },
+  "verified_local_size_sha256": true
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "new-recovery-verification-evidence",
+  "command": [
+    "python3",
+    "resolution-rc2/instruments/replay-auditor-launch.py",
+    "--audit",
+    "/workspace/scratch/2d22d739a845/audit-m3/VALIRIS_M3",
+    "--out",
+    "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay"
+  ],
+  "cwd": "/workspace/scratch/ebcc00607451/verification-ti/realization-engine/mission-02",
+  "started_utc": "2026-12-05T11:49:11.113437+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-05T11:49:14.391646+00:00"
+}

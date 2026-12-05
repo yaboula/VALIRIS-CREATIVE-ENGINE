@@ -1,0 +1,165 @@
+{
+  "kind": "local-exact-original-git-object-restoration",
+  "classification": "nueva_evidencia",
+  "observed_at": "2026-12-05T12:21:28.471199+00:00",
+  "repository": "/workspace/scratch/ebcc00607451/github-independent-readback",
+  "pack_path": "/workspace/scratch/ebcc00607451/github-independent-readback/realization-engine/mission-02/recovery-rc2-transport/original-git/original-commits-and-trees.pack",
+  "metadata_path": "/workspace/scratch/ebcc00607451/github-independent-readback/realization-engine/mission-02/recovery-rc2-transport/original-git/metadata.json",
+  "scope": "Index exact recovered commit/tree objects, then verify both original identities, trees, parents and full Git object integrity.",
+  "writes_requested": "Git object store only, through git index-pack --stdin.",
+  "ref_worktree_or_network_actions_requested": false,
+  "commands": [
+    {
+      "arguments": [
+        "rev-parse",
+        "--absolute-git-dir"
+      ],
+      "exit_code": 0,
+      "stdout": "/workspace/scratch/ebcc00607451/github-independent-readback/.git\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "rev-parse",
+        "--is-shallow-repository"
+      ],
+      "exit_code": 0,
+      "stdout": "false\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "config",
+        "--get-regexp",
+        "^(extensions\\.partialclone|remote\\..*\\.promisor)$"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "index-pack",
+        "--stdin"
+      ],
+      "exit_code": 0,
+      "stdout": "pack\td904796fa42c2ae7b8089acca4f0c2b5ac016ae3\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "cat-file",
+        "-t",
+        "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7"
+      ],
+      "exit_code": 0,
+      "stdout": "commit\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "rev-parse",
+        "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7^{tree}"
+      ],
+      "exit_code": 0,
+      "stdout": "49ade3105e04833af7fa31660dd05f4e19faa45c\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "rev-list",
+        "--parents",
+        "-n",
+        "1",
+        "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7"
+      ],
+      "exit_code": 0,
+      "stdout": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7 0d09e2304643aa68a915efd847db874b6105bddd\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "cat-file",
+        "-t",
+        "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef"
+      ],
+      "exit_code": 0,
+      "stdout": "commit\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "rev-parse",
+        "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef^{tree}"
+      ],
+      "exit_code": 0,
+      "stdout": "1ae4a9f0245408ff53a9f41eeb5f6f1740f613c9\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "rev-list",
+        "--parents",
+        "-n",
+        "1",
+        "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef"
+      ],
+      "exit_code": 0,
+      "stdout": "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef 1e4ca6a85953f81e9f392e3cadf8a293d7acfed7\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "fsck",
+        "--full",
+        "--no-reflogs",
+        "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+        "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef"
+      ],
+      "exit_code": 0,
+      "stdout": "dangling commit 8620891d36d289da17e66e69f9685784a3973401\n",
+      "stderr": ""
+    }
+  ],
+  "identities": [
+    {
+      "commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+      "object_type": "commit",
+      "tree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+      "parents": [
+        "0d09e2304643aa68a915efd847db874b6105bddd"
+      ],
+      "expected": {
+        "commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+        "tree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+        "parent": "0d09e2304643aa68a915efd847db874b6105bddd"
+      },
+      "pass": true
+    },
+    {
+      "commit": "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef",
+      "object_type": "commit",
+      "tree": "1ae4a9f0245408ff53a9f41eeb5f6f1740f613c9",
+      "parents": [
+        "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7"
+      ],
+      "expected": {
+        "commit": "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef",
+        "tree": "1ae4a9f0245408ff53a9f41eeb5f6f1740f613c9",
+        "parent": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7"
+      },
+      "pass": true
+    }
+  ],
+  "status": "PASS",
+  "pack": {
+    "bytes": 63428,
+    "sha256": "1641623da0cb18aeb77050bfdd5db3ae6d8e3b3124c8c725f2e66b3f1cd08ea6",
+    "objects": 271,
+    "metadata_sha256": "e905fb525c6ec931048c8cb989b84128cd17c7ad779905730124bb8a68eeadf3",
+    "verified": true
+  },
+  "git_directory": "/workspace/scratch/ebcc00607451/github-independent-readback/.git",
+  "index_pack_result": "pack\td904796fa42c2ae7b8089acca4f0c2b5ac016ae3",
+  "fsck_pass": true
+}

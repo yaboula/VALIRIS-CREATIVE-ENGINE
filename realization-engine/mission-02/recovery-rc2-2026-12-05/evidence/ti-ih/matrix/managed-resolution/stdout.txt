@@ -1,0 +1,59 @@
+{"event":"valiris-browser-launch","label":"capture-reconstruction.cjs","node":"v24.22.3","playwright":"1.62.1","launch":{"source":"playwright-managed","requested":"/tmp/valiris-instruments-K10Ghn/managed-cache/chromium-1234/chrome-linux64/chrome","executablePath":"/tmp/valiris-instruments-K10Ghn/managed-cache/chromium-1234/chrome-linux64/chrome","ignoredLegacyAlias":false,"playwrightBrowsersPath":"/tmp/valiris-instruments-K10Ghn/managed-cache","headless":true,"fallbackOnLaunchFailure":false},"browser":null}
+{
+  "output": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/matrix/managed-resolution/artifacts/run",
+  "revision": "0.1.0-rc.2",
+  "startedAt": "2026-12-05T11:49:19.621Z",
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1100,
+      "viewport": 1440,
+      "document": 1440,
+      "total": "960",
+      "ready": "true"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "viewport": 390,
+      "document": 390,
+      "total": "960",
+      "ready": "true"
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "viewport": 320,
+      "document": 320,
+      "total": "960",
+      "ready": "true"
+    }
+  ],
+  "sourceHashes": {
+    "index.html": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+    "style.css": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+    "app.js": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+    "domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+    "initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019"
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "browser": "158.0.8127.0",
+    "playwright": "1.62.1",
+    "server": "Same Node process; ephemeral loopback port",
+    "launch": {
+      "source": "playwright-managed",
+      "requested": "/tmp/valiris-instruments-K10Ghn/managed-cache/chromium-1234/chrome-linux64/chrome",
+      "executablePath": "/tmp/valiris-instruments-K10Ghn/managed-cache/chromium-1234/chrome-linux64/chrome",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": "/tmp/valiris-instruments-K10Ghn/managed-cache",
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    }
+  },
+  "smoke": "Preview +12, adopt and undo passed through UI.",
+  "status": "passed",
+  "finishedAt": "2026-12-05T11:49:20.528Z"
+}
+{"event":"valiris-observation-result","schemaVersion":1,"kind":"local-browser-observation","label":"capture-reconstruction.cjs","startedAt":"2026-12-05T11:49:19.627Z","stage":"observation","status":"completed","observationStarted":true,"root":"/workspace/scratch/ebcc00607451/verification-ti/realization-engine/mission-02","runtime":{"node":"v24.22.3","playwright":"1.62.1","launch":{"source":"playwright-managed","requested":"/tmp/valiris-instruments-K10Ghn/managed-cache/chromium-1234/chrome-linux64/chrome","executablePath":"/tmp/valiris-instruments-K10Ghn/managed-cache/chromium-1234/chrome-linux64/chrome","ignoredLegacyAlias":false,"playwrightBrowsersPath":"/tmp/valiris-instruments-K10Ghn/managed-cache","headless":true,"fallbackOnLaunchFailure":false},"browser":"158.0.8127.0"},"helperSha256":"fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5","cleanup":{"browser":"closed","server":"closed","errors":[],"serverListening":false},"baseURL":"http://127.0.0.1:35753","scope":"Observation callback completed; application assertions are recorded by its runner.","finishedAt":"2026-12-05T11:49:20.559Z"}

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "checks": {
+    "original_script_replayed_unchanged": true,
+    "original_runner_matches_auditor_sha256": true,
+    "rc1_ignores_configured_executable": true,
+    "rc1_requires_watchdog_and_has_no_result": true,
+    "rc2_fixture_uses_exact_candidate_sources": true,
+    "rc2_uses_exact_auditor_injection": true,
+    "rc2_respects_configured_executable": true,
+    "rc2_exits_1_without_watchdog": true,
+    "rc2_records_pre_observation_failure": true,
+    "rc2_closes_server": true
+  },
+  "output": "/workspace/scratch/ebcc00607451/new-evidence/ti-ih/auditor-replay"
+}

@@ -1,0 +1,385 @@
+{
+  "kind": "new recovery reference map",
+  "repository": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE",
+  "branch": "realization/rc2-audit-resolution",
+  "final_commit": "La revisión Git que contiene este expediente; su SHA definitivo consta en el recibo de publicación externo y la entrega al propietario.",
+  "source_tree_commit": "0ce24e52b3db0aeadeb46c0ad795f4a844b023dd",
+  "source_tree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+  "github_completion": {
+    "source": "SOURCE_READBACK_PASS",
+    "source_commit": "0ce24e52b3db0aeadeb46c0ad795f4a844b023dd",
+    "source_tree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+    "source_entries_verified": 1501,
+    "source_receipt": "integrity/independent-github-source-readback.json",
+    "final": {
+      "external_receipt_url": "https://drive.google.com/file/d/1jwZ-biCwE0zwZ4aNw9h5vGDmr9mjZv92/view?usp=drivesdk",
+      "verification_location": "Final commit, archive checksum and final readback are recorded in the external receipt"
+    },
+    "final_scope": "Source, historical delivery and three original ZIP distributions, exact historical commit restoration, new evidence archives, recovery inputs, original receipts, M3 and the exact historical source bundle have independent GitHub readback PASS. Final dossier identity and verification belong to the stable external publication receipt.",
+    "delivery": "DELIVERY_READBACK_PASS",
+    "delivery_commit": "b1701dcc9f62a1cca6eddfc4c40550711d9d9a91",
+    "delivery_tree": "1ae4a9f0245408ff53a9f41eeb5f6f1740f613c9",
+    "delivery_entries_verified": 1557,
+    "delivery_original_archives_verified": 3,
+    "delivery_receipt": "integrity/independent-github-delivery-readback.json",
+    "original_commit_restoration": "ORIGINAL_COMMITS_RESTORED_PASS",
+    "new_evidence_transport": "NEW_EVIDENCE_READBACK_PASS",
+    "original_commit_restoration_receipt": "integrity/original-git-restoration-tool-receipt.json",
+    "original_inputs_receipts_and_M3": "ORIGINAL_INPUTS_RECEIPTS_AND_M3_READBACK_PASS",
+    "transport_receipt": "integrity/independent-github-transport-readback.json",
+    "source_bundle": "READBACK_PASS",
+    "protected_refs": "PROTECTED_REFS_READBACK_PASS",
+    "protected_refs_receipt": "integrity/protected-refs-readback.json",
+    "source_bundle_receipt": "integrity/independent-github-bundle-readback.json",
+    "complete_transport_commit": "80c7e86f00b07ebd876583188c0c464f91d33b25",
+    "complete_transport_tree": "77e6ba9e515267d609ad4135377c687d204849db"
+  },
+  "drive_folder": "https://drive.google.com/drive/folders/1nmkbiHE3dU6bUtuo0KDI0JI5WJk6x17r",
+  "originals_and_backups": [
+    {
+      "name": "rc1-base.parts.json",
+      "id": "1O44lOEaw41v62aLKq8t3nIp3TnhODfj8",
+      "url": "https://drive.google.com/file/d/1O44lOEaw41v62aLKq8t3nIp3TnhODfj8/view?usp=drivesdk",
+      "bytes": 795,
+      "sha256": "d53d346643f33442dca3ed695631be02af00ed20da755038dc7be17ee2df161a",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_respaldo_o_manifiesto"
+    },
+    {
+      "name": "RC1_base_original.bundle.part002",
+      "id": "1UKFIlgC71UjvlMnjXUEsU5H-V2gyLsEB",
+      "url": "https://drive.google.com/file/d/1UKFIlgC71UjvlMnjXUEsU5H-V2gyLsEB/view?usp=drivesdk",
+      "bytes": 57202803,
+      "sha256": "9144b4bbc4b5db1fd5078bbfa021389e66855b55c93b0932980f3df85553b1c4",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_respaldo_o_manifiesto"
+    },
+    {
+      "name": "RC1_base_original.bundle.part001",
+      "id": "12mUF4dfsufrfo4EzHFzVDyzYmpxwzZlP",
+      "url": "https://drive.google.com/file/d/12mUF4dfsufrfo4EzHFzVDyzYmpxwzZlP/view?usp=drivesdk",
+      "bytes": 67108864,
+      "sha256": "4a43d5b7dece51a4b0c3575468bee3269a374022b38f578e7f0f2524186dff0c",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_respaldo_o_manifiesto"
+    },
+    {
+      "name": "RC2_recovery_manifest_reconciliation.json",
+      "id": "1d0vTkrMhAkKUQBWNKr-DkYWfRg7X9iK3",
+      "url": "https://drive.google.com/file/d/1d0vTkrMhAkKUQBWNKr-DkYWfRg7X9iK3/view?usp=drivesdk",
+      "bytes": 412317,
+      "sha256": "eb0d428128cf5e1a6ff3868414ed22382def8eef409e1c403a64935dcd30ed30",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_respaldo_o_manifiesto"
+    },
+    {
+      "name": "delivery-delta.parts.json",
+      "id": "1Tc2NbZG6Amulah6Y7UYKVuFydPMgf8vP",
+      "url": "https://drive.google.com/file/d/1Tc2NbZG6Amulah6Y7UYKVuFydPMgf8vP/view?usp=drivesdk",
+      "bytes": 1233,
+      "sha256": "0add912a47b5f59e37a265d22c60490000786dfbcdda087bc5ef7d2210464407",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_respaldo_o_manifiesto"
+    },
+    {
+      "name": "RC2_delivery_original_delta.bundle.part004",
+      "id": "1EFjEv21UhEHN0Y9SGQU-1NnbavHs93aZ",
+      "url": "https://drive.google.com/file/d/1EFjEv21UhEHN0Y9SGQU-1NnbavHs93aZ/view?usp=drivesdk",
+      "bytes": 9706606,
+      "sha256": "5f03551e43989d3b3df85fa44cae402d5c851cbb3ab90b66eb2b66caf53d9818",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_respaldo_o_manifiesto"
+    },
+    {
+      "name": "RC2_delivery_original_delta.bundle.part003",
+      "id": "1OhsPYfXWfRNrFv3oMoT-hM20p6wHRT7H",
+      "url": "https://drive.google.com/file/d/1OhsPYfXWfRNrFv3oMoT-hM20p6wHRT7H/view?usp=drivesdk",
+      "bytes": 67108864,
+      "sha256": "7fc6cfae53bbbcc81e4f79152410be85d8456b95a080da07e5ec4471c4d21ab2",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_respaldo_o_manifiesto"
+    },
+    {
+      "name": "RC2_delivery_original_delta.bundle.part002",
+      "id": "1tYIYTYp5mvmBhA-DIPCjMUva7FlRI0n7",
+      "url": "https://drive.google.com/file/d/1tYIYTYp5mvmBhA-DIPCjMUva7FlRI0n7/view?usp=drivesdk",
+      "bytes": 67108864,
+      "sha256": "1684458e8c456d47a21927a56a56a0cccc159599fac8228d8aecd349d94952a8",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_respaldo_o_manifiesto"
+    },
+    {
+      "name": "RC2_delivery_original_delta.bundle.part001",
+      "id": "1tZr6y4doqnDAP123Er5Kwi3o3jN5rWgr",
+      "url": "https://drive.google.com/file/d/1tZr6y4doqnDAP123Er5Kwi3o3jN5rWgr/view?usp=drivesdk",
+      "bytes": 67108864,
+      "sha256": "0bb0bd17c49674b67177fd71afa8861b0e80fe5d3fd7a5dc946da639ee7f30f4",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_respaldo_o_manifiesto"
+    },
+    {
+      "name": "development.parts.json",
+      "id": "1zZjWJkDx_8Jbh1mXa5eLTutybcIWPDNe",
+      "url": "https://drive.google.com/file/d/1zZjWJkDx_8Jbh1mXa5eLTutybcIWPDNe/view?usp=drivesdk",
+      "bytes": 923,
+      "sha256": "f54dff92386e5719e8452500b22419928504323821489d31f873a039381fa2f8",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_respaldo_o_manifiesto"
+    },
+    {
+      "name": "VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip.part003",
+      "id": "1LxDcCAm6os9U3ybXvpGc6b-bovXQxgAe",
+      "url": "https://drive.google.com/file/d/1LxDcCAm6os9U3ybXvpGc6b-bovXQxgAe/view?usp=drivesdk",
+      "bytes": 52882279,
+      "sha256": "80dd7d9e50bef9ea9550284fcde5bd3fb25a60324e82de2c14955056908b8bec",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_fragmento_de_transporte_de_original",
+      "transport_manifest": "development.parts.json",
+      "original_archive_sha256": "74f6645296a311dac0b2eb44c8965fad51ddae0951036f0a313288e8660672b9",
+      "provenance_note": "New transport partition of the exact recovered original ZIP; not a historical Git delivery file."
+    },
+    {
+      "name": "VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip.part002",
+      "id": "11MMxQLmv1_8V32U7PIdG-SZn6Rx-03dj",
+      "url": "https://drive.google.com/file/d/11MMxQLmv1_8V32U7PIdG-SZn6Rx-03dj/view?usp=drivesdk",
+      "bytes": 67108864,
+      "sha256": "1bd3cb57d2af03372a9d6a8b3c86fcc00041ae84e77b8eae526531e76e2910af",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_fragmento_de_transporte_de_original",
+      "transport_manifest": "development.parts.json",
+      "original_archive_sha256": "74f6645296a311dac0b2eb44c8965fad51ddae0951036f0a313288e8660672b9",
+      "provenance_note": "New transport partition of the exact recovered original ZIP; not a historical Git delivery file."
+    },
+    {
+      "name": "VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip.part001",
+      "id": "1WgExHVry56yUn6gh8TZwYa1RTnQbte3_",
+      "url": "https://drive.google.com/file/d/1WgExHVry56yUn6gh8TZwYa1RTnQbte3_/view?usp=drivesdk",
+      "bytes": 67108864,
+      "sha256": "3524b727a1b8a321cedd4dd50db04322f8f504b2ebe4520a847cb4ef2e6a542c",
+      "remote_size_sha256_verified": true,
+      "classification": "nuevo_fragmento_de_transporte_de_original",
+      "transport_manifest": "development.parts.json",
+      "original_archive_sha256": "74f6645296a311dac0b2eb44c8965fad51ddae0951036f0a313288e8660672b9",
+      "provenance_note": "New transport partition of the exact recovered original ZIP; not a historical Git delivery file."
+    },
+    {
+      "name": "VALIRIS_Realization_Engine_0.1.0-rc.2_operational.zip",
+      "id": "1RtLbnx1H3cvKGuvOsstrA7NE2-eDElNW",
+      "url": "https://drive.google.com/file/d/1RtLbnx1H3cvKGuvOsstrA7NE2-eDElNW/view?usp=drivesdk",
+      "bytes": 46128147,
+      "sha256": "26b4ba98c58776c2a63e7f94cf70e47a07dc4ee6b36bd746ed54158932aca604",
+      "remote_size_sha256_verified": true,
+      "classification": "original_recuperado"
+    },
+    {
+      "name": "VALIRIS_Realization_Engine_0.1.0-rc.2_receipts.zip",
+      "id": "1OqalPQyPSgyEWOcYKfSseGPig7lywYCT",
+      "url": "https://drive.google.com/file/d/1OqalPQyPSgyEWOcYKfSseGPig7lywYCT/view?usp=drivesdk",
+      "bytes": 112137,
+      "sha256": "4879326b3df3bff047f807213db6f19a51fa789fca61616a202e4429e9049990",
+      "remote_size_sha256_verified": true,
+      "classification": "original_recuperado"
+    },
+    {
+      "name": "VALIRIS_Realization_Engine_0.1.0-rc.2_closure.zip",
+      "id": "1gfLrCYJII-pE7xUFt8dh40NPZKK7pbZL",
+      "url": "https://drive.google.com/file/d/1gfLrCYJII-pE7xUFt8dh40NPZKK7pbZL/view?usp=drivesdk",
+      "bytes": 3688260,
+      "sha256": "201d431ed4bca2ede3cf05d10d04538ebe5c8f952d30151b3b69d60a47637fcd",
+      "remote_size_sha256_verified": true,
+      "classification": "original_recuperado"
+    },
+    {
+      "name": "VALIRIS_Realization_Engine_0.1.0-rc.2.bundle",
+      "id": "188rxNu77oU0KRMB7jLQ_h7AIEEQI051r",
+      "url": "https://drive.google.com/file/d/188rxNu77oU0KRMB7jLQ_h7AIEEQI051r/view?usp=drivesdk",
+      "bytes": 103678945,
+      "sha256": "82d2cef4b4f358c24fd0f27b4a00b5464b5d6987f9d8479137e9fa3237806c83",
+      "remote_size_sha256_verified": true,
+      "classification": "original_recuperado",
+      "github": {
+        "commit": "80c7e86f00b07ebd876583188c0c464f91d33b25",
+        "parts_manifest": "realization-engine/mission-02/recovery-rc2-transport/source-bundle/source-bundle.parts.json",
+        "manifest_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/80c7e86f00b07ebd876583188c0c464f91d33b25/realization-engine/mission-02/recovery-rc2-transport/source-bundle/source-bundle.parts.json",
+        "manifest_sha256": "ad97b6d03b2042f7e29dab2ec7f8730e8174e1bccc705e88a7c95ead51983a84",
+        "parts": 13,
+        "transport_classification": "nuevo_fragmento_de_transporte_de_original",
+        "complete_bundle_classification": "original_recuperado",
+        "archive_sha256_and_git_bundle_verify_pass": true,
+        "receipt": "integrity/independent-github-bundle-readback.json"
+      }
+    },
+    {
+      "name": "VALIRIS_M3_expediente.zip",
+      "id": "1SDGPvWZULzOzaTpEiA6JIaCBKkqYVP7T",
+      "url": "https://drive.google.com/file/d/1SDGPvWZULzOzaTpEiA6JIaCBKkqYVP7T/view?usp=drivesdk",
+      "bytes": 76388204,
+      "sha256": "cd1a7561f9cb10d63f282d1106c57ec3590ce2af231b03c54ebe937dda5e443d",
+      "remote_size_sha256_verified": true,
+      "classification": "original_recuperado"
+    },
+    {
+      "name": "VALIRIS_RC2_recuperacion_exacta.zip",
+      "id": "1yy1PiOIFBSCNoDkVjNpu2z21k0ayoBrD",
+      "url": "https://drive.google.com/file/d/1yy1PiOIFBSCNoDkVjNpu2z21k0ayoBrD/view?usp=drivesdk",
+      "bytes": 6797168,
+      "sha256": "f3423c76d09acf17ace5313074993d4032cdcd071cb4487b6581a0cca5996949",
+      "remote_size_sha256_verified": true,
+      "classification": "original_recuperado"
+    },
+    {
+      "name": "agente-perdido.zip",
+      "id": "1hlJZB1FhqTWaIBLsDm_MASn4Y_3bssIu",
+      "url": "https://drive.google.com/file/d/1hlJZB1FhqTWaIBLsDm_MASn4Y_3bssIu/view?usp=drivesdk",
+      "bytes": 3870229,
+      "sha256": "d438d44925f753436a8f3fb844bc5c31b668d3857e5150b65c5807fe5c4d96d1",
+      "remote_size_sha256_verified": true,
+      "classification": "original_recuperado"
+    }
+  ],
+  "complete_new_evidence": [
+    {
+      "key": "claros-complete",
+      "name": "VALIRIS_RC2_new_evidence_claros_complete.zip",
+      "id": "1pFp8nnOXufUbAjq5GMs4ZBNa8DB2thMq",
+      "url": "https://drive.google.com/file/d/1pFp8nnOXufUbAjq5GMs4ZBNa8DB2thMq/view?usp=drivesdk",
+      "bytes": 6401724,
+      "sha256": "0a2c2d4661f676f28c6e63c14e24c3863d3853fa1496bea0e57b4af212f1c052",
+      "verification": "Downloaded again; archive SHA-256, CRC and all147 manifest entries verified.",
+      "github": {
+        "commit": "8620891d36d289da17e66e69f9685784a3973401",
+        "parts_manifest": "realization-engine/mission-02/recovery-rc2-transport/new-evidence/VALIRIS_RC2_new_evidence_claros_complete.zip.parts.json",
+        "manifest_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/8620891d36d289da17e66e69f9685784a3973401/realization-engine/mission-02/recovery-rc2-transport/new-evidence/VALIRIS_RC2_new_evidence_claros_complete.zip.parts.json",
+        "archive_sha256_and_crc_readback_verified": true,
+        "receipt": "integrity/independent-github-transport-readback.json"
+      }
+    },
+    {
+      "key": "ti-ih-complete",
+      "name": "VALIRIS_RC2_new_TI_IH_all_evidence.zip",
+      "id": "16R_9CnLMRCRZKg1_bcDFsVn7PTgPXoo6",
+      "url": "https://drive.google.com/file/d/16R_9CnLMRCRZKg1_bcDFsVn7PTgPXoo6/view?usp=drivesdk",
+      "bytes": 21207934,
+      "sha256": "2e0249a665ace2231644e68e8a04024cc7d60ddb92a69994883be45704bf0d91",
+      "verification": "Downloaded again from Drive; archive size and SHA-256, CRC and all 183 inventory entries verified. 184 ZIP members including inventory, without missing, extra or duplicate paths.",
+      "readback_receipt": {
+        "path": "integrity/ti-ih-complete-readback.json",
+        "name": "ti-ih-complete-readback.json",
+        "id": "18oz_BNLEgODkHH9V6VtlA9oGe2ilBXIy",
+        "url": "https://drive.google.com/file/d/18oz_BNLEgODkHH9V6VtlA9oGe2ilBXIy/view?usp=drivesdk",
+        "bytes": 69949,
+        "sha256": "0099e779d11591383990978651fd80fdf14d159495f1f2f25181fbc8c7815692",
+        "remote_size_sha256_verified": true,
+        "persistence_receipt": "integrity/ti-ih-complete-readback-persistence.json"
+      },
+      "github": {
+        "commit": "8620891d36d289da17e66e69f9685784a3973401",
+        "parts_manifest": "realization-engine/mission-02/recovery-rc2-transport/new-evidence/VALIRIS_RC2_new_TI_IH_all_evidence.zip.parts.json",
+        "manifest_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/8620891d36d289da17e66e69f9685784a3973401/realization-engine/mission-02/recovery-rc2-transport/new-evidence/VALIRIS_RC2_new_TI_IH_all_evidence.zip.parts.json",
+        "archive_sha256_and_crc_readback_verified": true,
+        "receipt": "integrity/independent-github-transport-readback.json"
+      }
+    },
+    {
+      "key": "original-distributions-reverification",
+      "name": "VALIRIS_RC2_original_distribution_reverification.zip",
+      "id": "195qhit0oAOzb6XlDoBZi0hD_W2kr389t",
+      "url": "https://drive.google.com/file/d/195qhit0oAOzb6XlDoBZi0hD_W2kr389t/view?usp=drivesdk",
+      "bytes": 51760,
+      "sha256": "bfb714f90b12a60e5d331803ddc34ef8fe65c49dbaf1fee5a00dcc7d5faa56d4",
+      "verification": "Remote Drive size and SHA-256 verified; constituent raw reports copied exactly into this dossier."
+    }
+  ],
+  "development_original_archive": {
+    "name": "VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip",
+    "bytes": 187100007,
+    "sha256": "74f6645296a311dac0b2eb44c8965fad51ddae0951036f0a313288e8660672b9",
+    "delivery": "Drive uses three newly created lossless transport fragments listed above; concatenate in numeric order and verify development.parts.json. Their partitioning is new; the complete ZIP bytes and identity remain historical.",
+    "classification": "original_recuperado",
+    "historical_git_parts": {
+      "count": 23,
+      "classification": "original_recuperado",
+      "path_pattern": "realization-engine/mission-02/releases/rc2/VALIRIS_Realization_Engine_0.1.0-rc.2_development.zip.part-01 through part-23",
+      "provenance_manifest": "PROVENANCE.json",
+      "provenance_key": "delivery_additions",
+      "note": "Historical delivery parts of up to 8 MiB each, distinct from the three new Drive transport fragments."
+    }
+  },
+  "historical_bundle_scope": "Original RC2 source bundle requires RC1 and contains source1e4ca6, not delivery14495. The new RC1 base backup and delivery delta backup recover both exact identities.",
+  "github_source_readback": {
+    "name": "independent-github-source-readback.json",
+    "path": "integrity/independent-github-source-readback.json",
+    "id": "1LyKglUCgLkdbQ9ul0h7lc6-gl0K0HH1O",
+    "url": "https://drive.google.com/file/d/1LyKglUCgLkdbQ9ul0h7lc6-gl0K0HH1O/view?usp=drivesdk",
+    "bytes": 1035225,
+    "sha256": "cc9a01a18f56a8e80a1aa56851c00b78c21faa20fea0ed59e17ae789ee0bddb9",
+    "remote_size_sha256_verified": true,
+    "persistence_receipt": "integrity/github-source-readback-drive-readback.json",
+    "additional_raw_metadata_receipt": "integrity/independent-github-source-readback.drive-receipt.json"
+  },
+  "delivery_tree_commit": "b1701dcc9f62a1cca6eddfc4c40550711d9d9a91",
+  "delivery_tree": "1ae4a9f0245408ff53a9f41eeb5f6f1740f613c9",
+  "github_delivery_readback": {
+    "name": "independent-github-delivery-readback.json",
+    "path": "integrity/independent-github-delivery-readback.json",
+    "id": "1M7-SZSOu9sTupcJcPdS0NvzJB__fWYW4",
+    "url": "https://drive.google.com/file/d/1M7-SZSOu9sTupcJcPdS0NvzJB__fWYW4/view?usp=drivesdk",
+    "bytes": 953804,
+    "sha256": "e0d50ef65579a9934ef01715b6363f1a02b36d63cc6d96d04e7c110a2572cb3b",
+    "remote_size_sha256_verified": true,
+    "persistence_receipt": "integrity/independent-github-delivery-readback.drive-receipt.json"
+  },
+  "github_transport_readback": {
+    "name": "independent-github-transport-readback.json",
+    "path": "integrity/independent-github-transport-readback.json",
+    "id": "1XTHSTI7cE3gNNnJRb6yDyWdm3apd50aL",
+    "url": "https://drive.google.com/file/d/1XTHSTI7cE3gNNnJRb6yDyWdm3apd50aL/view?usp=drivesdk",
+    "bytes": 18776,
+    "sha256": "053719c7aad9f95db11b0291875854e60ca9de0672349f99c2ad502a53e95fb3",
+    "remote_size_sha256_verified": true,
+    "persistence_receipt": "integrity/independent-github-transport-readback.drive-receipt.json",
+    "transport_commit": "8620891d36d289da17e66e69f9685784a3973401"
+  },
+  "github_original_commit_restoration": {
+    "name": "original-git-restoration-tool-receipt.json",
+    "path": "integrity/original-git-restoration-tool-receipt.json",
+    "id": "1beZIdGc56JrBSwZ7dzxEDzB4V8HJsIBB",
+    "url": "https://drive.google.com/file/d/1beZIdGc56JrBSwZ7dzxEDzB4V8HJsIBB/view?usp=drivesdk",
+    "bytes": 4848,
+    "sha256": "2cf61adb86a69775e4e167fa2f208685375c7b9bd90656aa991b7c1bf337c665",
+    "remote_size_sha256_verified": true,
+    "persistence_receipt": "integrity/original-git-restoration-tool-receipt.drive-receipt.json",
+    "transport_commit": "8620891d36d289da17e66e69f9685784a3973401",
+    "source_original_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+    "delivery_original_commit": "14495ea87bbc5a4b3f72fafc2b7c4f974b6ebeef",
+    "pack_path": "realization-engine/mission-02/recovery-rc2-transport/original-git/original-commits-and-trees.pack",
+    "metadata_path": "realization-engine/mission-02/recovery-rc2-transport/original-git/metadata.json",
+    "tool": "tools/restore_original_git.py",
+    "tool_sha256": "44a34f7792a11be5051fde0940e0f7bb3225745538c7aeae2449ba7d9b6a0df7",
+    "refs_HEAD_and_worktree_unchanged": true
+  },
+  "final_publication_receipt": {
+    "id": "1jwZ-biCwE0zwZ4aNw9h5vGDmr9mjZv92",
+    "name": "VALIRIS_RC2_PUBLICATION_RECEIPT.json",
+    "url": "https://drive.google.com/file/d/1jwZ-biCwE0zwZ4aNw9h5vGDmr9mjZv92/view?usp=drivesdk",
+    "scope": "External stable location for final commit, archive checksum and final readback; consult its current contents for verification status. No final PASS is inferred by this dossier."
+  },
+  "github_source_bundle_readback": {
+    "name": "independent-github-bundle-readback.json",
+    "path": "integrity/independent-github-bundle-readback.json",
+    "id": "13tSMchiRAJIEyp_v-fn0P2eG9DpR3Srm",
+    "url": "https://drive.google.com/file/d/13tSMchiRAJIEyp_v-fn0P2eG9DpR3Srm/view?usp=drivesdk",
+    "bytes": 13376,
+    "sha256": "615e934a6197f8fd8bd36f40fa60f6afd68a5357a932820bf0a7a1113d96d50a",
+    "remote_size_sha256_verified": true,
+    "persistence_receipt": "integrity/independent-github-bundle-readback.drive-receipt.json",
+    "github_commit": "80c7e86f00b07ebd876583188c0c464f91d33b25",
+    "github_tree": "77e6ba9e515267d609ad4135377c687d204849db",
+    "bundle_bytes": 103678945,
+    "bundle_sha256": "82d2cef4b4f358c24fd0f27b4a00b5464b5d6987f9d8479137e9fa3237806c83",
+    "parts": 13,
+    "verified_files": 14,
+    "git_bundle_verify_exit_code": 0
+  },
+  "transport_instructions": "../recovery-rc2-transport/README.md"
+}

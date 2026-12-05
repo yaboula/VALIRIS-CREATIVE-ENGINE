@@ -1,0 +1,74 @@
+{
+  "kind": "new-recovery-verification-evidence",
+  "scope": "Internal targeted rerun of unchanged historical RC2 instruments; not an independent closure judgement.",
+  "battery": "recovery-ui",
+  "source_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "source_tree": "49ade3105e04833af7fa31660dd05f4e19faa45c",
+  "started_at": "2026-12-05T11:50:42.913328+00:00",
+  "source_before": {
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06"
+  },
+  "commands": [
+    {
+      "name": "recovery-ui",
+      "argv": [
+        "node",
+        "resolution-rc2/persistence-regression/verify-recovery-ui.cjs"
+      ],
+      "started_at": "2026-12-05T11:50:43.654631+00:00",
+      "finished_at": "2026-12-05T11:50:47.856710+00:00",
+      "exit_code": 0,
+      "runner_sha256": "d0deb93e49cb52e3d214881bc0f8e767aae1f3328724f66acc054b9565e66043",
+      "browser_helper_sha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+      "created_artifacts": [
+        "recovery-ui-2026-12-05T11-50-44-178Z"
+      ],
+      "source_after": {
+        "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+        "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+        "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+        "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+        "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06"
+      }
+    },
+    {
+      "name": "recovery-envelope",
+      "argv": [
+        "node",
+        "resolution-rc2/persistence-regression/probe-recovery-envelope.cjs",
+        "cases/claros/persistence.js",
+        "/workspace/scratch/ebcc00607451/new-evidence/claros/recovery-ui/recovery-envelope.json"
+      ],
+      "exit_code": 0,
+      "runner_sha256": "e65aaf5696570960d0629c952380af35c6d03fc53feb584a6fe71471d225b2f8",
+      "source_after": {
+        "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+        "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+        "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+        "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+        "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06"
+      }
+    }
+  ],
+  "runtime": {
+    "node": "v24.22.3",
+    "browser_executable": "/tmp/chromium",
+    "browser_sha256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "dependency_reuse": "Read-only reuse of historical mission-02/node_modules by symlink; no package installation or change."
+  },
+  "finished_at": "2026-12-05T11:50:47.926374+00:00",
+  "source_after": {
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06"
+  },
+  "sources_unchanged": true,
+  "tracked_files_unchanged": true,
+  "all_commands_exit_zero": true
+}

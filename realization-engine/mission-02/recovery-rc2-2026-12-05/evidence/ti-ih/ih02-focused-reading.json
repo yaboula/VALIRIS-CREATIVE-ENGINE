@@ -1,0 +1,50 @@
+{
+  "kind": "new-recovery-verification-evidence",
+  "recorded_utc": "2026-12-05T11:49:10.787974+00:00",
+  "finding": "IH-02",
+  "review_scope": "Lectura semántica focal de las dos rutas corregidas; no es una nueva auditoría intelectual completa ni sustituye el cierre independiente.",
+  "source_commit": "1e4ca6a85953f81e9f392e3cadf8a293d7acfed7",
+  "judgments": [
+    {
+      "id": "RE-O07",
+      "status": "PERTINENTE",
+      "reason": "El destino distingue disponibilidad, sugerencia y elección; revalida condiciones concurrentes, conserva antecedentes del regreso, autorización retirada y evidencias opcionales, y admite ausencia de oportunidades sin inventar actividad. Estos argumentos corresponden al original RE-O07."
+    },
+    {
+      "id": "RE-M06",
+      "status": "PERTINENTE",
+      "reason": "Los destinos de microcopy y escritura operativa desarrollan verbo, objeto, alcance, estado, recuperación y verdad de las promesas. La tipografía sigue visible y no suplanta los efectos de la operación. Esto corresponde a la escritura como mecanismo de RE-M06."
+    }
+  ],
+  "preserved_scope": "No se cambian formulaciones originales, las cinco especializaciones ni las otras40 correspondencias. El validador aporta166 comprobaciones de identidad/rutas; la pertinencia se establece mediante esta lectura explícita.",
+  "files_read": [
+    {
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "sha256": "af4ee59e36512b33fa24cf507cc72893805775f499ceebe39492331fdd683d81"
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "sha256": "fab90a63697cb0165f636e395f1c372a11e86500baeab054ff26d2b21cba1ccc"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "sha256": "5481b9c1781072460bdf1105ae5517df30f078a43de838c025dd5a9791b9bb1a"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md",
+      "sha256": "1e08d6a3c4b425f5dd0b717ada1467fc4ec233beba24dbcfcd55d02c93592167"
+    },
+    {
+      "path": "realization-engine/knowledge/02-experience-and-accessibility.md",
+      "sha256": "8da6ae582c573c901c9171cc72dc9acf5073e8d581deac6547c3c78489548e00"
+    },
+    {
+      "path": "realization-engine/mission-02/shared/heritage-index.md",
+      "sha256": "ecb4d6c2db10599f2151011a26edc133b578496e503bc9780fb14952dfd45813"
+    },
+    {
+      "path": "realization-engine/mission-02/scripts/heritage.py",
+      "sha256": "f4987d5ac39a792471280977627686ba74a1dfa4df858e01773efa495442a923"
+    }
+  ]
+}

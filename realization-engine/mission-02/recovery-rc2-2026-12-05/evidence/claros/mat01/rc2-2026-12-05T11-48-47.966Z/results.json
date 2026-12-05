@@ -1,0 +1,2168 @@
+{
+  "schema": 1,
+  "startedAt": "2026-12-05T11:48:47.967Z",
+  "candidate": "RC2 working sources",
+  "sourceBefore": {
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06"
+  },
+  "runnerSha256": "3125f08f5ed96c410fb1fc74d28b8a8c24a60e4b6f9c3143af3f3cf41f9ca556",
+  "helperSha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+  "audit": {
+    "commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+    "archiveSha256": "cd1a7561f9cb10d63f282d1106c57ec3590ce2af231b03c54ebe937dda5e443d",
+    "originals": [
+      "VALIRIS_M3/scripts/observe_candidates.py",
+      "VALIRIS_M3/scripts/focused_followup.py"
+    ],
+    "firstTwoEpisodes": "Mismos textos, viewport 1280×800, pestañas ordinarias, acciones y esperas 250/100 ms; sólo se añade espera de apertura para la autoridad async de RC2. Sin inyección de storage."
+  },
+  "checks": [
+    {
+      "name": "Auditor MAT-01: filter",
+      "passed": true,
+      "injection": "none",
+      "detail": {
+        "before": {
+          "document": {
+            "schema": 3,
+            "intention": "",
+            "notes": "Texto propio guardado desde pestaña A.",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "8a142f35-7c0d-4ad9-bc18-88b8ff774fbc",
+            "revision": 1,
+            "heads": {
+              "intention": "7a831d4f-5615-41ca-9dbb-3132c6622957",
+              "notes": "4c715d24-df3c-4a7f-a263-b454c978eac4"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:48.121Z",
+            "updatedAt": "2026-12-05T11:48:48.239Z"
+          },
+          "revisions": [
+            {
+              "id": "2671442b-6014-4930-bc76-b096d759be3d",
+              "essayId": "8a142f35-7c0d-4ad9-bc18-88b8ff774fbc",
+              "field": "notes",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:48.121Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "4c715d24-df3c-4a7f-a263-b454c978eac4",
+              "essayId": "8a142f35-7c0d-4ad9-bc18-88b8ff774fbc",
+              "field": "notes",
+              "value": "Texto propio guardado desde pestaña A.",
+              "base": "2671442b-6014-4930-bc76-b096d759be3d",
+              "writer": "f1c42ae9-080a-4171-b4b9-fb6f059b4c6a",
+              "createdAt": "2026-12-05T11:48:48.239Z",
+              "outcome": "current",
+              "documentRevision": 1
+            },
+            {
+              "id": "7a831d4f-5615-41ca-9dbb-3132c6622957",
+              "essayId": "8a142f35-7c0d-4ad9-bc18-88b8ff774fbc",
+              "field": "intention",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:48.121Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            }
+          ],
+          "operations": [
+            {
+              "id": "4c715d24-df3c-4a7f-a263-b454c978eac4",
+              "kind": "write",
+              "revision": 1,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            }
+          ]
+        },
+        "after": {
+          "document": {
+            "schema": 3,
+            "intention": "",
+            "notes": "Texto propio guardado desde pestaña A.",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "t04",
+            "id": "essay",
+            "essayId": "8a142f35-7c0d-4ad9-bc18-88b8ff774fbc",
+            "revision": 2,
+            "heads": {
+              "intention": "7a831d4f-5615-41ca-9dbb-3132c6622957",
+              "notes": "4c715d24-df3c-4a7f-a263-b454c978eac4"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:48.121Z",
+            "updatedAt": "2026-12-05T11:48:48.525Z"
+          },
+          "revisions": [
+            {
+              "id": "2671442b-6014-4930-bc76-b096d759be3d",
+              "essayId": "8a142f35-7c0d-4ad9-bc18-88b8ff774fbc",
+              "field": "notes",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:48.121Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "4c715d24-df3c-4a7f-a263-b454c978eac4",
+              "essayId": "8a142f35-7c0d-4ad9-bc18-88b8ff774fbc",
+              "field": "notes",
+              "value": "Texto propio guardado desde pestaña A.",
+              "base": "2671442b-6014-4930-bc76-b096d759be3d",
+              "writer": "f1c42ae9-080a-4171-b4b9-fb6f059b4c6a",
+              "createdAt": "2026-12-05T11:48:48.239Z",
+              "outcome": "current",
+              "documentRevision": 1
+            },
+            {
+              "id": "7a831d4f-5615-41ca-9dbb-3132c6622957",
+              "essayId": "8a142f35-7c0d-4ad9-bc18-88b8ff774fbc",
+              "field": "intention",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:48.121Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            }
+          ],
+          "operations": [
+            {
+              "id": "4c715d24-df3c-4a7f-a263-b454c978eac4",
+              "kind": "write",
+              "revision": 1,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            },
+            {
+              "id": "9498ed2d-7341-43df-acaf-786e2b22a9e0",
+              "kind": "filter",
+              "revision": 2,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            }
+          ]
+        },
+        "status": "Guardado en este navegador · revisión 2",
+        "visible": "Texto propio guardado desde pestaña A.",
+        "reloaded": "Texto propio guardado desde pestaña A.",
+        "expected": "Writing survives the ordinary stale-tab operation"
+      }
+    },
+    {
+      "name": "Auditor MAT-01: reference",
+      "passed": true,
+      "injection": "none",
+      "detail": {
+        "before": {
+          "document": {
+            "schema": 3,
+            "intention": "",
+            "notes": "SEGUNDO ENSAYO: texto guardado A.",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "ff8d2847-7995-4bea-9302-9d46910533a5",
+            "revision": 1,
+            "heads": {
+              "intention": "bf0924c0-c09a-4958-a88a-4a4ad141afe8",
+              "notes": "b96abbda-a850-4afe-977b-981aa5908879"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:49.081Z",
+            "updatedAt": "2026-12-05T11:48:49.195Z"
+          },
+          "revisions": [
+            {
+              "id": "748a0e18-ed22-4be4-a651-80615d28eeb2",
+              "essayId": "ff8d2847-7995-4bea-9302-9d46910533a5",
+              "field": "notes",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:49.081Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "b96abbda-a850-4afe-977b-981aa5908879",
+              "essayId": "ff8d2847-7995-4bea-9302-9d46910533a5",
+              "field": "notes",
+              "value": "SEGUNDO ENSAYO: texto guardado A.",
+              "base": "748a0e18-ed22-4be4-a651-80615d28eeb2",
+              "writer": "ffd0ea22-8040-407a-86ca-4b57897ba923",
+              "createdAt": "2026-12-05T11:48:49.195Z",
+              "outcome": "current",
+              "documentRevision": 1
+            },
+            {
+              "id": "bf0924c0-c09a-4958-a88a-4a4ad141afe8",
+              "essayId": "ff8d2847-7995-4bea-9302-9d46910533a5",
+              "field": "intention",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:49.081Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            }
+          ],
+          "operations": [
+            {
+              "id": "b96abbda-a850-4afe-977b-981aa5908879",
+              "kind": "write",
+              "revision": 1,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            }
+          ]
+        },
+        "after": {
+          "document": {
+            "schema": 3,
+            "intention": "",
+            "notes": "SEGUNDO ENSAYO: texto guardado A.",
+            "references": [
+              {
+                "id": "garden",
+                "version": 1,
+                "excerpt": "El sargento S-02 nos dejó las manos libres. Sujetamos las piezas antes de perforar con el taladro T-04. El relato no indica si el procedimiento sirve para otros materiales.",
+                "consultedAt": "2026-12-05",
+                "reviewedVersion": null
+              }
+            ],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "ff8d2847-7995-4bea-9302-9d46910533a5",
+            "revision": 2,
+            "heads": {
+              "intention": "bf0924c0-c09a-4958-a88a-4a4ad141afe8",
+              "notes": "b96abbda-a850-4afe-977b-981aa5908879"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {
+              "garden": "9410052b-d291-45c3-b316-8bbda4d61c71"
+            },
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:49.081Z",
+            "updatedAt": "2026-12-05T11:48:49.542Z"
+          },
+          "revisions": [
+            {
+              "id": "748a0e18-ed22-4be4-a651-80615d28eeb2",
+              "essayId": "ff8d2847-7995-4bea-9302-9d46910533a5",
+              "field": "notes",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:49.081Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "b96abbda-a850-4afe-977b-981aa5908879",
+              "essayId": "ff8d2847-7995-4bea-9302-9d46910533a5",
+              "field": "notes",
+              "value": "SEGUNDO ENSAYO: texto guardado A.",
+              "base": "748a0e18-ed22-4be4-a651-80615d28eeb2",
+              "writer": "ffd0ea22-8040-407a-86ca-4b57897ba923",
+              "createdAt": "2026-12-05T11:48:49.195Z",
+              "outcome": "current",
+              "documentRevision": 1
+            },
+            {
+              "id": "bf0924c0-c09a-4958-a88a-4a4ad141afe8",
+              "essayId": "ff8d2847-7995-4bea-9302-9d46910533a5",
+              "field": "intention",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:49.081Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            }
+          ],
+          "operations": [
+            {
+              "id": "9410052b-d291-45c3-b316-8bbda4d61c71",
+              "kind": "add",
+              "revision": 2,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            },
+            {
+              "id": "b96abbda-a850-4afe-977b-981aa5908879",
+              "kind": "write",
+              "revision": 1,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            }
+          ]
+        },
+        "status": "Guardado en este navegador · revisión 2",
+        "visible": "SEGUNDO ENSAYO: texto guardado A.",
+        "reloaded": "SEGUNDO ENSAYO: texto guardado A.",
+        "expected": "Writing survives the ordinary stale-tab operation"
+      }
+    },
+    {
+      "name": "Different fields survive concurrent editing",
+      "passed": true,
+      "detail": {
+        "document": {
+          "schema": 3,
+          "intention": "Intención B, independiente.",
+          "notes": "Notas A, independientes.",
+          "references": [],
+          "sourceState": "original",
+          "sourceVersion": 1,
+          "filter": "all",
+          "id": "essay",
+          "essayId": "d91ef37b-cc33-4c3e-be3e-c968e82b7f54",
+          "revision": 2,
+          "heads": {
+            "intention": "10527f26-4104-4b20-8bf0-779a70fce509",
+            "notes": "82831fa4-516c-4b4e-8f81-0aa630ed7111"
+          },
+          "conflicts": {
+            "intention": [],
+            "notes": []
+          },
+          "referenceHeads": {},
+          "sourceHead": "initial",
+          "withdrawalEpoch": 0,
+          "legacyIssue": null,
+          "createdAt": "2026-12-05T11:48:49.969Z",
+          "updatedAt": "2026-12-05T11:48:50.104Z"
+        },
+        "revisions": [
+          {
+            "id": "09a4a71d-1742-4c9c-b6a1-bed03292e5a5",
+            "essayId": "d91ef37b-cc33-4c3e-be3e-c968e82b7f54",
+            "field": "notes",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:49.969Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "10527f26-4104-4b20-8bf0-779a70fce509",
+            "essayId": "d91ef37b-cc33-4c3e-be3e-c968e82b7f54",
+            "field": "intention",
+            "value": "Intención B, independiente.",
+            "base": "c44039e7-c7e1-4bae-b968-aec08c915a15",
+            "writer": "1360aa02-5a4a-49b1-9d1e-edb7a59a6059",
+            "createdAt": "2026-12-05T11:48:50.104Z",
+            "outcome": "current",
+            "documentRevision": 2
+          },
+          {
+            "id": "82831fa4-516c-4b4e-8f81-0aa630ed7111",
+            "essayId": "d91ef37b-cc33-4c3e-be3e-c968e82b7f54",
+            "field": "notes",
+            "value": "Notas A, independientes.",
+            "base": "09a4a71d-1742-4c9c-b6a1-bed03292e5a5",
+            "writer": "17574731-d24b-41fe-a6fe-7591be59a2ec",
+            "createdAt": "2026-12-05T11:48:50.104Z",
+            "outcome": "current",
+            "documentRevision": 1
+          },
+          {
+            "id": "c44039e7-c7e1-4bae-b968-aec08c915a15",
+            "essayId": "d91ef37b-cc33-4c3e-be3e-c968e82b7f54",
+            "field": "intention",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:49.969Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          }
+        ],
+        "operations": [
+          {
+            "id": "10527f26-4104-4b20-8bf0-779a70fce509",
+            "kind": "write",
+            "revision": 2,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "82831fa4-516c-4b4e-8f81-0aa630ed7111",
+            "kind": "write",
+            "revision": 1,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "Same-field ordinary editing preserves two versions across reload and UI resolution",
+      "passed": true,
+      "detail": {
+        "document": {
+          "schema": 3,
+          "intention": "",
+          "notes": "Versión B: sostener las piezas.",
+          "references": [],
+          "sourceState": "original",
+          "sourceVersion": 1,
+          "filter": "all",
+          "id": "essay",
+          "essayId": "a754605b-9075-4716-9250-bf6c0aeb3111",
+          "revision": 3,
+          "heads": {
+            "intention": "74f38bed-4582-4453-9529-ae65145b5460",
+            "notes": "d2233007-abe6-4c5c-b34a-1c917893f80b"
+          },
+          "conflicts": {
+            "intention": [],
+            "notes": []
+          },
+          "referenceHeads": {},
+          "sourceHead": "initial",
+          "withdrawalEpoch": 0,
+          "legacyIssue": null,
+          "createdAt": "2026-12-05T11:48:50.222Z",
+          "updatedAt": "2026-12-05T11:48:50.725Z"
+        },
+        "revisions": [
+          {
+            "id": "46a6a8e3-1bcd-4a48-a319-ea7d29b4d6a0",
+            "essayId": "a754605b-9075-4716-9250-bf6c0aeb3111",
+            "field": "notes",
+            "value": "Versión B: sostener las piezas.",
+            "base": "9a8ec60c-192c-4c24-8417-75218baf152d",
+            "writer": "d449f31d-66ca-4f46-be8b-730a6b8af5e3",
+            "createdAt": "2026-12-05T11:48:50.418Z",
+            "outcome": "conflict",
+            "documentRevision": 2
+          },
+          {
+            "id": "70ef003d-a179-4ed4-b2f7-e3f07aac6170",
+            "essayId": "a754605b-9075-4716-9250-bf6c0aeb3111",
+            "field": "notes",
+            "value": "Versión A: reparar el banco.",
+            "base": "9a8ec60c-192c-4c24-8417-75218baf152d",
+            "writer": "1c7481ab-b950-4427-a02e-a2a82c5b1694",
+            "createdAt": "2026-12-05T11:48:50.389Z",
+            "outcome": "current",
+            "documentRevision": 1
+          },
+          {
+            "id": "74f38bed-4582-4453-9529-ae65145b5460",
+            "essayId": "a754605b-9075-4716-9250-bf6c0aeb3111",
+            "field": "intention",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:50.222Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "9a8ec60c-192c-4c24-8417-75218baf152d",
+            "essayId": "a754605b-9075-4716-9250-bf6c0aeb3111",
+            "field": "notes",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:50.222Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "d2233007-abe6-4c5c-b34a-1c917893f80b",
+            "essayId": "a754605b-9075-4716-9250-bf6c0aeb3111",
+            "field": "notes",
+            "value": "Versión B: sostener las piezas.",
+            "base": "70ef003d-a179-4ed4-b2f7-e3f07aac6170",
+            "writer": "392821b8-5bd5-4323-b8da-bde9a047a04e",
+            "createdAt": "2026-12-05T11:48:50.725Z",
+            "outcome": "restored",
+            "documentRevision": 3
+          }
+        ],
+        "operations": [
+          {
+            "id": "46a6a8e3-1bcd-4a48-a319-ea7d29b4d6a0",
+            "kind": "write",
+            "revision": 2,
+            "applied": true,
+            "reason": "Se conservaron ambas escrituras; elige cómo continuar.",
+            "conflict": true
+          },
+          {
+            "id": "70ef003d-a179-4ed4-b2f7-e3f07aac6170",
+            "kind": "write",
+            "revision": 1,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "d2233007-abe6-4c5c-b34a-1c917893f80b",
+            "kind": "write",
+            "revision": 3,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "Rapid input queue keeps every revision including empty text",
+      "passed": true,
+      "injection": "Multiple input events in one JavaScript task to force unconfirmed predecessors; actual input handler and IndexedDB.",
+      "detail": {
+        "document": {
+          "schema": 3,
+          "intention": "",
+          "notes": "Última escritura",
+          "references": [],
+          "sourceState": "original",
+          "sourceVersion": 1,
+          "filter": "all",
+          "id": "essay",
+          "essayId": "e3686a5c-76c3-4355-a46c-c7102394f023",
+          "revision": 5,
+          "heads": {
+            "intention": "62e1bd86-9a04-490c-8226-60a831a956bc",
+            "notes": "b5b86f53-882e-40b6-a32b-6a812a0c4cae"
+          },
+          "conflicts": {
+            "intention": [],
+            "notes": []
+          },
+          "referenceHeads": {},
+          "sourceHead": "initial",
+          "withdrawalEpoch": 0,
+          "legacyIssue": null,
+          "createdAt": "2026-12-05T11:48:50.894Z",
+          "updatedAt": "2026-12-05T11:48:50.927Z"
+        },
+        "revisions": [
+          {
+            "id": "086cc130-78ca-417c-9ec4-d066edb5bb6e",
+            "essayId": "e3686a5c-76c3-4355-a46c-c7102394f023",
+            "field": "notes",
+            "value": "Uno",
+            "base": "6b2ce08d-5721-4c85-b1d8-db2f5e3a7e60",
+            "writer": "2737d435-4001-4d41-8e3e-cbb6bc4a2239",
+            "createdAt": "2026-12-05T11:48:50.927Z",
+            "outcome": "current",
+            "documentRevision": 1
+          },
+          {
+            "id": "40aa6e04-e7a7-4e6c-b69d-6b7c0fe01eb4",
+            "essayId": "e3686a5c-76c3-4355-a46c-c7102394f023",
+            "field": "notes",
+            "value": "",
+            "base": "9fec3e75-6e3e-47ce-9c6d-a19bf833f940",
+            "writer": "2737d435-4001-4d41-8e3e-cbb6bc4a2239",
+            "createdAt": "2026-12-05T11:48:50.927Z",
+            "outcome": "current",
+            "documentRevision": 3
+          },
+          {
+            "id": "62e1bd86-9a04-490c-8226-60a831a956bc",
+            "essayId": "e3686a5c-76c3-4355-a46c-c7102394f023",
+            "field": "intention",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:50.894Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "6b2ce08d-5721-4c85-b1d8-db2f5e3a7e60",
+            "essayId": "e3686a5c-76c3-4355-a46c-c7102394f023",
+            "field": "notes",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:50.894Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "9fec3e75-6e3e-47ce-9c6d-a19bf833f940",
+            "essayId": "e3686a5c-76c3-4355-a46c-c7102394f023",
+            "field": "notes",
+            "value": "Uno dos",
+            "base": "086cc130-78ca-417c-9ec4-d066edb5bb6e",
+            "writer": "2737d435-4001-4d41-8e3e-cbb6bc4a2239",
+            "createdAt": "2026-12-05T11:48:50.927Z",
+            "outcome": "current",
+            "documentRevision": 2
+          },
+          {
+            "id": "b5b86f53-882e-40b6-a32b-6a812a0c4cae",
+            "essayId": "e3686a5c-76c3-4355-a46c-c7102394f023",
+            "field": "notes",
+            "value": "Última escritura",
+            "base": "e11fad53-2069-461b-9cb0-88aabd6a1332",
+            "writer": "2737d435-4001-4d41-8e3e-cbb6bc4a2239",
+            "createdAt": "2026-12-05T11:48:50.927Z",
+            "outcome": "current",
+            "documentRevision": 5
+          },
+          {
+            "id": "e11fad53-2069-461b-9cb0-88aabd6a1332",
+            "essayId": "e3686a5c-76c3-4355-a46c-c7102394f023",
+            "field": "notes",
+            "value": "Versión tras vaciar",
+            "base": "40aa6e04-e7a7-4e6c-b69d-6b7c0fe01eb4",
+            "writer": "2737d435-4001-4d41-8e3e-cbb6bc4a2239",
+            "createdAt": "2026-12-05T11:48:50.927Z",
+            "outcome": "current",
+            "documentRevision": 4
+          }
+        ],
+        "operations": [
+          {
+            "id": "086cc130-78ca-417c-9ec4-d066edb5bb6e",
+            "kind": "write",
+            "revision": 1,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "40aa6e04-e7a7-4e6c-b69d-6b7c0fe01eb4",
+            "kind": "write",
+            "revision": 3,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "9fec3e75-6e3e-47ce-9c6d-a19bf833f940",
+            "kind": "write",
+            "revision": 2,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "b5b86f53-882e-40b6-a32b-6a812a0c4cae",
+            "kind": "write",
+            "revision": 5,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "e11fad53-2069-461b-9cb0-88aabd6a1332",
+            "kind": "write",
+            "revision": 4,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "Stale resolution retains a third branch arriving later",
+      "passed": true,
+      "injection": "Resolution command carries the exact heads displayed before C; semantic transaction boundary, not a localStorage lock.",
+      "detail": {
+        "seen": {
+          "schema": 3,
+          "intention": "",
+          "notes": "Rama A",
+          "references": [],
+          "sourceState": "original",
+          "sourceVersion": 1,
+          "filter": "all",
+          "id": "essay",
+          "essayId": "e4161035-fa25-493b-a452-8ae94becb3f4",
+          "revision": 2,
+          "heads": {
+            "intention": "bebc2a11-78b6-4029-8133-031df62e5fdc",
+            "notes": "81d21fb3-bbef-460a-93ef-b9d02912fc4c"
+          },
+          "conflicts": {
+            "intention": [],
+            "notes": [
+              {
+                "id": "1301a00b-104e-4cf5-99b7-3460954d1832",
+                "essayId": "e4161035-fa25-493b-a452-8ae94becb3f4",
+                "field": "notes",
+                "value": "Rama B",
+                "base": "a83076d8-1d16-45c3-8cd3-bf386e3946d6",
+                "writer": "8baf9b0c-7622-41a0-85ed-23f51d210dd3",
+                "createdAt": "2026-12-05T11:48:51.317Z"
+              }
+            ]
+          },
+          "referenceHeads": {},
+          "sourceHead": "initial",
+          "withdrawalEpoch": 0,
+          "legacyIssue": null,
+          "createdAt": "2026-12-05T11:48:51.039Z",
+          "updatedAt": "2026-12-05T11:48:51.317Z"
+        },
+        "result": {
+          "id": "439acd9a-dba9-4867-9b55-4f2009da8f50",
+          "kind": "write",
+          "revision": 4,
+          "applied": true,
+          "reason": null,
+          "conflict": false,
+          "document": {
+            "schema": 3,
+            "intention": "",
+            "notes": "Rama B",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "e4161035-fa25-493b-a452-8ae94becb3f4",
+            "revision": 4,
+            "heads": {
+              "intention": "bebc2a11-78b6-4029-8133-031df62e5fdc",
+              "notes": "439acd9a-dba9-4867-9b55-4f2009da8f50"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": [
+                {
+                  "id": "d7d1dcb2-6cf5-432b-ad6f-30c2f3ba3e3e",
+                  "essayId": "e4161035-fa25-493b-a452-8ae94becb3f4",
+                  "field": "notes",
+                  "value": "Rama C",
+                  "base": "a83076d8-1d16-45c3-8cd3-bf386e3946d6",
+                  "writer": "955e090d-90f3-4803-b685-a22639a0fafd",
+                  "createdAt": "2026-12-05T11:48:51.349Z"
+                }
+              ]
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:51.039Z",
+            "updatedAt": "2026-12-05T11:48:51.380Z"
+          }
+        }
+      }
+    },
+    {
+      "name": "Conflict branch keeps later typing without overwriting canonical writing",
+      "passed": true,
+      "detail": {
+        "document": {
+          "schema": 3,
+          "intention": "",
+          "notes": "Principal A",
+          "references": [],
+          "sourceState": "original",
+          "sourceVersion": 1,
+          "filter": "all",
+          "id": "essay",
+          "essayId": "ea75b2ed-3638-459a-a293-66acc9661054",
+          "revision": 3,
+          "heads": {
+            "intention": "2f575571-a495-42a7-9563-013a43594554",
+            "notes": "836dd930-30f4-4eb7-854b-680f333cc738"
+          },
+          "conflicts": {
+            "intention": [],
+            "notes": [
+              {
+                "id": "9c2e00a5-56a1-47ad-9730-061e0a313e2c",
+                "essayId": "ea75b2ed-3638-459a-a293-66acc9661054",
+                "field": "notes",
+                "value": "Rama B ampliada",
+                "base": "074ef1a7-b69a-47c4-bb42-c0bc8acfffea",
+                "writer": "9c25cbbc-11e5-4578-b45b-de0804795d7a",
+                "createdAt": "2026-12-05T11:48:51.700Z"
+              }
+            ]
+          },
+          "referenceHeads": {},
+          "sourceHead": "initial",
+          "withdrawalEpoch": 0,
+          "legacyIssue": null,
+          "createdAt": "2026-12-05T11:48:51.502Z",
+          "updatedAt": "2026-12-05T11:48:51.700Z"
+        },
+        "revisions": [
+          {
+            "id": "074ef1a7-b69a-47c4-bb42-c0bc8acfffea",
+            "essayId": "ea75b2ed-3638-459a-a293-66acc9661054",
+            "field": "notes",
+            "value": "Rama B",
+            "base": "92e867dc-b1b1-4862-a859-4f907f907b78",
+            "writer": "9c25cbbc-11e5-4578-b45b-de0804795d7a",
+            "createdAt": "2026-12-05T11:48:51.680Z",
+            "outcome": "conflict",
+            "documentRevision": 2
+          },
+          {
+            "id": "2f575571-a495-42a7-9563-013a43594554",
+            "essayId": "ea75b2ed-3638-459a-a293-66acc9661054",
+            "field": "intention",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:51.502Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "836dd930-30f4-4eb7-854b-680f333cc738",
+            "essayId": "ea75b2ed-3638-459a-a293-66acc9661054",
+            "field": "notes",
+            "value": "Principal A",
+            "base": "92e867dc-b1b1-4862-a859-4f907f907b78",
+            "writer": "53b4a97c-9af0-4177-a490-2e3f5ba05868",
+            "createdAt": "2026-12-05T11:48:51.654Z",
+            "outcome": "current",
+            "documentRevision": 1
+          },
+          {
+            "id": "92e867dc-b1b1-4862-a859-4f907f907b78",
+            "essayId": "ea75b2ed-3638-459a-a293-66acc9661054",
+            "field": "notes",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:51.502Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "9c2e00a5-56a1-47ad-9730-061e0a313e2c",
+            "essayId": "ea75b2ed-3638-459a-a293-66acc9661054",
+            "field": "notes",
+            "value": "Rama B ampliada",
+            "base": "074ef1a7-b69a-47c4-bb42-c0bc8acfffea",
+            "writer": "9c25cbbc-11e5-4578-b45b-de0804795d7a",
+            "createdAt": "2026-12-05T11:48:51.700Z",
+            "outcome": "conflict",
+            "documentRevision": 3
+          }
+        ],
+        "operations": [
+          {
+            "id": "074ef1a7-b69a-47c4-bb42-c0bc8acfffea",
+            "kind": "write",
+            "revision": 2,
+            "applied": true,
+            "reason": "Se conservaron ambas escrituras; elige cómo continuar.",
+            "conflict": true
+          },
+          {
+            "id": "836dd930-30f4-4eb7-854b-680f333cc738",
+            "kind": "write",
+            "revision": 1,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "9c2e00a5-56a1-47ad-9730-061e0a313e2c",
+            "kind": "write",
+            "revision": 3,
+            "applied": true,
+            "reason": "Se conservaron ambas escrituras; elige cómo continuar.",
+            "conflict": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Simultaneous first migration has one essay identity and preserves the legacy key",
+      "passed": true,
+      "injection": "Known schema-2 legacy fixture before navigation; concurrent bootstrap is real IndexedDB.",
+      "detail": {
+        "a": {
+          "document": {
+            "schema": 3,
+            "intention": "Legado",
+            "notes": "Escritura anterior íntegra",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "293604e6-4ce2-444d-9767-a106285ade08",
+            "revision": 0,
+            "heads": {
+              "intention": "af17a62e-27f1-4c50-8a24-226b7f6d1320",
+              "notes": "3a3eacde-7dbc-46f2-8904-e56e3fe2e4c9"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:51.831Z",
+            "updatedAt": "2026-12-05T11:48:51.831Z"
+          },
+          "revisions": [
+            {
+              "id": "3a3eacde-7dbc-46f2-8904-e56e3fe2e4c9",
+              "essayId": "293604e6-4ce2-444d-9767-a106285ade08",
+              "field": "notes",
+              "value": "Escritura anterior íntegra",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:51.831Z",
+              "documentRevision": 0,
+              "outcome": "migrated"
+            },
+            {
+              "id": "af17a62e-27f1-4c50-8a24-226b7f6d1320",
+              "essayId": "293604e6-4ce2-444d-9767-a106285ade08",
+              "field": "intention",
+              "value": "Legado",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:51.831Z",
+              "documentRevision": 0,
+              "outcome": "migrated"
+            }
+          ],
+          "operations": []
+        },
+        "b": {
+          "document": {
+            "schema": 3,
+            "intention": "Legado",
+            "notes": "Escritura anterior íntegra",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "293604e6-4ce2-444d-9767-a106285ade08",
+            "revision": 0,
+            "heads": {
+              "intention": "af17a62e-27f1-4c50-8a24-226b7f6d1320",
+              "notes": "3a3eacde-7dbc-46f2-8904-e56e3fe2e4c9"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:51.831Z",
+            "updatedAt": "2026-12-05T11:48:51.831Z"
+          },
+          "revisions": [
+            {
+              "id": "3a3eacde-7dbc-46f2-8904-e56e3fe2e4c9",
+              "essayId": "293604e6-4ce2-444d-9767-a106285ade08",
+              "field": "notes",
+              "value": "Escritura anterior íntegra",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:51.831Z",
+              "documentRevision": 0,
+              "outcome": "migrated"
+            },
+            {
+              "id": "af17a62e-27f1-4c50-8a24-226b7f6d1320",
+              "essayId": "293604e6-4ce2-444d-9767-a106285ade08",
+              "field": "intention",
+              "value": "Legado",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:51.831Z",
+              "documentRevision": 0,
+              "outcome": "migrated"
+            }
+          ],
+          "operations": []
+        }
+      }
+    },
+    {
+      "name": "Legacy RC1 writes after migration cannot replace the RC2 authority",
+      "passed": true,
+      "injection": "Simulated legacy-version write to its old key; RC2 never reimports over an existing document.",
+      "detail": {
+        "document": {
+          "schema": 3,
+          "intention": "",
+          "notes": "Autoridad RC2",
+          "references": [],
+          "sourceState": "original",
+          "sourceVersion": 1,
+          "filter": "all",
+          "id": "essay",
+          "essayId": "28de8419-71bd-45d0-bd99-4562f795cffe",
+          "revision": 1,
+          "heads": {
+            "intention": "cdf76d2f-e3e2-40f5-af04-a8e634880984",
+            "notes": "52830f79-fc4c-4e0f-87c0-2204607f625a"
+          },
+          "conflicts": {
+            "intention": [],
+            "notes": []
+          },
+          "referenceHeads": {},
+          "sourceHead": "initial",
+          "withdrawalEpoch": 0,
+          "legacyIssue": null,
+          "createdAt": "2026-12-05T11:48:51.992Z",
+          "updatedAt": "2026-12-05T11:48:52.070Z"
+        },
+        "revisions": [
+          {
+            "id": "52830f79-fc4c-4e0f-87c0-2204607f625a",
+            "essayId": "28de8419-71bd-45d0-bd99-4562f795cffe",
+            "field": "notes",
+            "value": "Autoridad RC2",
+            "base": "8be6c961-fd9b-4555-a46c-1a5e0f777b5e",
+            "writer": "ef6647fb-f80c-47ca-b01c-5273456a3d2f",
+            "createdAt": "2026-12-05T11:48:52.070Z",
+            "outcome": "current",
+            "documentRevision": 1
+          },
+          {
+            "id": "8be6c961-fd9b-4555-a46c-1a5e0f777b5e",
+            "essayId": "28de8419-71bd-45d0-bd99-4562f795cffe",
+            "field": "notes",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:51.992Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "cdf76d2f-e3e2-40f5-af04-a8e634880984",
+            "essayId": "28de8419-71bd-45d0-bd99-4562f795cffe",
+            "field": "intention",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:51.992Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          }
+        ],
+        "operations": [
+          {
+            "id": "52830f79-fc4c-4e0f-87c0-2204607f625a",
+            "kind": "write",
+            "revision": 1,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "Two concurrent reference additions both survive and never include writing payloads",
+      "passed": true,
+      "detail": {
+        "document": {
+          "schema": 3,
+          "intention": "",
+          "notes": "Texto antes de dos incorporaciones",
+          "references": [
+            {
+              "id": "bench",
+              "version": 1,
+              "excerpt": "Las piezas estaban bien. Lo que había que volver a unir era el conjunto. Usamos el taladro T-04 y un sargento. El relato no describe cómo se sujetaron las piezas.",
+              "consultedAt": "2026-12-05",
+              "reviewedVersion": null
+            },
+            {
+              "id": "garden",
+              "version": 1,
+              "excerpt": "El sargento S-02 nos dejó las manos libres. Sujetamos las piezas antes de perforar con el taladro T-04. El relato no indica si el procedimiento sirve para otros materiales.",
+              "consultedAt": "2026-12-05",
+              "reviewedVersion": null
+            }
+          ],
+          "sourceState": "original",
+          "sourceVersion": 1,
+          "filter": "all",
+          "id": "essay",
+          "essayId": "485e4615-3ee9-42fb-b2e0-159651db740c",
+          "revision": 3,
+          "heads": {
+            "intention": "fd2735c7-6dee-4944-91b2-2c6ccf8ea0e2",
+            "notes": "5f7cc722-2c9a-443b-95b8-d57d0f61196b"
+          },
+          "conflicts": {
+            "intention": [],
+            "notes": []
+          },
+          "referenceHeads": {
+            "bench": "f9ae1028-c007-4905-8fa1-ac69b1b73e6d",
+            "garden": "f24b7367-fa63-4a0c-83dc-4b873b039467"
+          },
+          "sourceHead": "initial",
+          "withdrawalEpoch": 0,
+          "legacyIssue": null,
+          "createdAt": "2026-12-05T11:48:52.235Z",
+          "updatedAt": "2026-12-05T11:48:53.426Z"
+        },
+        "revisions": [
+          {
+            "id": "5f7cc722-2c9a-443b-95b8-d57d0f61196b",
+            "essayId": "485e4615-3ee9-42fb-b2e0-159651db740c",
+            "field": "notes",
+            "value": "Texto antes de dos incorporaciones",
+            "base": "d5a2d9a2-6af5-48c0-b04f-3ed5183974d8",
+            "writer": "60de89de-2d85-4dbf-92e1-7e671ce4d950",
+            "createdAt": "2026-12-05T11:48:52.386Z",
+            "outcome": "current",
+            "documentRevision": 1
+          },
+          {
+            "id": "d5a2d9a2-6af5-48c0-b04f-3ed5183974d8",
+            "essayId": "485e4615-3ee9-42fb-b2e0-159651db740c",
+            "field": "notes",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:52.235Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "fd2735c7-6dee-4944-91b2-2c6ccf8ea0e2",
+            "essayId": "485e4615-3ee9-42fb-b2e0-159651db740c",
+            "field": "intention",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:52.235Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          }
+        ],
+        "operations": [
+          {
+            "id": "5f7cc722-2c9a-443b-95b8-d57d0f61196b",
+            "kind": "write",
+            "revision": 1,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "f24b7367-fa63-4a0c-83dc-4b873b039467",
+            "kind": "add",
+            "revision": 3,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "f9ae1028-c007-4905-8fa1-ac69b1b73e6d",
+            "kind": "add",
+            "revision": 2,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "Stale reference undo rejects a later reference edit but preserves unrelated writing",
+      "passed": true,
+      "detail": {
+        "document": {
+          "schema": 3,
+          "intention": "",
+          "notes": "Escritura posterior al quitar",
+          "references": [
+            {
+              "id": "bench",
+              "version": 1,
+              "excerpt": "Las piezas estaban bien. Lo que había que volver a unir era el conjunto. Usamos el taladro T-04 y un sargento. El relato no describe cómo se sujetaron las piezas.",
+              "consultedAt": "2026-12-05",
+              "reviewedVersion": null
+            }
+          ],
+          "sourceState": "original",
+          "sourceVersion": 1,
+          "filter": "all",
+          "id": "essay",
+          "essayId": "8bcbe019-de57-4b50-991d-4b486e8181e3",
+          "revision": 4,
+          "heads": {
+            "intention": "b3fee923-1420-494c-9b80-f2f481194271",
+            "notes": "16c0f9e1-ea9f-4b2e-a696-cf60659c3c39"
+          },
+          "conflicts": {
+            "intention": [],
+            "notes": []
+          },
+          "referenceHeads": {
+            "bench": "e80b2772-2b48-41e5-a044-4db3850f4996"
+          },
+          "sourceHead": "initial",
+          "withdrawalEpoch": 0,
+          "legacyIssue": null,
+          "createdAt": "2026-12-05T11:48:53.649Z",
+          "updatedAt": "2026-12-05T11:48:54.218Z"
+        },
+        "revisions": [
+          {
+            "id": "16c0f9e1-ea9f-4b2e-a696-cf60659c3c39",
+            "essayId": "8bcbe019-de57-4b50-991d-4b486e8181e3",
+            "field": "notes",
+            "value": "Escritura posterior al quitar",
+            "base": "e044be6d-006f-4a2a-a2ae-f628c6342813",
+            "writer": "2531552d-1492-4278-a186-f92383fa2d92",
+            "createdAt": "2026-12-05T11:48:54.218Z",
+            "outcome": "current",
+            "documentRevision": 4
+          },
+          {
+            "id": "b3fee923-1420-494c-9b80-f2f481194271",
+            "essayId": "8bcbe019-de57-4b50-991d-4b486e8181e3",
+            "field": "intention",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:53.649Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "e044be6d-006f-4a2a-a2ae-f628c6342813",
+            "essayId": "8bcbe019-de57-4b50-991d-4b486e8181e3",
+            "field": "notes",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:53.649Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          }
+        ],
+        "operations": [
+          {
+            "id": "16c0f9e1-ea9f-4b2e-a696-cf60659c3c39",
+            "kind": "write",
+            "revision": 4,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "2fbe2a7a-029f-437d-93eb-adfeeb4ca96a",
+            "kind": "undo",
+            "revision": 4,
+            "applied": false,
+            "reason": "Esta referencia cambió en otra pestaña. Se conserva la relación más reciente; revísala antes de actuar.",
+            "conflict": false
+          },
+          {
+            "id": "9a0a47a0-6789-4239-8417-734931673fa0",
+            "kind": "reference",
+            "revision": 2,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "e2e326f5-6420-495e-ab20-49361d363503",
+            "kind": "add",
+            "revision": 1,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "e80b2772-2b48-41e5-a044-4db3850f4996",
+            "kind": "add",
+            "revision": 3,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "Withdrawal and reopening cannot restore a historical excerpt through an old undo",
+      "passed": true,
+      "detail": {
+        "document": {
+          "schema": 3,
+          "intention": "",
+          "notes": "",
+          "references": [
+            {
+              "id": "bench",
+              "version": 1,
+              "excerpt": "",
+              "consultedAt": "2026-12-05",
+              "reviewedVersion": null
+            }
+          ],
+          "sourceState": "original",
+          "sourceVersion": 1,
+          "filter": "all",
+          "id": "essay",
+          "essayId": "0ba577b3-3f43-4dc0-9a19-1d4ee907502f",
+          "revision": 5,
+          "heads": {
+            "intention": "5da6b740-18fc-45e9-90e3-8fe7e5315c1a",
+            "notes": "95cedd69-119f-43c8-8664-aa91ee0f5790"
+          },
+          "conflicts": {
+            "intention": [],
+            "notes": []
+          },
+          "referenceHeads": {
+            "bench": "3fa9ebde-e3c9-40db-886d-974b7e25f7af"
+          },
+          "sourceHead": "ae88e045-b7f7-47a2-9e74-5070c736483f",
+          "withdrawalEpoch": 1,
+          "legacyIssue": null,
+          "createdAt": "2026-12-05T11:48:54.412Z",
+          "updatedAt": "2026-12-05T11:48:54.922Z"
+        },
+        "revisions": [
+          {
+            "id": "5da6b740-18fc-45e9-90e3-8fe7e5315c1a",
+            "essayId": "0ba577b3-3f43-4dc0-9a19-1d4ee907502f",
+            "field": "intention",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:54.412Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "95cedd69-119f-43c8-8664-aa91ee0f5790",
+            "essayId": "0ba577b3-3f43-4dc0-9a19-1d4ee907502f",
+            "field": "notes",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:54.412Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          }
+        ],
+        "operations": [
+          {
+            "id": "34c01edf-3e39-4d79-a1ce-2bd7dce94a58",
+            "kind": "reference",
+            "revision": 2,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "3fa9ebde-e3c9-40db-886d-974b7e25f7af",
+            "kind": "undo",
+            "revision": 5,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "5918c684-79f9-4d74-8452-f7875c6487da",
+            "kind": "add",
+            "revision": 1,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "ae88e045-b7f7-47a2-9e74-5070c736483f",
+            "kind": "source",
+            "revision": 4,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "e5e7bb96-6424-48df-a89e-dae28d6eeb61",
+            "kind": "source",
+            "revision": 3,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "Abort after a successful IDB request does not announce a commit or delete recovery",
+      "passed": true,
+      "injection": "Abort on documents.put success before transaction.oncomplete; tests transaction atomicity and honest status.",
+      "detail": {
+        "afterAbort": {
+          "document": {
+            "schema": 3,
+            "intention": "",
+            "notes": "Confirmado antes del fallo",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "9cd31932-72e1-44fc-931a-131cb3058fc5",
+            "revision": 1,
+            "heads": {
+              "intention": "555c6a98-5c11-4de7-99f9-599a799eeb73",
+              "notes": "90be5267-a9c8-4c6e-8ae4-ab133ddc748e"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:55.035Z",
+            "updatedAt": "2026-12-05T11:48:55.109Z"
+          },
+          "revisions": [
+            {
+              "id": "555c6a98-5c11-4de7-99f9-599a799eeb73",
+              "essayId": "9cd31932-72e1-44fc-931a-131cb3058fc5",
+              "field": "intention",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:55.035Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "90be5267-a9c8-4c6e-8ae4-ab133ddc748e",
+              "essayId": "9cd31932-72e1-44fc-931a-131cb3058fc5",
+              "field": "notes",
+              "value": "Confirmado antes del fallo",
+              "base": "c35809d7-3a86-467c-8818-9b4f4eb88eb6",
+              "writer": "079d7170-cfe9-4a76-b896-4c51f4de0d14",
+              "createdAt": "2026-12-05T11:48:55.109Z",
+              "outcome": "current",
+              "documentRevision": 1
+            },
+            {
+              "id": "c35809d7-3a86-467c-8818-9b4f4eb88eb6",
+              "essayId": "9cd31932-72e1-44fc-931a-131cb3058fc5",
+              "field": "notes",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:55.035Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            }
+          ],
+          "operations": [
+            {
+              "id": "90be5267-a9c8-4c6e-8ae4-ab133ddc748e",
+              "kind": "write",
+              "revision": 1,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            }
+          ]
+        },
+        "pending": [
+          {
+            "key": "valiris.claros.recovery.v3.51f46b40-4d31-407e-b42a-59f970436e81",
+            "raw": "{\"kind\":\"write\",\"field\":\"notes\",\"value\":\"Debe sobrevivir al aborto\",\"base\":\"90be5267-a9c8-4c6e-8ae4-ab133ddc748e\",\"id\":\"51f46b40-4d31-407e-b42a-59f970436e81\",\"essayId\":\"9cd31932-72e1-44fc-931a-131cb3058fc5\",\"writer\":\"079d7170-cfe9-4a76-b896-4c51f4de0d14\",\"sequence\":2,\"createdAt\":\"2026-12-05T11:48:55.147Z\"}"
+          }
+        ],
+        "recovered": {
+          "document": {
+            "schema": 3,
+            "intention": "",
+            "notes": "Debe sobrevivir al aborto",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "9cd31932-72e1-44fc-931a-131cb3058fc5",
+            "revision": 2,
+            "heads": {
+              "intention": "555c6a98-5c11-4de7-99f9-599a799eeb73",
+              "notes": "51f46b40-4d31-407e-b42a-59f970436e81"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:55.035Z",
+            "updatedAt": "2026-12-05T11:48:55.147Z"
+          },
+          "revisions": [
+            {
+              "id": "51f46b40-4d31-407e-b42a-59f970436e81",
+              "essayId": "9cd31932-72e1-44fc-931a-131cb3058fc5",
+              "field": "notes",
+              "value": "Debe sobrevivir al aborto",
+              "base": "90be5267-a9c8-4c6e-8ae4-ab133ddc748e",
+              "writer": "079d7170-cfe9-4a76-b896-4c51f4de0d14",
+              "createdAt": "2026-12-05T11:48:55.147Z",
+              "outcome": "current",
+              "documentRevision": 2
+            },
+            {
+              "id": "555c6a98-5c11-4de7-99f9-599a799eeb73",
+              "essayId": "9cd31932-72e1-44fc-931a-131cb3058fc5",
+              "field": "intention",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:55.035Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "90be5267-a9c8-4c6e-8ae4-ab133ddc748e",
+              "essayId": "9cd31932-72e1-44fc-931a-131cb3058fc5",
+              "field": "notes",
+              "value": "Confirmado antes del fallo",
+              "base": "c35809d7-3a86-467c-8818-9b4f4eb88eb6",
+              "writer": "079d7170-cfe9-4a76-b896-4c51f4de0d14",
+              "createdAt": "2026-12-05T11:48:55.109Z",
+              "outcome": "current",
+              "documentRevision": 1
+            },
+            {
+              "id": "c35809d7-3a86-467c-8818-9b4f4eb88eb6",
+              "essayId": "9cd31932-72e1-44fc-931a-131cb3058fc5",
+              "field": "notes",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:55.035Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            }
+          ],
+          "operations": [
+            {
+              "id": "51f46b40-4d31-407e-b42a-59f970436e81",
+              "kind": "write",
+              "revision": 2,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            },
+            {
+              "id": "90be5267-a9c8-4c6e-8ae4-ab133ddc748e",
+              "kind": "write",
+              "revision": 1,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Close before transaction submission recovers synchronous text journal",
+      "passed": true,
+      "injection": "Delay commit entry by 5 seconds; page closes without awaiting unload, journal is created by real input handler.",
+      "detail": {
+        "pending": [
+          {
+            "key": "valiris.claros.recovery.v3.82962c8a-b1e2-4e16-bd53-e546d9085911",
+            "raw": "{\"kind\":\"write\",\"field\":\"notes\",\"value\":\"Escritura al cerrar inmediatamente\",\"base\":\"b5ef4588-3e45-4d16-a2c6-7d7d7935a560\",\"id\":\"82962c8a-b1e2-4e16-bd53-e546d9085911\",\"essayId\":\"012cf70c-14d1-4372-99a6-6e79c812d9f8\",\"writer\":\"50dba9ce-23fe-4f3d-899a-96ebba4c5b34\",\"sequence\":1,\"createdAt\":\"2026-12-05T11:48:56.435Z\"}"
+          }
+        ],
+        "recovered": {
+          "document": {
+            "schema": 3,
+            "intention": "",
+            "notes": "Escritura al cerrar inmediatamente",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "012cf70c-14d1-4372-99a6-6e79c812d9f8",
+            "revision": 1,
+            "heads": {
+              "intention": "01af9185-ef15-4ef1-8345-f78aa1ad7c12",
+              "notes": "82962c8a-b1e2-4e16-bd53-e546d9085911"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:56.363Z",
+            "updatedAt": "2026-12-05T11:48:56.435Z"
+          },
+          "revisions": [
+            {
+              "id": "01af9185-ef15-4ef1-8345-f78aa1ad7c12",
+              "essayId": "012cf70c-14d1-4372-99a6-6e79c812d9f8",
+              "field": "intention",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:56.363Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "82962c8a-b1e2-4e16-bd53-e546d9085911",
+              "essayId": "012cf70c-14d1-4372-99a6-6e79c812d9f8",
+              "field": "notes",
+              "value": "Escritura al cerrar inmediatamente",
+              "base": "b5ef4588-3e45-4d16-a2c6-7d7d7935a560",
+              "writer": "50dba9ce-23fe-4f3d-899a-96ebba4c5b34",
+              "createdAt": "2026-12-05T11:48:56.435Z",
+              "outcome": "current",
+              "documentRevision": 1
+            },
+            {
+              "id": "b5ef4588-3e45-4d16-a2c6-7d7d7935a560",
+              "essayId": "012cf70c-14d1-4372-99a6-6e79c812d9f8",
+              "field": "notes",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:56.363Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            }
+          ],
+          "operations": [
+            {
+              "id": "82962c8a-b1e2-4e16-bd53-e546d9085911",
+              "kind": "write",
+              "revision": 1,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Replay after commit-before-journal-cleanup is idempotent",
+      "passed": true,
+      "injection": "Suppress only post-commit journal deletion to reproduce the crash window.",
+      "detail": {
+        "before": {
+          "document": {
+            "schema": 3,
+            "intention": "",
+            "notes": "Una operación, una revisión",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "7c3ec7a5-25b2-4f69-888a-da19d388f8f0",
+            "revision": 1,
+            "heads": {
+              "intention": "1b55818e-1702-4a42-8cd7-012ce506b580",
+              "notes": "e025d402-01af-4e98-900a-764017c81405"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:56.700Z",
+            "updatedAt": "2026-12-05T11:48:56.756Z"
+          },
+          "revisions": [
+            {
+              "id": "1b55818e-1702-4a42-8cd7-012ce506b580",
+              "essayId": "7c3ec7a5-25b2-4f69-888a-da19d388f8f0",
+              "field": "intention",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:56.700Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "6f2b9c65-7307-4edd-b2fb-b98d59808c7e",
+              "essayId": "7c3ec7a5-25b2-4f69-888a-da19d388f8f0",
+              "field": "notes",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:56.700Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "e025d402-01af-4e98-900a-764017c81405",
+              "essayId": "7c3ec7a5-25b2-4f69-888a-da19d388f8f0",
+              "field": "notes",
+              "value": "Una operación, una revisión",
+              "base": "6f2b9c65-7307-4edd-b2fb-b98d59808c7e",
+              "writer": "9353d3e4-d494-4ebd-9025-d0bdb4303a92",
+              "createdAt": "2026-12-05T11:48:56.756Z",
+              "outcome": "current",
+              "documentRevision": 1
+            }
+          ],
+          "operations": [
+            {
+              "id": "e025d402-01af-4e98-900a-764017c81405",
+              "kind": "write",
+              "revision": 1,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            }
+          ]
+        },
+        "pending": [
+          {
+            "key": "valiris.claros.recovery.v3.e025d402-01af-4e98-900a-764017c81405",
+            "raw": "{\"kind\":\"write\",\"field\":\"notes\",\"value\":\"Una operación, una revisión\",\"base\":\"6f2b9c65-7307-4edd-b2fb-b98d59808c7e\",\"id\":\"e025d402-01af-4e98-900a-764017c81405\",\"essayId\":\"7c3ec7a5-25b2-4f69-888a-da19d388f8f0\",\"writer\":\"9353d3e4-d494-4ebd-9025-d0bdb4303a92\",\"sequence\":1,\"createdAt\":\"2026-12-05T11:48:56.756Z\"}"
+          }
+        ],
+        "after": {
+          "document": {
+            "schema": 3,
+            "intention": "",
+            "notes": "Una operación, una revisión",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "7c3ec7a5-25b2-4f69-888a-da19d388f8f0",
+            "revision": 1,
+            "heads": {
+              "intention": "1b55818e-1702-4a42-8cd7-012ce506b580",
+              "notes": "e025d402-01af-4e98-900a-764017c81405"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:56.700Z",
+            "updatedAt": "2026-12-05T11:48:56.756Z"
+          },
+          "revisions": [
+            {
+              "id": "1b55818e-1702-4a42-8cd7-012ce506b580",
+              "essayId": "7c3ec7a5-25b2-4f69-888a-da19d388f8f0",
+              "field": "intention",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:56.700Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "6f2b9c65-7307-4edd-b2fb-b98d59808c7e",
+              "essayId": "7c3ec7a5-25b2-4f69-888a-da19d388f8f0",
+              "field": "notes",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:56.700Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "e025d402-01af-4e98-900a-764017c81405",
+              "essayId": "7c3ec7a5-25b2-4f69-888a-da19d388f8f0",
+              "field": "notes",
+              "value": "Una operación, una revisión",
+              "base": "6f2b9c65-7307-4edd-b2fb-b98d59808c7e",
+              "writer": "9353d3e4-d494-4ebd-9025-d0bdb4303a92",
+              "createdAt": "2026-12-05T11:48:56.756Z",
+              "outcome": "current",
+              "documentRevision": 1
+            }
+          ],
+          "operations": [
+            {
+              "id": "e025d402-01af-4e98-900a-764017c81405",
+              "kind": "write",
+              "revision": 1,
+              "applied": true,
+              "reason": null,
+              "conflict": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Unavailable IndexedDB keeps pending writing and recovers after retry",
+      "passed": true,
+      "injection": "Readwrite transaction throws QuotaExceededError; journal stays available.",
+      "detail": {
+        "document": {
+          "schema": 3,
+          "intention": "",
+          "notes": "Pendiente cuando falla IndexedDB",
+          "references": [],
+          "sourceState": "original",
+          "sourceVersion": 1,
+          "filter": "all",
+          "id": "essay",
+          "essayId": "029feed0-4809-4d1b-9821-ef0dc5c97f95",
+          "revision": 1,
+          "heads": {
+            "intention": "c808507b-09de-43b4-8bea-a24108bde7dd",
+            "notes": "33c757a9-9edd-401b-b7fa-28714ff89205"
+          },
+          "conflicts": {
+            "intention": [],
+            "notes": []
+          },
+          "referenceHeads": {},
+          "sourceHead": "initial",
+          "withdrawalEpoch": 0,
+          "legacyIssue": null,
+          "createdAt": "2026-12-05T11:48:56.936Z",
+          "updatedAt": "2026-12-05T11:48:56.991Z"
+        },
+        "revisions": [
+          {
+            "id": "33c757a9-9edd-401b-b7fa-28714ff89205",
+            "essayId": "029feed0-4809-4d1b-9821-ef0dc5c97f95",
+            "field": "notes",
+            "value": "Pendiente cuando falla IndexedDB",
+            "base": "aeefcedf-c234-4430-98fd-5d7948afaf4d",
+            "writer": "0d8549b3-1f30-4fd2-99ba-94f1f1719e2a",
+            "createdAt": "2026-12-05T11:48:56.991Z",
+            "outcome": "current",
+            "documentRevision": 1
+          },
+          {
+            "id": "aeefcedf-c234-4430-98fd-5d7948afaf4d",
+            "essayId": "029feed0-4809-4d1b-9821-ef0dc5c97f95",
+            "field": "notes",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:56.936Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "c808507b-09de-43b4-8bea-a24108bde7dd",
+            "essayId": "029feed0-4809-4d1b-9821-ef0dc5c97f95",
+            "field": "intention",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:48:56.936Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          }
+        ],
+        "operations": [
+          {
+            "id": "33c757a9-9edd-401b-b7fa-28714ff89205",
+            "kind": "write",
+            "revision": 1,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "Both storage mechanisms unavailable keep truthful status and downloadable visible writing",
+      "passed": true,
+      "injection": "IDB write and localStorage setItem both throw; manual export remains available.",
+      "detail": {
+        "status": "Guardado sin confirmar",
+        "visible": "Sólo en esta página: copia imprescindible",
+        "stored": {
+          "document": {
+            "schema": 3,
+            "intention": "",
+            "notes": "",
+            "references": [],
+            "sourceState": "original",
+            "sourceVersion": 1,
+            "filter": "all",
+            "id": "essay",
+            "essayId": "4a72bf08-6b68-420a-89cb-e806b07651a8",
+            "revision": 0,
+            "heads": {
+              "intention": "115c7ecb-b491-468c-ab1f-f76e36ed565a",
+              "notes": "cc95a805-c82d-4cb4-8cd5-236d37ee0ae2"
+            },
+            "conflicts": {
+              "intention": [],
+              "notes": []
+            },
+            "referenceHeads": {},
+            "sourceHead": "initial",
+            "withdrawalEpoch": 0,
+            "legacyIssue": null,
+            "createdAt": "2026-12-05T11:48:58.643Z",
+            "updatedAt": "2026-12-05T11:48:58.643Z"
+          },
+          "revisions": [
+            {
+              "id": "115c7ecb-b491-468c-ab1f-f76e36ed565a",
+              "essayId": "4a72bf08-6b68-420a-89cb-e806b07651a8",
+              "field": "intention",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:58.643Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            },
+            {
+              "id": "cc95a805-c82d-4cb4-8cd5-236d37ee0ae2",
+              "essayId": "4a72bf08-6b68-420a-89cb-e806b07651a8",
+              "field": "notes",
+              "value": "",
+              "base": null,
+              "writer": "migration",
+              "createdAt": "2026-12-05T11:48:58.643Z",
+              "documentRevision": 0,
+              "outcome": "initial"
+            }
+          ],
+          "operations": []
+        },
+        "guarantee": "No reload guarantee claimed when both mechanisms fail."
+      }
+    },
+    {
+      "name": "Concurrency remains safe without notification delivery",
+      "passed": true,
+      "injection": "BroadcastChannel, storage/focus/visibility notifications suppressed; transaction remains the only correctness authority.",
+      "detail": {
+        "document": {
+          "schema": 3,
+          "intention": "",
+          "notes": "Guardado sin avisos entre pestañas",
+          "references": [
+            {
+              "id": "garden",
+              "version": 1,
+              "excerpt": "El sargento S-02 nos dejó las manos libres. Sujetamos las piezas antes de perforar con el taladro T-04. El relato no indica si el procedimiento sirve para otros materiales.",
+              "consultedAt": "2026-12-05",
+              "reviewedVersion": null
+            }
+          ],
+          "sourceState": "original",
+          "sourceVersion": 1,
+          "filter": "s02",
+          "id": "essay",
+          "essayId": "69ffb577-a6de-4eff-9961-74fa011fb099",
+          "revision": 3,
+          "heads": {
+            "intention": "85a0e4b8-f642-4101-8f1f-431e782d3f93",
+            "notes": "3d01d88e-e965-4ec3-8006-e0906573b95a"
+          },
+          "conflicts": {
+            "intention": [],
+            "notes": []
+          },
+          "referenceHeads": {
+            "garden": "a4524850-8161-4c96-872a-8125dfeafdb1"
+          },
+          "sourceHead": "initial",
+          "withdrawalEpoch": 0,
+          "legacyIssue": null,
+          "createdAt": "2026-12-05T11:49:00.275Z",
+          "updatedAt": "2026-12-05T11:49:00.734Z"
+        },
+        "revisions": [
+          {
+            "id": "3d01d88e-e965-4ec3-8006-e0906573b95a",
+            "essayId": "69ffb577-a6de-4eff-9961-74fa011fb099",
+            "field": "notes",
+            "value": "Guardado sin avisos entre pestañas",
+            "base": "bf3ddfeb-b786-4353-be4b-a0085a21719c",
+            "writer": "bd53c3e1-33e1-410d-8eea-2ff9c321df09",
+            "createdAt": "2026-12-05T11:49:00.470Z",
+            "outcome": "current",
+            "documentRevision": 1
+          },
+          {
+            "id": "85a0e4b8-f642-4101-8f1f-431e782d3f93",
+            "essayId": "69ffb577-a6de-4eff-9961-74fa011fb099",
+            "field": "intention",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:49:00.275Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          },
+          {
+            "id": "bf3ddfeb-b786-4353-be4b-a0085a21719c",
+            "essayId": "69ffb577-a6de-4eff-9961-74fa011fb099",
+            "field": "notes",
+            "value": "",
+            "base": null,
+            "writer": "migration",
+            "createdAt": "2026-12-05T11:49:00.275Z",
+            "documentRevision": 0,
+            "outcome": "initial"
+          }
+        ],
+        "operations": [
+          {
+            "id": "0bf34cbf-c7be-4a7e-9405-807ded297a7f",
+            "kind": "filter",
+            "revision": 2,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "3d01d88e-e965-4ec3-8006-e0906573b95a",
+            "kind": "write",
+            "revision": 1,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          },
+          {
+            "id": "a4524850-8161-4c96-872a-8125dfeafdb1",
+            "kind": "add",
+            "revision": 3,
+            "applied": true,
+            "reason": null,
+            "conflict": false
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Chromium headless local; no nube, otros dispositivos ni supervivencia al borrado del almacenamiento.",
+    "Las inyecciones se identifican por escenario y no equivalen a fallos naturales observados."
+  ],
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/chromium",
+      "executablePath": "/tmp/chromium",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "sourceAfter": {
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06"
+  },
+  "sourcesStable": true,
+  "finishedAt": "2026-12-05T11:49:00.932Z",
+  "passed": true
+}
