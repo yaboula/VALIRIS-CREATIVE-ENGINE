@@ -1,0 +1,19 @@
+{
+  "format": "valiris-archive-parts-v1",
+  "output": "releases/VALIRIS_Integration_01_closure.zip",
+  "bytes": 25728,
+  "sha256": "8fbddf0238ddde34073910b961cd06940d4b737ace7b8013513769318d2c6c68",
+  "parts": [
+    {
+      "path": "releases/VALIRIS_Integration_01_closure.zip.part-001",
+      "bytes": 25728,
+      "sha256": "8fbddf0238ddde34073910b961cd06940d4b737ace7b8013513769318d2c6c68"
+    }
+  ],
+  "provenance": {
+    "source_commit": "0a43948ac034767d3e4413d2a325419acc2b09ba",
+    "profile": "closure",
+    "original_zip_not_recompressed": true
+  },
+  "materialize_from_repository_root": "python3 integration/01/releases/materialize_archive.py integration/01/releases/closure.parts.json"
+}

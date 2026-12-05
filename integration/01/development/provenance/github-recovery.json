@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "repository": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE",
+  "branch": "valiris/integration-01",
+  "commit": "5582a3420e948fb868ce3715d272a199aeb110dc",
+  "tree": "fde7a42971b1059a9412274005c5c3ca2f4e4ee5",
+  "transport": "Fresh independent public Git clone; blob filtering and sparse checkout of release directory; no local alternates or shared object database.",
+  "archives": [
+    {
+      "profile": "operational",
+      "file": "VALIRIS_Integration_01_operational.zip",
+      "members": 846,
+      "crc": "PASS",
+      "status": "created",
+      "output": "releases/VALIRIS_Integration_01_operational.zip",
+      "bytes": 61995666,
+      "sha256": "230dd6fe922a8575fc4d56afbe8dee95041ac1904a80f4b21c664574e84548b0",
+      "parts_verified": 15,
+      "manifest_sha256": "6eeafbd9483d880bcf5a0be9aaf19cfc421f48ecde5f422cc4775e4cd482cb69",
+      "network_used": false
+    },
+    {
+      "profile": "development",
+      "file": "VALIRIS_Integration_01_development.zip",
+      "members": 316,
+      "crc": "PASS",
+      "status": "created",
+      "output": "releases/VALIRIS_Integration_01_development.zip",
+      "bytes": 37050374,
+      "sha256": "cf599ea8c450a33e13314e6e5ad56d0b5ef2c37baa02954eee5e62e53e5d2f4f",
+      "parts_verified": 9,
+      "manifest_sha256": "bd51b666b39d10c13124555ea24643b4ed8dec033d9425f612e78f16683f6510",
+      "network_used": false
+    }
+  ],
+  "preserved_original_root_entries": [
+    {
+      "path": "AGENTS.md",
+      "base": "59c0329a12a7a0c2b18ac4cf683c6b274b3b6d70",
+      "published": "59c0329a12a7a0c2b18ac4cf683c6b274b3b6d70",
+      "equal": true
+    },
+    {
+      "path": "README.md",
+      "base": "0fb54cd03a0cf11f554ce70accd248feb794765e",
+      "published": "0fb54cd03a0cf11f554ce70accd248feb794765e",
+      "equal": true
+    },
+    {
+      "path": "COLLECTION.md",
+      "base": "510e257fc2f7ae49ec1f8076f256e68d936add28",
+      "published": "510e257fc2f7ae49ec1f8076f256e68d936add28",
+      "equal": true
+    },
+    {
+      "path": "collection",
+      "base": "b037b32d5e34b19b84552e8d46cc2520f045a67a",
+      "published": "b037b32d5e34b19b84552e8d46cc2520f045a67a",
+      "equal": true
+    },
+    {
+      "path": "creative-engine",
+      "base": "8eb9a4e363a1ec60f4d13fa50036d33a6c192cd6",
+      "published": "8eb9a4e363a1ec60f4d13fa50036d33a6c192cd6",
+      "equal": true
+    },
+    {
+      "path": "architecture",
+      "base": "3e7fb05c7947dafcc2a7fae4a6a50e4987451ad0",
+      "published": "3e7fb05c7947dafcc2a7fae4a6a50e4987451ad0",
+      "equal": true
+    },
+    {
+      "path": "research",
+      "base": "7df03c187f66b10a15df294ae9b3f523964a9ba8",
+      "published": "7df03c187f66b10a15df294ae9b3f523964a9ba8",
+      "equal": true
+    },
+    {
+      "path": "realization-engine",
+      "base": "faa9944aadaea2a725cb857f26c4d1910c2c6b7f",
+      "published": "faa9944aadaea2a725cb857f26c4d1910c2c6b7f",
+      "equal": true
+    },
+    {
+      "path": ".agents",
+      "base": "69af08ae654ac58f2459fff766810493926a9be4",
+      "published": "69af08ae654ac58f2459fff766810493926a9be4",
+      "equal": true
+    }
+  ],
+  "runtime_evidence": "The same operational ZIP SHA256 was extracted from Drive and booted all four applications; this GitHub recovery independently verifies bytes, parts, ZIP integrity and local package inventory."
+}

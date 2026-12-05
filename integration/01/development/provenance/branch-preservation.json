@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "preexisting": [
+    {
+      "name": "audit/independent-rc1-2026-12-03",
+      "before": "0b480053e4c03fd69d428c2c364fccea16ea0686",
+      "after": "0b480053e4c03fd69d428c2c364fccea16ea0686"
+    },
+    {
+      "name": "audit/realization-rc2-closure",
+      "before": "a18748b226b825f27d772da2dd4ebf7ccb8829a9",
+      "after": "a18748b226b825f27d772da2dd4ebf7ccb8829a9"
+    },
+    {
+      "name": "main",
+      "before": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "after": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "name": "realization/mission-01",
+      "before": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+      "after": "ee9bc340178ae9a852a169ce0c82e066372ec939"
+    },
+    {
+      "name": "realization/mission-02",
+      "before": "0d09e2304643aa68a915efd847db874b6105bddd",
+      "after": "0d09e2304643aa68a915efd847db874b6105bddd"
+    },
+    {
+      "name": "realization/rc2-audit-resolution",
+      "before": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38",
+      "after": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38"
+    }
+  ],
+  "integration_commit": "5582a3420e948fb868ce3715d272a199aeb110dc",
+  "main_merged": false
+}

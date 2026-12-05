@@ -68,6 +68,31 @@
           "members": 316
         }
       ]
+    },
+    {
+      "profile": "closure",
+      "file": "VALIRIS_Integration_01_closure.zip",
+      "bytes": 25728,
+      "sha256": "8fbddf0238ddde34073910b961cd06940d4b737ace7b8013513769318d2c6c68",
+      "members": 18,
+      "parts": 1,
+      "parts_index": "closure.parts.json",
+      "drive": [
+        {
+          "status": "PASS",
+          "id": "111ue9jvZpL_BMDhqn2BgSFQl5e2CkMi7",
+          "url": "https://drive.google.com/file/d/111ue9jvZpL_BMDhqn2BgSFQl5e2CkMi7/view?usp=drivesdk",
+          "parents": [
+            "1JBS7tG6QWdvNtp06JNI5o1AuyXW8Hs00"
+          ],
+          "bytes": 25728,
+          "sha256": "8fbddf0238ddde34073910b961cd06940d4b737ace7b8013513769318d2c6c68",
+          "crc": "PASS",
+          "members": 18,
+          "manifest": "PASS",
+          "downloaded_archive": "/workspace/scratch/ccb1dfc35657/final-recovery/closureDrive.zip"
+        }
+      ]
     }
   ],
   "operative_folder": "integration/01/operational",
@@ -77,5 +102,7 @@
     "zlib_runtime": "1.3.2"
   },
   "integrity_scope": "Exact published ZIP recovery is verified by its SHA256. A fresh rebuild uses the pinned source commit; compression runtime is recorded rather than assuming byte identity across all runtimes.",
-  "publication_receipt_policy": "Final remote readback is recorded outside the immutable archive and after the publication commit, avoiding circular self-identification."
+  "publication_receipt_policy": "Final remote readback is recorded outside the immutable archive and after the publication commit, avoiding circular self-identification.",
+  "verified_distribution_commit": "5582a3420e948fb868ce3715d272a199aeb110dc",
+  "final_publication_receipt_url": "https://drive.google.com/file/d/1zaJo4iP8W_ixOx6CyQlCBOpMJuSrIa52/view?usp=drivesdk"
 }

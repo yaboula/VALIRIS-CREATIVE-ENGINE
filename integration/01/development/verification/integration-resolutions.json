@@ -6,25 +6,29 @@
       "id": "INT-V01",
       "issue": "Realization projected policy still pointed at its historical five-entry verifier.",
       "resolution": "Projected the operative verifier to ../../tools/verify.py; preserved old route as historical_constituent_verifier and exact original manifest bytes.",
-      "status": "implemented; final package verification pending"
+      "status": "closed; final operational packages recovered from Drive and GitHub passed the integrated twelve-entry verifier",
+      "closure_evidence": [
+        "development/provenance/drive-final-integrity.json",
+        "development/provenance/github-operational-verification.json"
+      ]
     },
     {
       "id": "INT-V02",
       "issue": "Materialization writes into the package according to its original archive index.",
       "resolution": "USAGE now explicitly requires a working copy to preserve a clean integrity specimen.",
-      "status": "implemented"
+      "status": "closed; corrected instructions preserved in the verified final packages"
     },
     {
       "id": "INT-V03",
       "issue": "Catalog lookup and actual nucleus reading were insufficiently distinguished in command examples.",
       "resolution": "Documented --read separately from metadata/path lookup.",
-      "status": "implemented"
+      "status": "closed; corrected instructions preserved in the verified final packages"
     },
     {
       "id": "M-01",
       "issue": "Mesa stored/exported states could exceed its own reader/importer limit.",
       "evidence": "development/verification/mesa-size-probe/result.json",
-      "status": "closed;24/24 general and10/10 focused checks passed",
+      "status": "closed; 24/24 general and 10/10 focused checks passed",
       "resolution": "One compact UTF8 serialization for persistence and export; bounded history pruning preserves current state, reference and forms; reader limit derived from admitted schema; legacy oversized files recovered without silent replacement.",
       "closure_evidence": "examples/mesa-de-montaje/evidence/m01-run-2026-12-05T14-10-27-960Z/result.json"
     },
@@ -33,7 +37,7 @@
       "issue": "Claros final-run note setup was empty; a preservation assertion did not cover the intended nonempty case.",
       "resolution": "Preserved all final-run bytes; added focused closure with literal DOM+IndexedDB preconditions, exact historical records and adoption of one field.",
       "evidence": "examples/claros-continuidad/evidence/post-review-focused-run/results.json",
-      "status": "closed;8/8 focused checks passed; product unchanged"
+      "status": "closed; 8/8 focused checks passed; product unchanged"
     }
   ]
 }

@@ -11,12 +11,15 @@ Lee [START.md de la distribución operativa](operational/START.md). El agente el
 - [VALIRIS_Integration_01_operational.zip — carpeta 05 de Drive](https://drive.google.com/file/d/10n32BUxc0vPH2FuK0UVEPq8J0G5InXz3/view?usp=drivesdk). Colección autónoma con 846 archivos.
 - [Copia operativa en la carpeta de integración](https://drive.google.com/file/d/1TKoDhpcpyeoml_mUoiPtLotWx6NrP8OX/view?usp=drivesdk). Mismos bytes y SHA-256.
 - [VALIRIS_Integration_01_development.zip](https://drive.google.com/file/d/1DrupAqubgxCDQsyiGZEsPAp20wJbm4S5/view?usp=drivesdk). Expediente de integración, fuentes nuevas, auditorías completas y evidencias.
+- [VALIRIS_Integration_01_closure.zip](https://drive.google.com/file/d/111ue9jvZpL_BMDhqn2BgSFQl5e2CkMi7/view?usp=drivesdk). Informe al propietario y recibos posteriores a los paquetes congelados.
 - [Distribuciones e instrucciones de reconstrucción desde GitHub](releases/README.md), con manifiestos y sumas SHA-256.
 
-Los tres archivos de Drive se descargaron y comprobaron. El operativo extraído pasó integridad, doce núcleos, 3.628 enlaces locales y 823 anclas; las cuatro realizaciones arrancaron desde esa raíz externa, sin recursos del repositorio superior.
+Los tres archivos de Drive se descargaron y comprobaron. Un clon público independiente recuperó también los ZIP de GitHub, reconstruidos desde quince y nueve partes con idénticos SHA-256. El operativo extraído pasó integridad, doce núcleos, 3.628 enlaces locales y 823 anclas; las cuatro realizaciones arrancaron desde esa raíz externa, sin recursos del repositorio superior.
 
 ## Comprender y mantener
 
+- [Informe final al propietario](INFORME_FINAL.md), con resultados, límites y uso.
+- [Recibo externo de publicación final](https://drive.google.com/file/d/1zaJo4iP8W_ixOx6CyQlCBOpMJuSrIa52/view?usp=drivesdk), emitido después de recuperar los destinos.
 - [Registro de integración y decisiones](development/INTEGRATION-RECORD.md).
 - [Ejercicio conjunto Mesa de montaje](operational/examples/mesa-de-montaje/README.md) y [Claros · continuidad](operational/examples/claros-continuidad/README.md).
 - [Reservas y límites](operational/LIMITATIONS.md), incluida activación nativa pendiente.
