@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-02",
+  "scope": "Investigación generadora para interacciones complejas y arquitecturas de experiencia; base20S96K. No implementación, instalación, ejecución de fuentes o cambio de contratos.",
+  "authoring_agent": "/root/p08_critique_taste",
+  "deliverables": [
+    {
+      "path": "analyses/S022-storylet-system.md",
+      "discovery": "D046",
+      "status": "complete_delimited_unit",
+      "new_skill_knowledge": [
+        "S022-K01",
+        "S022-K02"
+      ]
+    },
+    {
+      "path": "complementary/C001-instrumental-interaction.md",
+      "status": "complete_reading_of_3_delimited_copies",
+      "new_complementary_knowledge": [
+        "C001-K01",
+        "C001-K02",
+        "C001-K03"
+      ],
+      "count_in_skill_K": false
+    }
+  ],
+  "canonical_skill": {
+    "repo": "Stanestane/narrative-design-skills",
+    "commit": "ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57",
+    "commit_date": "2026-09-01T15:27:59Z",
+    "tree": "78b4189063aab04bc4a1f90d787feb20c54dc3aa",
+    "tree_entries": 203,
+    "tree_truncated": false,
+    "skill_entries_in_collection": 28,
+    "license": "No LICENSE/NOTICE/COPYING in tree; LICENSE retrieval404; README has no license. Literal reuse not supported.",
+    "files": [
+      {
+        "path": "packages/design-storylet-system.skill",
+        "git_blob": "ec105a92179211518d0230ca57b5b4f8531cbf91",
+        "bytes": 3324,
+        "status": "static_zip_read_4_of_4_byte_identical"
+      },
+      {
+        "path": "skills/design-storylet-system/SKILL.md",
+        "git_blob": "323bf254fb5b199a3001ed118f19228a5399126e",
+        "bytes": 4099,
+        "status": "full_text_read"
+      },
+      {
+        "path": "skills/design-storylet-system/agents/openai.yaml",
+        "git_blob": "2828d1d8c669bd143b564d0672cf83e1f5eeee50",
+        "bytes": 311,
+        "status": "full_text_read"
+      },
+      {
+        "path": "skills/design-storylet-system/references/pool-health-tests.md",
+        "git_blob": "12f0d1d52d279849db52565194bf3ab4fb0a5e95",
+        "bytes": 635,
+        "status": "full_text_read"
+      },
+      {
+        "path": "skills/design-storylet-system/references/storylet-template.md",
+        "git_blob": "f168b63f61b743ca6214299e67a67ece628f8bbd",
+        "bytes": 333,
+        "status": "full_text_read"
+      }
+    ],
+    "shared_context": {
+      "path": "README.md",
+      "git_blob": "bcba0848241562ae09162ab3edb10ef1e88bda02",
+      "bytes": 5638,
+      "status": "full_text_read"
+    },
+    "evidence": "Four local instruction/resource texts + shared README. Four ZIP members byte-identical to unit, not independent sources. No local evaluations, images, scripts or worked case.",
+    "discovery": "D046",
+    "study": "S022"
+  },
+  "contextual_sibling": {
+    "discovery": "D052",
+    "repo": "Stanestane/narrative-design-skills",
+    "unit": "design-foldback-branching",
+    "commit": "ca3c0f7f2854b59e9ffac6dc5674ca15f166aa57",
+    "files": [
+      {
+        "path": "packages/design-foldback-branching.skill",
+        "git_blob": "a67b8af4d8716fc9510cb9a76806de9e99129c11",
+        "bytes": 3610,
+        "status": "not_read"
+      },
+      {
+        "path": "skills/design-foldback-branching/SKILL.md",
+        "git_blob": "690eb4961aa8f6b9a0beb7d947c89afc84418a5d",
+        "bytes": 4962,
+        "status": "full_text_read"
+      },
+      {
+        "path": "skills/design-foldback-branching/agents/openai.yaml",
+        "git_blob": "6616ee9b275939e5846af0e8390a85a1577a2bc8",
+        "bytes": 311,
+        "status": "full_text_read"
+      },
+      {
+        "path": "skills/design-foldback-branching/references/branch-state-template.md",
+        "git_blob": "f552d68f5abd7c2eb654e083818afca3e7726d28",
+        "bytes": 359,
+        "status": "full_text_read"
+      },
+      {
+        "path": "skills/design-foldback-branching/references/foldback-patterns.md",
+        "git_blob": "5dd02c65508ddc40e7f597aef459c494210b2962",
+        "bytes": 689,
+        "status": "full_text_read"
+      }
+    ],
+    "shared_readme": "Already fully read; same canonical README.",
+    "status": "four_texts_read_package_pending_context_only",
+    "next_file_if_study_continues": "packages/design-foldback-branching.skill",
+    "no_separate_S": true,
+    "why": "Useful divergence/reconvergence with state; broad overlap with S018 continuity. No additional K forced.",
+    "license": "Same unresolved repository license."
+  },
+  "historical_qualifications": [
+    {
+      "inventory_row": "0031",
+      "repo": "jakubkrehel/skills",
+      "path": "skills/state-machine/SKILL.md",
+      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "commit_date": "2026-11-19T04:11:30Z",
+      "tree": "30353e1352b008590e30ebb9bb69cb1c6a35278c",
+      "blob": "22ebdfd7168be129464b99d4e4dfba88211fdfba",
+      "bytes": 5370,
+      "entry_read": "entire",
+      "status": "partial_unit_qualification_no_S_no_K",
+      "license_context": "MIT known from S005 same commit; not reread in this round.",
+      "pending": "skills/state-machine/switcher.md; siblings break/interface-review not read here. Do not equate entry read with unit complete.",
+      "reason": "Workbench of states already reachable in component code, explicitly forbids creating missing states. Predominantly Realization; no fertile new interaction mechanism identified."
+    },
+    {
+      "inventory_row": "0328",
+      "repo": "Owl-Listener/designer-skills",
+      "path": "interaction-design/skills/state-machine/SKILL.md",
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "commit_date": "2026-11-30T23:30:14Z",
+      "tree": "6abe62b59a28e9abb7891d3e991537b4456ef9cd",
+      "blob": "a7a8c81533c8a0b66300d86682009978ea12b95b",
+      "bytes": 1952,
+      "entry_read": "entire",
+      "status": "partial_qualification_no_S_no_K",
+      "license_context": "MIT known from S002/S012 same commit; not reread in this round.",
+      "pending": "Sibling micro-interaction-spec mentioned for another scope, not read. No complete tree-level unit qualification done here.",
+      "reason": "Introductory finite-state-machine specification; no concrete mechanism of continuous manipulation or generative provisional editing. 'No loading + error simultaneously' and every-state-exit are contextual assumptions, not universal laws."
+    }
+  ],
+  "other_candidate": {
+    "repo": "boraoztunc/skills",
+    "path": "gestures/SKILL.md",
+    "commit": "a362f46176d906cce82f9ddaa94a8535a9104379",
+    "commit_date": "2026-11-30T11:34:53Z",
+    "tree": "1318cb6a6c5a50f86ef939e94fa6a465ff3a76d8",
+    "blob": "71fb5af14cf57ce9b052bfbf22dad8e4c71e3ac1",
+    "bytes": 8823,
+    "status": "entry_fully_read_unit_partial",
+    "license": "Not verified in this qualification",
+    "pending": [
+      "../pick-ui-library/SKILL.md",
+      "animation-performance reference",
+      "External Vaul/Motion references",
+      "Unit tree and license"
+    ],
+    "reason": "Mostly Realization gesture tracking/release/motion; no new K. 1:1, spring, gesture direction and target-size rules not transferred universally.",
+    "discovery": "D054",
+    "historical_inventory_check": {
+      "date": "2026-12-02",
+      "source": "08-path-register.csv",
+      "rows_checked": 790,
+      "owner_or_path_matches": 0,
+      "result": "No historical identifier found for boraoztunc/skills gestures; D054 assigned by root."
+    }
+  },
+  "professional_context": {
+    "author": "Emily Short",
+    "title": "Storylets: You Want Them",
+    "date": "2019-11-29",
+    "url": "https://emshort.blog/2019/11/29/storylets-you-want-them/",
+    "read": "Article body text, retrieved lines14–87",
+    "not_read": "Diagrams not visually inspected; comments/footer and linked articles not fully read",
+    "lineage": "No explicit attribution in Stanestane files. Comparison of underlying model, not proven borrowing or independent efficacy.",
+    "supports": "Storylet substrate can implement multiple organizations, including conventional ones; minimal definition does not specify selection."
+  },
+  "complementary_sources": [
+    {
+      "key": "A",
+      "author": "Michel Beaudouin-Lafon",
+      "title": "Instrumental Interaction: An Interaction Model for Designing Post-WIMP User Interfaces",
+      "publication": "CHI2000,446–453",
+      "doi": "10.1145/332040.332473",
+      "url": "https://perso.lisn.upsaclay.fr/mbl/papers/CHI2000/paper.pdf",
+      "bytes": 449581,
+      "sha256": "a922c3693f1e43b497b9e1d3554feb0b112b106eb3ea7aba525f053e90810d8c",
+      "copy_pages": 9,
+      "text": "full",
+      "figures": "All3 +table1 visually examined, pages4,5,7",
+      "limitations": "Author manuscript; published pagination differs. No full code or all bibliography papers read. Model+prototype does not prove agent improvement."
+    },
+    {
+      "key": "B",
+      "authors": [
+        "Michel Beaudouin-Lafon",
+        "Wendy E. Mackay"
+      ],
+      "title": "Reification, Polymorphism and Reuse: Three Principles for Designing Visual Interfaces",
+      "publication": "AVI2000,102–109",
+      "doi": "10.1145/345513.345267",
+      "url": "https://perso.lisn.upsaclay.fr/mbl/papers/AVI2000/paper.pdf",
+      "bytes": 295542,
+      "sha256": "b45f92ecf823f99a5327d2735f209359188c7cdb3cbb629fc8737362c1719783",
+      "copy_pages": 8,
+      "text": "full",
+      "figures": "All4 visually examined, pages3,5",
+      "limitations": "Design process and preliminary user statements not causal validation of separate principles or agents. Related code and evaluation articles unread."
+    },
+    {
+      "key": "C",
+      "authors": [
+        "Michel Beaudouin-Lafon",
+        "Wendy E. Mackay"
+      ],
+      "title": "Instrumental Interaction: A Step Beyond Direct Manipulation",
+      "version": "40-page draft; PDF creation metadata2024-10-20, not the published2025 36-page chapter",
+      "url": "https://ex-situ.lisn.upsaclay.fr/content/7-workshops/2-ensemble-trans-numerique-design-class/2024_hci_handbook_instrumental_interaction_chapter.pdf",
+      "source_page": "https://ex-situ.lisn.upsaclay.fr/workshops/ensemble-trans-numerique-design-class",
+      "bytes": 3202507,
+      "sha256": "3460cc1e03222f802452474ce420deedf821f84fa8cf8379efb3cfd1cf7433dc",
+      "copy_pages": 40,
+      "text": "full_including_editorial_notes_and_bibliography",
+      "figures": "All13 visually examined on pages2,6,7,11,23,24,25,27,28,29",
+      "limitations": "Draft contains permission/TODO notes and undeveloped conclusion. Published2025 version not read. Summarized original studies not read; no performance percentages adopted."
+    }
+  ],
+  "discovery_only": {
+    "url": "https://skillmd.com/skills/tools-only/direct-manipulation-a-step-beyond-programming-languages",
+    "status": "Search preview only",
+    "why": "Looks like wrapper of Shneiderman article; no original skill/repo/license qualified. Not counted as skill or independent source."
+  },
+  "access_notes": [
+    "Storylet fetch_blob binary UTF8 failure resolved by fetch_file encoding base64; package statically inspected only.",
+    "Academic screenshot web tool returned text marker without visible pixels; coverage not claimed until direct read-only PDF retrieval, local rendering and view_image inspection.",
+    "Old ExSitu /1-ensemble path404 and webInternalError; actual workshop page linked /2-ensemble path, successfully read; not an access-control bypass.",
+    "No PDF, images or external corpus copied into VALIRIS repository."
+  ],
+  "queries": [
+    {
+      "engine": "system2",
+      "q": "github \"SKILL.md\" \"instrumental interaction\""
+    },
+    {
+      "engine": "system2",
+      "q": "github \"skill\" \"direct manipulation\" \"editor\""
+    },
+    {
+      "engine": "system2",
+      "q": "github \"SKILL.md\" \"reversible\" \"interaction\""
+    },
+    {
+      "engine": "system1",
+      "q": "\"SKILL.md\" \"instrumental\""
+    },
+    {
+      "engine": "system1",
+      "q": "\"SKILL.md\" \"storylets\""
+    },
+    {
+      "engine": "system1",
+      "q": "\"SKILL.md\" \"direct manipulation\""
+    },
+    {
+      "engine": "system1",
+      "q": "\"SKILL.md\" \"provisional\" \"design\""
+    },
+    {
+      "engine": "system2",
+      "q": "Beaudouin Lafon instrumental interaction 2000 reification polymorphism reuse paper"
+    },
+    {
+      "engine": "system2",
+      "q": "github \"SKILL.md\" \"negotiation\" \"interaction design\""
+    },
+    {
+      "engine": "system2",
+      "q": "github \"SKILL.md\" \"non-linear\" \"experience\""
+    },
+    {
+      "engine": "system1",
+      "q": "\"Instrumental Interaction: A Step Beyond Direct Manipulation\" pdf Beaudouin Mackay"
+    },
+    {
+      "engine": "system1",
+      "q": "\"Storylets\" \"You Want Them\" Emily Short"
+    },
+    {
+      "engine": "system1",
+      "q": "\"SKILL.md\" \"reification\" \"interaction\""
+    },
+    {
+      "engine": "system1",
+      "q": "\"SKILL.md\" \"currying\" \"design\""
+    },
+    {
+      "engine": "system1",
+      "q": "\"Instrumental Interaction: A Step Beyond Direct Manipulation\" pdf",
+      "domains": [
+        "lisn.upsaclay.fr",
+        "inria.fr",
+        "hal.science",
+        "springer.com"
+      ]
+    },
+    {
+      "engine": "system1",
+      "q": "\"instrumental interaction\" \"currying\" Beaudouin Mackay pdf",
+      "domains": [
+        "lisn.upsaclay.fr",
+        "inria.fr",
+        "hal.science"
+      ]
+    }
+  ],
+  "search_limits": "Queries are exploratory, not exhaustive. No conclusion that absent search results imply no relevant skills. Negotiation, concurrence and embodied/multimodal interaction retain substantive gaps.",
+  "cross_reviews": {
+    "S024": "8 textual files read fully; no new K justified. Reported unsupported empirical-pattern substitution and popularity as pre-validation to root; root applied corrections.",
+    "S028": "Four textual unit files+README read, package static4/4 match. Reported K02 overlap with S022-K02, missing per-K anchors and ambiguous future engine destination; root applied corrections. No editing shared reports."
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "baseline_commit": "b8f17d5f0e37b09c7f094faf6b64a15e0883c0f1",
+  "baseline_tree": "47e009c6aa5effa77b053aea5462bb701a73a4e2",
+  "source_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "previous_architecture_files": [
+    {
+      "path": "architecture/collection/00-owner-mandate.md",
+      "sha": "aecc1ed47e19551fa4373ab7bef83055c59af2c6",
+      "bytes": 35563
+    },
+    {
+      "path": "architecture/collection/01-source-study.md",
+      "sha": "48351bbdb6e7600548f7dcdd79036d737189e294",
+      "bytes": 17365
+    },
+    {
+      "path": "architecture/collection/02-alternatives.md",
+      "sha": "f3a9f1c83b3ab775af7897975e31ca8ac43df827",
+      "bytes": 39843
+    },
+    {
+      "path": "architecture/collection/03-recommendation-and-specializations.md",
+      "sha": "9adbc4aa703e8798d88a6a68d0e2c3c42cde1ac9",
+      "bytes": 28604
+    },
+    {
+      "path": "architecture/collection/04-knowledge-architecture.md",
+      "sha": "98262f2778d4bfad148474941ec82885c4391a2b",
+      "bytes": 18700
+    },
+    {
+      "path": "architecture/collection/05-coordination-context-and-realization.md",
+      "sha": "5a0e344e6d58372c1c44fca1935a62c8ea18073e",
+      "bytes": 16967
+    },
+    {
+      "path": "architecture/collection/06-conceptual-simulations.md",
+      "sha": "b211b980a82d1b31c75a1b11ae8cf8864e790fda",
+      "bytes": 18087
+    },
+    {
+      "path": "architecture/collection/07-integral-correspondence.md",
+      "sha": "07b4e08090ed18eb823e4f50830ec42a5bfc00dd",
+      "bytes": 51283
+    },
+    {
+      "path": "architecture/collection/08-decisions-risks-and-open-questions.md",
+      "sha": "6afab513e3e7c2651500ea6c959902828fa4c39e",
+      "bytes": 14338
+    },
+    {
+      "path": "architecture/collection/09-technical-feasibility-and-validation.md",
+      "sha": "3bb26e5b89c2c2dcfc2c16074ad0456de7b1761e",
+      "bytes": 25045
+    },
+    {
+      "path": "architecture/collection/10-owner-report.md",
+      "sha": "41f83d64bdc45da631356b1d76acb7d61dff35a4",
+      "bytes": 18897
+    },
+    {
+      "path": "architecture/collection/11-continuity-and-verification.md",
+      "sha": "902f3c0e43e01be5b80e3d362497ec5b2d13bfd0",
+      "bytes": 5654
+    },
+    {
+      "path": "architecture/collection/README.md",
+      "sha": "a049fb9ba21f1bad887b6ae0c1d1485d5d8b1bc2",
+      "bytes": 7802
+    },
+    {
+      "path": "architecture/collection/evidence/checkpoint-publications.json",
+      "sha": "7cdae19aa6684f62a8b95c7c97f1c52622511521",
+      "bytes": 5513
+    },
+    {
+      "path": "architecture/collection/evidence/consolidation-implications.md",
+      "sha": "40b93d71cb6646d1bb27a17f1b84aaee2efbf750",
+      "bytes": 14238
+    },
+    {
+      "path": "architecture/collection/evidence/consolidation-structural-evidence.json",
+      "sha": "681e9b9b51a19ed626ad76d2663c487933115df0",
+      "bytes": 25133
+    },
+    {
+      "path": "architecture/collection/evidence/documentary-verification.json",
+      "sha": "77d3ab3e29a625b893fdab9268c87d7f1b0beea1",
+      "bytes": 3307
+    },
+    {
+      "path": "architecture/collection/evidence/knowledge-correspondence.json",
+      "sha": "db8006ab6924e36040e1e6872b6ccebfbe6ddc02",
+      "bytes": 44283
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/README.md",
+      "sha": "c341767ee8467372cc5e1424ad6f7840fd375a9d",
+      "bytes": 8412
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/architecture-map-specification.json",
+      "sha": "c6924a400c068ee1698723627c8d80b5c7e281b2",
+      "bytes": 65357
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/canvas-validation-final.json",
+      "sha": "134dc8945e4b02f13b85f9d4f8bb4a23c18e97e3",
+      "bytes": 400
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/creation-retry-result.json",
+      "sha": "5b319fd56bb99e902b5cec6bda3c4f0e6b1ba238",
+      "bytes": 1423
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/edits-layout-and-list.json",
+      "sha": "b76de249ebbe1632cf2e5493ddea3e43b01cca75",
+      "bytes": 3068
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/final-p06-and-validation.json",
+      "sha": "493ba8c385aca24a02168edaeefbb62e9b528cb7",
+      "bytes": 530
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/final-text-and-validation.json",
+      "sha": "abaa2e8fc455ac45a0a677a5acb744880183f205",
+      "bytes": 847
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/metadata-final.json",
+      "sha": "5c7c2d23f4eb2eb9831f136f1cc85e9805575e48",
+      "bytes": 1101
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/original-atlas-metadata-final.json",
+      "sha": "446b0796f4602c997d9aa66ceaadb2c080a2d135",
+      "bytes": 1086
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/original-general-metadata-final.json",
+      "sha": "5a8834300b6bacacb13ed178c9be80b5ce6f5b46",
+      "bytes": 1079
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/page-1.png",
+      "sha": "f18aec18deccaa057155584028c49cead3725317",
+      "bytes": 114559
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/page-2.png",
+      "sha": "878c7e099007bb075bff7920f78111789576cbc2",
+      "bytes": 103612
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/page-3.png",
+      "sha": "636916603188c67fb8b25045bc5bcc45b81d60d4",
+      "bytes": 98746
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/page-4.png",
+      "sha": "226b7b4cfd7e53e04334eaa180f39ecc16ba27e8",
+      "bytes": 108101
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/persistence-comparison.json",
+      "sha": "3ddfd98881076d7b347f514f06df81b6e54d640c",
+      "bytes": 1991
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/png-manifest.json",
+      "sha": "c60bcfb306ed91d6758b04f428ea975cfb20f662",
+      "bytes": 705
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/preflight-final.json",
+      "sha": "4973767db8ae3366dda6106153083e9e3e3453a5",
+      "bytes": 683
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/readback-page-1-final.json",
+      "sha": "08d0f020199935f84fddbf4937c819430a30bf15",
+      "bytes": 17750
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/readback-page-2-final.json",
+      "sha": "6800326563c974c024318530c6e54af9bfcd0d05",
+      "bytes": 15192
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/readback-page-3-final.json",
+      "sha": "b94a06e9014fe390545181d078dc3e9e0ebe5629",
+      "bytes": 13436
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/readback-page-4-final.json",
+      "sha": "71d0e53f31d59098b9c96fa0ba7ab41166e35a22",
+      "bytes": 12227
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/verify-readback.py",
+      "sha": "fe9c8065894e5d1b30a3f41cce41f7e1711e6c6e",
+      "bytes": 4467
+    },
+    {
+      "path": "architecture/collection/evidence/publication-receipt.json",
+      "sha": "abde1b22e13738667796562c46eafea4bf788082",
+      "bytes": 12512
+    },
+    {
+      "path": "architecture/collection/evidence/reading-register.json",
+      "sha": "9b66c64973fca029a75a16d20761702c6994235b",
+      "bytes": 18813
+    },
+    {
+      "path": "architecture/collection/evidence/source-acquisition.json",
+      "sha": "a169a3d3dd3b6d324854dde8c7983aaad2583d43",
+      "bytes": 10407
+    }
+  ],
+  "local_remote_mismatches": [],
+  "total_baseline_blobs": 371,
+  "meaning": "Identidad de adquisición y preservación de la base previa. La lectura y la adaptación conceptual se registran por separado; no implica nueva lectura íntegra de todas las fuentes."
+}

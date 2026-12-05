@@ -1,0 +1,109 @@
+# Constitución intelectual — Arquitectura de la experiencia
+
+Este recurso desarrolla maneras de pensar relaciones y posibilidades. No prescribe un proceso de arquitectura. Parte de la responsabilidad histórica de organizar ámbitos de valor y de la apertura aprobada que permite a esa organización originar el producto. Las fuentes enlazadas conservan desarrollos, contraejemplos y procedencia; los ejemplos de aplicación de este documento son elaboraciones conceptuales propias, sin implementación ni observación de usuarios.
+
+<a id="p03-identidad"></a>
+
+## Qué tiene derecho a persistir
+
+Una arquitectura comienza a adquirir profundidad cuando distingue continuidades que una lista de funciones deja mezcladas. La pieza de una colección, su reproducción, la afirmación que alguien hace sobre ella y el derecho a mostrarla pueden recorrer historias diferentes. Cambiar una descripción no cambia necesariamente la pieza. Encontrar dos descripciones incompatibles tampoco prueba que existan dos piezas. Esa incertidumbre puede necesitar conservarse mientras se investiga.
+
+Una relación adquiere vida propia cuando su historia o sus consecuencias lo justifican. En un taller compartido, el instrumento puede permanecer mientras cambian la cesión, el trabajo previsto y la responsabilidad sobre su devolución. Dar independencia a la cesión permite concebir prórroga, sustitución o desacuerdo sin deformar la identidad del instrumento. Pero crear una entidad por cada nombre impone una carga: si sólo importa consultar un horario estable, una ficha y una relación directa pueden bastar.
+
+La pregunta generadora es qué relación permite hacer algo que antes quedaba oculto. Imagina una aplicación para preparar una exposición colectiva. «Obras» y «tareas» podrían parecer suficientes. Al distinguir obra, propuesta de ubicación, permiso para exhibir y compromiso de transporte, aparece la posibilidad de ensayar una composición sin alterar compromisos logísticos. Esta capacidad nace de la organización. La propuesta sería insuficiente si el transporte necesario siguiera sin tener mecanismo: una categoría accesible no realiza una función.
+
+Las entradas convergen cuando permiten trabajar sobre el mismo referente manteniendo la naturaleza de cada contribución. La persona responsable del espacio llega por una fecha; la autora, por una pieza; quien transporta, por un compromiso. Pueden coincidir en la misma exposición sin compartir una única organización. Si la obra deja de exhibirse, el compromiso puede necesitar una retirada explícita; si un traslado termina, la condición de exhibición aún puede estar pendiente. El estado del mundo y el estado de una obligación no se sustituyen. También importa cuándo se observó algo y cuándo se registró: el dato más reciente en llegar puede describir una situación anterior.
+
+Estos razonamientos desarrollan [CE-F01–F05](../../../../research/piece-08/consolidated/creative/realidades-relaciones.md), especialmente identidad, relaciones con vida propia, causalidad y convergencia. Conservan dos límites: el modelo conceptual no acredita que el mundo haya cambiado y la simplificación no consiste en eliminar decisiones cuya consecuencia importa.
+
+<a id="p03-contextos"></a>
+
+## Cambiar de perspectiva sin cambiar inadvertidamente de realidad
+
+Pertenencia, contexto de acción, navegación y transformación de información responden a preguntas diferentes. Un fragmento puede pertenecer a un archivo, estar seleccionado en una comparación y servir de referencia a una anotación sin haberse trasladado tres veces. Separar esas relaciones abre organizaciones con varios ámbitos activos: comparar mientras se inspecciona la procedencia, componer mientras siguen visibles las condiciones, revisar una operación junto a sus resultados.
+
+La arquitectura necesita concebir lo que se conserva al pasar de un ámbito a otro. Transportar un resultado estático, una referencia viva, una selección o la definición de una operación produce continuidades distintas. Un enlace puede resolver correctamente y mostrar una versión que ya no sustenta la respuesta anterior. Una copia puede conservar contenido y perder permisos actualizados. Una receta puede reconstruir un cálculo y perder el gesto expresivo irrepetible que dio valor a una realización. La solución no es transportar todo: es determinar qué requiere la relación y qué coste o riesgo incorpora.
+
+Las perspectivas también son instrumentos de pensamiento. Ordenar por tiempo permite reconocer una secuencia; una matriz permite cruzar condiciones; una red vuelve visibles conexiones; una disposición espacial puede sostener una comparación. Cada forma propone relaciones e insinúa otras. Una línea que sólo indica orden editorial podría parecer causal. Un árbol puede atribuir pertenencia única donde hay prácticas superpuestas. Varias perspectivas son legítimas cuando mantienen referentes reconocibles y explican sus transformaciones, aunque ninguna pueda representar todo.
+
+Considera un archivo de instrucciones de oficio. Una persona busca por material, otra por reparación y otra por historia de una técnica. Un índice único podría hacer desaparecer preguntas valiosas. La organización puede conservar una misma demostración como referente y ofrecer relaciones distintas: operaciones semejantes, condiciones incompatibles, interpretaciones históricas. Esa multiplicidad debe mantener procedencia y alcance. Una demostración sobre un material no se convierte en autorización para otro por aparecer cerca.
+
+La continuidad de acción, de razonamiento y de expresión puede exigir soluciones distintas. Convertir una comparación visual en una lista conserva datos, pero quizá no permita advertir una relación. Otra modalidad podría ofrecer una operación comparativa equivalente para una pregunta delimitada y producir, a la vez, una experiencia sensible diferente. La arquitectura puede descubrir esa segunda posibilidad sin prometer identidad perceptiva ni accesibilidad ya verificada.
+
+Fuentes: [CE-F07–F08](../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f07), [CE-F19–F22](../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md), [EN08](../../../../research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia). La estructura necesita decisiones concretas sobre acceso y significado; no impone un mapa de pantallas ni una metáfora obligatoria.
+
+<a id="p03-oportunidades"></a>
+
+## Componer oportunidades y reconocer finales
+
+Una arquitectura temporal puede organizar qué se vuelve posible al transformarse una situación. Dos aportaciones contrastables, una respuesta humana, un permiso retirado o una interpretación revisada cambian las relaciones disponibles. La actividad no tiene por qué seguir una escalera de páginas. Tampoco basta con ofrecer contenido diferente: el cambio debe modificar una posibilidad relevante.
+
+Conviene distinguir condiciones de posibilidad, selección de lo ofrecido y elección de la persona. En una aplicación para preparar una lectura colectiva, la llegada de dos traducciones podría abrir una comparación; que esa comparación sea posible no obliga a destacarla; destacarla no equivale a realizarla ni a comprometer a sus autoras. Una contribución puede hacer pertinente un encuentro, y una ausencia de permiso puede cerrarlo sin que la fuente deje de existir. La condición debe poder examinarse cuando afecte una decisión de la persona.
+
+Las oportunidades simultáneas pueden competir o producir consecuencias cruzadas. Dar prioridad a quien participa antes puede relegar a quien necesita más tiempo. Una clasificación aparentemente neutral puede distribuir atención y trabajo. El problema no se resuelve mostrando siempre todo: exige concebir la razón de selección, la posibilidad de buscar o disentir y la autoridad para afectar a otros. La incertidumbre del sistema también importa: abrir un documento no prueba comprensión y la falta de respuesta admite más de una explicación.
+
+Un vacío puede ser correcto. Si la actividad cumplió su propósito, nadie tiene por qué recibir una tarea de relleno. Si el trabajo espera una decisión humana, la arquitectura puede hacer inteligible esa espera y permitir otras acciones pertinentes sin fabricar una progresión. La secuencia fija conserva valor cuando existen dependencias reales o cuando su orden constituye una obra. No hay un premio intelectual por reemplazar todo recorrido por una red.
+
+Un retorno significativo transforma la relación con lo conocido. Una persona puede releer una anotación anterior junto a una observación que la contradice, volver para reparar una interpretación o encontrar una nueva capacidad desde el mismo lugar. La memoria conserva antecedentes; no declara quién es la persona ni lo que aprendió. Puede necesitar rectificación, retirada o descanso. Volver por calendario, mantener una racha o recibir datos aleatorios no constituye por sí solo esta transformación.
+
+Fuentes: [CE-F17–F18](../../../../research/piece-08/consolidated/creative/tiempo-memoria.md), [estudio S022](../../../../research/piece-08/analyses/S022-storylet-system.md) y [EN01](../../../../research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla). La transferencia conserva la recombinación de situaciones y el retorno con memoria pertinente; no importa procedimientos, cuotas de repetición ni instrucciones del paquete externo investigado.
+
+<a id="p03-trabajo"></a>
+
+## Operaciones, construcciones y estados que aún pueden crecer
+
+La organización cambia cuando una operación deja de ser un suceso que desaparece tras producir resultado. Una selección por criterio puede seguir disponible como definición, con ámbito, excepciones y resultados relacionados. Quien trabaja puede examinar la intención, modificarla o conservar una excepción local. Esta persistencia es distinta del historial de acciones y de deshacer: necesita concebir qué efecto sigue activo y qué revisión afectaría a otros.
+
+La construcción puede adquirir una segunda vida como instrumento. Una disposición creada para un caso permite generalización si se identifican entradas, dependencias, decisiones fijas y grados de libertad. Si la pieza obtiene valor de una excepción singular, volverla plantilla puede destruir esa relación. La arquitectura debe permitir mantener obra e instrumento con parentesco reconocible y vidas diferentes, cuando esa distinción aporte valor. La contribución local, su ensayo y su adopción compartida tampoco son el mismo estado.
+
+Lo indeterminado no es siempre un error de completitud. Una fórmula parcialmente conocida puede conservar una expresión residual; una propuesta puede reservar una decisión para quien tiene autoridad; una obra puede mantener apertura interpretativa. Son estados distintos. Un sistema de cálculo puede producir lo que ya está determinado sin sustituir el resto por cero. Ese mecanismo no autoriza a enviar, reservar, publicar o comprometer con decisiones ausentes. La arquitectura necesita situar el resultado parcial junto al contexto que explica su límite.
+
+Separar ámbitos puede resolver una tensión: permitir explorar una reorganización privada mientras permanece estable lo compartido, o mantener una versión comunicada reconocible durante un ensayo nuevo. Pero separar no elimina la responsabilidad de recomponer. Hay que poder reconocer qué se propuso, sobre qué versión se respondió y qué alcance tendría adoptar el cambio. Un instrumento de expresión continua puede necesitar precisamente un mismo estado vivo; imponer borrador y publicación a toda actividad destruiría su relación temporal.
+
+En una herramienta para componer patrones de luz, una secuencia parcial podría ser una obra deliberadamente abierta o una operación todavía incompleta. Concebirlas como un mismo «borrador» ocultaría diferencias de uso. La primera puede tener valor perceptible ahora; la segunda puede requerir una decisión antes de controlar una instalación. La organización revela esa diferencia sin prometer reconstrucción técnica ni seguridad física ya comprobadas.
+
+Fuentes: [CE-F13 y CE-F16](../../../../research/piece-08/consolidated/creative/transformacion-funcional.md), [CE-F23, CE-F27 y CE-F28](../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md), [EN03](../../../../research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente) y [EN05](../../../../research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra). Su pertinencia depende de que esas vidas del trabajo aporten valor; no obligan a convertir toda aplicación en un editor de herramientas.
+
+<a id="p03-compartido"></a>
+
+## Mediaciones entre prácticas y compromisos con alcance
+
+Compartir un referente puede requerir mostrar cómo se entiende: elegir un fragmento, realizar una demostración, proponer una modificación o señalar una discrepancia. Estas acciones permiten construir comprensión suficiente para una actividad y reparar malentendidos. Ninguna obliga a apoyar la propuesta. Incluso una comprensión suficiente para una decisión puede ser insuficiente para otra. La arquitectura puede conservar el material preciso al que se responde sin exigir documentar toda conversación.
+
+Las prácticas tienen categorías y ritmos propios. En la exposición colectiva, montaje, conservación y autoría pueden trabajar sobre una misma pieza y atender a relaciones diferentes. Una mediación permite cooperar sin traducir toda diferencia a un vocabulario único. Puede conservar una zona privada de ensayo, una traducción parcial y un referente compartido. Elegir el formato común distribuye poder: convertir un boceto en calendario de trabajo cambia su papel y necesita autoridad, además de legibilidad.
+
+Los compromisos pueden depender de una combinación. Aceptar una fecha si se conserva un lugar y participa cierta persona no equivale a aceptar cada elemento de forma independiente. La respuesta debe seguir ligada a la combinación y versión que la hizo posible. Una recomposición no hereda aceptación, y una parte ausente no queda vinculada por conveniencia. Si la consecuencia depende de una condición futura, importa quién la observa, cómo puede discutirse y quién soporta el coste. Un cálculo automático no crea un mandato humano nuevo.
+
+La arquitectura puede permitir que el trabajo transforme sus instrumentos y reglas. Una extensión creada para una necesidad local puede ensayarse, compartirse o mantenerse por una comunidad. Esas posibilidades requieren conservar quién sostiene el mantenimiento y quién puede adoptar el cambio. Permitir bifurcar una herramienta no asegura una salida viable si se pierden materiales o relaciones esenciales; admitir una extensión no obliga al resto a usarla. La participación ocasional sigue siendo legítima.
+
+La reparación debe atender al lugar del efecto. Deshacer la edición de un compromiso no retira lo que alguien ya leyó ni lo que hizo fuera del sistema. Conservar un registro puede ayudar a explicarlo, pero no sustituye la acción humana pendiente. La arquitectura ofrece relación y acceso; la honestidad de estados y la experiencia situada requieren otros juicios que pueden transformar esa organización.
+
+Fuentes: [CE-F34–F38](../../../../research/piece-08/consolidated/creative/creacion-compartida.md), [CE-F09](../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09), [C005](../../../../research/piece-08/complementary/C005-shared-agency.md), [EN02](../../../../research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo) y [EN06](../../../../research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza). Este patrimonio no resuelve por sí solo legitimidad institucional, relaciones coercitivas ni autoridad jurídica de un dominio.
+
+<a id="p03-sensible"></a>
+
+## Relaciones sensibles que también pueden organizar
+
+Una arquitectura puede nacer de una continuidad material, un intervalo o un contrapunto. El desarrollo transforma relaciones reconocibles; la recontextualización conserva un elemento y cambia aquello junto a lo que se encuentra; el contrapunto permite líneas con independencia y relaciones propias. No son versiones intercambiables de «contar una historia». Una estructura puede admitir varios centros, un retorno sin progreso o una duración elegida por quien participa.
+
+El atlas permite pensar estas diferencias con materiales concretos y límites documentales. En los fotogramas estudiados de *Mine*, de Kentridge, una operación de descenso conserva relación mientras cambian escala y contexto. La transferencia arquitectónica puede partir de una operación reconocible en ámbitos diferentes, sin imponer que todos representen el mismo objeto. Los dieciséis fotogramas no acreditan el ritmo continuo ni el sonido de la obra. En los estados documentados de *Large Reclining Nude*, de Matisse, recuperar una figura dentro de un conjunto cambiado no devuelve la relación anterior: un retorno de apariencia puede transformar significado. Cinco estados de veintidós no autorizan reconstruir todo el proceso; las reproducciones monocromas no permiten juzgar color o materia pictórica.
+
+Las tres obras de LeWitt del atlas abren otra distinción: un conjunto de reglas puede delimitar posibilidades sin demostrar calidad de cada realización. Son obras diferentes, no tres ejecuciones de la misma regla. Su estudio no acredita que una interfaz generativa produzca carácter por cumplir restricciones. La elegibilidad funcional de un encuentro y la composición sensible de sus relaciones requieren juicios diferentes. Si la experiencia admite una visita breve, su valor no puede quedar escondido obligatoriamente tras una duración que el concepto declara libre.
+
+Estas relaciones permiten a dirección artística transformar el conjunto, además de acompañarlo. Una apertura contemplativa podría justificar otra forma de acceso; una composición simultánea podría cuestionar una secuencia; un gesto recurrente podría unir actividades sin homogeneizarlas. Si cambia acceso, significado factual o autoridad adoptada, la transformación se declara. El valor artístico autónomo no necesita disfrazarse de mejora de productividad.
+
+Fuentes: [CE-A05–CE-A07](../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md), [EN04](../../../../research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos), [atlas Kentridge](../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-kentridge), [Matisse](../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-matisse) y [LeWitt](../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-lewitt). Aquí se utiliza el análisis documental existente; no se declara una nueva inspección audiovisual ni se redistribuyen obras ajenas.
+
+<a id="p03-juicio"></a>
+
+## Juicio, colaboración y suficiencia situada
+
+Una arquitectura fértil tiene que sostener su promesa, incluso cuando surgió de una relación local. Si cada nueva posibilidad exige otra sección, quizá el principio organizador sea insuficiente. Si toda actividad debe ajustarse a una entidad central, quizá la organización esté borrando diferencias. Esas señales abren investigación; no obligan a reemplazar una estructura sencilla que ya funciona en el alcance pedido.
+
+El juicio interdisciplinario importa cuando altera una decisión. La experiencia puede revelar que una continuidad persistente se vive como obligación; la interacción puede descubrir que una operación necesita convivir con su resultado; la representación puede exigir dos perspectivas; el arte puede proponer que una relación temporal organice el todo. Se desarrolla esa contribución en el agente disponible, sin una ronda de siete aprobaciones ni una autoridad adicional. La ausencia de una skill cargada no equivale a la ausencia de esa pregunta, y el acceso a un recurso tampoco equivale a haber ejercido su juicio.
+
+Comparar direcciones requiere conservar la pregunta que las hace comparables. Si una alternativa cambia función, participación y organización a la vez, se explica la nueva promesa y sus costes. Una relación de una alternativa descartada puede enriquecer otra si se conservan sus dependencias; quizá una composición solo funcione con la libertad temporal que se rechazó. En ese caso cabe aceptar la pérdida. Mezclar todos los rasgos preferidos no constituye una síntesis coherente.
+
+El resultado suficiente depende del encargo. Para una pregunta sobre retorno puede bastar una relación temporal desarrollada. Para una concepción global importa que el mecanismo central resulte accesible y que sus consecuencias, actores y momentos se sostengan. La explicación puede recurrir a escenas, relaciones, muestras o diagramas cuando aclaren la decisión. Un mapa completo no demuestra un mecanismo real; una escena plausible no demuestra recepción. Conserva hipótesis y límites al registrar la decisión.
+
+Fundamentos: [CE-J01–CE-J05](../../../../research/piece-08/consolidated/creative/juicio-evidencia.md), [EN07](../../../../research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella) y [orientación común](../../../shared/orientation.md). El [cierre P03](../../../../research/piece-03/06-p03-operational-closure.md) conserva el valor y las limitaciones de su piloto textual: esa comparación no demostró superioridad arquitectónica, usabilidad ni viabilidad. El conocimiento presente amplía posibilidades de concepción; su eficacia creativa sigue siendo una cuestión distinta de la cobertura documental.

@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-02",
+  "recorded_at_utc": "2026-12-02T16:09:15.529773+00:00",
+  "status": "PASS",
+  "scope": "Comprobación propia de publicación, lectura y navegación de los mapas de etapa 05. No auditoría intelectual independiente de etapa 06.",
+  "method": {
+    "access": "Navegador con sesión activa de Lucid, después de los fallos documentados del conector.",
+    "editing": "Controles visibles de búsqueda, editor de texto y enlaces del documento; no scripts de Lucid inventados ni acceso a APIs privadas.",
+    "readback": "Seleccionar todo y Copiar en el lienzo. Lectura del texto y de la serialización de documento incluida por Lucid en el portapapeles. Unión de filas Id/Text/ParentId de las colecciones copiadas, por identidad.",
+    "persistence": "Recarga completa de cada documento, nueva copia desde el lienzo y comparación del texto, filas y enlaces.",
+    "baseline_scope": "La primera copia estructurada del mapa general se tomó después de dos sustituciones de texto de estado, cuyos textos anteriores se habían leído en pantalla. El contraste posterior conserva sus 314 identidades y relaciones; las otras dos sustituciones y el nodo añadido quedan identificados abajo. No se afirma una captura estructurada anterior a todas las acciones."
+  },
+  "general_map": {
+    "document_id": "11d7af78-b7c7-47e3-8fd1-05bd0e5cd467",
+    "url": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+    "title_observed": "VALIRIS CREATIVE ENGINE — 01 Concepto creativo | Plan y avance",
+    "original_node_rows": 314,
+    "final_node_rows": 315,
+    "removed_original_node_ids": [],
+    "original_parent_relations_changed": [],
+    "status_text_updates": [
+      {
+        "target": "Estado general, leído y seleccionado en el lienzo",
+        "before": "P01–P07 cerradas operativamente · P08 abierta, etapa 04 culminada",
+        "after": "P01–P07 cerradas operativamente · P08 abierta · etapa 05 consolidada; auditoría 06 pendiente"
+      },
+      {
+        "node_id": "w9LRhr1RX2Z1",
+        "before": "13 · ACTUAL — P08 transversal · etapa 04 culminada; consolidación pendiente",
+        "after": "13 · ACTUAL — P08 transversal · etapa 05 consolidada; auditoría y aprobación de etapa 06 pendientes"
+      },
+      {
+        "node_id": "ElMRqXrZBZCi",
+        "parent_id": "w9LRhr1RX2Z1",
+        "before": "Siguiente: etapa 05 · consolidación integral del patrimonio",
+        "after": "Etapa 05 · patrimonio especializado consolidado\n53 unidades Creative · 42 Realization · 8 enriquecimientos · 30 decisiones\n129 orígenes trazados · Atlas intelectual independiente ↗",
+        "native_serialization_note": "Lucid representa la flecha como {{:arrow_upper_right:}} en la fila de datos y como :arrow_upper_right: en el texto copiado. Esta normalización se tuvo en cuenta al comparar."
+      },
+      {
+        "node_id": "ElMRtTdcTypG",
+        "parent_id": "w9LRhr1RX2Z1",
+        "before": "Continuidad 05 · Documentos 25–31 · Resultado de etapa 04; etapa 05 aún no iniciada",
+        "after": "Continuidad 06 · Documentos 32–39 · Etapa 05 consolidada; auditoría independiente de etapa 06 pendiente"
+      }
+    ],
+    "added_node": {
+      "node_id": "_a3R5.mZ431O",
+      "parent_id": "ElMRqXrZBZCi",
+      "text": "Trazabilidad integral · 129 orígenes y 509 controles de contenido sin K · fuentes, versiones y límites"
+    },
+    "links_verified_in_document_and_after_reload": [
+      {
+        "node_id": "ElMRqXrZBZCi",
+        "url": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit"
+      },
+      {
+        "node_id": "ElMRtTdcTypG",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/research/piece-08/39-stage06-checkpoint.md"
+      },
+      {
+        "node_id": "_a3R5.mZ431O",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/research/piece-08/37-integral-traceability.md"
+      }
+    ],
+    "visible_text_changes_exactly_match_intended_changes": true,
+    "text_equal_after_reload": true,
+    "node_rows_equal_after_reload": true,
+    "links_persisted_after_reload": true,
+    "historical_branches_preserved": true,
+    "layout_observed": "Rama de P08 examinada al 50 %. Estado, consolidación, tres hijos, trazabilidad y continuidad diferenciados; sin colisión observada en esa rama. Se conserva el resto del árbol histórico y el ajuste automático de su distribución."
+  },
+  "independent_atlas": {
+    "document_id": "97430b24-8e7d-4e7e-aaa9-19e90c9e32b2",
+    "url": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+    "title_observed": "VALIRIS · P08 — Atlas del patrimonio intelectual · Etapa 05",
+    "remote_node_rows_read": 151,
+    "remote_copied_items": 301,
+    "creative_unit_ids": 53,
+    "realization_unit_ids": 42,
+    "enrichment_ids": 8,
+    "expected_unit_id_sets": {
+      "CE-F": "01–38",
+      "CE-J": "01–05",
+      "CE-A": "01–10",
+      "RE-M": "01–07",
+      "RE-T": "01–06",
+      "RE-O": "01–08",
+      "RE-C": "01–09",
+      "RE-A": "01–05",
+      "RE-E": "01–07"
+    },
+    "missing_expected_unit_ids": [],
+    "extra_unit_ids": [],
+    "missing_parent_ids": [],
+    "all_151_node_rows_unchanged_while_adding_links": true,
+    "all_text_unchanged_while_adding_links": true,
+    "all_151_node_rows_unchanged_after_reload": true,
+    "all_text_unchanged_after_reload": true,
+    "links_persisted_after_reload": true,
+    "links_added": [
+      {
+        "label": "Mapa general de investigación",
+        "url": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit"
+      },
+      {
+        "label": "Corpus y matrices canónicas",
+        "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/research/piece-08"
+      }
+    ],
+    "visual_observation": "Se examinó la vista global del atlas y su rama de continuidad, además de la exportación PNG ya examinada en el intento anterior. Cinco ramas principales, 53 CE, 42 RE y ocho enriquecimientos; el contenido completo del mapa se recuperó por copia del documento.",
+    "full_node_properties_or_final_revision_number_claimed": false
+  },
+  "functional_navigation": [
+    {
+      "from": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+      "to": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+      "action": "Abrir el enlace de la figura con Alt+Shift+clic",
+      "result": "Pestaña del atlas abierta; título y documento correctos verificados."
+    },
+    {
+      "from": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+      "to": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+      "action": "Abrir el enlace de la figura con Alt+Shift+clic después de recargar el atlas",
+      "result": "Pestaña del mapa general abierta; título y documento correctos verificados."
+    }
+  ],
+  "github_link_scope": "Los tres destinos GitHub se comprobaron en los enlaces persistidos de los documentos. Esta comprobación de navegador no afirma haber navegado por esos tres enlaces; los documentos canónicos se verifican separadamente por el conector de GitHub.",
+  "resolution": {
+    "connector_errors_preserved_as_history": true,
+    "outstanding_lucid_blockers": [],
+    "additional_user_approval_required": false,
+    "user_takeover_required": false,
+    "sharing_or_access_changes": false,
+    "stage05_map_delivery_complete": true,
+    "stage06_audit_started": false,
+    "p08_closed": false
+  },
+  "limits": [
+    "La comprobación de nodos, texto, relaciones y enlaces no certifica por sí sola la suficiencia intelectual del patrimonio.",
+    "No se afirma una nueva exportación PNG guardada ni una revisión visual de todas las escalas posibles.",
+    "El mapa general conserva antecedentes históricos que no describen decisiones nuevas de etapa 05.",
+    "La recuperación por navegador sustituye el pendiente práctico de lectura y edición; no convierte en exitosas las llamadas anteriores del conector."
+  ]
+}

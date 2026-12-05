@@ -1,0 +1,141 @@
+{
+  "kind": "executed-local-user-journeys",
+  "startedAt": "2026-12-05T13:49:40.150Z",
+  "runId": "run-2026-12-05T13-49-40-149Z",
+  "sourceHashes": {
+    "index.html": "a30e7905c598bb8647e30a631e8f9eb141c96db67af4993d3a6ec12c5aab44dc",
+    "styles.css": "5dc56b46c2d6c15382cc0af930ebed493574ba654bfbfad4bd5fe7b0d82e1f63",
+    "app.js": "f9015d1f1208aa4d088dd34955f18522cb1dba42a8406f81023087ee108c5b08",
+    "verify.cjs": "6d79d9dfb4396861839a5d538067348ae7de14d3b6b55335d6a4bf68c41a6942"
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "browserExecutable": "/tmp/chromium",
+    "browser": "158.0.8127.0"
+  },
+  "checks": [
+    {
+      "name": "Initial unresolved duration remains residual",
+      "passed": true
+    },
+    {
+      "name": "Blank is rejected as a duration and never coerced to zero",
+      "passed": true
+    },
+    {
+      "name": "Completing one hole changes the trial while retaining the reference",
+      "passed": true
+    },
+    {
+      "name": "Undo and redo recover one applied editing intention",
+      "passed": true
+    },
+    {
+      "name": "Reordering preserves selected identity and its note",
+      "passed": true
+    },
+    {
+      "name": "An uncommitted form survives selection change and reload without pretending adoption",
+      "passed": true
+    },
+    {
+      "name": "Constraint, derived explanation and undo remain in the same revision",
+      "passed": true
+    },
+    {
+      "name": "Download contains a recoverable workspace with separate reference",
+      "passed": true
+    },
+    {
+      "name": "Import preview is modal; keyboard avoids background controls and cancelling preserves current work",
+      "passed": true
+    },
+    {
+      "name": "Import keeps a readable previous workspace and recovery restores it",
+      "passed": true
+    },
+    {
+      "name": "Semantically invalid imported identifiers are rejected without overwriting work",
+      "passed": true
+    },
+    {
+      "name": "Imported text is displayed as text, with no HTML execution",
+      "passed": true
+    },
+    {
+      "name": "Unsupported stored schema is preserved byte for byte and not replaced by defaults",
+      "passed": true
+    },
+    {
+      "name": "Deliberate replacement retains an exact downloadable copy of unrecognized data",
+      "passed": true
+    },
+    {
+      "name": "Storage failure preserves the in-memory work and a real downloadable recovery",
+      "passed": true
+    },
+    {
+      "name": "Concurrent tab detection stops overwrite; adopting the external copy preserves the local pending form",
+      "passed": true
+    },
+    {
+      "name": "No global overflow at 761 CSS pixels",
+      "passed": true,
+      "client": 761,
+      "scroll": 761
+    },
+    {
+      "name": "No global overflow at 760 CSS pixels",
+      "passed": true,
+      "client": 760,
+      "scroll": 760
+    },
+    {
+      "name": "No global overflow at 759 CSS pixels",
+      "passed": true,
+      "client": 759,
+      "scroll": 759
+    },
+    {
+      "name": "No global overflow at 440 CSS pixels",
+      "passed": true,
+      "client": 440,
+      "scroll": 440
+    },
+    {
+      "name": "No global overflow at 320 CSS pixels",
+      "passed": true,
+      "client": 320,
+      "scroll": 320
+    },
+    {
+      "name": "Material feedback: equal durations share a scale; correspondence shows small fragments and changes despite a residual total",
+      "passed": true,
+      "reference": 20.944442749023438,
+      "trial": 20.944442749023438,
+      "table": "05\nUn minuto para mirar otra vez\n\t\n1 min\nPosición 5\n\t\n9 min\nPosición 5\n+8 min",
+      "total": "36 min + ?"
+    },
+    {
+      "name": "Keyboard selection and reordering operate the same fragment at narrow width",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion removes the decorative background transition",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "cleanup": {
+    "browser": "closed",
+    "server": "closed"
+  },
+  "passed": true,
+  "finishedAt": "2026-12-05T13:49:42.884Z",
+  "limitations": [
+    "Chromium headless only; no physical device or other browser engine.",
+    "DOM/keyboard and geometry observation; no human reception or real screen reader.",
+    "Local example: no account, collaborative authority or remote server persistence.",
+    "No comparative causal evaluation of VALIRIS."
+  ]
+}

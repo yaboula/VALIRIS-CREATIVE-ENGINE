@@ -1,0 +1,13 @@
+PASS Both inverse causes, exact thirds, provisional/adopted separation, cancel focus, adopt/undo and incompatible cause
+PASS Keyboard and pointer without dragging share exact candidates; Home/End obey cause; ruler click operates result
+PASS Single gesture owner under mixed mouse/CDP touch; foreign cancellation ignored; owner cancellation restores prior preview; real Escape plus release does not create a ruler command
+PASS Reload restores adopted relation and preferences while pending preview/history/playback are session-only
+PASS Playback, same-instant position/velocity retargeting, latest objective, pause freeze, eight-second wrap and keyboard seeking; geometry invariant
+PASS Reduced mode preserves objectives, steps and exact seeking; scoped axe rules on reduced desktop
+PASS Future schema and corrupt JSON are preserved; explicit replacement restores focus; denied writes retain adoption in memory
+PASS Other-tab change prevents silent overwrite; local work continues; deliberate replacement is effective
+PASS Initial and dynamically changed system motion preference pauses continuous movement without an explicit override
+PASS Touch preview/adopt/undo; five widths; timeline focus separation; scoped mobile axe and increased text spacing
+PASS First geometry stable in fresh/restored/narrow loads and a separately identified 250ms module-delay diagnostic
+PASS No uncaught page errors across tested contexts
+RESULT passed /workspace/scratch/241672c755b4/valiris/realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05

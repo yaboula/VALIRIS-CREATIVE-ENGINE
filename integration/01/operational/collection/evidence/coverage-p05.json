@@ -1,0 +1,422 @@
+{
+  "specialization": "P05",
+  "read_sources": [
+    "research/piece-05/02-research-deliberation-and-design.md",
+    "research/piece-05/06-p05-operational-closure.md",
+    "research/piece-08/consolidated/creative/accion-continuidad.md",
+    "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+    "research/piece-08/consolidated/creative/creacion-compartida.md",
+    "research/piece-08/consolidated/creative/juicio-evidencia.md",
+    "research/piece-08/35-intellectual-enrichments.md",
+    "research/piece-08/complementary/C001-instrumental-interaction.md",
+    "research/piece-08/complementary/C006-computational-possibilities.md"
+  ],
+  "scope_note": "Fuentes nucleares leídas completas; accesos transversales usan también patrimonio estudiado colectivamente por las otras especializaciones. A/B distingue constitución y recuperación; la ubicación por sí sola no acredita calidad.",
+  "units": [
+    {
+      "id": "CE-F06",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#relacion",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#referente",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#elegir",
+      "contribution": "Separar recorrer, foco, selección y compromiso cuando abre exploración.",
+      "preserved_limits": "El instrumento inmediato puede perder su valor si se obliga a separar.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F07",
+      "layers": "A/B",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f07",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#relacion",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#referente",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#elegir",
+      "contribution": "Concebir cambio de ámbito conservando referente; distinguir selección, filtro y recorte.",
+      "preserved_limits": "Mismo objeto no exige todas las acciones en toda vista.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F08",
+      "layers": "B",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#relacion",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#referente",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#elegir",
+      "contribution": "Reconocer copia, datos editables, referencia viva y colaboración como capacidades distintas.",
+      "preserved_limits": "Revocar acceso no revoca copias; un enlace no garantiza versión ni permisos.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F09",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#tiempo",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#mundo",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#elegir",
+      "contribution": "Concebir restauración real, unidad de intención y lugar perceptible del efecto.",
+      "preserved_limits": "Revertir datos no revierte conocimiento, expectativas ni trabajo posterior ajeno.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F10",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#tiempo",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#mundo",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#elegir",
+      "contribution": "Distinguir reconocimiento de entrada, ejecución, espera y confirmación; causas de ausencia.",
+      "preserved_limits": "Animación no acredita éxito; el tiempo expresivo no falsea duración operativa.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F11",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#modalidades",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+      "contribution": "Preservar la actividad y el referente al cambiar modalidad o combinar entradas.",
+      "preserved_limits": "Llegar a extremos no permite componer trayectoria; controles accesibles no acreditan tarea completa.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F19",
+      "layers": "B",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#modalidades",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+      "contribution": "Reconocer trabajo de comparación que una disposición exterioriza y una enumeración puede perder.",
+      "preserved_limits": "Mismos datos no implican mismo razonamiento; acceso no eficacia demostrada.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F21",
+      "layers": "B",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#modalidades",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+      "contribution": "Conservar la pregunta y el referente al cambiar canal y granularidad.",
+      "preserved_limits": "Una transcripción o lista completa no acredita operación comparativa equivalente.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F23",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#operacion",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#instrumento",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#construir",
+      "contribution": "Mantener definición, alcance y excepciones como material para seguir deliberando.",
+      "preserved_limits": "Persistir no hace inocuo lo compartido; un cambio de fuente puede invalidar excepción.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F24",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#operacion",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#instrumento",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#construir",
+      "contribution": "Concebir relaciones activas con pertenencia, regla y desviación intencional.",
+      "preserved_limits": "Geometría no consentimiento; heredar número, expresión o estructura difiere.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F25",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#operacion",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#instrumento",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#construir",
+      "contribution": "Cambiar fijaciones y libertades para abrir otra trayectoria de actuación.",
+      "preserved_limits": "Más grados de libertad no garantizan control; ruido motor no intención.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F26",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#consecuencia",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#construccion",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#construir",
+      "contribution": "Interrogar causas editables desde una consecuencia deseada y comparar generalidad.",
+      "preserved_limits": "La inversa puede ser ambigua o imposible; una imagen sin procedencia no revela el procedimiento.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F27",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#consecuencia",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#construccion",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#construir",
+      "contribution": "Convertir construcción situada en operación por dependencias y entradas elegidas.",
+      "preserved_limits": "Reconstruir primer caso no acredita generalización; la obra puede valer por singularidad.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F28",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#consecuencia",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#construccion",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#construir",
+      "contribution": "Conservar expresiones residuales y contextos por instancia para seguir con lo calculable.",
+      "preserved_limits": "No poner cero ni tratar hueco como variable aleatoria; cálculo puro no autoriza efectos externos.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F34",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#compartida",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#mundo",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#conotros",
+      "contribution": "Permitir interpretación o demostración situada para reparar referente.",
+      "preserved_limits": "Comprender no apoyar ni autorizar; no imponer confirmaciones infinitas.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F35",
+      "layers": "A/B",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#compartida",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#mundo",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#conotros",
+      "contribution": "Reconocer cuándo un instrumento mediador pasa a organizar decisiones.",
+      "preserved_limits": "Sincronización y claridad no conceden autoridad.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F36",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#compartida",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#mundo",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#conotros",
+      "contribution": "Conservar combinación, versión y alcance de respuestas a propuestas.",
+      "preserved_limits": "Aceptar parte no todo; apoyo no se traslada a recombinación.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-F37",
+      "layers": "B",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f37",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#compartida",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#mundo",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#conotros",
+      "contribution": "Permitir explorar consecuencias condicionadas sin resolver previsión única.",
+      "preserved_limits": "Condición observable, expectativa y compromiso siguen distintos; cálculo no crea mandato.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-A06",
+      "layers": "B",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#generacion",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+      "contribution": "Abrir colaboración sobre ritmo, silencio y retorno que cambian el objeto interactivo.",
+      "preserved_limits": "Tiempo expresivo no altera tiempo operativo; lectura no escucha ni percepción observada.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-A08",
+      "layers": "A/B",
+      "source": "research/piece-08/consolidated/creative/expresion-significado.md#ce-a08",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#modalidades",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+      "contribution": "Conservar valor sensible propio al traducir la actividad entre medios.",
+      "preserved_limits": "Transcripción no timbre; apertura artística no envío incierto.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-J01",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#suficiencia",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#juzgar",
+      "contribution": "Delimitar qué promete la intervención y qué dependencia afecta esa afirmación.",
+      "preserved_limits": "No exigir producto completo a una intervención parcial ni ocultar hueco con adjetivo.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-J02",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#suficiencia",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#juzgar",
+      "contribution": "Comparar la relación que cambia, con una convención o ausencia de interacción si procede.",
+      "preserved_limits": "Sin cuotas ni novedad obligatoria; mismo gesto puede esconder distinta capacidad.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-J03",
+      "layers": "B",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j03",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#suficiencia",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#juzgar",
+      "contribution": "Dar razones de preferencia y acceder a comparación situada según fidelidad y contexto.",
+      "preserved_limits": "La comparación interna no aísla causalidad ni acredita independencia.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-J04",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#suficiencia",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#juzgar",
+      "contribution": "Separar concepción, ejecución, observación y cualidad acreditada.",
+      "preserved_limits": "Aprobación no usabilidad ni viabilidad; latencia propuesta no medida.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "CE-J05",
+      "layers": "A",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#suficiencia",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#juzgar",
+      "contribution": "Reconocer cuándo el mecanismo debe reconsiderarse conservando virtudes y autoridad.",
+      "preserved_limits": "Cerrar alcance parcial no cerrar producto; crítica no eficacia demostrada.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "EN01",
+      "layers": "B",
+      "source": "research/piece-08/35-intellectual-enrichments.md",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#generacion",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#referente",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#juzgar",
+      "contribution": "Acceso al retorno que cambia lectura mientras conserva fuente y permiso.",
+      "preserved_limits": "Continuidad semántica y expresiva no equivalen a identidad documental.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "EN02",
+      "layers": "A",
+      "source": "research/piece-08/35-intellectual-enrichments.md",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#compartida",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#mundo",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#conotros",
+      "contribution": "Relacionar operación editable con objeto y alcance de un acuerdo.",
+      "preserved_limits": "Transformar propuesta no transforma compromiso.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "EN03",
+      "layers": "A/B",
+      "source": "research/piece-08/35-intellectual-enrichments.md",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#consecuencia",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#construccion",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#construir",
+      "contribution": "Reconocer distinta acción posible con regla ausente, incertidumbre y apertura.",
+      "preserved_limits": "No homogeneizar pendiente ni ejecutar efectos con reglas ausentes.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "EN05",
+      "layers": "A/B",
+      "source": "research/piece-08/35-intellectual-enrichments.md",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#consecuencia",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#construccion",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#construir",
+      "contribution": "Proteger la obra singular mientras la construcción amplía instrumentos.",
+      "preserved_limits": "Herramienta propia no práctica común; generalizar puede destruir valor.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "EN06",
+      "layers": "A/B",
+      "source": "research/piece-08/35-intellectual-enrichments.md",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#compartida",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#mundo",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#conotros",
+      "contribution": "Hacer examinable el papel organizador de la representación.",
+      "preserved_limits": "Resultado y explicación no conceden autoridad; no todo exige simulador.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "EN07",
+      "layers": "B",
+      "source": "research/piece-08/35-intellectual-enrichments.md",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#suficiencia",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#juzgar",
+      "contribution": "Aprender de otra alternativa sin sumar controles o sustituir dirección vigente.",
+      "preserved_limits": "Virtud puede no ser separable del conjunto.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "EN08",
+      "layers": "A",
+      "source": "research/piece-08/35-intellectual-enrichments.md",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#modalidades",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+      "contribution": "Distinguir continuidad de acción, razonamiento y expresión.",
+      "preserved_limits": "Completar tarea no acredita misma experiencia artística.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    },
+    {
+      "id": "ATLAS",
+      "layers": "B/D",
+      "source": "research/piece-08/consolidated/creative/atlas-materiales.md",
+      "skill_section": "collection/skills/valiris-conceptos-interaccion/SKILL.md#generacion",
+      "constitution_section": "collection/skills/valiris-conceptos-interaccion/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-conceptos-interaccion/references/questions.md#traducir",
+      "contribution": "Abrir profundización material con procedencia y límite de observación.",
+      "preserved_limits": "Leer análisis histórico no equivale a ver, oír o ejecutar materiales.",
+      "adaptation": "Elaboración constitutiva y accesos propios; unidad canónica íntegra sin modificación."
+    }
+  ],
+  "contracts": [
+    {
+      "id": "R2-P05-ENTRY",
+      "implementation": "collection/skills/valiris-conceptos-interaccion/SKILL.md#relacion",
+      "transformation": "Sustituye P01–P04 confirmadas por objeto y autorización pertinente; admite posibilidad previa a producto."
+    },
+    {
+      "id": "R2-P05-AUTHORITY",
+      "implementation": "collection/skills/valiris-conceptos-interaccion/SKILL.md#suficiencia",
+      "transformation": "Conserva decisiones adoptadas, autorización efectiva y alternativa separada de sustitución."
+    },
+    {
+      "id": "R2-P05-COGENERATIVE",
+      "implementation": "collection/skills/valiris-conceptos-interaccion/SKILL.md#generacion",
+      "transformation": "La forma de actuar puede descubrir valor y mecanismo y transformarlos con otros juicios."
+    },
+    {
+      "id": "R2-P05-MECHANISM_LIMITS",
+      "implementation": "collection/skills/valiris-conceptos-interaccion/SKILL.md#consecuencia",
+      "transformation": "Conserva alcance real de efectos, reversibilidad, cálculo, procedencia e incertidumbre."
+    },
+    {
+      "id": "R2-P05-ALTERNATIVES",
+      "implementation": "collection/skills/valiris-conceptos-interaccion/SKILL.md#suficiencia",
+      "transformation": "Compara diferencias y pérdidas respecto del encargo, incluidas convenciones, sin inmovilizar piezas previas."
+    },
+    {
+      "id": "R2-P05-SCOPE",
+      "implementation": "collection/skills/valiris-conceptos-interaccion/SKILL.md#generacion",
+      "transformation": "Representación y material pueden elaborarse con P06/P07; no funcionan como techo ni obligación."
+    },
+    {
+      "id": "R2-P05-PRECISION",
+      "implementation": "collection/skills/valiris-conceptos-interaccion/SKILL.md#suficiencia",
+      "transformation": "Acciones, respuestas y consecuencias concretas según la afirmación, sin formato ni fidelidad universal."
+    },
+    {
+      "id": "R2-P05-HANDOFF",
+      "implementation": "collection/skills/valiris-conceptos-interaccion/SKILL.md#suficiencia",
+      "transformation": "Cierra intervención parcial sin exigir P06 ni nueva aprobación; distingue concepción y validación."
+    }
+  ]
+}

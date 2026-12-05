@@ -1,0 +1,10 @@
+--- before-E/portable-writing.js
++++ after-E/portable-writing.js
+@@ -48,6 +48,7 @@
+         'Has traído esta versión de ' + fieldLabel + ' a tu ensayo. La escritura anterior sigue en el historial.';
+       status.textContent = message; announce(message);
+       $('#' + field).focus({preventScroll: true});
++      $('#' + field).scrollIntoView({block: 'center', behavior: 'instant'});
+     } else {
+       status.textContent = 'La versión elegida está visible, pero su guardado no se ha confirmado. Conserva la copia original y revisa el aviso de guardado.';
+     }

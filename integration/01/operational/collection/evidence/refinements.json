@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-03",
+  "comparison_commit": "76252b573e9bfaf1bdc7df9cb57b7d5c55080048",
+  "items": [
+    {
+      "id": "RCI-01",
+      "kind": "demonstrated documentary simplification, not executed failure",
+      "change": "Distinguish filtering visibility from the comparison set and calculation domain, including the denominator. Preserve the source.",
+      "verification": "Independent-context internal documentary reread; E08 exercised the revised main text. The constitution update followed E08 and was verified by reread and structure.",
+      "status": "editorially-resolved",
+      "file_identity": [
+        {
+          "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+          "before_sha256": "a68a479c81f00fbc584055a52edd8e1d152b1bc7a60490795e3a433dcd0103d3",
+          "after_sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661"
+        },
+        {
+          "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+          "before_sha256": "058322d74118540b4a5bed3506192b42b417b7ac12f1a7775bb4828f9673d1a4",
+          "after_sha256": "d0919fce9b37722737fa90e905d5945ff80f1b69ac00f8de9b3986dfd44c7a48"
+        }
+      ]
+    },
+    {
+      "id": "RCI-02",
+      "kind": "low interpretation risk with explicit counterweights, not demonstrated mandatory sequence",
+      "change": "Remove temporal precedence in P05/P06 and make gesture, control or form legitimate origins.",
+      "verification": "Internal documentary reread; E08 starts from an existing control.",
+      "status": "editorially-resolved",
+      "file_identity": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "before_sha256": "faddb9084c709f8017155eba638dac7a5cfd61f69b22e154bd89725266f52eff",
+          "after_sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "before_sha256": "de74b44986ea17f16799591b9b3c4fdfc75f2821cda7c38dfa36cf9a40b2b121",
+          "after_sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b"
+        }
+      ]
+    },
+    {
+      "id": "RCI-03",
+      "kind": "low ambiguity of delegated authority, not observed redundant approval",
+      "change": "State authority of the actual assignment, including decisions delegated to the agent.",
+      "verification": "Internal documentary reread; E08 adopts a scoped decision without requesting another approval.",
+      "status": "editorially-resolved",
+      "file_identity": [
+        {
+          "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+          "before_sha256": "2158e4d9506985e031993d60e97b9df9d61e2b9e7ae7a1f297e5d97f81517a2d",
+          "after_sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624"
+        },
+        {
+          "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+          "before_sha256": "a68a479c81f00fbc584055a52edd8e1d152b1bc7a60490795e3a433dcd0103d3",
+          "after_sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661"
+        }
+      ]
+    },
+    {
+      "id": "PACK-01",
+      "kind": "packaging boundary risk found by code inspection",
+      "change": "Require output outside source to avoid incorporating previous exports; preserve nonempty destinations.",
+      "verification": "packaging-boundaries.json plus actual relocated build and verification",
+      "status": "corrected-and-executed",
+      "file_identity": [
+        {
+          "path": "collection/scripts/build.py",
+          "before_sha256": "4fe6bac148518d4c5d18d5b145c0d20b5d86fcdab6ccf7dcb4b3daf2643facbe",
+          "after_sha256": "2f72852eeae249aec3c806dbdf3623e3633be313314847d8af74976d659eb2b5"
+        }
+      ]
+    },
+    {
+      "id": "EVID-01",
+      "kind": "reporting and documentation coverage gap",
+      "change": "Report which exposure, coverage and distribution checks ran; check documentation links in addition to operative references.",
+      "verification": "final structural and portable verification reports",
+      "status": "implemented-and-executed",
+      "file_identity": [
+        {
+          "path": "collection/scripts/validate.py",
+          "before_sha256": "5a99b660679fb246d3bd155dba00ce068c2d950fe1c4c214f1b99ed9c11bafce",
+          "after_sha256": "df007d42b4561d8ff94a228b27a05730eff07f918f9dcbeb91411181a313d76a"
+        }
+      ]
+    }
+  ],
+  "original_review": "collection/evidence/internal-critical-review.md",
+  "review_resolution": "collection/evidence/internal-critical-review-resolution.md",
+  "source_documents_changed": false,
+  "canonical_units_added_or_removed": false,
+  "experimental_improvement_claimed": false
+}

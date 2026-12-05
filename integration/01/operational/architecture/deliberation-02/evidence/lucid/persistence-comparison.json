@@ -1,0 +1,64 @@
+{
+  "documentId": "55e656ab-72ff-4467-8c53-255fa59fc076",
+  "observedRevision": 98,
+  "checkedAtUtc": "2026-12-03T07:58:31.147417+00:00",
+  "scope": "Complete latest saved per-page readbacks compared for ids, plain text, shape geometry, edge endpoints and URL destinations. Pages 1, 2 and 4 were read after creation; page 3 was read again after its only subsequent content edit. No click navigation or typography certification.",
+  "pages": [
+    {
+      "pageId": "componentes",
+      "title": "01 / Una colección, distintos modos de atención",
+      "expectedShapes": 16,
+      "actualShapes": 16,
+      "expectedLines": 4,
+      "actualLines": 4,
+      "linksVerified": 4,
+      "totalChunks": 1,
+      "chunksRead": 1,
+      "snapshotFingerprint": "05b535fe8c4ee61cfbfc51a92cb68764b8fbfc2a01f7bd859e017e1437165eeb",
+      "mismatches": []
+    },
+    {
+      "pageId": "desarrollo",
+      "title": "02 / Otro juicio transforma la misma posibilidad",
+      "expectedShapes": 16,
+      "actualShapes": 16,
+      "expectedLines": 4,
+      "actualLines": 4,
+      "linksVerified": 4,
+      "totalChunks": 1,
+      "chunksRead": 1,
+      "snapshotFingerprint": "f6c3515fe6721246c195da64ced08822bcc5f173b4fab00c9e256e57abc99b5f",
+      "mismatches": []
+    },
+    {
+      "pageId": "autoridad",
+      "title": "03 / Continuidad, autoridad y suficiencia",
+      "expectedShapes": 15,
+      "actualShapes": 15,
+      "expectedLines": 4,
+      "actualLines": 4,
+      "linksVerified": 4,
+      "totalChunks": 1,
+      "chunksRead": 1,
+      "snapshotFingerprint": "92a9001d53ffba5d4078420b22e1effbd20df44ceec762e88b3db68993990c70",
+      "mismatches": []
+    },
+    {
+      "pageId": "evolucion",
+      "title": "04 / Lo que cambia y lo que debe ponerse a prueba",
+      "expectedShapes": 16,
+      "actualShapes": 16,
+      "expectedLines": 0,
+      "actualLines": 0,
+      "linksVerified": 4,
+      "totalChunks": 1,
+      "chunksRead": 1,
+      "snapshotFingerprint": "d06df1b278489a40aa2d0186548bb41394ec9a3bad3ed436e151e33cfa4968fb",
+      "mismatches": []
+    }
+  ],
+  "totalShapes": 63,
+  "totalLines": 12,
+  "totalLinks": 16,
+  "mismatchCount": 0
+}

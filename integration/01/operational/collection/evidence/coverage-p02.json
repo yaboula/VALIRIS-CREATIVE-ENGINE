@@ -1,0 +1,631 @@
+{
+  "specialization": "P02",
+  "read_sources": [
+    "research/piece-01/01-conceptual-foundations.md",
+    "research/piece-01/06-design-candidate.md",
+    "research/piece-01/11-p01-operational-closure.md",
+    "research/piece-01/03-vce-01-result.md",
+    "research/piece-01/05-vce-02-result.md",
+    "research/piece-01/10-p01-02-result.md",
+    "research/piece-02/01-scope-and-contract.md",
+    "research/piece-02/02-research-deliberation-and-design.md",
+    "research/piece-02/05-p02-01-result.md",
+    "research/piece-02/06-p02-operational-closure.md",
+    "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+    "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+    "architecture/deliberation-02/08-source-correspondence-delta.md",
+    "architecture/deliberation-02/evidence/contracts-adaptation.json",
+    "architecture/collection/07-integral-correspondence.md",
+    "research/piece-08/consolidated/creative/realidades-relaciones.md",
+    "research/piece-08/consolidated/creative/accion-continuidad.md",
+    "research/piece-08/consolidated/creative/transformacion-funcional.md",
+    "research/piece-08/consolidated/creative/tiempo-memoria.md",
+    "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+    "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+    "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+    "research/piece-08/consolidated/creative/creacion-compartida.md",
+    "research/piece-08/consolidated/creative/juicio-evidencia.md",
+    "research/piece-08/consolidated/creative/observacion-transformacion.md",
+    "research/piece-08/consolidated/creative/expresion-significado.md",
+    "research/piece-08/consolidated/creative/juicio-referencias.md",
+    "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+    "research/piece-08/consolidated/creative/atlas-materiales.md",
+    "research/piece-08/35-intellectual-enrichments.md",
+    "research/piece-08/complementary/C006-computational-possibilities.md",
+    "research/piece-08/analyses/S030-live-programming-holes.md"
+  ],
+  "units": [
+    {
+      "id": "CE-F01",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#identidad",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-realidades",
+      "contribution": "Concebir identidad desde la continuidad que necesita la actividad, conservando identidades dudosas cuando fusionar falsearía el objeto.",
+      "preserved_limits": "Nombre y apariencia no prueban identidad; no convertir todos los sustantivos en entidades ni imponer esquema técnico.",
+      "adaptation": "Puede concebir realidades antes de tener catálogo funcional o concepto cerrado."
+    },
+    {
+      "id": "CE-F02",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f02",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#identidad",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-realidades",
+      "contribution": "Dar vida propia a custodia, revisión, permiso u otra relación con historia, autoridad y transformación.",
+      "preserved_limits": "Muchos a muchos no prescribe pantallas; no toda metainformación es central.",
+      "adaptation": "Una relación puede originar una capacidad y la idea del producto."
+    },
+    {
+      "id": "CE-F03",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#identidad",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-realidades",
+      "contribution": "Explicar aportes, transformación y resultado con abstracción suficiente para reconocer el mecanismo.",
+      "preserved_limits": "Una etiqueta IA no explica; mapa completo no acredita valor y descomposición no agota experiencia artística.",
+      "adaptation": "Conserva claridad causal con desarrollo conjunto y sin especificación exhaustiva obligatoria."
+    },
+    {
+      "id": "CE-F04",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f04",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#identidad",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-realidades",
+      "contribution": "Concebir convergencia de actores y procesos distinguiendo necesidad, oferta, contribución, observación y compromiso.",
+      "preserved_limits": "Sincronizar no produce acuerdo; observación tardía no describe necesariamente presente.",
+      "adaptation": "La profundidad social forma parte del mecanismo desde su origen."
+    },
+    {
+      "id": "CE-F05",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f05",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#identidad",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-realidades",
+      "contribution": "Localizar causa de repetición, espera o carga antes de añadir automatización o quitar controles.",
+      "preserved_limits": "Reducción puede desplazar trabajo o borrar dominio y aprendizaje; valor por defecto no es consentimiento.",
+      "adaptation": "Permite densidad, quietud o no intervención cuando sostienen el valor."
+    },
+    {
+      "id": "CE-F06",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#efecto",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-efecto",
+      "contribution": "Distinguir selección, foco, preparación y compromiso con actor, alcance y ciclo de vida.",
+      "preserved_limits": "Resaltado no equivale a decisión; confirmar todo puede destruir inmediatez musical.",
+      "adaptation": "La semántica de la acción puede desarrollarse junto al mecanismo."
+    },
+    {
+      "id": "CE-F07",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f07",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#efecto",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-efecto",
+      "contribution": "Concebir efectos diferentes de navegar, disponer trabajo y transformar información.",
+      "preserved_limits": "Filtrar, recortar y cambiar vista pueden tener consecuencias distintas aunque se parezcan.",
+      "adaptation": "La distinción deja de ser detalle posterior de interacción porque cambia la capacidad."
+    },
+    {
+      "id": "CE-F08",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#efecto",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-efecto",
+      "contribution": "Concebir productor, consumidor y soporte de un estado para preservar la continuidad pertinente.",
+      "preserved_limits": "Copia, referencia y colaboración no conservan lo mismo; enlace no asegura versión o permiso; exportar puede perder editabilidad.",
+      "adaptation": "La continuidad puede ser mecanismo central y precisa contexto semántico."
+    },
+    {
+      "id": "CE-F09",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#efecto",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-efecto",
+      "contribution": "Definir recuperación por intención significativa y alcance localizable, considerando acciones posteriores.",
+      "preserved_limits": "Restaurar datos no elimina mensaje leído ni obligación; no imponer confirmación universal.",
+      "adaptation": "Distingue reversibilidad técnica y consecuencias humanas dentro de la concepción."
+    },
+    {
+      "id": "CE-F10",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#efecto",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-efecto",
+      "contribution": "Distinguir causas de ausencia y transición para ofrecer continuaciones alcanzables.",
+      "preserved_limits": "Recepción de entrada no acredita éxito; no inventar offline, borradores o reintentos sin mecanismo.",
+      "adaptation": "Precisa estados cuando hacen inteligible la capacidad sin especificación exhaustiva."
+    },
+    {
+      "id": "CE-F11",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#efecto",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-efecto",
+      "contribution": "Concebir continuidad de actividad entre modalidades, atendiendo a trayectorias y operaciones intelectuales.",
+      "preserved_limits": "Todos los controles o mismos extremos no equivalen a mismo valor ni experiencia sensible.",
+      "adaptation": "Puede requerir otra capacidad al cambiar de medio, no sólo adaptación de interfaz."
+    },
+    {
+      "id": "CE-F12",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f12",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#alternativas",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-transformacion",
+      "contribution": "Cambiar acoplamiento que produce pérdida, por ejemplo ensayo frente a estado comprometido con integración explícita.",
+      "preserved_limits": "No desaparecen conflictos de intereses ni trabajo de integración por separar ámbitos.",
+      "adaptation": "La transformación puede engendrar la idea en vez de recibir propósito cerrado."
+    },
+    {
+      "id": "CE-F13",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f13",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#alternativas",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-transformacion",
+      "contribution": "Distribuir estabilidad y variación entre partes, momentos o condiciones y recomponer el beneficio.",
+      "preserved_limits": "Referencia variable no mantiene estabilidad; la separación puede destruir inmediatez de un instrumento.",
+      "adaptation": "Relación disponible para inventar, sin procedimiento obligatorio."
+    },
+    {
+      "id": "CE-F14",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f14",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#alternativas",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-transformacion",
+      "contribution": "Reutilizar propiedades presentes como historia, orden, posición o relación para nuevas funciones.",
+      "preserved_limits": "Custodia no certifica condición; silencio no disponibilidad; mantener datos requiere trabajo.",
+      "adaptation": "La nueva función conserva semántica y autoridad en vez de tratarlas como recursos gratuitos."
+    },
+    {
+      "id": "CE-F15",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f15",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#alternativas",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-transformacion",
+      "contribution": "Explorar familias y detectar umbrales donde cambian supuestos y mecanismo.",
+      "preserved_limits": "Clave de longitud cero no aporta información; extremos no son ideales; propósito y autoridad no son números.",
+      "adaptation": "Las fronteras sirven para juzgar plausibilidad y concebir otra lógica."
+    },
+    {
+      "id": "CE-F16",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f16",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#alternativas",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-transformacion",
+      "contribution": "Sustituir entidad que porta coste mediante fuentes y receta reconstruible cuando corresponde.",
+      "preserved_limits": "Conservar versiones, parámetros y aleatoriedad; coste desplazado y acontecimiento irrepetible permanecen.",
+      "adaptation": "Distingue reconstrucción de resultado, persistencia de operación y generalización."
+    },
+    {
+      "id": "CE-F17",
+      "source": "research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f17",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+      "contribution": "Concebir oportunidades según condiciones reales y efectos que abren o cierran otras.",
+      "preserved_limits": "Posible, ofrecido y elegido son diferentes; secuencia fija, pausa y final pueden convenir.",
+      "adaptation": "Admite organización de posibilidades sin imponer recorrido universal."
+    },
+    {
+      "id": "CE-F18",
+      "source": "research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+      "contribution": "Concebir memoria que cambia capacidad o interpretación al volver.",
+      "preserved_limits": "No rachas como sustituto, no inferir emociones ni cambiar permisos por revisar interpretación.",
+      "adaptation": "El retorno puede constituir valor y mecanismo desde cualquier origen."
+    },
+    {
+      "id": "CE-F19",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+      "contribution": "Externalizar búsqueda, memoria o inferencia para producir capacidad cognitiva nueva.",
+      "preserved_limits": "Almacenar datos no la produce; interacción no es necesaria ni número fijo de opciones justificado.",
+      "adaptation": "Representación y función se inventan conjuntamente."
+    },
+    {
+      "id": "CE-F20",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+      "contribution": "Elegir topología por relaciones reales y actividad que debe permitir pensar.",
+      "preserved_limits": "Árbol puede falsear pertenencia única; proximidad no semejanza y conexión no causalidad.",
+      "adaptation": "La representación puede descubrir o invalidar una capacidad."
+    },
+    {
+      "id": "CE-F21",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+      "contribution": "Separar perspectiva, granularidad, modalidad e interpretación semántica al transformar representación.",
+      "preserved_limits": "Más detalle no corrige agregado engañoso; cambiar referente impide comparar como misma vista.",
+      "adaptation": "La continuidad funcional se concibe junto al acceso representacional."
+    },
+    {
+      "id": "CE-F22",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#continuidad",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-continuidad",
+      "contribution": "Examinar relaciones y promesas introducidas por una metáfora.",
+      "preserved_limits": "No obligar metáfora ni literalidad, no fingir reciprocidad o agencia; conservar efectos claros.",
+      "adaptation": "La metáfora puede generar capacidad o revelar una promesa no sostenida."
+    },
+    {
+      "id": "CE-F23",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#operaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#construcciones",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-construccion",
+      "contribution": "Conservar operación con definición, ámbito, excepciones y resultado para reconsiderarla.",
+      "preserved_limits": "Ámbito instantáneo y regla de pertenencia difieren; nuevos miembros no implican aplicación automática; persistencia no reversión.",
+      "adaptation": "Ofrece operaciones como realidades del producto, no sólo comandos efímeros."
+    },
+    {
+      "id": "CE-F24",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#operaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#construcciones",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-construccion",
+      "contribution": "Mantener dependencias activas con regla común y excepción local, distinguiendo valor, expresión y estructura heredados.",
+      "preserved_limits": "Propagación no uniforme por defecto; coherencia geométrica no aprobación humana.",
+      "adaptation": "La manipulación puede concebir la función y preservar diferencias expresivas."
+    },
+    {
+      "id": "CE-F25",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#operaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#construcciones",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-construccion",
+      "contribution": "Elegir invariantes y libertades para explorar familias o trayectorias con dominio.",
+      "preserved_limits": "Más libertad no siempre mejor; entrada exacta legítima; preview no cálculo demostrado.",
+      "adaptation": "El valor de una trayectoria puede cambiar la prestación concebida."
+    },
+    {
+      "id": "CE-F26",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#operaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#construcciones",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-construccion",
+      "contribution": "Usar efecto visible para proponer cambios alternativos en causas con procedencia y restricciones.",
+      "preserved_limits": "Inversa no única; mismo resultado puede tener futuro distinto; imagen arbitraria no revela programa verdadero.",
+      "adaptation": "Se conserva pluralidad causal y desarrollo conjunto con representación e interacción."
+    },
+    {
+      "id": "CE-F27",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#operaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#construcciones",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-construccion",
+      "contribution": "Generalizar construcción eligiendo fronteras, entradas, dependencias e invariantes.",
+      "preserved_limits": "Preset o receta repetida no es generalización; primer caso oculta constantes accidentales; adopción colectiva separada.",
+      "adaptation": "La creación puede ampliar instrumento sin perder valor singular."
+    },
+    {
+      "id": "CE-F28",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#operaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#construcciones",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-construccion",
+      "contribution": "Conservar expresión residual y contexto dinámico de cada instancia para calcular alrededor de partes ausentes.",
+      "preserved_limits": "Hueco nombrado puede perder operaciones y ramas; no inventar cero o distribución; evaluación pura no autoriza efectos externos.",
+      "adaptation": "Se incorpora semántica precisa de S030, no sólo la abstracción de trabajo incompleto."
+    },
+    {
+      "id": "CE-F29",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f29",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#conocimiento",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#incertidumbre",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-conocimiento",
+      "contribution": "Distinguir evidencia, afirmación, interpretación y posición con procedencia.",
+      "preserved_limits": "Compartir no apoyar, leer no comprender, mayoría no verdad.",
+      "adaptation": "Las capacidades epistémicas tienen objeto propio, no se reducen a un contador o aprobación."
+    },
+    {
+      "id": "CE-F30",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f30",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#conocimiento",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#incertidumbre",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-conocimiento",
+      "contribution": "Recomponer conocimiento parcial conservando dependencias y compatibilidad de contextos.",
+      "preserved_limits": "Nueva evidencia puede afectar inferencia sin revocar permisos ni compromisos; aportes no independientes por defecto.",
+      "adaptation": "La revisión del conocimiento se concibe separada de autoridad humana."
+    },
+    {
+      "id": "CE-F31",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f31",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#conocimiento",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#incertidumbre",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-conocimiento",
+      "contribution": "Hacer editables supuestos y cuestionable estructura de argumentos o modelos.",
+      "preserved_limits": "Deslizadores pueden fingir apertura; valores no estimaciones; explicación estática puede bastar.",
+      "adaptation": "La función puede ser discutir la decisión, no sólo calcular resultado."
+    },
+    {
+      "id": "CE-F32",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f32",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#conocimiento",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#incertidumbre",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-conocimiento",
+      "contribution": "Conservar dependencias conjuntas mediante contraejemplo con marginales iguales y distinta frecuencia de B>A.",
+      "preserved_limits": "No independencia sin fundamento; escenarios cualitativos no dan probabilidades; condicionar no intervenir.",
+      "adaptation": "La precisión matemática se incorpora como capacidad de juicio, no metodología universal."
+    },
+    {
+      "id": "CE-F33",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#conocimiento",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#incertidumbre",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-conocimiento",
+      "contribution": "Comparar acciones entre modelos justificados y localizar sensibilidad de la decisión.",
+      "preserved_limits": "Robustez sólo en mundos examinados; desacuerdo de valores no se elimina con mejores datos; más modelos no más evidencia.",
+      "adaptation": "La exploración sigue siendo hipótesis funcional sin prometer causalidad."
+    },
+    {
+      "id": "CE-F34",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#agencia",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#compartida",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-agencia",
+      "contribution": "Construir y reparar referencia común sobre objeto, fragmento, versión o relación.",
+      "preserved_limits": "Comprender no aceptar; asincronía exige alcance y versión; no confirmaciones vacías.",
+      "adaptation": "La reparación de comprensión se considera capacidad productiva propia."
+    },
+    {
+      "id": "CE-F35",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#agencia",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#compartida",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-agencia",
+      "contribution": "Mediar entre prácticas con perspectivas diferentes y papeles explícitos del producto.",
+      "preserved_limits": "Comprender, recomendar y organizar requieren autoridad distinta; sincronización no reparte trabajo.",
+      "adaptation": "Permite coordinación sin uniformidad ni solución forzada del desacuerdo."
+    },
+    {
+      "id": "CE-F36",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#agencia",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#compartida",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-agencia",
+      "contribution": "Concebir propuestas como conjuntos interdependientes con versiones y alcance de aceptaciones.",
+      "preserved_limits": "Aceptar parte no aceptar paquete; recombinación nueva; terceros no autorizados por quien propone.",
+      "adaptation": "La negociación produce material editable sin confundir ensayo con compromiso."
+    },
+    {
+      "id": "CE-F37",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f37",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#agencia",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#compartida",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-agencia",
+      "contribution": "Concebir compromisos condicionales con observación, momento, capacidad y tratamiento del desacuerdo.",
+      "preserved_limits": "Predicción no consentimiento; condición cumplida no borra otras obligaciones ni crea recursos.",
+      "adaptation": "Permite acción conjunta con creencias distintas conservando autoridad."
+    },
+    {
+      "id": "CE-F38",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#agencia",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#compartida",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-agencia",
+      "contribution": "Concebir apropiación y evolución de prácticas sobre una base útil con mantenimiento y derecho a no participar.",
+      "preserved_limits": "Invención, ensayo y adopción distintos; no trabajo gratuito ni producto inacabado delegado a comunidad.",
+      "adaptation": "La evolución compartida se conserva distinta de crear una operación reutilizable."
+    },
+    {
+      "id": "CE-J01",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-juicio",
+      "contribution": "Localizar radio y clase de incertidumbre para investigar lo que puede cambiar la decisión.",
+      "preserved_limits": "Propósito no se resuelve sólo con datos; aprobación no acredita hipótesis técnica.",
+      "adaptation": "Precisión y contexto se ajustan a la afirmación presente."
+    },
+    {
+      "id": "CE-J02",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-juicio",
+      "contribution": "Comparar alternativas por diferencias de regla, relación o autoridad y recomendar con razones.",
+      "preserved_limits": "No cuota ni innovación en toda función; solución local no acredita cobertura global.",
+      "adaptation": "Conserva cadena de valor para alcance global y legitima contribución parcial."
+    },
+    {
+      "id": "CE-J03",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j03",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-juicio",
+      "contribution": "Usar casos y comparaciones para inspeccionar lógica con condiciones pertinentes.",
+      "preserved_limits": "Cambios simultáneos impiden aislar causa; ejemplo no acredita frecuencia, recepción o impacto.",
+      "adaptation": "Concreción útil sin presentar ejercicio como validación empírica."
+    },
+    {
+      "id": "CE-J04",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-juicio",
+      "contribution": "Hacer corresponder concepción, cálculo, ejecución y observación con lo que permiten afirmar.",
+      "preserved_limits": "Investigaciones ajenas no son prestaciones disponibles; aprobar o cambiar foco no valida.",
+      "adaptation": "Las hipótesis conservan estatuto a través de colaboración dinámica."
+    },
+    {
+      "id": "CE-J05",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-juicio",
+      "contribution": "Corregir causa preservando virtudes, participación y relaciones que dan valor.",
+      "preserved_limits": "No universalizar arreglo local ni cambiar criterios para justificar la versión.",
+      "adaptation": "La crítica puede transformar mecanismo con profundidad sin simplificar por defecto."
+    },
+    {
+      "id": "CE-A02",
+      "source": "research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Permitir que excepción y ensayo material cambien intención y regla funcional.",
+      "preserved_limits": "Prueba propuesta no observada; desviación puede ser virtud, no defecto que generalizar.",
+      "adaptation": "El arte puede transformar la función desde su origen, sin justificación instrumental obligatoria."
+    },
+    {
+      "id": "CE-A07",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Distinguir coherencia de las reglas y carácter de sus realizaciones al concebir encuentros.",
+      "preserved_limits": "Cumplir condiciones no acredita interés; obra fijada puede ser preferible.",
+      "adaptation": "Mantiene juicio funcional y artístico diferenciados en concepción conjunta."
+    },
+    {
+      "id": "CE-A08",
+      "source": "research/piece-08/consolidated/creative/expresion-significado.md#ce-a08",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Conservar apertura de sentido y claridad de efectos al traducir actividad entre medios.",
+      "preserved_limits": "Texto no reproduce todo sonido; ambigüedad poética no oculta envío ni publicación.",
+      "adaptation": "La traducción puede abrir otra capacidad sin prometer equivalencia sensible."
+    },
+    {
+      "id": "EN01",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Concebir continuidad referencial y transformación del encuentro como relaciones que se afectan.",
+      "preserved_limits": "Identidad/versionado no deciden significado; nueva interpretación no cambia permisos.",
+      "adaptation": "El retorno puede originar mecanismo y valor conjuntamente."
+    },
+    {
+      "id": "EN02",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#agencia",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Concebir propuesta manipulable que conserva dependencias y diferencia ensayo de versión comprometida.",
+      "preserved_limits": "Compatibilidad calculada no obtiene aceptación humana.",
+      "adaptation": "Integra computación y agencia sin sustituir el juicio de ambas."
+    },
+    {
+      "id": "EN03",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#operaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Dar tratamiento distinto a regla ausente, estimación, interpretación, permiso y apertura artística.",
+      "preserved_limits": "No toda ausencia es error ni toda apertura poesía; evaluación provisional no autoriza efectos.",
+      "adaptation": "Continuar de forma concreta sin simular completitud ni cerrar lo que vale abierto."
+    },
+    {
+      "id": "EN04",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Concebir juntos elegibilidad de encuentros y carácter sensible manteniendo dos juicios.",
+      "preserved_limits": "Selección funcionalmente correcta puede empobrecer obra; no obligación de variación.",
+      "adaptation": "Las relaciones artísticas pueden cambiar las reglas funcionales."
+    },
+    {
+      "id": "EN05",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#operaciones",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Distinguir obra singular, operación generalizada y práctica adoptada, dejando que excepción amplíe instrumento.",
+      "preserved_limits": "Ninguna transición posterior obliga ni legitima instrumentalizar la obra.",
+      "adaptation": "Desarrollo conjunto permite cambiar mecanismo sin perder valor singular."
+    },
+    {
+      "id": "EN06",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#conocimiento",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Hacer discutibles resultados, supuestos, estructura y papel mediador de una representación.",
+      "preserved_limits": "No crea autoridad institucional ni transforma valores en datos; simulador no siempre necesario.",
+      "adaptation": "La función puede mutar de presentar un reparto a sostener deliberación."
+    },
+    {
+      "id": "EN07",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Transferir relación fértil entre alternativas sin acumular mecanismos incompatibles.",
+      "preserved_limits": "Virtud puede depender del conjunto; integración aparente puede perder coherencia.",
+      "adaptation": "La corrección conserva aprendizaje del descarte con criterio propio."
+    },
+    {
+      "id": "EN08",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Concebir traducción entre modalidades por actividad y razonamiento que debe conservar.",
+      "preserved_limits": "Misma tarea no demuestra experiencia sensible igual; efectos operativos deben ser claros.",
+      "adaptation": "La accesibilidad funcional puede requerir otra concepción y otro juicio artístico."
+    },
+    {
+      "id": "ATLAS",
+      "source": "research/piece-08/consolidated/creative/atlas-materiales.md#c007-lewitt",
+      "skill_section": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-soluciones-funcionales/references/constitution.md#cruces",
+      "question_section": "collection/skills/valiris-soluciones-funcionales/references/questions.md#q-cruces",
+      "contribution": "Ofrecer materiales para cuestionar reducción como mejora y distinguir instrucción, manifestación y cualidad sensible al concebir reglas y excepciones.",
+      "preserved_limits": "Lectura textual histórica no es nueva observación; obras distintas de LeWitt no prueban realizaciones de misma regla; imágenes de marca no acreditan mecanismo social y fotogramas no ritmo audiovisual.",
+      "adaptation": "Se incorpora como acceso para juicio que puede transformar la función, sin copiar material ni universalizar ejemplos."
+    }
+  ],
+  "contracts": [
+    {
+      "id": "R2-P02-ENTRY",
+      "implementation": "collection/skills/valiris-soluciones-funcionales/SKILL.md#responsabilidad",
+      "transformation": "Conserva concepción de mecanismos y coherencia; admite oportunidad, transformación o hallazgo provisional además de concepto confirmado."
+    },
+    {
+      "id": "R2-P02-AUTHORITY",
+      "implementation": "collection/skills/valiris-soluciones-funcionales/SKILL.md#contribucion",
+      "transformation": "Conserva decisiones, instrucciones, hechos, restricciones y compromisos; diferencia alternativa e hipótesis y usa libertad ya concedida sin sustituir silenciosamente lo vigente."
+    },
+    {
+      "id": "R2-P02-MECHANISM",
+      "implementation": "collection/skills/valiris-soluciones-funcionales/SKILL.md#realidades",
+      "transformation": "Conserva transformación inteligible mediante actores, realidades, relaciones, información y efectos; permite concebirlos conjuntamente y rechaza etiquetas como sustituto de lógica."
+    },
+    {
+      "id": "R2-P02-COVERAGE",
+      "implementation": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "transformation": "Conserva cobertura desde oportunidad hasta valor para dirección global, incluido descubrimiento y activación; legitima suficiencia local explicitando dependencias pendientes."
+    },
+    {
+      "id": "R2-P02-SCOPE",
+      "implementation": "collection/skills/valiris-soluciones-funcionales/SKILL.md#contribucion",
+      "transformation": "Retira prohibiciones temporales de otros juicios; concibe función con interacción, representación, experiencia y arte sin confundir muestra con producción final."
+    },
+    {
+      "id": "R2-P02-PRECISION",
+      "implementation": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "transformation": "Precisa transformación, reglas, condiciones y límites según la afirmación; mantiene viabilidad como hipótesis si no está comprobada, sin especificación técnica exhaustiva obligatoria."
+    },
+    {
+      "id": "R2-P02-HANDOFF",
+      "implementation": "collection/skills/valiris-soluciones-funcionales/SKILL.md#contribucion",
+      "transformation": "Conserva adopción con alcance y pendientes en contexto común; otras especializaciones pueden concebir antes de confirmación, sin destino secuencial exclusivo P03."
+    },
+    {
+      "id": "R2-P02-EVIDENCE",
+      "implementation": "collection/skills/valiris-soluciones-funcionales/SKILL.md#juicio",
+      "transformation": "Mantiene hipótesis empíricas y distingue ejemplo, cálculo, ejecución, recepción y valor; aprobación y cambio de foco no validan ni garantizan capacidades."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schema": "valiris.stage06.lucid-browser-observations.v1",
+  "performed_by": "Primary integration agent, direct cloud browser UI through cua_repl; actual canvas controls and rendered destinations",
+  "observed_date": "2026-12-02",
+  "timezone": "Europe/Madrid",
+  "finished_at_utc": "2026-12-02T18:30:32.821Z",
+  "publication_at_navigation": "628e246116ed437b4b101376a3d3df0e0fb947bf",
+  "initial_browser_fallback": "Connected local browser plugin had no originating browser context. Cloud browser reused an already authenticated Lucid session; no new login or permission change.",
+  "browser_content_changes": false,
+  "map_reload": [
+    {
+      "document_id": "11d7af78-b7c7-47e3-8fd1-05bd0e5cd467",
+      "editor_title": "VALIRIS CREATIVE ENGINE — 01 Concepto creativo | Plan y avance",
+      "reload_action": "Tab.reload()",
+      "rendered_after_loading": true,
+      "observed_region": "P08, historical stage05 branch, new continuity40–43",
+      "zoom_percent": 50,
+      "observed_later_zoom_percent": 75,
+      "updated_labels_present": true
+    },
+    {
+      "document_id": "97430b24-8e7d-4e7e-aaa9-19e90c9e32b2",
+      "editor_title": "VALIRIS · P08 — Atlas del patrimonio intelectual · Etapa 05",
+      "reload_action": "Tab.reload()",
+      "rendered_after_loading": true,
+      "observed_region": "Continuidad: reciprocal general link, corpus, P08 open, stage06 favorable conditional audit",
+      "zoom_percent": 75,
+      "updated_labels_present": true
+    }
+  ],
+  "navigation_method": "Select existing canvas node; click the node's circular link control; inspect persisted URL in link popup; click its actual link; inspect opened tab. No editing or applying link dialogs.",
+  "navigation": [
+    {
+      "source": "atlas/general-map",
+      "target": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+      "clicked_canvas_link": true,
+      "result": "PASS",
+      "observed": "Correct general-map editor title and rendered P08 region"
+    },
+    {
+      "source": "general/ElMRqXrZBZCi",
+      "target": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+      "clicked_canvas_link": true,
+      "result": "PASS",
+      "observed": "Correct atlas editor title, page and controls"
+    },
+    {
+      "source": "general/ElMRtTdcTypG",
+      "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/research/piece-08/43-stage06-owner-report-and-checkpoint.md",
+      "clicked_canvas_link": true,
+      "result": "PASS",
+      "observed": "GitHub rendered report43, expected heading/content, commit628e246. It still explicitly marked H05 pending at that checkpoint."
+    },
+    {
+      "source": "atlas/stage06",
+      "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/research/piece-08/42-stage06-findings-resolution.md",
+      "clicked_canvas_link": true,
+      "result": "PASS",
+      "observed": "GitHub rendered findings42, expected heading/content, commit628e246. Its H05 state was pending at that checkpoint."
+    },
+    {
+      "source": "atlas/github",
+      "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/research/piece-08",
+      "clicked_canvas_link": true,
+      "result": "PASS",
+      "observed": "Opened tab title VALIRIS-CREATIVE-ENGINE/research/piece-08 at main · yaboula/VALIRIS-CREATIVE-ENGINE · GitHub, exact target URL. Directory contents were not separately audited in browser."
+    },
+    {
+      "source": "general/_a3R5.mZ431O",
+      "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/research/piece-08/37-integral-traceability.md",
+      "clicked_canvas_link": true,
+      "result": "LIMITED_BY_DESTINATION_SERVICE",
+      "observed": "GitHub Unicorn error page, HTTP503; persisted target was correct. One reload gave the same error.",
+      "error_excerpt": "We're having a really bad day. The Unicorns have taken over.",
+      "browser_issue_reported": true,
+      "reload_attempts": 1,
+      "api_content_check": {
+        "api_read_success": true,
+        "literal_content_equal_to_local": true,
+        "characters": 19168,
+        "git_blob_sha": "93251a8da074edb80ea5dcbd533fedd0b05dde62",
+        "reference_commit": "628e246116ed437b4b101376a3d3df0e0fb947bf"
+      }
+    }
+  ],
+  "visual_scope": [
+    "Initial entire-map overview exports inspected at reduced size for organization; this does not establish fine-label readability at overview scale.",
+    "General P08 region read at50% before and after reload, and stage05/continuity/traceability at75%; separate branches and readable labels observed.",
+    "Atlas RE-T/RE-O region read at60% before changes; final continuity region read at75% before and after reload; updated stage06 label and surrounding references readable.",
+    "Final export inspection is recorded separately in visual-review.md."
+  ],
+  "limits": [
+    "No replay of the missing historic readback; these observations are current.",
+    "Browser test does not certify every possible viewport, accessibility or usability.",
+    "Five of six stored block-link navigations loaded the expected destinations. Browser rendering of document37 remains unconfirmed because its destination returned503; API content identity is independently confirmed.",
+    "Lucid session/invitation query strings are intentionally excluded from this public evidence. Stored canonical targets came from the actual canvas link popups.",
+    "A current destination service error is not evidence that the underlying file is missing or that the Lucid link target is wrong."
+  ]
+}

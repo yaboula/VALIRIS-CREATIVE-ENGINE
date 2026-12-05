@@ -1,0 +1,82 @@
+{
+  "name": "VALIRIS Realization Engine",
+  "version": "0.1.0-rc.2",
+  "status": "targeted-resolution-candidate",
+  "base_commit": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+  "canonical_realization_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "branch": "realization/rc2-audit-resolution",
+  "orientation": "shared/orientation.md",
+  "continuity": "shared/continuity.md",
+  "heritage": "shared/heritage-index.md",
+  "specializations": [
+    {
+      "name": "valiris-realizacion-visual",
+      "path": "skills/valiris-realizacion-visual",
+      "craft": "Realización visual y material"
+    },
+    {
+      "name": "valiris-interaccion-acceso",
+      "path": "skills/valiris-interaccion-acceso",
+      "craft": "Interacción y acceso"
+    },
+    {
+      "name": "valiris-movimiento-medios",
+      "path": "skills/valiris-movimiento-medios",
+      "craft": "Movimiento y medios temporales"
+    },
+    {
+      "name": "valiris-ingenieria-realizacion",
+      "path": "skills/valiris-ingenieria-realizacion",
+      "craft": "Ingeniería de realización"
+    },
+    {
+      "name": "valiris-diagnostico-perfeccionamiento",
+      "path": "skills/valiris-diagnostico-perfeccionamiento",
+      "craft": "Diagnóstico y perfeccionamiento"
+    }
+  ],
+  "execution_model": "active-agent-continuity",
+  "universal_sequence": false,
+  "personal_installation": false,
+  "runtime_dependencies_are_capabilities_not_skill_powers": true,
+  "distribution": "Operational workspace with complete protected P08/M1 heritage, intellectual local-link closure, applications and active instruments; development evidence is selected only when required by those dependencies.",
+  "materialized_archives": [
+    "evidence/claros/main-journey-trace.parts.json"
+  ],
+  "distribution_policy": {
+    "protected_baseline_packages": [
+      "research/piece-08/",
+      "realization-engine/"
+    ],
+    "baseline": "evidence/source-baseline.json",
+    "complete_markdown_closure": true,
+    "preserve_evidence_logs": "All selected source bytes are unchanged; unreferenced development logs are outside this profile.",
+    "exclude": [
+      "dist/",
+      "releases/",
+      "node_modules/",
+      "__pycache__/",
+      ".pytest_cache/",
+      "npm-debug.log*"
+    ],
+    "verify_integrity_and_resources": "../../tools/verify.py",
+    "validate_structure_separately": "scripts/validate.py --no-preservation",
+    "extraction": "Open the complete package outside the original repository so its Creative ancestor orientation is not inherited.",
+    "evidence_selection": "Only local dependencies reached from operational seeds; no remote redirection.",
+    "historical_constituent_verifier": "scripts/verify_distribution.py",
+    "integrated_verification_command_from_mission_directory": "python3 ../../tools/verify.py ../.."
+  },
+  "audited_candidate_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "distribution_profile": "operational-with-complete-local-intellectual-closure",
+  "source_manifest_sha256": "250b2ba666591599a5228ea7305f869aa559f3a5f25fbbb5a1e5aed7189409e4",
+  "development_records": {
+    "scope": "Paths in the separate complete development dossier, not local links in this operational profile.",
+    "paths": {
+      "resolution": "resolution-rc2/README.md",
+      "owner_report": "resolution-rc2/REPORT.md",
+      "closure_record": "resolution-rc2/resolutions.json"
+    }
+  },
+  "integrated_entrypoint": "../../START.md",
+  "integrated_context": "Constituent metadata preserved; current joint scope and twelve-source catalog live at distribution root."
+}

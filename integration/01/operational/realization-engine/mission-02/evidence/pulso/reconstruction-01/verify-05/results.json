@@ -1,0 +1,5290 @@
+{
+  "revision": "reconstruction-01",
+  "startedAt": "2026-12-03T16:53:55.122Z",
+  "checks": [
+    {
+      "name": "Both inverse causes, exact thirds, provisional/adopted separation, cancel focus, adopt/undo and incompatible cause",
+      "result": "passed"
+    },
+    {
+      "name": "Keyboard and pointer without dragging share exact candidates; Home/End obey cause; ruler click operates result",
+      "result": "passed"
+    },
+    {
+      "name": "Single gesture owner under mixed mouse/CDP touch; foreign cancellation ignored; owner cancellation restores prior preview; real Escape plus release does not create a ruler command",
+      "result": "passed",
+      "detail": "Foreign cancel/lostcapture and owner cancel additionally use identified synthetic DOM events. Escape and mouse release are browser-generated inputs."
+    },
+    {
+      "name": "Reload restores adopted relation and preferences while pending preview/history/playback are session-only",
+      "result": "passed"
+    },
+    {
+      "name": "Playback, same-instant position/velocity retargeting, latest objective, pause freeze, eight-second wrap and keyboard seeking; geometry invariant",
+      "result": "passed"
+    },
+    {
+      "name": "Reduced mode preserves objectives, steps and exact seeking; scoped axe rules on reduced desktop",
+      "result": "passed",
+      "detail": {
+        "violations": 0,
+        "incomplete": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ],
+        "passes": 30
+      }
+    },
+    {
+      "name": "Future schema and corrupt JSON are preserved; explicit replacement restores focus; denied writes retain adoption in memory",
+      "result": "passed"
+    },
+    {
+      "name": "Other-tab change prevents silent overwrite; local work continues; deliberate replacement is effective",
+      "result": "passed"
+    },
+    {
+      "name": "Initial and dynamically changed system motion preference pauses continuous movement without an explicit override",
+      "result": "passed"
+    },
+    {
+      "name": "Touch preview/adopt/undo; five widths; timeline focus separation; scoped mobile axe and increased text spacing",
+      "result": "passed"
+    },
+    {
+      "name": "First geometry stable in fresh/restored/narrow loads and a separately identified 250ms module-delay diagnostic",
+      "result": "passed",
+      "detail": "Local frame/layout-shift observations only; not field performance metrics."
+    },
+    {
+      "name": "No uncaught page errors across tested contexts",
+      "result": "passed"
+    }
+  ],
+  "errors": [],
+  "observations": {
+    "ruler": {
+      "commandedX": 1200.909090909091,
+      "delivered": {
+        "clientX": 1200,
+        "clientY": 422
+      },
+      "candidate": {
+        "w3": 840,
+        "g2": 239
+      },
+      "handleCenterX": 1200.0625,
+      "note": "Fractional mouse coordinates are delivered quantized by this browser; exact entry is tested separately."
+    },
+    "retarget": {
+      "method": "DOM activation within one task to compare the same instant, in addition to Playwright UI activations",
+      "before": {
+        "adopted": {
+          "w3": 840,
+          "g2": 240
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 5,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "encuentro",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 1711.0000000001396,
+        "playing": true,
+        "poses": [
+          [
+            -25.16296348006694,
+            -24.195157192372054,
+            -17.42051317850789,
+            1.0028974341074608
+          ],
+          [
+            0,
+            30.969801206236234,
+            14.517094315423238,
+            1.0028974341074608
+          ],
+          [
+            25.16296348006694,
+            -24.195157192372054,
+            17.42051317850789,
+            1.0028974341074608
+          ]
+        ],
+        "velocities": [
+          [
+            5.222713398939999,
+            5.021839806673078,
+            3.6157246608046676,
+            0.018078623304022205
+          ],
+          [
+            0,
+            -6.4279549525415405,
+            -3.0131038840038675,
+            0.018078623304022205
+          ],
+          [
+            -5.222713398939999,
+            5.021839806673078,
+            -3.6157246608046676,
+            0.018078623304022205
+          ]
+        ],
+        "activePointer": null
+      },
+      "after": {
+        "adopted": {
+          "w3": 840,
+          "g2": 240
+        },
+        "preview": null,
+        "request": null,
+        "keep": "w",
+        "revision": 5,
+        "historyLength": 0,
+        "storageBlocked": null,
+        "target": "orbita",
+        "reduced": false,
+        "motionPreference": null,
+        "systemReduced": false,
+        "phase": 1711.0000000001396,
+        "playing": true,
+        "poses": [
+          [
+            -25.16296348006694,
+            -24.195157192372054,
+            -17.42051317850789,
+            1.0028974341074608
+          ],
+          [
+            0,
+            30.969801206236234,
+            14.517094315423238,
+            1.0028974341074608
+          ],
+          [
+            25.16296348006694,
+            -24.195157192372054,
+            17.42051317850789,
+            1.0028974341074608
+          ]
+        ],
+        "velocities": [
+          [
+            5.222713398939999,
+            5.021839806673078,
+            3.6157246608046676,
+            0.018078623304022205
+          ],
+          [
+            0,
+            -6.4279549525415405,
+            -3.0131038840038675,
+            0.018078623304022205
+          ],
+          [
+            -5.222713398939999,
+            5.021839806673078,
+            -3.6157246608046676,
+            0.018078623304022205
+          ]
+        ],
+        "activePointer": null
+      }
+    },
+    "axeDesktop": {
+      "violations": 0,
+      "incomplete": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "passes": 30
+    },
+    "systemMotion": {
+      "adopted": {
+        "w3": 840,
+        "g2": 120
+      },
+      "preview": null,
+      "request": null,
+      "keep": "w",
+      "revision": 0,
+      "historyLength": 0,
+      "storageBlocked": null,
+      "target": "encuentro",
+      "reduced": true,
+      "motionPreference": null,
+      "systemReduced": true,
+      "phase": 2096.099999999953,
+      "playing": false,
+      "poses": [
+        [
+          -20.84379774398852,
+          -20.042113215373572,
+          -14.43032151506897,
+          1.0178483924246555
+        ],
+        [
+          0,
+          25.65390491567817,
+          12.025267929224144,
+          1.0178483924246555
+        ],
+        [
+          20.84379774398852,
+          -20.042113215373572,
+          14.43032151506897,
+          1.0178483924246555
+        ]
+      ],
+      "velocities": [
+        [
+          3.4203705209513346,
+          3.288817808607029,
+          2.3679488221970644,
+          0.011839744110984526
+        ],
+        [
+          0,
+          -4.209686795017007,
+          -1.9732906851642291,
+          0.011839744110984526
+        ],
+        [
+          -3.4203705209513346,
+          3.288817808607029,
+          -2.3679488221970644,
+          0.011839744110984526
+        ]
+      ],
+      "activePointer": null
+    },
+    "responsive": [
+      {
+        "requestedWidth": 390,
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390
+      },
+      {
+        "requestedWidth": 320,
+        "innerWidth": 320,
+        "clientWidth": 320,
+        "scrollWidth": 320
+      },
+      {
+        "requestedWidth": 760,
+        "innerWidth": 760,
+        "clientWidth": 760,
+        "scrollWidth": 760
+      },
+      {
+        "requestedWidth": 768,
+        "innerWidth": 768,
+        "clientWidth": 768,
+        "scrollWidth": 768
+      },
+      {
+        "requestedWidth": 1000,
+        "innerWidth": 1000,
+        "clientWidth": 1000,
+        "scrollWidth": 1000
+      }
+    ],
+    "focus": {
+      "active": true,
+      "outline": "3px",
+      "offset": "4px",
+      "beforeGap": 8,
+      "afterGap": 8
+    },
+    "axeMobile": {
+      "violations": 0,
+      "incomplete": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "passes": 30
+    },
+    "textSpacing": [
+      {
+        "requestedWidth": 390,
+        "innerWidth": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390
+      },
+      {
+        "requestedWidth": 320,
+        "innerWidth": 320,
+        "clientWidth": 320,
+        "scrollWidth": 320
+      }
+    ],
+    "bootstrap": [
+      {
+        "scenario": {
+          "label": "fresh-1440",
+          "width": 1440
+        },
+        "shifts": [],
+        "frames": [
+          {
+            "t": 0,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 30,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 46.7,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 63.4,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 80,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 96.7,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 113.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 130,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 146.7,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 163.4,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 180,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 196.7,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 213.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 230,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 246.7,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 263.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 280,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 296.7,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 313.4,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 330,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 346.7,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          }
+        ]
+      },
+      {
+        "scenario": {
+          "label": "restored-972",
+          "width": 1440,
+          "saved": true
+        },
+        "shifts": [],
+        "frames": [
+          {
+            "t": 8.6,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 42,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 58.6,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 75.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 91.9,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 108.6,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 125.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 141.9,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 158.6,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 175.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 192,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 208.6,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 225.2,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 241.9,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 258.6,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 275.2,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 292,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 308.6,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 325.2,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 341.9,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 358.5,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 585.890625,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 875.78125,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          }
+        ]
+      },
+      {
+        "scenario": {
+          "label": "fresh-320",
+          "width": 320
+        },
+        "shifts": [],
+        "frames": [
+          {
+            "t": 0,
+            "ready": false,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 16.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 33,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 49.7,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 66.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 83,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 99.6,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 116.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 133,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 149.6,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 166.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 183,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 199.7,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 216.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 233,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 249.6,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 266.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 282.9,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 299.7,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 316.3,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 333,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 349.6,
+            "ready": true,
+            "modules": [
+              {
+                "x": 26,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 95.015625,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              },
+              {
+                "x": 164.03125,
+                "y": 656.78125,
+                "width": 56.84375,
+                "height": 190,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 16,
+              "y": 483,
+              "width": 288,
+              "height": 15.390625,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 1060.0625,
+              "width": 320,
+              "height": 150.78125,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 1210.84375,
+              "width": 320,
+              "height": 943.578125,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          }
+        ]
+      },
+      {
+        "scenario": {
+          "label": "delayed-module-250ms",
+          "width": 1440,
+          "delay": true
+        },
+        "shifts": [],
+        "frames": [
+          {
+            "t": 1.1,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 17.8,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 34.5,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 51.1,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 67.8,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 84.5,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 101.1,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 117.8,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 134.5,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 151.1,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 167.8,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 184.5,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 201.1,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 217.8,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 234.5,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 251.1,
+            "ready": false,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "true"
+          },
+          {
+            "t": 267.8,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 284.5,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 301.1,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 317.8,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 334.4,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 351.2,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 367.8,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 384.5,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 401.1,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 417.8,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 434.5,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 451.1,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 467.8,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 484.4,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 501.1,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 517.8,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 534.5,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 551.2,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 567.8,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          },
+          {
+            "t": 584.5,
+            "ready": true,
+            "modules": [
+              {
+                "x": 296,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 580.859375,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              },
+              {
+                "x": 865.71875,
+                "y": 465.1875,
+                "width": 234.59375,
+                "height": 235,
+                "visibility": "visible"
+              }
+            ],
+            "formula": {
+              "x": 22,
+              "y": 769.1875,
+              "width": 214,
+              "height": 16.796875,
+              "visibility": "visible"
+            },
+            "commit": {
+              "x": 0,
+              "y": 891.1875,
+              "width": 1440,
+              "height": 89,
+              "visibility": "visible"
+            },
+            "score": {
+              "x": 0,
+              "y": 980.1875,
+              "width": 1440,
+              "height": 691.65625,
+              "visibility": "visible"
+            },
+            "busy": "false"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHashes": {
+    "index.html": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+    "style.css": "bfbf56986ded1490778032f013afd84646c00b5a077985d89527b94048308a75",
+    "app.js": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+    "domain.mjs": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+    "initial-state.js": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019"
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "browser": "158.0.8127.0",
+    "playwright": "1.62.1",
+    "axe": "4.14.1",
+    "locale": "es-ES",
+    "transport": "Same-process loopback HTTP, no-store, no CPU throttling",
+    "launch": {
+      "executablePath": "/tmp/chromium",
+      "headless": true
+    }
+  },
+  "status": "passed",
+  "finishedAt": "2026-12-03T16:54:06.865Z"
+}

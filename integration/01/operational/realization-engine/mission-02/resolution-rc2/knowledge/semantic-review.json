@@ -1,0 +1,63 @@
+{
+  "finding": "IH-02",
+  "review_kind": "Focused semantic reading by construction team; not independent audit",
+  "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "audit_archive_status": "Received and matched to reports/intellectual-heritage.md/json, reports/VALIRIS_M3_informe.md and deliverables/VALIRIS_M3_registro.json; original findings and original RC1 cited locations corroborated in audit-concordance.json.",
+  "preserved_formulations": true,
+  "decisions": [
+    {
+      "id": "RE-O07",
+      "historical_source": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md#re-o07",
+      "target": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md#oportunidades-memoria-y-recomposición",
+      "heading": "Oportunidades, memoria y recomposición",
+      "judgment": "Pertinent direct development",
+      "reasons": [
+        "Separates availability, suggestion and choice, instead of treating visibility as permission or action.",
+        "Checks conditions and shared resources at commitment.",
+        "Retains the antecedent of a return, rectification and withdrawn authority without inferring comprehension from opening a source.",
+        "Distinguishes optional evidence across converging branches and absence of opportunities from a demand for filler activity.",
+        "Develops how rehearsal and publication recombine, and when a recipe cannot reconstruct a complete work."
+      ],
+      "previous_target_limitation": "state-and-recovery develops persistence and causal concurrency, but its primary focus does not recover the specific opportunity/memory argument. The new route reaches the corresponding development directly.",
+      "target_sha256": "5481b9c1781072460bdf1105ae5517df30f078a43de838c025dd5a9791b9bb1a",
+      "historical_source_sha256": "fab90a63697cb0165f636e395f1c372a11e86500baeab054ff26d2b21cba1ccc"
+    },
+    {
+      "id": "RE-M06",
+      "historical_source": "research/piece-08/consolidated/realization/01-material-form-and-identity.md#re-m06",
+      "target": "realization-engine/knowledge/02-experience-and-accessibility.md#5-escritura-operativa-y-microcopy",
+      "heading": "5. Escritura operativa y microcopy",
+      "judgment": "Pertinent applied writing development",
+      "reasons": [
+        "Preserves verb, object, scope, state and recovery in labels and messages.",
+        "Distinguishes save copy, publish and retry by actual effect and retry safety.",
+        "Requires evidence for an assertion of preserved input, size limits or unavailable content.",
+        "Retains situated voice and artistic ambiguity while making save/send/delete consequences clear.",
+        "Evaluates wording with the actual object, state and control."
+      ],
+      "retained_relation": "Typography remains a separate visible route: a well-composed label cannot establish that the promised operation occurred.",
+      "target_sha256": "8da6ae582c573c901c9171cc72dc9acf5073e8d581deac6547c3c78489548e00",
+      "historical_source_sha256": "af4ee59e36512b33fa24cf507cc72893805775f499ceebe39492331fdd683d81"
+    },
+    {
+      "id": "RE-M06",
+      "historical_source": "research/piece-08/consolidated/realization/01-material-form-and-identity.md#re-m06",
+      "target": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md#formularios-y-escritura-operativa",
+      "heading": "Formularios y escritura operativa",
+      "judgment": "Pertinent nearby implementation guidance",
+      "reasons": [
+        "Connects persistent labels, help, local error and error summary to real controls.",
+        "Keeps the claim about preserved selection or retry compatible with actual mechanism.",
+        "Makes loss and next action explicit before a playful tone."
+      ],
+      "retained_relation": "composition-and-type remains present in both structured correspondence and the compact index.",
+      "target_sha256": "1e08d6a3c4b425f5dd0b717ada1467fc4ec233beba24dbcfcd55d02c93592167",
+      "historical_source_sha256": "af4ee59e36512b33fa24cf507cc72893805775f499ceebe39492331fdd683d81"
+    }
+  ],
+  "limits": [
+    "Link and hash checks verify identity and reachability. Semantic pertinence is the explicit reading judgment above.",
+    "This correction does not change canonical texts or claim native activation or comparative efficacy."
+  ],
+  "audit_concordance": "audit-concordance.json"
+}

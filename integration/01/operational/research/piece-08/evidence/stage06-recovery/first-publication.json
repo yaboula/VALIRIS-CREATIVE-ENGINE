@@ -1,0 +1,182 @@
+{
+  "schema": "valiris.stage06.publication-check.v1",
+  "commit": "5bf86f782705a3f7e39b7a09687cf49b06e4f1e7",
+  "tree": "864a1dde99f2ca01bc5f40469a1bc1508dcbd537",
+  "previous_head": "2e79471417775433cb6a2e09d4653fe6c0dfa5e7",
+  "verified_changed_blobs": 34,
+  "remote_files": 241,
+  "remote_ref_matches": true,
+  "files": [
+    {
+      "path": "research/piece-08/37-integral-traceability.md",
+      "sha": "93251a8da074edb80ea5dcbd533fedd0b05dde62",
+      "bytes": 19485
+    },
+    {
+      "path": "research/piece-08/40-stage06-resolution-mandate.md",
+      "sha": "d61f55d885f03c5c01adf3c8e9de6b94280b1e86",
+      "bytes": 13709
+    },
+    {
+      "path": "research/piece-08/41-stage06-recovery.md",
+      "sha": "eabc920a434ad73f5e061ebe03f20e82a9472370",
+      "bytes": 6641
+    },
+    {
+      "path": "research/piece-08/audit/stage06-independent/README.md",
+      "sha": "71c99076ad5fc53f4ee7d6c4f4140faca513bef5",
+      "bytes": 2883
+    },
+    {
+      "path": "research/piece-08/audit/stage06-independent/manifest.json",
+      "sha": "be2ce84a4034c0ecaba3ee0018828decdf3f4efb",
+      "bytes": 1945
+    },
+    {
+      "path": "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Auditoria_Independiente_Etapa06.pdf",
+      "sha": "28f28557bc246470ee336c04aee22b421160a4b2",
+      "bytes": 335411
+    },
+    {
+      "path": "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Evidencias_Auditoria.json",
+      "sha": "02b11f72d60ea73ea526e605ea8c2e7e08c3096d",
+      "bytes": 5671072
+    },
+    {
+      "path": "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Registro_Completo.html",
+      "sha": "53fbc7f11c8a783ace6477fdc280d3c5650e2179",
+      "bytes": 4335671
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "sha": "9cc3b6a23f47e6da97504be4035df2d693973ce7",
+      "bytes": 22285
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "sha": "a8fdcd8cecd186389e84717567adc691025629bc",
+      "bytes": 31382
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "sha": "a0251464dec1796415d6427268f4baece36fb9c5",
+      "bytes": 17517
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6",
+      "bytes": 27291
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+      "sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed",
+      "bytes": 20038
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687",
+      "bytes": 31483
+    },
+    {
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e",
+      "bytes": 29363
+    },
+    {
+      "path": "research/piece-08/evidence/37-non-k-coverage.csv",
+      "sha": "49624123c3ab2db257717cd6348eebee1c101982",
+      "bytes": 647592
+    },
+    {
+      "path": "research/piece-08/evidence/37-non-k-coverage.json",
+      "sha": "4150b5f0f618dc72e2d238782973eeed82f7faf0",
+      "bytes": 1271896
+    },
+    {
+      "path": "research/piece-08/evidence/37-origin-traceability.csv",
+      "sha": "d3c1179d564f62784c2a521d2b7b4d48430b3825",
+      "bytes": 247085
+    },
+    {
+      "path": "research/piece-08/evidence/37-origin-traceability.json",
+      "sha": "b667c2ec4b8ac35f9c54de5461b3b597ee4b49ba",
+      "bytes": 461818
+    },
+    {
+      "path": "research/piece-08/evidence/37-unit-manifest.json",
+      "sha": "96e7d6992ba84b4750ebb75ba7b511ee250877f0",
+      "bytes": 53050
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/art-resolution/H06-changes.patch",
+      "sha": "54a7d9a3c42b4ed7c38302a94158923075621566",
+      "bytes": 4665
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/art-resolution/H06-resolution.json",
+      "sha": "18bac481f8dea22b53e779488f0c35adad8ba94b",
+      "bytes": 5676
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/art-resolution/audit-archive-inspection.json",
+      "sha": "53ea31addf8c38d58a3b0a9f96626a683dde9a2a",
+      "bytes": 3924
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/art-resolution/audit-scope-and-findings.md",
+      "sha": "c3733672057c01d738c355db8fd60f9087064a8b",
+      "bytes": 7807
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/art-resolution/findings-concordance.json",
+      "sha": "3c6603ef4fde0b9c1831500590d3ad4db52b49c9",
+      "bytes": 9464
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/baseline-verification.json",
+      "sha": "f2a21ff4b54b2cf3ba75c04a442e804bf135611e",
+      "bytes": 168
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/check_traceability.py",
+      "sha": "6a4c7f059f24a81b68b494edb8f9d34ec6ba534e",
+      "bytes": 7745
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/independent-audit-html-json-equivalence.json",
+      "sha": "740d5d29581247ee2ca9f31fb07b7982d5e8bff7",
+      "bytes": 343
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/interaction-resolution.json",
+      "sha": "b1576528c64914802c988a6235f92940db2dca6c",
+      "bytes": 69349
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/traceability-resolution.json",
+      "sha": "29a9663c9922abf2981354123bf27a33aa42396e",
+      "bytes": 99105
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/traceability-resolution.md",
+      "sha": "b762b0385fbe859d1e8b1a8d700bda290ae2d999",
+      "bytes": 6405
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/traceability-verification.json",
+      "sha": "5fb253f6d0ba0d37f8f8c0f3149ca26965985497",
+      "bytes": 10324
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/prior-local-work/update_traceability.py",
+      "sha": "10b7bba779e363a42f3454704bde5adba7ff592a",
+      "bytes": 24864
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/recovered-delta.json",
+      "sha": "d9edc9a85524950f2f6fde1badfbb2bd382abeba",
+      "bytes": 4379
+    }
+  ],
+  "limits": "Publicación de recuperación. H05 en curso; no dictamen independiente nuevo ni cierre de P08."
+}

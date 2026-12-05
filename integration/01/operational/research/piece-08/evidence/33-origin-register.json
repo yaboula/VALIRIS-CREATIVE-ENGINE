@@ -1,0 +1,1403 @@
+{
+  "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+  "meaning": "Registro de identidades originales; no cuenta capacidades ni acredita cobertura semántica. S006-K01–K06 normaliza IDs locales sin alterar el expediente.",
+  "formulations": [
+    {
+      "origin_id": "S001-K01",
+      "source_dossier": "S001",
+      "source_path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+      "source_blob_sha": "f0cb8d6e8148e2a4634d052c90a054963844ebc0",
+      "origin_line": 17,
+      "origin_title": "Prueba contrafactual de intercambiabilidad (Creative, P01/P06/P07; Realization como revisión)",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S001-K02",
+      "source_dossier": "S001",
+      "source_path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+      "source_blob_sha": "f0cb8d6e8148e2a4634d052c90a054963844ebc0",
+      "origin_line": 19,
+      "origin_title": "Extraer decisiones del mundo específico del producto (Creative, P01–P07; realización según dirección)",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S001-K03",
+      "source_dossier": "S001",
+      "source_path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+      "source_blob_sha": "f0cb8d6e8148e2a4634d052c90a054963844ebc0",
+      "origin_line": 21,
+      "origin_title": "Semántica de los elementos estructurales (Creative P06, Realization)",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S001-K04",
+      "source_dossier": "S001",
+      "source_path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+      "source_blob_sha": "f0cb8d6e8148e2a4634d052c90a054963844ebc0",
+      "origin_line": 23,
+      "origin_title": "Dosificar intensidad expresiva y preservar protagonismo (Creative P07, Realization)",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S001-K05",
+      "source_dossier": "S001",
+      "source_path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+      "source_blob_sha": "f0cb8d6e8148e2a4634d052c90a054963844ebc0",
+      "origin_line": 25,
+      "origin_title": "Coherencia léxica de acción, consecuencia y recuperación (Creative P04/P05/P06, Realization)",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S001-K06",
+      "source_dossier": "S001",
+      "source_path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+      "source_blob_sha": "f0cb8d6e8148e2a4634d052c90a054963844ebc0",
+      "origin_line": 27,
+      "origin_title": "Revisión del diseño materializado contra intención (Realization)",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S001-K07",
+      "source_dossier": "S001",
+      "source_path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+      "source_blob_sha": "f0cb8d6e8148e2a4634d052c90a054963844ebc0",
+      "origin_line": 29,
+      "origin_title": "Listado de síntomas de genericidad como material diagnóstico fechado (Documental; Realization como indicio)",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S002-K01",
+      "source_dossier": "S002",
+      "source_path": "research/piece-08/analyses/S002-interfaces-that-feel.md",
+      "source_blob_sha": "08d50c10be424b96f0491259bc04f5248a415ba0",
+      "origin_line": 16,
+      "origin_title": "Traducir situación vivida en propiedad de comportamiento",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S002-K02",
+      "source_dossier": "S002",
+      "source_path": "research/piece-08/analyses/S002-interfaces-that-feel.md",
+      "source_blob_sha": "08d50c10be424b96f0491259bc04f5248a415ba0",
+      "origin_line": 18,
+      "origin_title": "Espacio de recuperación sin imponer espera",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S002-K03",
+      "source_dossier": "S002",
+      "source_path": "research/piece-08/analyses/S002-interfaces-that-feel.md",
+      "source_blob_sha": "08d50c10be424b96f0491259bc04f5248a415ba0",
+      "origin_line": 20,
+      "origin_title": "Modulación de voz e intensidad por significado de estado",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S002-K04",
+      "source_dossier": "S002",
+      "source_path": "research/piece-08/analyses/S002-interfaces-that-feel.md",
+      "source_blob_sha": "08d50c10be424b96f0491259bc04f5248a415ba0",
+      "origin_line": 22,
+      "origin_title": "Distinguir dinámica expresiva de temporalidad semántica",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S002-K05",
+      "source_dossier": "S002",
+      "source_path": "research/piece-08/analyses/S002-interfaces-that-feel.md",
+      "source_blob_sha": "08d50c10be424b96f0491259bc04f5248a415ba0",
+      "origin_line": 24,
+      "origin_title": "Prueba de desacoplamiento de expresión y significado",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S003-K01",
+      "source_dossier": "S003",
+      "source_path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "source_blob_sha": "32bec2a74b8cde2175a98d85038da85b42ad185e",
+      "origin_line": 35,
+      "origin_title": "Elegir interacción desde realidad de elección y consecuencia",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S003-K02",
+      "source_dossier": "S003",
+      "source_path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "source_blob_sha": "32bec2a74b8cde2175a98d85038da85b42ad185e",
+      "origin_line": 37,
+      "origin_title": "Reversibilidad semántica y coste de compromiso",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S003-K03",
+      "source_dossier": "S003",
+      "source_path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "source_blob_sha": "32bec2a74b8cde2175a98d85038da85b42ad185e",
+      "origin_line": 39,
+      "origin_title": "Diferenciar causas que comparten apariencia de estado",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S003-K04",
+      "source_dossier": "S003",
+      "source_path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "source_blob_sha": "32bec2a74b8cde2175a98d85038da85b42ad185e",
+      "origin_line": 41,
+      "origin_title": "Buscar intervención sin añadir complejidad por reflejo",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S003-K05",
+      "source_dossier": "S003",
+      "source_path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "source_blob_sha": "32bec2a74b8cde2175a98d85038da85b42ad185e",
+      "origin_line": 43,
+      "origin_title": "Diseñar realidad alcanzable, no un escaparate ideal",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S003-K06",
+      "source_dossier": "S003",
+      "source_path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "source_blob_sha": "32bec2a74b8cde2175a98d85038da85b42ad185e",
+      "origin_line": 45,
+      "origin_title": "Accesibilidad evaluada por continuidad de la tarea",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S003-K07",
+      "source_dossier": "S003",
+      "source_path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "source_blob_sha": "32bec2a74b8cde2175a98d85038da85b42ad185e",
+      "origin_line": 47,
+      "origin_title": "Revisar decisión, no brillo ni precedentes",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S003-K08",
+      "source_dossier": "S003",
+      "source_path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "source_blob_sha": "32bec2a74b8cde2175a98d85038da85b42ad185e",
+      "origin_line": 49,
+      "origin_title": "Probar diseño con situaciones extremas y consecuencias, no solo una demo",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S004-K01",
+      "source_dossier": "S004",
+      "source_path": "research/piece-08/analyses/S004-product-brainstorming.md",
+      "source_blob_sha": "0fb42f98e08557c22502c9e0370a6eb7c9788089",
+      "origin_line": 19,
+      "origin_title": "Distinguir qué incertidumbre impide concebir",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S004-K02",
+      "source_dossier": "S004",
+      "source_path": "research/piece-08/analyses/S004-product-brainstorming.md",
+      "source_blob_sha": "0fb42f98e08557c22502c9e0370a6eb7c9788089",
+      "origin_line": 21,
+      "origin_title": "Explorar la premisa que sostiene el valor diferencial",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S004-K03",
+      "source_dossier": "S004",
+      "source_path": "research/piece-08/analyses/S004-product-brainstorming.md",
+      "source_blob_sha": "0fb42f98e08557c22502c9e0370a6eb7c9788089",
+      "origin_line": 23,
+      "origin_title": "Examinar efectos de segundo orden y espacio de decisiones futuro",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S004-K04",
+      "source_dossier": "S004",
+      "source_path": "research/piece-08/analyses/S004-product-brainstorming.md",
+      "source_blob_sha": "0fb42f98e08557c22502c9e0370a6eb7c9788089",
+      "origin_line": 25,
+      "origin_title": "Buscar sustitutos reales antes de copiar una categoría",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S004-K05",
+      "source_dossier": "S004",
+      "source_path": "research/piece-08/analyses/S004-product-brainstorming.md",
+      "source_blob_sha": "0fb42f98e08557c22502c9e0370a6eb7c9788089",
+      "origin_line": 27,
+      "origin_title": "Preservar el principio de variación sustancial sin ritual de ideación",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S004-K06",
+      "source_dossier": "S004",
+      "source_path": "research/piece-08/analyses/S004-product-brainstorming.md",
+      "source_blob_sha": "0fb42f98e08557c22502c9e0370a6eb7c9788089",
+      "origin_line": 29,
+      "origin_title": "Colaboración crítica que acompaña una idea, no solo la valida",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S005-K01",
+      "source_dossier": "S005",
+      "source_path": "research/piece-08/analyses/S005-variant.md",
+      "source_blob_sha": "80e1adcb604897ec95d07547bd8a907023e1440d",
+      "origin_line": 16,
+      "origin_title": "Variar una relación decisiva, no hacer una colección de cambios cosméticos",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S005-K02",
+      "source_dossier": "S005",
+      "source_path": "research/piece-08/analyses/S005-variant.md",
+      "source_blob_sha": "80e1adcb604897ec95d07547bd8a907023e1440d",
+      "origin_line": 18,
+      "origin_title": "Comparación situada a escala y estado equivalentes",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S005-K03",
+      "source_dossier": "S005",
+      "source_path": "research/piece-08/analyses/S005-variant.md",
+      "source_blob_sha": "80e1adcb604897ec95d07547bd8a907023e1440d",
+      "origin_line": 20,
+      "origin_title": "Suelo común de restricciones en exploración",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S005-K04",
+      "source_dossier": "S005",
+      "source_path": "research/piece-08/analyses/S005-variant.md",
+      "source_blob_sha": "80e1adcb604897ec95d07547bd8a907023e1440d",
+      "origin_line": 22,
+      "origin_title": "Harness de evaluación separado y reversible",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S005-K05",
+      "source_dossier": "S005",
+      "source_path": "research/piece-08/analyses/S005-variant.md",
+      "source_blob_sha": "80e1adcb604897ec95d07547bd8a907023e1440d",
+      "origin_line": 24,
+      "origin_title": "Comunicar ventajas y sacrificios concretos para decidir",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S006-K01",
+      "source_dossier": "S006",
+      "source_path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+      "source_blob_sha": "8e9c3052da1e9a2c4d8167cd35550d77940a86b8",
+      "origin_line": 46,
+      "origin_title": "Procedencia explícita de referencias y estado de captura",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S006-K02",
+      "source_dossier": "S006",
+      "source_path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+      "source_blob_sha": "8e9c3052da1e9a2c4d8167cd35550d77940a86b8",
+      "origin_line": 52,
+      "origin_title": "Diferencia entre vocabulario compartido y firma compuesta",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S006-K03",
+      "source_dossier": "S006",
+      "source_path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+      "source_blob_sha": "8e9c3052da1e9a2c4d8167cd35550d77940a86b8",
+      "origin_line": 57,
+      "origin_title": "Transformación material de una referencia",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S006-K04",
+      "source_dossier": "S006",
+      "source_path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+      "source_blob_sha": "8e9c3052da1e9a2c4d8167cd35550d77940a86b8",
+      "origin_line": 63,
+      "origin_title": "Evidencia bilateral y alternativas explicativas",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S006-K05",
+      "source_dossier": "S006",
+      "source_path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+      "source_blob_sha": "8e9c3052da1e9a2c4d8167cd35550d77940a86b8",
+      "origin_line": 68,
+      "origin_title": "Inventario técnico como detector de pistas, no juez",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S006-K06",
+      "source_dossier": "S006",
+      "source_path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+      "source_blob_sha": "8e9c3052da1e9a2c4d8167cd35550d77940a86b8",
+      "origin_line": 72,
+      "origin_title": "Reparación material, procedencia y exposición histórica",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S007-K01",
+      "source_dossier": "S007",
+      "source_path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "origin_line": 61,
+      "origin_title": "Detectar convergencia de la propia corrección",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S007-K02",
+      "source_dossier": "S007",
+      "source_path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "origin_line": 63,
+      "origin_title": "Leer genericidad estructural antes de recolorear",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S007-K03",
+      "source_dossier": "S007",
+      "source_path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "origin_line": 65,
+      "origin_title": "Diferenciar función expresiva de un recurso y frecuencia de su apariencia",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S007-K04",
+      "source_dossier": "S007",
+      "source_path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "origin_line": 67,
+      "origin_title": "Buscar varias fuentes de expresión en el propio mundo del producto",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S007-K05",
+      "source_dossier": "S007",
+      "source_path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "origin_line": 69,
+      "origin_title": "Continuidad de identidad entre sesiones y situaciones",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S007-K06",
+      "source_dossier": "S007",
+      "source_path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "origin_line": 71,
+      "origin_title": "Separar evidencia de fuente, de render y de uso",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S007-K07",
+      "source_dossier": "S007",
+      "source_path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "origin_line": 73,
+      "origin_title": "Revisar proporcionalmente y preservar decisiones autorizadas",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S007-K08",
+      "source_dossier": "S007",
+      "source_path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "origin_line": 75,
+      "origin_title": "Auditar autenticidad de señales y contenidos de confianza",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S008-K01",
+      "source_dossier": "S008",
+      "source_path": "research/piece-08/analyses/S008-iterate-until-verified.md",
+      "source_blob_sha": "595c8f33ba7bb2e373ba0ea40daf6c9d39ee234c",
+      "origin_line": 21,
+      "origin_title": "Preservar el encargo durante crítica y mejora",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S008-K02",
+      "source_dossier": "S008",
+      "source_path": "research/piece-08/analyses/S008-iterate-until-verified.md",
+      "source_blob_sha": "595c8f33ba7bb2e373ba0ea40daf6c9d39ee234c",
+      "origin_line": 24,
+      "origin_title": "Correspondencia entre afirmación y evidencia",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S008-K03",
+      "source_dossier": "S008",
+      "source_path": "research/piece-08/analyses/S008-iterate-until-verified.md",
+      "source_blob_sha": "595c8f33ba7bb2e373ba0ea40daf6c9d39ee234c",
+      "origin_line": 27,
+      "origin_title": "Comparar candidatos con condiciones y sesgos explícitos",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S008-K04",
+      "source_dossier": "S008",
+      "source_path": "research/piece-08/analyses/S008-iterate-until-verified.md",
+      "source_blob_sha": "595c8f33ba7bb2e373ba0ea40daf6c9d39ee234c",
+      "origin_line": 30,
+      "origin_title": "Reparación guiada por evidencia con revisión de efectos asociados",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S008-K05",
+      "source_dossier": "S008",
+      "source_path": "research/piece-08/analyses/S008-iterate-until-verified.md",
+      "source_blob_sha": "595c8f33ba7bb2e373ba0ea40daf6c9d39ee234c",
+      "origin_line": 33,
+      "origin_title": "Juicio de cierre y bloqueo honesto",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S009-K01",
+      "source_dossier": "S009",
+      "source_path": "research/piece-08/analyses/S009-anthropic-design-critique.md",
+      "source_blob_sha": "1156f27e01d8d56edc0d8f838950252fd62ecf0f",
+      "origin_line": 24,
+      "origin_title": "Ajustar crítica a la madurez de la decisión",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S009-K02",
+      "source_dossier": "S009",
+      "source_path": "research/piece-08/analyses/S009-anthropic-design-critique.md",
+      "source_blob_sha": "1156f27e01d8d56edc0d8f838950252fd62ecf0f",
+      "origin_line": 26,
+      "origin_title": "Identificar qué conservar al criticar",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S009-K03",
+      "source_dossier": "S009",
+      "source_path": "research/piece-08/analyses/S009-anthropic-design-critique.md",
+      "source_blob_sha": "1156f27e01d8d56edc0d8f838950252fd62ecf0f",
+      "origin_line": 28,
+      "origin_title": "Contrastar intención de jerarquía con experiencia y evidencia",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S009-K04",
+      "source_dossier": "S009",
+      "source_path": "research/piece-08/analyses/S009-anthropic-design-critique.md",
+      "source_blob_sha": "1156f27e01d8d56edc0d8f838950252fd62ecf0f",
+      "origin_line": 30,
+      "origin_title": "Crítica localizada con causa, consecuencia y alternativa",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S010-K01",
+      "source_dossier": "S010",
+      "source_path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "origin_line": 101,
+      "origin_title": "Delimitar la situación de diseño y su radio de impacto antes de evaluar una solución.",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S010-K02",
+      "source_dossier": "S010",
+      "source_path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "origin_line": 102,
+      "origin_title": "Explorar cómo agrupación, peso, escala y densidad manifiestan relaciones de contenido.",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S010-K03",
+      "source_dossier": "S010",
+      "source_path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "origin_line": 103,
+      "origin_title": "Diseñar color, estados y componentes mediante relaciones semánticas persistentes y verificar la combinación efectiva.",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S010-K04",
+      "source_dossier": "S010",
+      "source_path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "origin_line": 104,
+      "origin_title": "Tratar textura, material, luz y profundidad como recursos expresivos seleccionables.",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S010-K05",
+      "source_dossier": "S010",
+      "source_path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "origin_line": 105,
+      "origin_title": "Proteger la semántica de datos antes de estilizar la visualización.",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S010-K06",
+      "source_dossier": "S010",
+      "source_path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "origin_line": 106,
+      "origin_title": "Concebir feedback y transición como relación entre intención, cambio y estado confirmado.",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S010-K07",
+      "source_dossier": "S010",
+      "source_path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "origin_line": 107,
+      "origin_title": "Diferenciar semántica funcional y expresión de marca en iconografía e imágenes, con integración del activo al contexto.",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S010-K08",
+      "source_dossier": "S010",
+      "source_path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "origin_line": 108,
+      "origin_title": "Mantener identidad y utilidad a través de plataformas y modalidades sin forzar clonación visual.",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S010-K09",
+      "source_dossier": "S010",
+      "source_path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "origin_line": 109,
+      "origin_title": "Probar si la identidad permanece reconocible desde promesa inicial hasta uso rutinario, interrupciones y salida.",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S010-K10",
+      "source_dossier": "S010",
+      "source_path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "origin_line": 110,
+      "origin_title": "Separar experiencia valiosa de técnicas de persuasión que optimizan métricas a costa del usuario.",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S011-K01",
+      "source_dossier": "S011",
+      "source_path": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+      "source_blob_sha": "1e971dc3dee3c3f517a8eb9049e3d4b8baa092ce",
+      "origin_line": 88,
+      "origin_title": "Diferenciar los papeles de una referencia formal y un concepto que debe conservarse",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S011-K02",
+      "source_dossier": "S011",
+      "source_path": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+      "source_blob_sha": "1e971dc3dee3c3f517a8eb9049e3d4b8baa092ce",
+      "origin_line": 100,
+      "origin_title": "Expresar la proximidad a una referencia mediante relaciones elegidas y transformaciones observables",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S011-K03",
+      "source_dossier": "S011",
+      "source_path": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+      "source_blob_sha": "1e971dc3dee3c3f517a8eb9049e3d4b8baa092ce",
+      "origin_line": 112,
+      "origin_title": "Diseñar parentesco expresivo y diferencia semántica como decisiones relacionadas",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S011-K04",
+      "source_dossier": "S011",
+      "source_path": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+      "source_blob_sha": "1e971dc3dee3c3f517a8eb9049e3d4b8baa092ce",
+      "origin_line": 124,
+      "origin_title": "Buscar situaciones y acciones expresivas vinculadas al significado del producto",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S011-K05",
+      "source_dossier": "S011",
+      "source_path": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+      "source_blob_sha": "1e971dc3dee3c3f517a8eb9049e3d4b8baa092ce",
+      "origin_line": 136,
+      "origin_title": "Separar significado escrito en el brief, indicios presentes y comprensión comprobada",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S012-K01",
+      "source_dossier": "S012",
+      "source_path": "research/piece-08/analyses/S012-illustration-style.md",
+      "source_blob_sha": "c131b902be7305341a9a911c4e4077963e7455d3",
+      "origin_line": 52,
+      "origin_title": "Articular una gramática de ilustración seleccionando relaciones formales pertinentes",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S012-K02",
+      "source_dossier": "S012",
+      "source_path": "research/piece-08/analyses/S012-illustration-style.md",
+      "source_blob_sha": "c131b902be7305341a9a911c4e4077963e7455d3",
+      "origin_line": 64,
+      "origin_title": "Evaluar una ilustración según su papel, escala y relación con información esencial",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S015-K01",
+      "source_dossier": "S015",
+      "source_path": "research/piece-08/analyses/S015-impeccable.md",
+      "source_blob_sha": "6a35262e256be2bb5f34ca0f6e4ff12ac4cb5f44",
+      "origin_line": 111,
+      "origin_title": "Aprender la disciplina de una referencia sin trasladar sus motivos",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S015-K02",
+      "source_dossier": "S015",
+      "source_path": "research/piece-08/analyses/S015-impeccable.md",
+      "source_blob_sha": "6a35262e256be2bb5f34ca0f6e4ff12ac4cb5f44",
+      "origin_line": 125,
+      "origin_title": "Precisar qué relaciones puede gobernar el mundo expresivo en cada situación",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S015-K03",
+      "source_dossier": "S015",
+      "source_path": "research/piece-08/analyses/S015-impeccable.md",
+      "source_blob_sha": "6a35262e256be2bb5f34ca0f6e4ff12ac4cb5f44",
+      "origin_line": 139,
+      "origin_title": "Variar composición sin reabrir silenciosamente la identidad",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S015-K04",
+      "source_dossier": "S015",
+      "source_path": "research/piece-08/analyses/S015-impeccable.md",
+      "source_blob_sha": "6a35262e256be2bb5f34ca0f6e4ff12ac4cb5f44",
+      "origin_line": 153,
+      "origin_title": "Distinguir continuidad material y competencia por atención",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S016-K01",
+      "source_dossier": "S016",
+      "source_path": "research/piece-08/analyses/S016-apple-design-skill.md",
+      "source_blob_sha": "0076a20e8b27ffd275876b202452ed4d2009e3f1",
+      "origin_line": 57,
+      "origin_title": "Separar foco, selección y compromiso cuando sus consecuencias divergen",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S016-K02",
+      "source_dossier": "S016",
+      "source_path": "research/piece-08/analyses/S016-apple-design-skill.md",
+      "source_blob_sha": "0076a20e8b27ffd275876b202452ed4d2009e3f1",
+      "origin_line": 71,
+      "origin_title": "Hacer comprensibles la unidad y el lugar de una reversión",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S016-K03",
+      "source_dossier": "S016",
+      "source_path": "research/piece-08/analyses/S016-apple-design-skill.md",
+      "source_blob_sha": "0076a20e8b27ffd275876b202452ed4d2009e3f1",
+      "origin_line": 85,
+      "origin_title": "Acordar efecto y representación al transferir un objeto",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S016-K04",
+      "source_dossier": "S016",
+      "source_path": "research/piece-08/analyses/S016-apple-design-skill.md",
+      "source_blob_sha": "0076a20e8b27ffd275876b202452ed4d2009e3f1",
+      "origin_line": 99,
+      "origin_title": "Distinguir entregar una copia de abrir una relación de colaboración",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S016-K05",
+      "source_dossier": "S016",
+      "source_path": "research/piece-08/analyses/S016-apple-design-skill.md",
+      "source_blob_sha": "0076a20e8b27ffd275876b202452ed4d2009e3f1",
+      "origin_line": 113,
+      "origin_title": "Preservar la pregunta sobre los datos al cambiar de canal de lectura",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S017-K01",
+      "source_dossier": "S017",
+      "source_path": "research/piece-08/analyses/S017-shreyas-design-ui.md",
+      "source_blob_sha": "3be012b6452e7e0dc47b212058c3d1148a7e7b61",
+      "origin_line": 72,
+      "origin_title": "Separar tamaño perceptible y superficie operable sin alterar relaciones ni crear colisiones",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S017-K02",
+      "source_dossier": "S017",
+      "source_path": "research/piece-08/analyses/S017-shreyas-design-ui.md",
+      "source_blob_sha": "3be012b6452e7e0dc47b212058c3d1148a7e7b61",
+      "origin_line": 86,
+      "origin_title": "Conservar relaciones tipográficas cuando cambian fuente, contenido y medida",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S018-K01",
+      "source_dossier": "S018",
+      "source_path": "research/piece-08/analyses/S018-product-breadboarding.md",
+      "source_blob_sha": "2195805ac4ab9564e15f63e4811901d2c8a3c885",
+      "origin_line": 68,
+      "origin_title": "Hacer explicable la transformación de intención en resultado",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S018-K02",
+      "source_dossier": "S018",
+      "source_path": "research/piece-08/analyses/S018-product-breadboarding.md",
+      "source_blob_sha": "2195805ac4ab9564e15f63e4811901d2c8a3c885",
+      "origin_line": 78,
+      "origin_title": "Separar pertenencia, contexto de acción, navegación y flujo de información",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S018-K03",
+      "source_dossier": "S018",
+      "source_path": "research/piece-08/analyses/S018-product-breadboarding.md",
+      "source_blob_sha": "2195805ac4ab9564e15f63e4811901d2c8a3c885",
+      "origin_line": 88,
+      "origin_title": "Identificar el portador y el ámbito de continuidad de un estado",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S018-K04",
+      "source_dossier": "S018",
+      "source_path": "research/piece-08/analyses/S018-product-breadboarding.md",
+      "source_blob_sha": "2195805ac4ab9564e15f63e4811901d2c8a3c885",
+      "origin_line": 98,
+      "origin_title": "Abstraer sin ocultar la decisión que cambia el resultado",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S018-K05",
+      "source_dossier": "S018",
+      "source_path": "research/piece-08/analyses/S018-product-breadboarding.md",
+      "source_blob_sha": "2195805ac4ab9564e15f63e4811901d2c8a3c885",
+      "origin_line": 108,
+      "origin_title": "Concebir la convergencia de entradas distintas sobre una misma realidad",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S019-K01",
+      "source_dossier": "S019",
+      "source_path": "research/piece-08/analyses/S019-ooux-facilitator.md",
+      "source_blob_sha": "b270dc47128c78d3c84870cae4faeea6eceb97dc",
+      "origin_line": 74,
+      "origin_title": "Estabilizar identidad sin confundirla con el nombre o la vista",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S019-K02",
+      "source_dossier": "S019",
+      "source_path": "research/piece-08/analyses/S019-ooux-facilitator.md",
+      "source_blob_sha": "b270dc47128c78d3c84870cae4faeea6eceb97dc",
+      "origin_line": 84,
+      "origin_title": "Investigar la relación como posible portadora de valor",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S019-K03",
+      "source_dossier": "S019",
+      "source_path": "research/piece-08/analyses/S019-ooux-facilitator.md",
+      "source_blob_sha": "b270dc47128c78d3c84870cae4faeea6eceb97dc",
+      "origin_line": 94,
+      "origin_title": "Situar una acción en objeto, participante y momento de su ciclo de vida",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S019-K04",
+      "source_dossier": "S019",
+      "source_path": "research/piece-08/analyses/S019-ooux-facilitator.md",
+      "source_blob_sha": "b270dc47128c78d3c84870cae4faeea6eceb97dc",
+      "origin_line": 104,
+      "origin_title": "Tratar la promoción o reducción de una entidad como decisión funcional",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S019-K05",
+      "source_dossier": "S019",
+      "source_path": "research/piece-08/analyses/S019-ooux-facilitator.md",
+      "source_blob_sha": "b270dc47128c78d3c84870cae4faeea6eceb97dc",
+      "origin_line": 114,
+      "origin_title": "Diseñar distintas proyecciones de una entidad conservando su significado",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S020-K01",
+      "source_dossier": "S020",
+      "source_path": "research/piece-08/analyses/S020-data-visualization.md",
+      "source_blob_sha": "1cf459d3f3499050ab98bf38672e2b2e603fe1d2",
+      "origin_line": 72,
+      "origin_title": "Elegir la relación perceptiva según la operación de razonamiento",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S020-K02",
+      "source_dossier": "S020",
+      "source_path": "research/piece-08/analyses/S020-data-visualization.md",
+      "source_blob_sha": "1cf459d3f3499050ab98bf38672e2b2e603fe1d2",
+      "origin_line": 82,
+      "origin_title": "Comparar topologías por las relaciones que dejan ver y las que distorsionan",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S020-K03",
+      "source_dossier": "S020",
+      "source_path": "research/piece-08/analyses/S020-data-visualization.md",
+      "source_blob_sha": "1cf459d3f3499050ab98bf38672e2b2e603fe1d2",
+      "origin_line": 92,
+      "origin_title": "Definir la transformación analítica de una interacción y su alcance",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S020-K04",
+      "source_dossier": "S020",
+      "source_path": "research/piece-08/analyses/S020-data-visualization.md",
+      "source_blob_sha": "1cf459d3f3499050ab98bf38672e2b2e603fe1d2",
+      "origin_line": 102,
+      "origin_title": "Cambiar granularidad conservando el fenómeno que importa",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S021-K01",
+      "source_dossier": "S021",
+      "source_path": "research/piece-08/analyses/S021-oma-brainstorm-triz-lite.md",
+      "source_blob_sha": "48299ba322f054cbf841a3478086e8f0dc97424c",
+      "origin_line": 60,
+      "origin_title": "Transformar la relación que hace costoso conseguir el beneficio",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S022-K01",
+      "source_dossier": "S022",
+      "source_path": "research/piece-08/analyses/S022-storylet-system.md",
+      "source_blob_sha": "5e4944f64e17664feac740c6a6e47306f63a31b9",
+      "origin_line": 76,
+      "origin_title": "Componer la arquitectura con oportunidades cuya resolución cambia lo que se puede hacer después",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S022-K02",
+      "source_dossier": "S022",
+      "source_path": "research/piece-08/analyses/S022-storylet-system.md",
+      "source_blob_sha": "5e4944f64e17664feac740c6a6e47306f63a31b9",
+      "origin_line": 96,
+      "origin_title": "Hacer del retorno una transformación de significado o de capacidad mediante memoria pertinente",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S023-K01",
+      "source_dossier": "S023",
+      "source_path": "research/piece-08/analyses/S023-scene-distillation-zine.md",
+      "source_blob_sha": "7e14dfcbb79e35cd04aaac0d4f21ae3ee69b7489",
+      "origin_line": 93,
+      "origin_title": "Generar transformaciones desde una relación observada, explicitando qué cambia de sentido",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S023-K02",
+      "source_dossier": "S023",
+      "source_path": "research/piece-08/analyses/S023-scene-distillation-zine.md",
+      "source_blob_sha": "7e14dfcbb79e35cd04aaac0d4f21ae3ee69b7489",
+      "origin_line": 111,
+      "origin_title": "Componer una apertura interpretativa mediante una relación precisa que permanece irresuelta",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S025-K01",
+      "source_dossier": "S025",
+      "source_path": "research/piece-08/analyses/S025-music-composition.md",
+      "source_blob_sha": "87c8d703024edff3a47fc0f28c4311eef31fdade",
+      "origin_line": 102,
+      "origin_title": "Desarrollar una identidad mediante transformaciones que conservan relaciones perceptibles",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S025-K02",
+      "source_dossier": "S025",
+      "source_path": "research/piece-08/analyses/S025-music-composition.md",
+      "source_blob_sha": "87c8d703024edff3a47fc0f28c4311eef31fdade",
+      "origin_line": 126,
+      "origin_title": "Transformar la lectura de un elemento modificando sus relaciones, aunque el elemento permanezca",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S025-K03",
+      "source_dossier": "S025",
+      "source_path": "research/piece-08/analyses/S025-music-composition.md",
+      "source_blob_sha": "87c8d703024edff3a47fc0f28c4311eef31fdade",
+      "origin_line": 148,
+      "origin_title": "Crear riqueza mediante líneas con carácter propio y relaciones compuestas entre ellas",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S025-K04",
+      "source_dossier": "S025",
+      "source_path": "research/piece-08/analyses/S025-music-composition.md",
+      "source_blob_sha": "87c8d703024edff3a47fc0f28c4311eef31fdade",
+      "origin_line": 170,
+      "origin_title": "Componer un campo de posibilidades cuyo carácter persista entre realizaciones diversas",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S026-K01",
+      "source_dossier": "S026",
+      "source_path": "research/piece-08/analyses/S026-thinking-triz.md",
+      "source_blob_sha": "7cce7687cd175ac9240242ac7694a3ef961baef3",
+      "origin_line": 50,
+      "origin_title": "Separar dónde o cuándo debe valer cada propiedad, y concebir su recomposición",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S026-K02",
+      "source_dossier": "S026",
+      "source_path": "research/piece-08/analyses/S026-thinking-triz.md",
+      "source_blob_sha": "7cce7687cd175ac9240242ac7694a3ef961baef3",
+      "origin_line": 70,
+      "origin_title": "Dar una función adicional a un recurso cuya propiedad útil ya existe",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S027-K01",
+      "source_dossier": "S027",
+      "source_path": "research/piece-08/analyses/S027-generative-thinking.md",
+      "source_blob_sha": "eda0e56fd78078b4760f1d3f25250e4d26d3e0f2",
+      "origin_line": 57,
+      "origin_title": "Explorar una familia hasta el punto donde cambia lo que el mecanismo puede hacer",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S027-K02",
+      "source_dossier": "S027",
+      "source_path": "research/piece-08/analyses/S027-generative-thinking.md",
+      "source_blob_sha": "eda0e56fd78078b4760f1d3f25250e4d26d3e0f2",
+      "origin_line": 75,
+      "origin_title": "Cambiar qué entidad soporta una restricción conservando la prestación necesaria",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S028-K01",
+      "source_dossier": "S028",
+      "source_path": "research/piece-08/analyses/S028-information-state.md",
+      "source_blob_sha": "af01913d75e9277efb0ee8b9f04bde408b9d1503",
+      "origin_line": 59,
+      "origin_title": "Concebir evidencia, afirmación y posición como realidades relacionadas que pueden divergir",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S028-K02",
+      "source_dossier": "S028",
+      "source_path": "research/piece-08/analyses/S028-information-state.md",
+      "source_blob_sha": "af01913d75e9277efb0ee8b9f04bde408b9d1503",
+      "origin_line": 81,
+      "origin_title": "Descomponer una revelación en unidades adquiribles y recomponer sus consecuencias",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S029-K01",
+      "source_dossier": "S029",
+      "source_path": "research/piece-08/analyses/S029-negotiation-skill.md",
+      "source_blob_sha": "7b4d78b28a8f6cd201c6467c9ad41a3d2c5c6945",
+      "origin_line": 61,
+      "origin_title": "Transformar paquetes de cambios cuyo valor depende de su relación",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S029-K02",
+      "source_dossier": "S029",
+      "source_path": "research/piece-08/analyses/S029-negotiation-skill.md",
+      "source_blob_sha": "7b4d78b28a8f6cd201c6467c9ad41a3d2c5c6945",
+      "origin_line": 87,
+      "origin_title": "Acordar consecuencias condicionales sin exigir una previsión compartida",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "S030-K01",
+      "source_dossier": "S030",
+      "source_path": "research/piece-08/analyses/S030-live-programming-holes.md",
+      "source_blob_sha": "7aedd32651002116f37040be9790447e7d8543ef",
+      "origin_line": 59,
+      "origin_title": "Mantener un resultado parcialmente calculable junto con lo que todavía necesita una decisión",
+      "source_kind": "skill"
+    },
+    {
+      "origin_id": "C001-K01",
+      "source_dossier": "C001",
+      "source_path": "research/piece-08/complementary/C001-instrumental-interaction.md",
+      "source_blob_sha": "eb86adbab3565e64a2bd5323c4a14f5a10c08c53",
+      "origin_line": 53,
+      "origin_title": "Conservar una operación editable y sus decisiones locales para explorar sin rehacer todo el trabajo",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C001-K02",
+      "source_dossier": "C001",
+      "source_path": "research/piece-08/complementary/C001-instrumental-interaction.md",
+      "source_blob_sha": "eb86adbab3565e64a2bd5323c4a14f5a10c08c53",
+      "origin_line": 75,
+      "origin_title": "Hacer manipulable una relación que debe mantenerse, conservando las desviaciones que tienen intención",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C001-K03",
+      "source_dossier": "C001",
+      "source_path": "research/piece-08/complementary/C001-instrumental-interaction.md",
+      "source_blob_sha": "eb86adbab3565e64a2bd5323c4a14f5a10c08c53",
+      "origin_line": 97,
+      "origin_title": "Diseñar qué permanece fijo y qué puede variar conjuntamente para abrir una forma de acción",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C002-K01",
+      "source_dossier": "C002",
+      "source_path": "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md",
+      "source_blob_sha": "c3219cb75470675f3f2660609bf03ca4e4b3e449",
+      "origin_line": 33,
+      "origin_title": "Generar una representación cambiando qué debe recordar, buscar, calcular o imaginar la persona",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C002-K02",
+      "source_dossier": "C002",
+      "source_path": "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md",
+      "source_blob_sha": "c3219cb75470675f3f2660609bf03ca4e4b3e449",
+      "origin_line": 59,
+      "origin_title": "Concebir una explicación como un argumento cuyos supuestos pueden modificarse y cuyas consecuencias pueden inspeccionarse",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C003-K01",
+      "source_dossier": "C003",
+      "source_path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+      "source_blob_sha": "2e01670bded6d74700088f7fde19a8bf25e69f06",
+      "origin_line": 57,
+      "origin_title": "Permitir que una posibilidad material descubierta transforme la intención artística",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C003-K02",
+      "source_dossier": "C003",
+      "source_path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+      "source_blob_sha": "2e01670bded6d74700088f7fde19a8bf25e69f06",
+      "origin_line": 77,
+      "origin_title": "Comparar direcciones artísticas por lo que permiten vivir y desarrollar, sin fabricar una escala universal",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C003-K03",
+      "source_dossier": "C003",
+      "source_path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+      "source_blob_sha": "2e01670bded6d74700088f7fde19a8bf25e69f06",
+      "origin_line": 105,
+      "origin_title": "Afinar el juicio mediante diferencias sensibles relacionadas, no sólo mediante categorías de estilo",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C005-K01",
+      "source_dossier": "C005",
+      "source_path": "research/piece-08/complementary/C005-shared-agency.md",
+      "source_blob_sha": "f2a6f99dd4a2810c3fae05d241360491ba957627",
+      "origin_line": 41,
+      "origin_title": "Construir una referencia común mediante contribuciones que puedan repararse",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C005-K02",
+      "source_dossier": "C005",
+      "source_path": "research/piece-08/complementary/C005-shared-agency.md",
+      "source_blob_sha": "f2a6f99dd4a2810c3fae05d241360491ba957627",
+      "origin_line": 63,
+      "origin_title": "Construir un artefacto mediador y negociar qué puede organizar",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C005-K03",
+      "source_dossier": "C005",
+      "source_path": "research/piece-08/complementary/C005-shared-agency.md",
+      "source_blob_sha": "f2a6f99dd4a2810c3fae05d241360491ba957627",
+      "origin_line": 87,
+      "origin_title": "Permitir que una comunidad reelabore sus formas de crear durante el uso",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C006-K01",
+      "source_dossier": "C006",
+      "source_path": "research/piece-08/complementary/C006-computational-possibilities.md",
+      "source_blob_sha": "3e70c2dfd8e00c9113a99e626dd19aa94cbeaa0f",
+      "origin_line": 53,
+      "origin_title": "Usar un cambio deseado en el resultado para explorar qué debe cambiar en su procedimiento generador",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C006-K02",
+      "source_dossier": "C006",
+      "source_path": "research/piece-08/complementary/C006-computational-possibilities.md",
+      "source_blob_sha": "3e70c2dfd8e00c9113a99e626dd19aa94cbeaa0f",
+      "origin_line": 81,
+      "origin_title": "Convertir una construcción situada en una nueva operación generadora, haciendo explícito qué conserva y qué puede variar",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C008-K01",
+      "source_dossier": "C008",
+      "source_path": "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md",
+      "source_blob_sha": "64962ffea9f985d48ec66a128c98db2f4b239724",
+      "origin_line": 53,
+      "origin_title": "Permitir explorar situaciones conjuntas conservando las dependencias entre sus partes",
+      "source_kind": "complementary"
+    },
+    {
+      "origin_id": "C008-K02",
+      "source_dossier": "C008",
+      "source_path": "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md",
+      "source_blob_sha": "64962ffea9f985d48ec66a128c98db2f4b239724",
+      "origin_line": 75,
+      "origin_title": "Hacer explorable dónde una decisión resiste y dónde cambia al variar las explicaciones del mundo",
+      "source_kind": "complementary"
+    }
+  ],
+  "dossiers": [
+    {
+      "dossier": "S001",
+      "path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+      "k_count": 7,
+      "zero_k": false
+    },
+    {
+      "dossier": "S002",
+      "path": "research/piece-08/analyses/S002-interfaces-that-feel.md",
+      "k_count": 5,
+      "zero_k": false
+    },
+    {
+      "dossier": "S003",
+      "path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "k_count": 8,
+      "zero_k": false
+    },
+    {
+      "dossier": "S004",
+      "path": "research/piece-08/analyses/S004-product-brainstorming.md",
+      "k_count": 6,
+      "zero_k": false
+    },
+    {
+      "dossier": "S005",
+      "path": "research/piece-08/analyses/S005-variant.md",
+      "k_count": 5,
+      "zero_k": false
+    },
+    {
+      "dossier": "S006",
+      "path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+      "k_count": 6,
+      "zero_k": false
+    },
+    {
+      "dossier": "S007",
+      "path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "k_count": 8,
+      "zero_k": false
+    },
+    {
+      "dossier": "S008",
+      "path": "research/piece-08/analyses/S008-iterate-until-verified.md",
+      "k_count": 5,
+      "zero_k": false
+    },
+    {
+      "dossier": "S009",
+      "path": "research/piece-08/analyses/S009-anthropic-design-critique.md",
+      "k_count": 4,
+      "zero_k": false
+    },
+    {
+      "dossier": "S010",
+      "path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "k_count": 10,
+      "zero_k": false
+    },
+    {
+      "dossier": "S011",
+      "path": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+      "k_count": 5,
+      "zero_k": false
+    },
+    {
+      "dossier": "S012",
+      "path": "research/piece-08/analyses/S012-illustration-style.md",
+      "k_count": 2,
+      "zero_k": false
+    },
+    {
+      "dossier": "S013",
+      "path": "research/piece-08/analyses/S013-shreyas-design-critique.md",
+      "k_count": 0,
+      "zero_k": true
+    },
+    {
+      "dossier": "S014",
+      "path": "research/piece-08/analyses/S014-taste-skill.md",
+      "k_count": 0,
+      "zero_k": true
+    },
+    {
+      "dossier": "S015",
+      "path": "research/piece-08/analyses/S015-impeccable.md",
+      "k_count": 4,
+      "zero_k": false
+    },
+    {
+      "dossier": "S016",
+      "path": "research/piece-08/analyses/S016-apple-design-skill.md",
+      "k_count": 5,
+      "zero_k": false
+    },
+    {
+      "dossier": "S017",
+      "path": "research/piece-08/analyses/S017-shreyas-design-ui.md",
+      "k_count": 2,
+      "zero_k": false
+    },
+    {
+      "dossier": "S018",
+      "path": "research/piece-08/analyses/S018-product-breadboarding.md",
+      "k_count": 5,
+      "zero_k": false
+    },
+    {
+      "dossier": "S019",
+      "path": "research/piece-08/analyses/S019-ooux-facilitator.md",
+      "k_count": 5,
+      "zero_k": false
+    },
+    {
+      "dossier": "S020",
+      "path": "research/piece-08/analyses/S020-data-visualization.md",
+      "k_count": 4,
+      "zero_k": false
+    },
+    {
+      "dossier": "S021",
+      "path": "research/piece-08/analyses/S021-oma-brainstorm-triz-lite.md",
+      "k_count": 1,
+      "zero_k": false
+    },
+    {
+      "dossier": "S022",
+      "path": "research/piece-08/analyses/S022-storylet-system.md",
+      "k_count": 2,
+      "zero_k": false
+    },
+    {
+      "dossier": "S023",
+      "path": "research/piece-08/analyses/S023-scene-distillation-zine.md",
+      "k_count": 2,
+      "zero_k": false
+    },
+    {
+      "dossier": "S024",
+      "path": "research/piece-08/analyses/S024-idea-to-visual.md",
+      "k_count": 0,
+      "zero_k": true
+    },
+    {
+      "dossier": "S025",
+      "path": "research/piece-08/analyses/S025-music-composition.md",
+      "k_count": 4,
+      "zero_k": false
+    },
+    {
+      "dossier": "S026",
+      "path": "research/piece-08/analyses/S026-thinking-triz.md",
+      "k_count": 2,
+      "zero_k": false
+    },
+    {
+      "dossier": "S027",
+      "path": "research/piece-08/analyses/S027-generative-thinking.md",
+      "k_count": 2,
+      "zero_k": false
+    },
+    {
+      "dossier": "S028",
+      "path": "research/piece-08/analyses/S028-information-state.md",
+      "k_count": 2,
+      "zero_k": false
+    },
+    {
+      "dossier": "S029",
+      "path": "research/piece-08/analyses/S029-negotiation-skill.md",
+      "k_count": 2,
+      "zero_k": false
+    },
+    {
+      "dossier": "S030",
+      "path": "research/piece-08/analyses/S030-live-programming-holes.md",
+      "k_count": 1,
+      "zero_k": false
+    },
+    {
+      "dossier": "S031",
+      "path": "research/piece-08/analyses/S031-what-if-oracle.md",
+      "k_count": 0,
+      "zero_k": true
+    },
+    {
+      "dossier": "C001",
+      "path": "research/piece-08/complementary/C001-instrumental-interaction.md",
+      "k_count": 3,
+      "zero_k": false
+    },
+    {
+      "dossier": "C002",
+      "path": "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md",
+      "k_count": 2,
+      "zero_k": false
+    },
+    {
+      "dossier": "C003",
+      "path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+      "k_count": 3,
+      "zero_k": false
+    },
+    {
+      "dossier": "C004",
+      "path": "research/piece-08/complementary/C004-generative-thinking-evidence.md",
+      "k_count": 0,
+      "zero_k": true
+    },
+    {
+      "dossier": "C005",
+      "path": "research/piece-08/complementary/C005-shared-agency.md",
+      "k_count": 3,
+      "zero_k": false
+    },
+    {
+      "dossier": "C006",
+      "path": "research/piece-08/complementary/C006-computational-possibilities.md",
+      "k_count": 2,
+      "zero_k": false
+    },
+    {
+      "dossier": "C007",
+      "path": "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+      "k_count": 0,
+      "zero_k": true
+    },
+    {
+      "dossier": "C008",
+      "path": "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md",
+      "k_count": 2,
+      "zero_k": false
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "executed-local-user-journeys",
+  "startedAt": "2026-12-05T13:49:26.389Z",
+  "runId": "run-2026-12-05T13-49-26-389Z",
+  "sourceHashes": {
+    "index.html": "a30e7905c598bb8647e30a631e8f9eb141c96db67af4993d3a6ec12c5aab44dc",
+    "styles.css": "5dc56b46c2d6c15382cc0af930ebed493574ba654bfbfad4bd5fe7b0d82e1f63",
+    "app.js": "f9015d1f1208aa4d088dd34955f18522cb1dba42a8406f81023087ee108c5b08",
+    "verify.cjs": "410d12270f2b83a22124966fc844830e83e282df33a4189a3cc32013d4d4ad9d"
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "browserExecutable": "/tmp/chromium",
+    "browser": "158.0.8127.0"
+  },
+  "checks": [
+    {
+      "name": "Initial unresolved duration remains residual",
+      "passed": true
+    },
+    {
+      "name": "Blank is rejected as a duration and never coerced to zero",
+      "passed": true
+    },
+    {
+      "name": "Completing one hole changes the trial while retaining the reference",
+      "passed": true
+    },
+    {
+      "name": "Undo and redo recover one applied editing intention",
+      "passed": true
+    },
+    {
+      "name": "Reordering preserves selected identity and its note",
+      "passed": true
+    },
+    {
+      "name": "An uncommitted form survives selection change and reload without pretending adoption",
+      "passed": true
+    },
+    {
+      "name": "Constraint, derived explanation and undo remain in the same revision",
+      "passed": true
+    },
+    {
+      "name": "Download contains a recoverable workspace with separate reference",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "cleanup": {
+    "browser": "closed",
+    "server": "closed"
+  },
+  "passed": false,
+  "failure": {
+    "message": "Expected values to be strictly equal:\n\nfalse !== true\n",
+    "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\nfalse !== true\n\n    at main (/workspace/scratch/ccb1dfc35657/valiris-integration/integration/01/examples/mesa-de-montaje/verify.cjs:38:138)\n    at async /workspace/scratch/ccb1dfc35657/valiris-integration/integration/01/examples/mesa-de-montaje/verify.cjs:63:16"
+  },
+  "finishedAt": "2026-12-05T13:49:27.547Z",
+  "limitations": [
+    "Chromium headless only; no physical device or other browser engine.",
+    "DOM/keyboard and geometry observation; no human reception or real screen reader.",
+    "Local example: no account, collaborative authority or remote server persistence.",
+    "No comparative causal evaluation of VALIRIS."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "name": "VALIRIS Integration 01",
+  "source_commit": "0a43948ac034767d3e4413d2a325419acc2b09ba",
+  "source_tree": "241be4339a96c69bb1db9042937b372c21888d0e",
+  "canonical_base": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38",
+  "archives": [
+    {
+      "profile": "operational",
+      "file": "VALIRIS_Integration_01_operational.zip",
+      "bytes": 61995666,
+      "sha256": "230dd6fe922a8575fc4d56afbe8dee95041ac1904a80f4b21c664574e84548b0",
+      "members": 846,
+      "parts": 15,
+      "parts_index": "operational.parts.json",
+      "drive": [
+        {
+          "key": "operationalDrive05",
+          "id": "10n32BUxc0vPH2FuK0UVEPq8J0G5InXz3",
+          "url": "https://drive.google.com/file/d/10n32BUxc0vPH2FuK0UVEPq8J0G5InXz3/view?usp=drivesdk",
+          "parents": [
+            "1RON63u14Wdz5Gv6dBnJOCu2Ok_tImT-5"
+          ],
+          "bytes": 61995666,
+          "sha256": "230dd6fe922a8575fc4d56afbe8dee95041ac1904a80f4b21c664574e84548b0",
+          "status": "PASS",
+          "downloaded_archive": "/workspace/scratch/ccb1dfc35657/final-recovery/operationalDrive05.zip",
+          "crc": "PASS",
+          "members": 846
+        },
+        {
+          "key": "operationalDrive06",
+          "id": "1TKoDhpcpyeoml_mUoiPtLotWx6NrP8OX",
+          "url": "https://drive.google.com/file/d/1TKoDhpcpyeoml_mUoiPtLotWx6NrP8OX/view?usp=drivesdk",
+          "parents": [
+            "1JBS7tG6QWdvNtp06JNI5o1AuyXW8Hs00"
+          ],
+          "bytes": 61995666,
+          "sha256": "230dd6fe922a8575fc4d56afbe8dee95041ac1904a80f4b21c664574e84548b0",
+          "status": "PASS",
+          "downloaded_archive": "/workspace/scratch/ccb1dfc35657/final-recovery/operationalDrive06.zip",
+          "crc": "PASS",
+          "members": 846
+        }
+      ]
+    },
+    {
+      "profile": "development",
+      "file": "VALIRIS_Integration_01_development.zip",
+      "bytes": 37050374,
+      "sha256": "cf599ea8c450a33e13314e6e5ad56d0b5ef2c37baa02954eee5e62e53e5d2f4f",
+      "members": 316,
+      "parts": 9,
+      "parts_index": "development.parts.json",
+      "drive": [
+        {
+          "key": "developmentDrive",
+          "id": "1DrupAqubgxCDQsyiGZEsPAp20wJbm4S5",
+          "url": "https://drive.google.com/file/d/1DrupAqubgxCDQsyiGZEsPAp20wJbm4S5/view?usp=drivesdk",
+          "parents": [
+            "1JBS7tG6QWdvNtp06JNI5o1AuyXW8Hs00"
+          ],
+          "bytes": 37050374,
+          "sha256": "cf599ea8c450a33e13314e6e5ad56d0b5ef2c37baa02954eee5e62e53e5d2f4f",
+          "status": "PASS",
+          "downloaded_archive": "/workspace/scratch/ccb1dfc35657/final-recovery/developmentDrive.zip",
+          "crc": "PASS",
+          "members": 316
+        }
+      ]
+    }
+  ],
+  "operative_folder": "integration/01/operational",
+  "reconstruction": "Use the unchanged RC2 materialize_archive.py beside the indices. Hashes of ordered parts and complete ZIP are checked before an atomic non-overwriting publication.",
+  "build_runtime": {
+    "python": "3.12.16",
+    "zlib_runtime": "1.3.2"
+  },
+  "integrity_scope": "Exact published ZIP recovery is verified by its SHA256. A fresh rebuild uses the pinned source commit; compression runtime is recorded rather than assuming byte identity across all runtimes.",
+  "publication_receipt_policy": "Final remote readback is recorded outside the immutable archive and after the publication commit, avoiding circular self-identification."
+}

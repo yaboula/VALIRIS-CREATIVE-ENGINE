@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+  "branch": "realization/mission-01",
+  "authorized_prefix": "realization-engine/",
+  "base_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "status": "Entrega documental completa publicada y comprobada en la revisión sustantiva identificada.",
+  "verified_publications": [
+    {
+      "kind": "first_substantive_checkpoint",
+      "commit": "4acb1d45e77f4fe05b9dd177ab37a3bf109d5c80",
+      "tree": "1b9a29e82f81bebf5068970825f669b7a6008196",
+      "base_blob_count": 553,
+      "unchanged_base_blobs": 553,
+      "changed_or_missing_base_paths": [],
+      "new_blob_count": 4,
+      "new_paths_outside_authorized_prefix": [],
+      "readback": "Los cuatro archivos se recuperaron desde esta revisión y se compararon exactamente con el texto publicado; comparación hecha durante el primer avance.",
+      "new_blobs": [
+        {
+          "path": "realization-engine/00-scope-and-authority.md",
+          "mode": "100644",
+          "git_blob_sha": "ed193abd5c43758c05f8c46a44f48576c4d0f450"
+        },
+        {
+          "path": "realization-engine/CONTINUITY.md",
+          "mode": "100644",
+          "git_blob_sha": "d2de9867a929afd2b70055a8066fd522d22d38e8"
+        },
+        {
+          "path": "realization-engine/README.md",
+          "mode": "100644",
+          "git_blob_sha": "a23e2852a9c96c9153b6c3fd49d2823df0fcda5c"
+        },
+        {
+          "path": "realization-engine/knowledge/05-motion-and-temporal-media.md",
+          "mode": "100644",
+          "git_blob_sha": "b83b8dec666e50b6aa76e72b7501fa25f3bd3deb"
+        }
+      ]
+    },
+    {
+      "kind": "complete_mission_1_documentary_delivery",
+      "commit": "03222767b1cf1de54fb9ba4e9763688965b9907c",
+      "tree": "ba9164a01fc00ea003e10fa47b0a35c67a8cbaab",
+      "parent": "4acb1d45e77f4fe05b9dd177ab37a3bf109d5c80",
+      "checked_at_utc": "2026-12-03 13:41:58 UTC",
+      "base_blob_count": 553,
+      "unchanged_base_blobs": 553,
+      "changed_or_missing_base_paths": [],
+      "new_blob_count": 29,
+      "new_paths_outside_authorized_prefix": [],
+      "comparison_method": "Árbol Git recursivo no truncado; comparación de path, type, mode y blob SHA con los 553 blobs de base. Cada archivo nuevo se comparó con SHA-1 Git calculado sobre sus bytes UTF-8 locales. El commit recuperado apunta exactamente al árbol contrastado.",
+      "all_local_git_blob_hashes_match": true,
+      "exact_content_readbacks": [
+        {
+          "path": "realization-engine/README.md",
+          "ref": "03222767b1cf1de54fb9ba4e9763688965b9907c",
+          "exact_utf8_content_match": true,
+          "characters": 4861
+        },
+        {
+          "path": "realization-engine/07-owner-report.md",
+          "ref": "03222767b1cf1de54fb9ba4e9763688965b9907c",
+          "exact_utf8_content_match": true,
+          "characters": 24495
+        },
+        {
+          "path": "realization-engine/03-architecture-recommendation.md",
+          "ref": "03222767b1cf1de54fb9ba4e9763688965b9907c",
+          "exact_utf8_content_match": true,
+          "characters": 24384
+        },
+        {
+          "path": "realization-engine/05-creative-realization-boundary.md",
+          "ref": "03222767b1cf1de54fb9ba4e9763688965b9907c",
+          "exact_utf8_content_match": true,
+          "characters": 23634
+        },
+        {
+          "path": "realization-engine/knowledge/03-frontend-systems.md",
+          "ref": "03222767b1cf1de54fb9ba4e9763688965b9907c",
+          "exact_utf8_content_match": true,
+          "characters": 41219
+        },
+        {
+          "path": "realization-engine/knowledge/05-motion-and-temporal-media.md",
+          "ref": "03222767b1cf1de54fb9ba4e9763688965b9907c",
+          "exact_utf8_content_match": true,
+          "characters": 29671
+        },
+        {
+          "path": "realization-engine/CONTINUITY.md",
+          "ref": "03222767b1cf1de54fb9ba4e9763688965b9907c",
+          "exact_utf8_content_match": true,
+          "characters": 6301
+        }
+      ],
+      "files": [
+        {
+          "path": "realization-engine/00-scope-and-authority.md",
+          "bytes": 3095,
+          "git_blob_sha": "ed193abd5c43758c05f8c46a44f48576c4d0f450",
+          "sha256_local": "02a07291404f5869e14e31cfd99f1babdb50c1448ca3be8569619a43d90b530b"
+        },
+        {
+          "path": "realization-engine/01-heritage-integration.md",
+          "bytes": 24344,
+          "git_blob_sha": "4065948de3fa640493317587396fa2f957d15fc5",
+          "sha256_local": "7fe6999fd6f68bf629221055e9772f6a70cd44462e29442166464c15acc77fa8"
+        },
+        {
+          "path": "realization-engine/02-knowledge-system.md",
+          "bytes": 16337,
+          "git_blob_sha": "65e6fdb6fd34d4a7e19352e7cbf6d322b6dfadcc",
+          "sha256_local": "fd03751204071521a425ce86ba514f6a720c93f24eed2c55e882fd74d092b8a7"
+        },
+        {
+          "path": "realization-engine/03-architecture-recommendation.md",
+          "bytes": 24858,
+          "git_blob_sha": "40cd1a52b47ed527aa6e79a292c0125f93903632",
+          "sha256_local": "a767e1bc60b01dd76dd317cae33b5f08af81e35de53fec7c59ae85e056f0cb56"
+        },
+        {
+          "path": "realization-engine/04-runtime-and-critical-foundation.md",
+          "bytes": 15271,
+          "git_blob_sha": "83bd0e2cb23983f80f6cd42b5b9db3c8b448f5ce",
+          "sha256_local": "5c097e5a6351b7d882435a643ebba573d175ad1b3acdec8f029bbffc654f60e4"
+        },
+        {
+          "path": "realization-engine/05-creative-realization-boundary.md",
+          "bytes": 24024,
+          "git_blob_sha": "54240e8bb0fab2c9f7d8dcb2c7a1bc6b1fefdd55",
+          "sha256_local": "a795a7c7b17ef84b8fa8b5cc965afdf810add5d2a85ca96b0ceab6b1e973fce0"
+        },
+        {
+          "path": "realization-engine/06-critical-exercises.md",
+          "bytes": 20874,
+          "git_blob_sha": "2ff581818abfff01bb71cb6d1275ff8f78d1c009",
+          "sha256_local": "068f51a91dfd643f68ff294b97c88514227667d2f8feb5c03e7aa4fc25d2e4b6"
+        },
+        {
+          "path": "realization-engine/07-owner-report.md",
+          "bytes": 25029,
+          "git_blob_sha": "b87a05fd5116ace4f6ae6bdb2c6b2e832f7be66c",
+          "sha256_local": "50866cbf17013b56ee1527076da350bf147007904f0f98a79279424c2de08696"
+        },
+        {
+          "path": "realization-engine/CONTINUITY.md",
+          "bytes": 6427,
+          "git_blob_sha": "ea7fc3eadef8b246abf52d0ce296c90546d4f35e",
+          "sha256_local": "06c80b8dea2e8b7f0a37371028c4cd79bcf851f47129aefbbf3ab467460e7aea"
+        },
+        {
+          "path": "realization-engine/README.md",
+          "bytes": 4949,
+          "git_blob_sha": "461476fb033dc0b655db8a6f2ec4082f7da218de",
+          "sha256_local": "4858cd790fc6a855e1a369b9d8cdac48cfefbfd30482e0ead40a40fbda52ba84"
+        },
+        {
+          "path": "realization-engine/evidence/architecture-integrated-review.md",
+          "bytes": 12640,
+          "git_blob_sha": "74311bc27c4c6d7c8f67693d1f8e2e0588405350",
+          "sha256_local": "04e9238075884f70b50dd4332df498240f48970b4a60f975944028b283c8889f"
+        },
+        {
+          "path": "realization-engine/evidence/architecture-peer-review.md",
+          "bytes": 11109,
+          "git_blob_sha": "7bbb4e0e1fdf6634ba5c220620834340bbce61a7",
+          "sha256_local": "3866c187f912e198a83994915c61814a67c3aab774ee52ff539b91dc0f6a571c"
+        },
+        {
+          "path": "realization-engine/evidence/design-sources.json",
+          "bytes": 22373,
+          "git_blob_sha": "8ed7dc804aaafe75400091f4e88fd1da719c78cf",
+          "sha256_local": "b2c54055acdfed7bca2c6d6b8e056a79ea33b2d761409b338bc50545eae9daaa"
+        },
+        {
+          "path": "realization-engine/evidence/documentation-check.md",
+          "bytes": 3704,
+          "git_blob_sha": "313b75e21ba2fc33faaec44211913e758838b422",
+          "sha256_local": "fc9b292db8b19bc2b386ef981a329952cf87192e9a1c5617b2273d7a85f5cfd3"
+        },
+        {
+          "path": "realization-engine/evidence/engineering-sources.json",
+          "bytes": 59557,
+          "git_blob_sha": "601f82e651ca441760e913e78bcb36efee775a5f",
+          "sha256_local": "a2068d931ffacb0ad8cd0d2a752269e221834d59ff8ec489bec4d01859ea1b7b"
+        },
+        {
+          "path": "realization-engine/evidence/heritage-map.json",
+          "bytes": 71977,
+          "git_blob_sha": "091aa197930d2b85f6ca67d90b6ee2f644b38603",
+          "sha256_local": "ecdbdc3193f0e251747c3d9cd37df3ae8b676165ea484eb5be3710b36430a618"
+        },
+        {
+          "path": "realization-engine/evidence/heritage-reading-register.json",
+          "bytes": 27177,
+          "git_blob_sha": "a04b8d883670c2d583c80e77f1dc309ffeee3ca6",
+          "sha256_local": "cb0e80d0fc6249e3a49ddacedbafcbca5449859a250611749a2e2764a3792619"
+        },
+        {
+          "path": "realization-engine/evidence/motion-observation-runtime-sources.json",
+          "bytes": 14534,
+          "git_blob_sha": "0425823687ced6d81e725577896eae6f1747e4a9",
+          "sha256_local": "92f00a2cf62a87f7bb8ac8e4b69b45df230defc43018db7571e238448c392384"
+        },
+        {
+          "path": "realization-engine/evidence/observation-refinement-review.md",
+          "bytes": 6060,
+          "git_blob_sha": "07d62e88cae25c5ae2b8b5b71d6d20abf408b159",
+          "sha256_local": "8826a8da9395e787fcdefa0a9e458ba7ce449b56dee2bba9320d0fd544a87b7b"
+        },
+        {
+          "path": "realization-engine/evidence/publication-verification.json",
+          "bytes": 2150,
+          "git_blob_sha": "5c39116eab15255047aef75ef0fe33b0f86edfe9",
+          "sha256_local": "39a3fa7802e9a2343858edf33d0fd88be666d2788308f7ebb2fd67de7f03e888"
+        },
+        {
+          "path": "realization-engine/evidence/review-resolution.md",
+          "bytes": 4204,
+          "git_blob_sha": "fc2f2aa9c97b89ffd4352101ce63d5c57c607775",
+          "sha256_local": "f8dd7dd1a798a3a6adc687235505bd014b6411ff1ba9da8f0699be84867424e1"
+        },
+        {
+          "path": "realization-engine/evidence/runtime-environment.json",
+          "bytes": 805,
+          "git_blob_sha": "43e7f8f11ba4783dfa5d192de169f6523859af2c",
+          "sha256_local": "720d5c95197f4d24ab480cae42b4c2d8de3c161d73ad8c6927285136e584788f"
+        },
+        {
+          "path": "realization-engine/evidence/technical-review.md",
+          "bytes": 4827,
+          "git_blob_sha": "dedfffdbf4ee9cd7b3438354fe73b402b8ead0be",
+          "sha256_local": "02e525c7398914943ab105e25465ea53aedd2f44b32d5866bb50bce6bbdd553e"
+        },
+        {
+          "path": "realization-engine/knowledge/01-visual-and-material-craft.md",
+          "bytes": 37194,
+          "git_blob_sha": "f7105dff41e90d7965931cee787ae703e58d5f52",
+          "sha256_local": "281c43302c23beac89e9f4c90fece0d1adfbc595047a5f27686071aa49bd1c93"
+        },
+        {
+          "path": "realization-engine/knowledge/02-experience-and-accessibility.md",
+          "bytes": 37849,
+          "git_blob_sha": "bef0587722c6a344050bc434d9c9d783eec65960",
+          "sha256_local": "8da6ae582c573c901c9171cc72dc9acf5073e8d581deac6547c3c78489548e00"
+        },
+        {
+          "path": "realization-engine/knowledge/03-frontend-systems.md",
+          "bytes": 41934,
+          "git_blob_sha": "1c3829ea5cf33e67fca66c26b911576d881ea5d3",
+          "sha256_local": "7dbebcae5a8e537164792777f4f2fba31b15bd7b2c39af2f789aa4826bcca1fd"
+        },
+        {
+          "path": "realization-engine/knowledge/04-technology-adapters.md",
+          "bytes": 31011,
+          "git_blob_sha": "22c11ba48e4853ea12ca1d38ef16df078d06da85",
+          "sha256_local": "e9c3979c05f4c4bfbce6df4ca6e502eb65923891717b1e40d29a98399e655a1d"
+        },
+        {
+          "path": "realization-engine/knowledge/05-motion-and-temporal-media.md",
+          "bytes": 30210,
+          "git_blob_sha": "2770a116fb70b4157993d5201987bff2bdeddb24",
+          "sha256_local": "b852d575a364f1680de61b8f3dc4c755e5c71d5ae8ea55e835d652fac6994326"
+        },
+        {
+          "path": "realization-engine/knowledge/06-observation-and-refinement.md",
+          "bytes": 23902,
+          "git_blob_sha": "835846ddd5d90676df119148ba428d9cd31a28cc",
+          "sha256_local": "33728af26c6ee5bf217cb91536d2a3d928574541204a66e2342a998814475b30"
+        }
+      ]
+    }
+  ],
+  "protected_refs_checked_before_final_publication": {
+    "main": "051a01726708b41572b0d70864e7a079ac48a73c",
+    "audit_independent_rc1": "0b480053e4c03fd69d428c2c364fccea16ea0686"
+  },
+  "limits": [
+    "Este registro verifica persistencia documental y preservación histórica, no calidad de aplicaciones o ejecución de skills.",
+    "Un commit posterior incorpora el recibo; el registro identifica expresamente la revisión que sus comprobaciones cubren.",
+    "La lectura remota exacta de siete archivos complementa la identidad de blob de los 29; no se afirma haber recuperado de nuevo el texto completo de los otros 22.",
+    "No se construyeron o instalaron skills definitivas, no se ejecutó una aplicación y no se observó contenido audiovisual como validación."
+  ],
+  "latest_verified_substantive_commit": "03222767b1cf1de54fb9ba4e9763688965b9907c",
+  "latest_verified_substantive_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/03222767b1cf1de54fb9ba4e9763688965b9907c/realization-engine",
+  "protected_refs_after_substantive_publication": {
+    "checked_at_utc": "2026-12-03 13:41:58 UTC",
+    "main": {
+      "expected": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "observed": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "unchanged": true
+    },
+    "audit_independent_rc1": {
+      "branch": "audit/independent-rc1-2026-12-03",
+      "expected": "0b480053e4c03fd69d428c2c364fccea16ea0686",
+      "observed": "0b480053e4c03fd69d428c2c364fccea16ea0686",
+      "unchanged": true
+    },
+    "work_branch": {
+      "expected": "03222767b1cf1de54fb9ba4e9763688965b9907c",
+      "observed": "03222767b1cf1de54fb9ba4e9763688965b9907c",
+      "match": true
+    }
+  },
+  "documentary_check": {
+    "report": "evidence/documentation-check.md",
+    "files": 29,
+    "markdown_files": 22,
+    "json_files": 7,
+    "local_markdown_destinations": 154,
+    "historical_links_checked": 30,
+    "markdown_anchors_checked": 19,
+    "canonical_unit_ids_and_titles": 42,
+    "canonical_documents_hash_matched": 7,
+    "scope": "Control local de integridad, enlaces y correspondencia documental; no ensayo de aplicaciones."
+  },
+  "receipt_scope": "Este registro identifica los commits comprobados. Se incorpora mediante una revisión posterior que modifica sólo este archivo. El manifiesto de 29 archivos describe exactamente la revisión sustantiva, incluida la versión anterior de este recibo; no se presenta el hash de este archivo actualizado como prueba de sí mismo. La referencia posterior y el cambio único del recibo se comprueban por separado al publicar."
+}

@@ -1,0 +1,77 @@
+{
+  "kind": "new-integration-exercise-B",
+  "sources": {
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06"
+  },
+  "checks": [
+    {
+      "name": "Contemplation creates no chosen reference",
+      "status": "PASS"
+    },
+    {
+      "name": "Comparison retains two referents and absent testimony",
+      "status": "PASS",
+      "visibleText": "El banco que volvió al patio\n\nConsultable · versión 1\n\nLas jardineras de la entrada\n\nConsultable · versión 1\n\nPROPÓSITO\n\nReunir piezas que aún podían servir.\n\nConstruir recipientes con madera recuperada.\n\nMATERIAL\n\nMadera recuperada\n\nMadera recuperada\n\nSUJECIÓN RELATADA\n\nEl relato no describe cómo se sujetaron las piezas.\n\nSe utilizó un sargento antes de perforar.\n\nLO QUE NO SABEMOS\n\nNo consta el estado actual ni la disponibilidad de las herramientas.\n\nEl relato no indica si ese procedimiento sirve para otro material."
+    },
+    {
+      "name": "Chosen references and own writing coexist",
+      "status": "PASS"
+    },
+    {
+      "name": "Own writing and chosen references survive reload in same origin",
+      "status": "PASS"
+    },
+    {
+      "name": "Reading current source does not rewrite chosen historical consultation or personal text",
+      "status": "PASS"
+    },
+    {
+      "name": "Existing export preserves private writing histories without source excerpts",
+      "status": "PASS",
+      "exportedRevisionCount": 4
+    },
+    {
+      "name": "Existing product scope observed: no file-opening input for downloaded histories",
+      "status": "PASS",
+      "importInputs": 0,
+      "interpretation": "Scope observation, not an RC2 defect"
+    },
+    {
+      "name": "Narrow baseline preserves page extent",
+      "status": "PASS",
+      "geometry": {
+        "requestedWidth": 320,
+        "innerWidth": 320,
+        "scrollWidth": 320
+      }
+    },
+    {
+      "name": "No page JavaScript errors observed",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "limits": [
+    "Chromium headless; no human reception or assistive technology observation",
+    "Existing RC2 implementation executed anew; not a new independent audit"
+  ],
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/chromium",
+      "executablePath": "/tmp/chromium",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "errors": []
+}

@@ -1,0 +1,1985 @@
+{
+  "schemaVersion": 1,
+  "profile": "operational",
+  "version": "0.1.0-rc.2",
+  "source_manifest_sha256": "250b2ba666591599a5228ea7305f869aa559f3a5f25fbbb5a1e5aed7189409e4",
+  "source_base": "ee9bc340178ae9a852a169ce0c82e066372ec939",
+  "coverage": {
+    "specializations": 5,
+    "proximal_references": 12,
+    "applied_mission01_chapters": 6,
+    "historical_units": 42,
+    "complete_protected_files": 279,
+    "applications": [
+      "Claros",
+      "PULSO"
+    ]
+  },
+  "selection": {
+    "files": 570,
+    "bytes": 66382025,
+    "groups": {
+      "mission02-operational": {
+        "files": 80,
+        "bytes": 876230
+      },
+      "mission02-referenced-evidence": {
+        "files": 50,
+        "bytes": 34314064
+      },
+      "other-local-foundations": {
+        "files": 190,
+        "bytes": 3935050
+      },
+      "protected-P08": {
+        "files": 250,
+        "bytes": 27256681
+      }
+    },
+    "reasons": {
+      "architecture/12-owner-architecture-approval.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/knowledge-index.md"
+      },
+      "architecture/collection/00-owner-mandate.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/README.md"
+      },
+      "architecture/collection/01-source-study.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/08-decisions-risks-and-open-questions.md"
+      },
+      "architecture/collection/02-alternatives.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      },
+      "architecture/collection/03-recommendation-and-specializations.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      },
+      "architecture/collection/04-knowledge-architecture.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      },
+      "architecture/collection/05-coordination-context-and-realization.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/06-context-authority-and-sufficiency.md"
+      },
+      "architecture/collection/06-conceptual-simulations.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      },
+      "architecture/collection/07-integral-correspondence.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/10-owner-report.md"
+      },
+      "architecture/collection/08-decisions-risks-and-open-questions.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      },
+      "architecture/collection/09-technical-feasibility-and-validation.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      },
+      "architecture/collection/10-owner-report.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/11-continuity-and-verification.md"
+      },
+      "architecture/collection/11-continuity-and-verification.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/08-decisions-risks-and-open-questions.md"
+      },
+      "architecture/collection/README.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/10-owner-report.md"
+      },
+      "architecture/collection/evidence/consolidation-implications.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/10-owner-report.md"
+      },
+      "architecture/collection/evidence/consolidation-structural-evidence.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/README.md"
+      },
+      "architecture/collection/evidence/documentary-verification.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/11-continuity-and-verification.md"
+      },
+      "architecture/collection/evidence/knowledge-correspondence.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/README.md"
+      },
+      "architecture/collection/evidence/lucid/README.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/11-continuity-and-verification.md"
+      },
+      "architecture/collection/evidence/lucid/page-1.png": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/evidence/lucid/README.md"
+      },
+      "architecture/collection/evidence/lucid/page-2.png": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/evidence/lucid/README.md"
+      },
+      "architecture/collection/evidence/lucid/page-3.png": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/evidence/lucid/README.md"
+      },
+      "architecture/collection/evidence/lucid/page-4.png": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/evidence/lucid/README.md"
+      },
+      "architecture/collection/evidence/publication-receipt.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/11-continuity-and-verification.md"
+      },
+      "architecture/collection/evidence/reading-register.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/README.md"
+      },
+      "architecture/collection/evidence/source-acquisition.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/collection/README.md"
+      },
+      "architecture/deliberation-02/00-owner-mandate.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md"
+      },
+      "architecture/deliberation-02/01-strategic-decision-and-critical-evaluation.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/11-owner-report.md"
+      },
+      "architecture/deliberation-02/02-architecture-recommendation.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/12-owner-architecture-approval.md"
+      },
+      "architecture/deliberation-02/03-generative-activation-and-collaboration.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/11-owner-report.md"
+      },
+      "architecture/deliberation-02/04-contractual-conceptual-adaptation.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/06-context-authority-and-sufficiency.md"
+      },
+      "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/knowledge-index.md"
+      },
+      "architecture/deliberation-02/06-context-authority-and-sufficiency.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/context.md"
+      },
+      "architecture/deliberation-02/07-conceptual-exercises.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/11-owner-report.md"
+      },
+      "architecture/deliberation-02/08-source-correspondence-delta.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/11-owner-report.md"
+      },
+      "architecture/deliberation-02/09-decisions-changes-risks-and-validation.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/12-owner-architecture-approval.md"
+      },
+      "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/06-context-authority-and-sufficiency.md"
+      },
+      "architecture/deliberation-02/11-owner-report.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/12-owner-architecture-approval.md"
+      },
+      "architecture/deliberation-02/12-continuity-and-verification.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/11-owner-report.md"
+      },
+      "architecture/deliberation-02/README.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/11-owner-report.md"
+      },
+      "architecture/deliberation-02/evidence/baseline-identity.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/contracts-adaptation.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+      },
+      "architecture/deliberation-02/evidence/documentary-verification.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/initial-checkpoint.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/README.md": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/architecture-map-specification.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/canvas-validation-final.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/canvas-validation-initial.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/creation-result.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/creation-specification.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/final-note-and-validation.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/metadata-final.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/page-1.png": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/page-2.png": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/page-3.png": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/page-4.png": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/persistence-comparison.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/png-manifest.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/preflight-final.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/previous-map-metadata-observed.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/readback-page-1-final.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/readback-page-2-final.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/readback-page-3-final.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/readback-page-4-final.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/source-and-mutation-ledger.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/lucid/verify-readback.py": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/matrix-verification.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/mid-checkpoint.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/publication-receipt.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/reading-and-review-register.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "architecture/deliberation-02/evidence/source-correspondence-delta.json": {
+        "kind": "local-markdown-dependency",
+        "from": "architecture/deliberation-02/README.md"
+      },
+      "collection/evidence/exercises/E02-representation-response.md": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/claros/CASE.md"
+      },
+      "collection/evidence/exercises/E05-continuity-context.md": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/claros/CASE.md"
+      },
+      "collection/shared/context.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/skills/valiris-experiencia-usuario/SKILL.md"
+      },
+      "collection/shared/interdisciplinary.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/skills/valiris-experiencia-usuario/SKILL.md"
+      },
+      "collection/shared/knowledge-index.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/skills/valiris-experiencia-usuario/SKILL.md"
+      },
+      "collection/shared/orientation.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/skills/valiris-experiencia-usuario/SKILL.md"
+      },
+      "collection/skills/valiris-arquitectura-experiencia/SKILL.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/orientation.md"
+      },
+      "collection/skills/valiris-arquitectura-experiencia/references/constitution.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/skills/valiris-arquitectura-experiencia/SKILL.md"
+      },
+      "collection/skills/valiris-arquitectura-experiencia/references/questions.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/knowledge-index.md"
+      },
+      "collection/skills/valiris-concepto-creativo/SKILL.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/orientation.md"
+      },
+      "collection/skills/valiris-concepto-creativo/references/constitution.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/skills/valiris-concepto-creativo/SKILL.md"
+      },
+      "collection/skills/valiris-concepto-creativo/references/questions.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/knowledge-index.md"
+      },
+      "collection/skills/valiris-conceptos-interaccion/SKILL.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/evidence/exercises/E02-representation-response.md"
+      },
+      "collection/skills/valiris-conceptos-interaccion/references/constitution.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/skills/valiris-conceptos-interaccion/SKILL.md"
+      },
+      "collection/skills/valiris-conceptos-interaccion/references/questions.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/knowledge-index.md"
+      },
+      "collection/skills/valiris-conceptos-interfaz/SKILL.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/evidence/exercises/E02-representation-response.md"
+      },
+      "collection/skills/valiris-conceptos-interfaz/references/constitution.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/skills/valiris-conceptos-interfaz/SKILL.md"
+      },
+      "collection/skills/valiris-conceptos-interfaz/references/questions.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/knowledge-index.md"
+      },
+      "collection/skills/valiris-direccion-artistica/SKILL.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/skills/valiris-direccion-artistica/references/constitution.md"
+      },
+      "collection/skills/valiris-direccion-artistica/references/constitution.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/evidence/exercises/E02-representation-response.md"
+      },
+      "collection/skills/valiris-direccion-artistica/references/questions.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/knowledge-index.md"
+      },
+      "collection/skills/valiris-experiencia-usuario/SKILL.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/evidence/exercises/E02-representation-response.md"
+      },
+      "collection/skills/valiris-experiencia-usuario/references/constitution.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/skills/valiris-experiencia-usuario/SKILL.md"
+      },
+      "collection/skills/valiris-experiencia-usuario/references/questions.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/skills/valiris-experiencia-usuario/SKILL.md"
+      },
+      "collection/skills/valiris-soluciones-funcionales/SKILL.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/orientation.md"
+      },
+      "collection/skills/valiris-soluciones-funcionales/references/constitution.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/evidence/exercises/E02-representation-response.md"
+      },
+      "collection/skills/valiris-soluciones-funcionales/references/questions.md": {
+        "kind": "local-markdown-dependency",
+        "from": "collection/shared/knowledge-index.md"
+      },
+      "realization-engine/00-scope-and-authority.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/01-heritage-integration.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/02-knowledge-system.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/03-architecture-recommendation.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/04-runtime-and-critical-foundation.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/05-creative-realization-boundary.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/06-critical-exercises.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/07-owner-report.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/CONTINUITY.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/README.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/architecture-integrated-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/architecture-peer-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/design-sources.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/documentation-check.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/engineering-sources.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/heritage-map.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/heritage-reading-register.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/motion-observation-runtime-sources.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/observation-refinement-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/publication-verification.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/review-resolution.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/runtime-environment.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/evidence/technical-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/knowledge/01-visual-and-material-craft.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/knowledge/02-experience-and-accessibility.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/knowledge/03-frontend-systems.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/knowledge/04-technology-adapters.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/knowledge/05-motion-and-temporal-media.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/knowledge/06-observation-and-refinement.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "realization-engine/mission-02/adapters/README.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/adapters/examples/continuity.mjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/adapters/examples/continuity.test.mjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/adapters/examples/motion-position.mjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/adapters/examples/motion-position.test.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/adapters/motion.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/adapters/native-web.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/adapters/next-server.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/adapters/observation.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/adapters/styling-primitives.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/adapters/typed-react.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/claros/CASE.md": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/state-and-recovery.md"
+      },
+      "realization-engine/mission-02/cases/claros/app.js": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/claros/index.html": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/claros/persistence.css": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/claros/persistence.js": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/claros/style.css": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/index.html": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/CASE.md": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/rendering-and-performance.md"
+      },
+      "realization-engine/mission-02/cases/pulso/app.js": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/capture-reconstruction.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/domain.mjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/index.html": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/initial-state.js": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/probe-gesture-cancel.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/probe-motion-preference.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/probe-spacing-paint.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/probe-text-spacing.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/style.css": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/verify-focus-reconstruction.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/evidence/authoring-engineering.md": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/adapters/observation.md"
+      },
+      "realization-engine/mission-02/evidence/claros/REVIEW.md": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/claros/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/claros/attempt-01-trace.zip": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/main-journey-trace.parts.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/main-journey-trace.zip.part-01": {
+        "kind": "reachable-split-archive-part",
+        "from": "realization-engine/mission-02/evidence/claros/main-journey-trace.parts.json"
+      },
+      "realization-engine/mission-02/evidence/claros/main-journey-trace.zip.part-02": {
+        "kind": "reachable-split-archive-part",
+        "from": "realization-engine/mission-02/evidence/claros/main-journey-trace.parts.json"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/archive-sources/browser.cjs": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/archive-sources/verify.cjs": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/execution-01.log": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/execution-02.log": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/recovery-manifest.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/claros/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/verification.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-35-40-552Z/verify-recovered.cjs": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-changed-essay.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-desktop.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/claros/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile-comparison-bottom.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile-comparison-top.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-mobile.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/claros/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-narrow-comparison.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-narrow-page.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/claros/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/after-withdrawn-landscape.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/axe-changed-references.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/axe-desktop-base.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/axe-desktop-comparison.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/axe-mobile-comparison.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/recovered-journey-trace.zip": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/claros/REVIEW.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/run-2026-12-03T16-36-56-968Z/verification.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/claros/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/claros/recovered-run/verify-recovered.cjs": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/claros/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/heritage-correspondence.json": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/INDEX.md": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/pulso/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/binary-manifest.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/pulso/reconstruction-01/INDEX.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/focus-after/results.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/pulso/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/focus-after/style.patch": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/pulso/reconstruction-01/INDEX.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/focus-after/timeline-1440.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/pulso/reconstruction-01/INDEX.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/focus-after/timeline-320.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/pulso/reconstruction-01/INDEX.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/focus-before/measurement.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/pulso/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/native-manifest.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/pulso/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-final/capture.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/pulso/reconstruction-01/INDEX.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-final/desktop.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/pulso/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-final/mobile.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/pulso/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/render-final/narrow.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/pulso/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-current-clean/results.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/pulso/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-current-clean/spacing-320.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/pulso/reconstruction-01/INDEX.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-current-clean/spacing-390.png": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/pulso/reconstruction-01/INDEX.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-paint-probe/comparison.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/pulso/reconstruction-01/INDEX.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/spacing-paint-probe/results.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/pulso/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05.log": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/pulso/reconstruction-01/INDEX.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/interaction-trace.zip": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/evidence/pulso/reconstruction-01/INDEX.md"
+      },
+      "realization-engine/mission-02/evidence/pulso/reconstruction-01/verify-05/results.json": {
+        "kind": "local-markdown-dependency",
+        "from": "realization-engine/mission-02/cases/pulso/CASE.md"
+      },
+      "realization-engine/mission-02/evidence/source-baseline.json": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/manifest.json": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/package-lock.json": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/package.json": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/resolution-rc2/distribution/build_operational.py": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/resolution-rc2/header/rc1-sources/app.js": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/resolution-rc2/header/rc1-sources/index.html": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/resolution-rc2/header/rc1-sources/style.css": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/resolution-rc2/header/verify-header.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/resolution-rc2/knowledge/baseline.json": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/resolution-rc2/knowledge/semantic-review.json": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/resolution-rc2/knowledge/verify_knowledge.py": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/resolution-rc2/persistence-regression/probe-recovery-envelope.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/resolution-rc2/persistence-regression/verify.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/resolution-rc2/persistence/verify.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/scripts/browser.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/scripts/build.py": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/scripts/catalog.py": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/scripts/common.py": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/scripts/heritage.py": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/scripts/materialize_archive.py": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/scripts/prepare-browser.cjs": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/scripts/validate.py": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/scripts/verify_distribution.py": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/shared/continuity.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/shared/creative-bridge.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/shared/heritage-index.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/shared/orientation.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/SKILL.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/agents/openai.yaml": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/SKILL.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/agents/openai.yaml": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/computational-representations.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/rendering-and-performance.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/state-and-recovery.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-interaccion-acceso/agents/openai.yaml": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-movimiento-medios/SKILL.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-movimiento-medios/agents/openai.yaml": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-movimiento-medios/references/composition-and-media.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-movimiento-medios/references/temporal-mechanics.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-realizacion-visual/SKILL.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-realizacion-visual/agents/openai.yaml": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-realizacion-visual/references/color-image-and-matter.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-realizacion-visual/references/composition-and-type.md": {
+        "kind": "operational-seed"
+      },
+      "realization-engine/mission-02/skills/valiris-realizacion-visual/references/responsive-craft.md": {
+        "kind": "operational-seed"
+      },
+      "research/21-creative-behavior-proposal.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-01/09-p01-v02-focused-candidate.md"
+      },
+      "research/22-cb-01-three-condition-comparison.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/23-cb-01-three-condition-result.md"
+      },
+      "research/23-cb-01-three-condition-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-01/11-p01-operational-closure.md"
+      },
+      "research/24-model-x-native-observation.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-01/09-p01-v02-focused-candidate.md"
+      },
+      "research/25-model-x2-observation.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-01/09-p01-v02-focused-candidate.md"
+      },
+      "research/26-p01-cb-combined-pilot.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/27-y1-y2-comparison.md"
+      },
+      "research/27-y1-y2-comparison.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-01/11-p01-operational-closure.md"
+      },
+      "research/28-creative-engine-collection-decision.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      },
+      "research/29-creative-engine-master-transfer.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      },
+      "research/piece-01/03-vce-01-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/strategic-pause/18-closure-and-strategic-decision.md"
+      },
+      "research/piece-01/05-vce-02-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/strategic-pause/18-closure-and-strategic-decision.md"
+      },
+      "research/piece-01/06-design-candidate.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      },
+      "research/piece-01/07-p01-prototype.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-01/11-p01-operational-closure.md"
+      },
+      "research/piece-01/08-p01-01-pilot.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/23-cb-01-three-condition-result.md"
+      },
+      "research/piece-01/09-p01-v02-focused-candidate.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-01/11-p01-operational-closure.md"
+      },
+      "research/piece-01/10-p01-02-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-01/11-p01-operational-closure.md"
+      },
+      "research/piece-01/11-p01-operational-closure.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      },
+      "research/piece-02/01-scope-and-contract.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-02/02-research-deliberation-and-design.md"
+      },
+      "research/piece-02/02-research-deliberation-and-design.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      },
+      "research/piece-02/03-p02-01-pilot.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-02/05-p02-01-result.md"
+      },
+      "research/piece-02/04-p02-01-execution-prompts.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-02/05-p02-01-result.md"
+      },
+      "research/piece-02/05-p02-01-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/analyses/S027-generative-thinking.md"
+      },
+      "research/piece-02/06-p02-operational-closure.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      },
+      "research/piece-03/01-scope-and-contract.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-03/02-research-deliberation-and-design.md"
+      },
+      "research/piece-03/02-research-deliberation-and-design.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-03/06-p03-operational-closure.md"
+      },
+      "research/piece-03/03-p03-01-pilot.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-03/06-p03-operational-closure.md"
+      },
+      "research/piece-03/04-p03-01-execution-prompts.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-03/06-p03-operational-closure.md"
+      },
+      "research/piece-03/05-p03-01-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-03/06-p03-operational-closure.md"
+      },
+      "research/piece-03/06-p03-operational-closure.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      },
+      "research/piece-04/01-scope-and-contract.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-04/02-research-deliberation-and-design.md"
+      },
+      "research/piece-04/02-research-deliberation-and-design.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-04/06-p04-operational-closure.md"
+      },
+      "research/piece-04/03-p04-01-pilot.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-04/06-p04-operational-closure.md"
+      },
+      "research/piece-04/04-p04-01-execution-prompts.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-04/06-p04-operational-closure.md"
+      },
+      "research/piece-04/05-p04-01-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-04/06-p04-operational-closure.md"
+      },
+      "research/piece-04/06-p04-operational-closure.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      },
+      "research/piece-05/01-scope-and-contract.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-05/02-research-deliberation-and-design.md"
+      },
+      "research/piece-05/02-research-deliberation-and-design.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-05/06-p05-operational-closure.md"
+      },
+      "research/piece-05/03-p05-01-pilot.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-05/06-p05-operational-closure.md"
+      },
+      "research/piece-05/04-p05-01-execution-prompts.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-05/06-p05-operational-closure.md"
+      },
+      "research/piece-05/05-p05-01-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-05/06-p05-operational-closure.md"
+      },
+      "research/piece-05/06-p05-operational-closure.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      },
+      "research/piece-06/01-scope-and-contract.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-06/02-research-deliberation-and-design.md"
+      },
+      "research/piece-06/02-research-deliberation-and-design.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-06/06-p06-operational-closure.md"
+      },
+      "research/piece-06/03-p06-01-pilot.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-06/06-p06-operational-closure.md"
+      },
+      "research/piece-06/04-p06-01-execution-prompts.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-06/06-p06-operational-closure.md"
+      },
+      "research/piece-06/05-p06-01-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-06/06-p06-operational-closure.md"
+      },
+      "research/piece-06/06-p06-operational-closure.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      },
+      "research/piece-07/01-scope-and-contract.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-07/02-research-deliberation-and-design.md"
+      },
+      "research/piece-07/02-research-deliberation-and-design.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-07/06-p07-operational-closure.md"
+      },
+      "research/piece-07/03-p07-01-pilot.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-07/06-p07-operational-closure.md"
+      },
+      "research/piece-07/04-p07-01-execution-prompts.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-07/06-p07-operational-closure.md"
+      },
+      "research/piece-07/05-p07-01-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-07/06-p07-operational-closure.md"
+      },
+      "research/piece-07/06-p07-operational-closure.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      },
+      "research/piece-08/01-research-program.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/02-discovery-seeds.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/03-study-preparation.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/04-candidate-register.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/05-tree-verification-a.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/06-tree-verification-b.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/07-tree-verification-c.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/08-path-register.csv": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/09-study-checkpoint.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/10-study-checkpoint.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/11-transversal-knowledge-recap.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/12-transfer-knowledge-annex.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/13-research-coverage-and-questions.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/14-candidate-reconciliation.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/15-search-coverage.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/16-incremental-knowledge-synthesis.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/17-study-checkpoint.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/18-realization-knowledge-dossier.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/19-generative-research-mandate.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/20-generative-discovery-register.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/21-generative-knowledge-synthesis.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/22-generative-coverage-and-sufficiency.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/23-study-checkpoint.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/24-realization-generative-increment.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/25-stage04-research-mandate.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/26-stage04-discovery-register.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/27-stage04-knowledge-synthesis.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/28-stage04-coverage.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/29-stage04-culmination-assessment.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/30-stage04-realization-increment.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/31-study-checkpoint.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/32-stage05-consolidation-mandate.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/33-consolidation-basis-and-scope.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/34-intellectual-atlas.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/35-intellectual-enrichments.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/36-consolidation-decisions.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/37-integral-traceability.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/38-owner-report.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/39-stage06-checkpoint.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/40-stage06-resolution-mandate.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/41-stage06-recovery.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/42-stage06-findings-resolution.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/43-stage06-owner-report-and-checkpoint.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S001-anthropic-frontend-design.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S002-interfaces-that-feel.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S003-mblode-product-design.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S004-product-brainstorming.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S005-variant.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S006-audit-reference-originality.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S007-avoid-ai-design.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S008-iterate-until-verified.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S009-anthropic-design-critique.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S010-mobile-design-director.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S012-illustration-style.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S013-shreyas-design-critique.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S014-taste-skill-file-coverage.csv": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S014-taste-skill.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S015-impeccable.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S016-apple-design-skill.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S017-shreyas-design-ui.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S018-product-breadboarding.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S019-ooux-facilitator.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S020-data-visualization.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S021-oma-brainstorm-triz-lite.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S022-storylet-system.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S023-scene-distillation-zine.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S024-idea-to-visual.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S025-music-composition.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S026-thinking-triz.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S027-generative-thinking.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S028-information-state.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S029-negotiation-skill.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S030-live-programming-holes.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/analyses/S031-what-if-oracle.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/audit/stage06-independent/README.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/audit/stage06-independent/manifest.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Auditoria_Independiente_Etapa06.pdf": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Evidencias_Auditoria.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Registro_Completo.html": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/complementary/C001-instrumental-interaction.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/complementary/C003-artistic-perception-and-composition.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/complementary/C004-generative-thinking-evidence.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/complementary/C005-shared-agency.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/complementary/C006-computational-possibilities.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/accion-continuidad.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/atlas-materiales.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/creacion-compartida.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/expresion-significado.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/incertidumbre-decisiones.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/juicio-evidencia.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/juicio-referencias.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/lenguaje-composicion.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/observacion-transformacion.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/operaciones-construcciones.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/realidades-relaciones.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/representaciones-razonamiento.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/tiempo-memoria.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/creative/transformacion-funcional.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/historical-context.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/realization/00-index.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/realization/01-material-form-and-identity.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/realization/04-representations-and-computation.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/realization/05-shared-agency.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/consolidated/research-context.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/14-candidate-version-register.csv": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/14-discovery-continuity.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/14-discovery-source-manifest.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/15-inventory-screen.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/15-search-log.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/23-documentary-audit.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/23-lucid-update.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/31-documentary-review.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/31-lucid-update.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/33-origin-register.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/33-source-snapshot.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/34-intellectual-map-specification.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/36-conception-integration-decisions.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/36-realization-decisions.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/37-non-k-coverage.csv": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/37-non-k-coverage.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/37-origin-traceability.csv": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/37-origin-traceability.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/37-reading-register.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/37-unit-manifest.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/39-conception-coverage-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/39-conception-local-check.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/39-documentary-check.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/39-lucid-browser-verification.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/39-lucid-partial-read.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/39-lucid-update.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/39-publication-verification.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/C001-S022-read-register.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/C002-S024-S028-read-register.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/C002-S024-S028-search-log.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/C003-S023-S025-read-register.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/C004-S021-S026-S027-read-register.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/C007-stage04-art-read-register.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/S015-file-coverage.csv": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/S016-file-coverage.csv": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage04-C005-S029-read-register.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage04-C008-S031-read-register.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage04-S030-C006-read-register.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage04-collaboration-observations.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage04-root-search-log.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/README.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/acquisition-baseline.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/after-crop-regions.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/before-crop-regions.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/browser-observations.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/expected-changes.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/atlas-before-overview.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/atlas-continuity-after.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/atlas-continuity-before.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/atlas-creative-after.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/atlas-creative-before.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/atlas-enrichments-after.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/atlas-enrichments-before.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/atlas-overview-after.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/atlas-realization-after.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/atlas-realization-before.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/general-before-overview.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/general-overview-after.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/general-p08-after.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/general-p08-before.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/images/general-status-after.png": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-after-authoritative-tree.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-after-full-readback.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-after-metadata.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-after-row-data.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-before-authoritative-tree.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-before-fetch-fragments.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-before-inline-readback.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-before-metadata.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-before-row-data.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-before-semantic.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-content-mutation.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-reload-authoritative-tree.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-reload-full-readback.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-reload-metadata.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-reload-row-data.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/atlas-reload-start-metadata.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-after-authoritative-tree.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-after-full-readback.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-after-metadata.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-after-restoration-metadata.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-after-row-data.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-after-visible-layout.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-before-authoritative-tree.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-before-full-readback.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-before-inline-readback.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-before-metadata.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-before-row-data.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-content-mutation.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-reload-authoritative-tree.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-reload-full-readback.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-reload-metadata.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-reload-row-data.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-reload-start-metadata.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/raw/general-reload-visible-readback.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/reload-acquisition.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/scripts/read-atlas-complete-inline.js": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/scripts/read-general-complete-inline.js": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/scripts/read-general-visible-without-mutation.js": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/scripts/read-general-with-hidden-links.js": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/scripts/update-atlas-status.js": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/scripts/update-general-status.js": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/verification-after.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/verification-before.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/verification-reload.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/verify_lucid_readback.py": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/visual-atlas-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-lucid/visual-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/final-publication.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/first-publication.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/initial-remote-state.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/art-resolution/H06-changes.patch": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/art-resolution/H06-resolution.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/art-resolution/audit-archive-inspection.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/art-resolution/audit-scope-and-findings.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/art-resolution/findings-concordance.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/baseline-verification.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/check_traceability.py": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/independent-audit-html-json-equivalence.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/interaction-resolution.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/traceability-resolution.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/traceability-resolution.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/traceability-verification.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/prior-local-work/update_traceability.py": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/recovered-delta.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-recovery/second-publication.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/H06-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/audit-equivalence-check.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/final-document-review.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/final-document-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/interaction-check.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/interaction-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/preservation-check.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/traceability-check.json": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/traceability-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/verification-scope-review.md": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/verify_audit_equivalence.py": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/verify_preservation.py": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/piece-08/evidence/stage06-verification/verify_traceability.py": {
+        "kind": "complete-protected-baseline"
+      },
+      "research/strategic-pause/01-public-creative-skills.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/strategic-pause/18-closure-and-strategic-decision.md"
+      },
+      "research/strategic-pause/03-sp-01-jwynia-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/strategic-pause/18-closure-and-strategic-decision.md"
+      },
+      "research/strategic-pause/04-analogy-finder-study.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/analyses/S027-generative-thinking.md"
+      },
+      "research/strategic-pause/06-sp-02-analogy-finder-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/strategic-pause/18-closure-and-strategic-decision.md"
+      },
+      "research/strategic-pause/09-future-app-knowledge-library.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/strategic-pause/18-closure-and-strategic-decision.md"
+      },
+      "research/strategic-pause/10-sp-03-creative-director-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/strategic-pause/18-closure-and-strategic-decision.md"
+      },
+      "research/strategic-pause/14-sp-04-ideate-final-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/strategic-pause/18-closure-and-strategic-decision.md"
+      },
+      "research/strategic-pause/15-hermes-creative-ideation-study.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/analyses/S027-generative-thinking.md"
+      },
+      "research/strategic-pause/17-sp-05-hermes-pataphysics-result.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/strategic-pause/18-closure-and-strategic-decision.md"
+      },
+      "research/strategic-pause/18-closure-and-strategic-decision.md": {
+        "kind": "local-markdown-dependency",
+        "from": "research/piece-08/consolidated/historical-context.md"
+      }
+    }
+  },
+  "selected_materialized_archives": [
+    "evidence/claros/main-journey-trace.parts.json"
+  ],
+  "excluded_materialized_archives": [
+    "resolution-rc2/audit-original/manifest.json"
+  ],
+  "development_administrative_records_outside_profile": {
+    "resolution": "resolution-rc2/README.md",
+    "owner_report": "resolution-rc2/REPORT.md",
+    "closure_record": "resolution-rc2/resolutions.json"
+  },
+  "policy": {
+    "intellectual_sources_edited": false,
+    "local_markdown_destinations_closed": true,
+    "links_redirected_to_network": false,
+    "historical_context_is_current_evidence": false,
+    "unreferenced_mission02_and_rc2_results_included": false,
+    "independent_m3_exercises_adopted_as_candidate": false,
+    "reason_referenced_traces_remain": "Their indexes or files are actual local Markdown dependencies of the unchanged knowledge/case resources. Keeping them avoids a broken or silently remote path.",
+    "development_profile": "Use scripts/build.py from the complete source repository for the full development dossier. The operational profile cannot reconstruct omitted development evidence."
+  },
+  "source_git_head_at_selection": "0a43948ac034767d3e4413d2a325419acc2b09ba"
+}

@@ -1,0 +1,47 @@
+{
+  "finding": "H05",
+  "recorded_at_utc": "2026-12-02T18:34:45.364Z",
+  "root_browser_finished_at_utc": "2026-12-02T18:30:32.821Z",
+  "method": "Fresh metadata, complete data-row collections, complete authoritative mind-map trees, and materialized node Link/text-link properties via the Lucid connector; no mutation methods called.",
+  "general": {
+    "document_id": "11d7af78-b7c7-47e3-8fd1-05bd0e5cd467",
+    "version_after_update": 2356,
+    "version_at_reload_read_start": 2356,
+    "version_at_reload_read_end": 2356,
+    "fresh_rows": 315,
+    "fresh_tree_nodes": 315,
+    "fresh_materialized_link_nodes": 170,
+    "hidden_link_nodes_referenced_to_same_revision_full_capture": 145,
+    "combined_readback": "raw/general-reload-full-readback.json",
+    "current_materialized_source": "raw/general-reload-visible-readback.json",
+    "prior_complete_source": "raw/general-after-full-readback.json"
+  },
+  "atlas": {
+    "document_id": "97430b24-8e7d-4e7e-aaa9-19e90c9e32b2",
+    "version_after_update": 402,
+    "version_at_reload_read_start": 402,
+    "version_at_reload_read_end": 402,
+    "fresh_rows": 151,
+    "fresh_tree_nodes": 151,
+    "fresh_materialized_link_nodes": 151,
+    "readback": "raw/atlas-reload-full-readback.json"
+  },
+  "verification": "verification-reload.json",
+  "acceptance": {
+    "structural_and_documentary_checks": "passed",
+    "navigation": "five of six observed destinations opened; document37 browser rendering unconfirmed because destination returned HTTP503",
+    "finding_status": "verificado con reserva de navegación externa; sin cierre íntegro mientras el documento 37 no renderice",
+    "original_independent_verdict": "favorable condicionado; preserved without modification",
+    "p08_closed": false
+  },
+  "sources": [
+    "browser-observations.json",
+    "visual-review.md",
+    "visual-atlas-review.md"
+  ],
+  "limits": [
+    "The hidden-link reference is valid only because the exact persisted revision remained unchanged; it is not a new materialized read of 145 nodes.",
+    "Offline comparison does not certify every future remote state or every viewport.",
+    "The external HTTP503 is not a wrong Lucid target or a missing GitHub blob; publication identity was checked separately."
+  ]
+}

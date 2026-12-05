@@ -1,0 +1,2237 @@
+{
+  "audited_commit": "2e79471417775433cb6a2e09d4653fe6c0dfa5e7",
+  "scope": "H03/H04, trazas afectadas por H01/H02/H06 y hashes vigentes del manifiesto. No nueva auditoría independiente ni cierre de P08.",
+  "read_individual_primary_reviews": {
+    "origins": 129,
+    "non_k": 509
+  },
+  "read_crosschecks": 3,
+  "html_embedded_json_equals_attachment": true,
+  "audit_categories_preserved": true,
+  "audit_original_files_modified": false,
+  "original_generic_artistic_status_rows": 168,
+  "semantic_form_counts_overlap_not_quality_scores": {
+    "origins": {
+      "desarrollo_explicito": 128,
+      "conservacion_critica_abreviada": 1,
+      "conservacion_contextual_o_procedencia": 3,
+      "remision_documental": 1,
+      "mecanismo_con_detalle_en_origen": 1
+    },
+    "non_k": {
+      "conservacion_contextual_o_procedencia": 112,
+      "remision_documental": 100,
+      "conservacion_critica_abreviada": 38,
+      "desarrollo_explicito": 317,
+      "caso_material_conservado": 39,
+      "mecanismo_con_detalle_en_origen": 24,
+      "exclusion_razonada": 1,
+      "incorporacion_parcial": 10
+    }
+  },
+  "localized_resolutions": [
+    {
+      "id": "S003-K01",
+      "finding": "H01a",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "CE-F06 conserva la semántica de elección; RE-O02 desarrolla ahora cardinalidad, foco, selección, activación, compromiso, escucha provisional y recuperación. RE-O01 conserva causas y RE-M02 geometría/entrada; esos destinos complementarios no sustituyen RE-O02.",
+      "checked_destinations": [
+        "RE-O02"
+      ]
+    },
+    {
+      "id": "S010-K08",
+      "finding": "H01c",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "El núcleo de continuidad se conserva y CE-F11/RE-M02 explicitan ahora pantalla y entradas como variables diferentes. RE-M01, RE-O02 y RE-T06 mantienen sus aplicaciones propias de forma, referente y actividad.",
+      "checked_destinations": [
+        "RE-M02"
+      ]
+    },
+    {
+      "id": "S016-K01",
+      "finding": "H01a",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "La distinción ya explícita en CE-F06 tiene ahora desarrollo de oficio en RE-O02: siguiente entrada, conjunto seleccionado, efecto y compromiso, con muestras/pista y límite del instrumento inmediato. RE-M02 y RE-O01 mantienen geometría y causalidad como relaciones complementarias.",
+      "checked_destinations": [
+        "RE-O02"
+      ]
+    },
+    {
+      "id": "S025-K02",
+      "finding": "H06",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "CE-A06 y RE-T03 explicitan do natural mantenido (C) sobre C–E–G y F–A–C. Se conserva recontextualización armónica; la corrección es editorial, no el diagnóstico de un error armónico. El expediente S025 original permanece intacto.",
+      "checked_destinations": [
+        "CE-A06",
+        "RE-T03"
+      ]
+    },
+    {
+      "id": "ARTNC-S009-03",
+      "finding": "H04",
+      "kind": "precisión de destinos ya desarrollados",
+      "note": "CE-A09 conserva crítica situada, RE-E01 clases de evidencia y RE-E03 contiene el matiz concreto de tickets y población.",
+      "checked_destinations": [
+        "RE-E03"
+      ]
+    },
+    {
+      "id": "ARTNC-S015-12",
+      "finding": "H02",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "CE-F19 y RE-C01 desarrollan por qué recordar elementos ausentes, reconocer, comparar y actuar sobre opciones presentes no son tareas equivalentes. El máximo de cuatro no se deduce de memoria de trabajo; CE-A05/A10 conservan crítica compositiva y de cuotas.",
+      "checked_destinations": [
+        "CE-F19",
+        "RE-C01"
+      ]
+    },
+    {
+      "id": "ARTNC-S017-04",
+      "finding": "H01c",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "CE-F11 y RE-M02 distinguen pantalla, familia, entradas disponibles, entrada usada y combinación durante una actividad. Se conservan tableta con teclado, portátil táctil y sesión mixta; RE-T06 aporta continuidad temporal.",
+      "checked_destinations": [
+        "CE-F11",
+        "RE-M02",
+        "RE-T06"
+      ]
+    },
+    {
+      "id": "ARTNC-S017-11",
+      "finding": "H04",
+      "kind": "discrepancia localizada con un localizador de auditoría",
+      "note": "Se precisa la localización de la nota artística: 18 puntos normales/14 en negrita están en RE-E01, ya enlazado, no en RE-M02. RE-M01 conserva relaciones tipográficas; 16 px y ampliación al 200 % siguen criticados en S017. No procede añadir RE-M02 como supuesto destino de esos valores.",
+      "checked_destinations": [
+        "RE-E01",
+        "RE-M02"
+      ],
+      "independent_assessment_preserved": true
+    },
+    {
+      "id": "S003-N08",
+      "finding": "H04",
+      "kind": "precisión de destinos ya desarrollados",
+      "note": "CE-J04 conserva estatuto no experimental; CE-F05 la condición de un canal y CE-F09 desarrolla el caso de nueve tickets. Los detalles de fixtures continúan en S003.",
+      "checked_destinations": [
+        "CE-F09"
+      ]
+    },
+    {
+      "id": "S016-N01",
+      "finding": "H01a",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "RE-O02 recupera las consecuencias divergentes de foco, selección y compromiso, cardinalidad y retorno; CE-F06 sigue siendo el desarrollo conceptual y CE-F11 conserva adaptación situada.",
+      "checked_destinations": [
+        "RE-O02"
+      ]
+    },
+    {
+      "id": "S016-N06",
+      "finding": "H01b",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "La excepción conservada en CE-F07 se relaciona ahora con RE-O02, que desarrolla sus consecuencias de oficio sin imponer o prohibir modalidades. CE-J01 conserva crítica de alcance.",
+      "checked_destinations": [
+        "RE-O02"
+      ]
+    },
+    {
+      "id": "ROOTNC-LIN02",
+      "finding": "H03",
+      "kind": "precisión de procedencia",
+      "note": "Alias, diferencia de línea de licencia del paquete y atribución OOUX. Se mantiene la ruta original y se añade la fuente inmediata del detalle.",
+      "checked_source_paths": [
+        "research/piece-08/14-candidate-reconciliation.md"
+      ]
+    },
+    {
+      "id": "ROOTNC-COV01",
+      "finding": "H03",
+      "kind": "precisión de procedencia",
+      "note": "Estado histórico de las 764 rutas pendientes de pertinencia/linaje. Se mantiene la ruta original y se añade la fuente inmediata del detalle.",
+      "checked_source_paths": [
+        "research/piece-08/26-stage04-discovery-register.md"
+      ]
+    },
+    {
+      "id": "ROOTNC-COV02",
+      "finding": "H03",
+      "kind": "precisión de procedencia",
+      "note": "Pistas de búsqueda sin cobertura primaria, entre ellas Hypernatural. Se mantiene la ruta original y se añade la fuente inmediata del detalle.",
+      "checked_source_paths": [
+        "research/piece-08/20-generative-discovery-register.md"
+      ]
+    },
+    {
+      "id": "RE-N-S004-02",
+      "finding": "H04",
+      "kind": "precisión de destinos ya desarrollados",
+      "note": "RE-C03 conserva límites de inferir estados; RE-E01 distingue clases de afirmación y RE-E03 localiza la cautela específica sobre opiniones, tickets y población.",
+      "checked_destinations": [
+        "RE-E03"
+      ]
+    },
+    {
+      "id": "RE-N-S009-02",
+      "finding": "H03",
+      "kind": "precisión de destinos ya desarrollados",
+      "note": "RE-E03 contiene la cautela sobre tickets, opiniones y población. RE-E01 mantiene proporcionalidad de evidencia y RE-E07 límites de revisión, como relaciones complementarias.",
+      "checked_destinations": [
+        "RE-E03"
+      ]
+    },
+    {
+      "id": "RE-N-S010-08",
+      "finding": "H01c",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "El matiz ancho/entrada se desarrolla en RE-M02 y CE-F11 con ejemplos concretos. RE-T06 conserva acceso a la actividad y RE-E07 versiones/alcance; no se atribuye a estos últimos toda la especialización de entrada.",
+      "checked_destinations": [
+        "RE-M02",
+        "CE-F11"
+      ]
+    },
+    {
+      "id": "RE-N-S015-04",
+      "finding": "H02",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "RE-C01 desarrolla la crítica de la extrapolación a cuatro opciones y sus consecuencias materiales, con CE-F19 como fundamento conceptual. RE-E03/E07 conservan juicio y alcance; no se los presenta como localizadores de esa precisión cognitiva.",
+      "checked_destinations": [
+        "RE-C01",
+        "CE-F19"
+      ]
+    },
+    {
+      "id": "RE-N-S016-04",
+      "finding": "H01b",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "RE-O02 explica ahora modalidades breves y actividad modal compleja: operaciones disponibles, contexto interrumpido, salida, continuidad y recuperación. CE-F07 mantiene la precisión conceptual; RE-M05 conserva relación con identidad, sin ser el desarrollo de esta excepción.",
+      "checked_destinations": [
+        "RE-O02",
+        "CE-F07"
+      ]
+    },
+    {
+      "id": "RE-N-S017-01",
+      "finding": "H04",
+      "kind": "discrepancia localizada con un localizador de auditoría",
+      "note": "La nota artística atribuye los valores 18/14 pt a RE-M02; el pasaje preciso está en RE-E01, ya enlazado. RE-M02 conserva la diferencia general entre unidades y plataformas. La crítica de 16 px universal permanece abreviada en traza/origen.",
+      "checked_destinations": [
+        "RE-E01",
+        "RE-M02"
+      ],
+      "independent_assessment_preserved": true
+    },
+    {
+      "id": "RE-N-S017-05",
+      "finding": "H01c",
+      "kind": "desarrollo localizado y contraste posterior",
+      "note": "Fila compuesta: RE-M02 y CE-F11 desarrollan entradas mixtas; RE-O01 explicita el límite de bajo riesgo y recuperación efectiva del optimismo; RE-E01 distingue lectura de código y comportamiento. Los snippets concretos siguen en origen y no se presentan ejecutados.",
+      "checked_destinations": [
+        "CE-F11"
+      ]
+    },
+    {
+      "id": "RE-N-S019-02",
+      "finding": "H03",
+      "kind": "precisión de destinos ya desarrollados",
+      "note": "RE-O02 desarrolla retirar pertenencia frente a borrar entidad; RE-O03 aporta recuperación y RE-O04 transferencia/copia. El contenido ya existía: se corrige el acceso.",
+      "checked_destinations": [
+        "RE-O02"
+      ]
+    },
+    {
+      "id": "RE-N-S019-03",
+      "finding": "H04",
+      "kind": "precisión de destinos ya desarrollados",
+      "note": "RE-A04 desarrolla vocabularios distintos entre prácticas; RE-M06 conserva escritura situada y RE-O02 identidad. Los quince/dieciséis pasos y el libro no leído permanecen como procedencia en fuente/traza; RE-E07 es contexto de alcance.",
+      "checked_destinations": [
+        "RE-A04"
+      ]
+    },
+    {
+      "id": "RE-N-C001-02",
+      "finding": "H03",
+      "kind": "precisión de destinos ya desarrollados",
+      "note": "RE-O05 desarrolla semánticas distintas bajo el mismo verbo; RE-O06 conserva fijaciones y relaciones mantenidas. CE-F25 permite recuperar la distinción respecto de currying; el detalle terminológico permanece en C001.",
+      "checked_destinations": [
+        "RE-O05",
+        "CE-F25"
+      ]
+    },
+    {
+      "id": "RE-N-C005-04",
+      "finding": "H04",
+      "kind": "precisión de destinos ya desarrollados",
+      "note": "RE-A04 explicita el caso etnográfico de Lee; RE-E01/E07 conservan diferencias de evidencia y versión. El desglose de los tres fundamentos, páginas y figuras se recupera en C005 y la fila.",
+      "checked_destinations": [
+        "RE-A04"
+      ]
+    }
+  ],
+  "manifest_hash_updates": [
+    {
+      "id": "CE-F06",
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "before_blob_sha": "c265169aff4ce62a25bf9d8faa1268b98815eb80",
+      "after_blob_sha": "9cc3b6a23f47e6da97504be4035df2d693973ce7"
+    },
+    {
+      "id": "CE-F07",
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "before_blob_sha": "c265169aff4ce62a25bf9d8faa1268b98815eb80",
+      "after_blob_sha": "9cc3b6a23f47e6da97504be4035df2d693973ce7"
+    },
+    {
+      "id": "CE-F08",
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "before_blob_sha": "c265169aff4ce62a25bf9d8faa1268b98815eb80",
+      "after_blob_sha": "9cc3b6a23f47e6da97504be4035df2d693973ce7"
+    },
+    {
+      "id": "CE-F09",
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "before_blob_sha": "c265169aff4ce62a25bf9d8faa1268b98815eb80",
+      "after_blob_sha": "9cc3b6a23f47e6da97504be4035df2d693973ce7"
+    },
+    {
+      "id": "CE-F10",
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "before_blob_sha": "c265169aff4ce62a25bf9d8faa1268b98815eb80",
+      "after_blob_sha": "9cc3b6a23f47e6da97504be4035df2d693973ce7"
+    },
+    {
+      "id": "CE-F11",
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "before_blob_sha": "c265169aff4ce62a25bf9d8faa1268b98815eb80",
+      "after_blob_sha": "9cc3b6a23f47e6da97504be4035df2d693973ce7"
+    },
+    {
+      "id": "CE-F19",
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "before_blob_sha": "dc39d82dd1b239c75d486af7b10ce756f180b294",
+      "after_blob_sha": "a0251464dec1796415d6427268f4baece36fb9c5"
+    },
+    {
+      "id": "CE-F20",
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "before_blob_sha": "dc39d82dd1b239c75d486af7b10ce756f180b294",
+      "after_blob_sha": "a0251464dec1796415d6427268f4baece36fb9c5"
+    },
+    {
+      "id": "CE-F21",
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "before_blob_sha": "dc39d82dd1b239c75d486af7b10ce756f180b294",
+      "after_blob_sha": "a0251464dec1796415d6427268f4baece36fb9c5"
+    },
+    {
+      "id": "CE-F22",
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "before_blob_sha": "dc39d82dd1b239c75d486af7b10ce756f180b294",
+      "after_blob_sha": "a0251464dec1796415d6427268f4baece36fb9c5"
+    },
+    {
+      "id": "CE-A04",
+      "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "before_blob_sha": "b6fe6f4b693eae97e1982e057cb4b0e450ef7e1f",
+      "after_blob_sha": "a8fdcd8cecd186389e84717567adc691025629bc"
+    },
+    {
+      "id": "CE-A05",
+      "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "before_blob_sha": "b6fe6f4b693eae97e1982e057cb4b0e450ef7e1f",
+      "after_blob_sha": "a8fdcd8cecd186389e84717567adc691025629bc"
+    },
+    {
+      "id": "CE-A06",
+      "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "before_blob_sha": "b6fe6f4b693eae97e1982e057cb4b0e450ef7e1f",
+      "after_blob_sha": "a8fdcd8cecd186389e84717567adc691025629bc"
+    },
+    {
+      "id": "CE-A07",
+      "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+      "before_blob_sha": "b6fe6f4b693eae97e1982e057cb4b0e450ef7e1f",
+      "after_blob_sha": "a8fdcd8cecd186389e84717567adc691025629bc"
+    },
+    {
+      "id": "RE-M01",
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "before_blob_sha": "46bfb5be4560006d662cf94c471d2397a291acad",
+      "after_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6"
+    },
+    {
+      "id": "RE-M02",
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "before_blob_sha": "46bfb5be4560006d662cf94c471d2397a291acad",
+      "after_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6"
+    },
+    {
+      "id": "RE-M03",
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "before_blob_sha": "46bfb5be4560006d662cf94c471d2397a291acad",
+      "after_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6"
+    },
+    {
+      "id": "RE-M04",
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "before_blob_sha": "46bfb5be4560006d662cf94c471d2397a291acad",
+      "after_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6"
+    },
+    {
+      "id": "RE-M05",
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "before_blob_sha": "46bfb5be4560006d662cf94c471d2397a291acad",
+      "after_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6"
+    },
+    {
+      "id": "RE-M06",
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "before_blob_sha": "46bfb5be4560006d662cf94c471d2397a291acad",
+      "after_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6"
+    },
+    {
+      "id": "RE-M07",
+      "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+      "before_blob_sha": "46bfb5be4560006d662cf94c471d2397a291acad",
+      "after_blob_sha": "78cd79db0345a410fc887040cae0329f2b1a6ee6"
+    },
+    {
+      "id": "RE-T01",
+      "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+      "before_blob_sha": "2f19ed3b9840138fffbe1e3f00ba59bcec717626",
+      "after_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed"
+    },
+    {
+      "id": "RE-T02",
+      "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+      "before_blob_sha": "2f19ed3b9840138fffbe1e3f00ba59bcec717626",
+      "after_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed"
+    },
+    {
+      "id": "RE-T03",
+      "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+      "before_blob_sha": "2f19ed3b9840138fffbe1e3f00ba59bcec717626",
+      "after_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed"
+    },
+    {
+      "id": "RE-T04",
+      "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+      "before_blob_sha": "2f19ed3b9840138fffbe1e3f00ba59bcec717626",
+      "after_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed"
+    },
+    {
+      "id": "RE-T05",
+      "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+      "before_blob_sha": "2f19ed3b9840138fffbe1e3f00ba59bcec717626",
+      "after_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed"
+    },
+    {
+      "id": "RE-T06",
+      "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+      "before_blob_sha": "2f19ed3b9840138fffbe1e3f00ba59bcec717626",
+      "after_blob_sha": "a333c17f70fd12a6c69fb0d388daec299abbeaed"
+    },
+    {
+      "id": "RE-O01",
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "before_blob_sha": "e5def77e2724020c6e610936250206044393e7b6",
+      "after_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687"
+    },
+    {
+      "id": "RE-O02",
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "before_blob_sha": "e5def77e2724020c6e610936250206044393e7b6",
+      "after_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687"
+    },
+    {
+      "id": "RE-O03",
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "before_blob_sha": "e5def77e2724020c6e610936250206044393e7b6",
+      "after_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687"
+    },
+    {
+      "id": "RE-O04",
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "before_blob_sha": "e5def77e2724020c6e610936250206044393e7b6",
+      "after_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687"
+    },
+    {
+      "id": "RE-O05",
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "before_blob_sha": "e5def77e2724020c6e610936250206044393e7b6",
+      "after_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687"
+    },
+    {
+      "id": "RE-O06",
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "before_blob_sha": "e5def77e2724020c6e610936250206044393e7b6",
+      "after_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687"
+    },
+    {
+      "id": "RE-O07",
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "before_blob_sha": "e5def77e2724020c6e610936250206044393e7b6",
+      "after_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687"
+    },
+    {
+      "id": "RE-O08",
+      "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+      "before_blob_sha": "e5def77e2724020c6e610936250206044393e7b6",
+      "after_blob_sha": "6225d40b5f551880de7cdabefd8f3f0c3075f687"
+    },
+    {
+      "id": "RE-C01",
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "before_blob_sha": "e4708fda8fc5d79c5edbdeaa538d5beff63e8990",
+      "after_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e"
+    },
+    {
+      "id": "RE-C02",
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "before_blob_sha": "e4708fda8fc5d79c5edbdeaa538d5beff63e8990",
+      "after_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e"
+    },
+    {
+      "id": "RE-C03",
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "before_blob_sha": "e4708fda8fc5d79c5edbdeaa538d5beff63e8990",
+      "after_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e"
+    },
+    {
+      "id": "RE-C04",
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "before_blob_sha": "e4708fda8fc5d79c5edbdeaa538d5beff63e8990",
+      "after_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e"
+    },
+    {
+      "id": "RE-C05",
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "before_blob_sha": "e4708fda8fc5d79c5edbdeaa538d5beff63e8990",
+      "after_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e"
+    },
+    {
+      "id": "RE-C06",
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "before_blob_sha": "e4708fda8fc5d79c5edbdeaa538d5beff63e8990",
+      "after_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e"
+    },
+    {
+      "id": "RE-C07",
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "before_blob_sha": "e4708fda8fc5d79c5edbdeaa538d5beff63e8990",
+      "after_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e"
+    },
+    {
+      "id": "RE-C08",
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "before_blob_sha": "e4708fda8fc5d79c5edbdeaa538d5beff63e8990",
+      "after_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e"
+    },
+    {
+      "id": "RE-C09",
+      "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+      "before_blob_sha": "e4708fda8fc5d79c5edbdeaa538d5beff63e8990",
+      "after_blob_sha": "09b917572e65852a5a58ee5a62a59d48a1adc61e"
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "ARTNC-S017-11",
+      "reason": "Se precisa la localización de la nota artística: 18 puntos normales/14 en negrita están en RE-E01, ya enlazado, no en RE-M02. RE-M01 conserva relaciones tipográficas; 16 px y ampliación al 200 % siguen criticados en S017. No procede añadir RE-M02 como supuesto destino de esos valores.",
+      "evidence": {
+        "precise_path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "precise_anchor": "re-e01",
+        "text": "18 puntos normales o 14 puntos en negrita",
+        "other_path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+        "other_anchor": "re-m02",
+        "other_scope": "Confusiones entre unidades y entornos; no enuncia los valores 18/14."
+      }
+    },
+    {
+      "id": "RE-N-S017-01",
+      "reason": "La nota artística atribuye los valores 18/14 pt a RE-M02; el pasaje preciso está en RE-E01, ya enlazado. RE-M02 conserva la diferencia general entre unidades y plataformas. La crítica de 16 px universal permanece abreviada en traza/origen.",
+      "evidence": {
+        "precise_path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+        "precise_anchor": "re-e01",
+        "text": "18 puntos normales o 14 puntos en negrita",
+        "other_path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+        "other_anchor": "re-m02",
+        "other_scope": "Confusiones entre unidades y entornos; no enuncia los valores 18/14."
+      }
+    }
+  ],
+  "limits": [
+    "La clasificación describe conservación y su alcance; no es una escala de calidad ni una cuenta de capacidades.",
+    "Los detalles legítimamente remitidos no se expanden por cuota. Incorporación parcial de contratos y procedencias no equivale a defecto sustantivo.",
+    "El texto independiente se mantiene referido a su versión; las correcciones posteriores no convierten una revisión original parcial en favorable retroactivamente."
+  ],
+  "row_changes_before_after": [
+    {
+      "id": "S003-K01",
+      "audit_record_pointer": "/records/origins/12/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "CE-F06",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f06",
+            "role": "principal_creative",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-O01",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o01",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-M02",
+            "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "aplicación Realization: desarrollo_de_oficio",
+            "perspective": "realization_consolidation"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "sustantiva_CE_parcial_RE"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "CE-F06",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f06",
+            "role": "principal_creative",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-O01",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o01",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-M02",
+            "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "aplicación Realization: desarrollo_de_oficio",
+            "perspective": "realization_consolidation"
+          },
+          {
+            "id": "RE-O02",
+            "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H01a"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito"
+        ],
+        "current_resolution": {
+          "finding": "H01a",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "CE-F06 conserva la semántica de elección; RE-O02 desarrolla ahora cardinalidad, foco, selección, activación, compromiso, escucha provisional y recuperación. RE-O01 conserva causas y RE-M02 geometría/entrada; esos destinos complementarios no sustituyen RE-O02.",
+          "checked_destinations": [
+            "RE-O02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S010-K08",
+      "audit_record_pointer": "/records/origins/61/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "CE-F11",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f11",
+            "role": "principal_creative",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "CE-A04",
+            "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+            "anchor": "ce-a04",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-M01",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m01",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-O02",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-T06",
+            "title": "Dar acceso al tiempo significa preservar la posibilidad pertinente de recorrerlo",
+            "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+            "anchor": "re-t06",
+            "role": "aplicación Realization: desarrollo_de_oficio",
+            "perspective": "realization_consolidation"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "desarrollo_semantico_confirmado"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "CE-F11",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f11",
+            "role": "principal_creative",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "CE-A04",
+            "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+            "anchor": "ce-a04",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-M01",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m01",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-O02",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-T06",
+            "title": "Dar acceso al tiempo significa preservar la posibilidad pertinente de recorrerlo",
+            "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+            "anchor": "re-t06",
+            "role": "aplicación Realization: desarrollo_de_oficio",
+            "perspective": "realization_consolidation"
+          },
+          {
+            "id": "RE-M02",
+            "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H01c"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito"
+        ],
+        "current_resolution": {
+          "finding": "H01c",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "El núcleo de continuidad se conserva y CE-F11/RE-M02 explicitan ahora pantalla y entradas como variables diferentes. RE-M01, RE-O02 y RE-T06 mantienen sus aplicaciones propias de forma, referente y actividad.",
+          "checked_destinations": [
+            "RE-M02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S016-K01",
+      "audit_record_pointer": "/records/origins/75/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "CE-F06",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f06",
+            "role": "principal_creative",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-O01",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o01",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-O02",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-M02",
+            "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "aplicación Realization: desarrollo_de_oficio",
+            "perspective": "realization_consolidation"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "parcial_RE"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "CE-F06",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f06",
+            "role": "principal_creative",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-O01",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o01",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-O02",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "relación_o_desarrollo_complementario",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-M02",
+            "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "aplicación Realization: desarrollo_de_oficio",
+            "perspective": "realization_consolidation"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito"
+        ],
+        "current_resolution": {
+          "finding": "H01a",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "La distinción ya explícita en CE-F06 tiene ahora desarrollo de oficio en RE-O02: siguiente entrada, conjunto seleccionado, efecto y compromiso, con muestras/pista y límite del instrumento inmediato. RE-M02 y RE-O01 mantienen geometría y causalidad como relaciones complementarias.",
+          "checked_destinations": [
+            "RE-O02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S025-K02",
+      "audit_record_pointer": "/records/origins/102/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "CE-A06",
+            "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+            "anchor": "ce-a06",
+            "role": "principal",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "CE-A02",
+            "path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+            "anchor": "ce-a02",
+            "role": "relación o especialización secundaria",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "CE-A09",
+            "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+            "anchor": "ce-a09",
+            "role": "relación o especialización secundaria",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-T03",
+            "title": "Desarrollar una identidad significa decidir qué sigue siendo reconocible y qué cambia de papel",
+            "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+            "anchor": "re-t03",
+            "role": "aplicación Realization: desarrollo_de_oficio",
+            "perspective": "realization_consolidation"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "desarrollo_semantico_confirmado"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "CE-A06",
+            "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+            "anchor": "ce-a06",
+            "role": "principal",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "CE-A02",
+            "path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+            "anchor": "ce-a02",
+            "role": "relación o especialización secundaria",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "CE-A09",
+            "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+            "anchor": "ce-a09",
+            "role": "relación o especialización secundaria",
+            "perspective": "creative_consolidation"
+          },
+          {
+            "id": "RE-T03",
+            "title": "Desarrollar una identidad significa decidir qué sigue siendo reconocible y qué cambia de papel",
+            "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+            "anchor": "re-t03",
+            "role": "aplicación Realization: desarrollo_de_oficio",
+            "perspective": "realization_consolidation"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito"
+        ],
+        "current_resolution": {
+          "finding": "H06",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "CE-A06 y RE-T03 explicitan do natural mantenido (C) sobre C–E–G y F–A–C. Se conserva recontextualización armónica; la corrección es editorial, no el diagnóstico de un error armónico. El expediente S025 original permanece intacto.",
+          "checked_destinations": [
+            "CE-A06",
+            "RE-T03"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ARTNC-S009-03",
+      "audit_record_pointer": "/records/non_k/42/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-E01",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "evidencia y oficio; integración por responsable RE"
+          },
+          {
+            "id": "CE-A09",
+            "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+            "anchor": "ce-a09",
+            "role": "desarrollo conceptual"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": "Desarrollo consolidado en destinos Creative, Realization o registro de procedencia; verificación de referencias completada en etapa05.",
+        "audit_category": "desarrollo específico en patrimonio consolidado"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-E01",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "evidencia y oficio; integración por responsable RE"
+          },
+          {
+            "id": "CE-A09",
+            "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+            "anchor": "ce-a09",
+            "role": "desarrollo conceptual"
+          },
+          {
+            "id": "RE-E03",
+            "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e03",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H04"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito"
+        ],
+        "current_resolution": {
+          "finding": "H04",
+          "kind": "precisión de destinos ya desarrollados",
+          "note": "CE-A09 conserva crítica situada, RE-E01 clases de evidencia y RE-E03 contiene el matiz concreto de tickets y población.",
+          "checked_destinations": [
+            "RE-E03"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ARTNC-S015-12",
+      "audit_record_pointer": "/records/non_k/100/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "CE-A05",
+            "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+            "anchor": "ce-a05",
+            "role": "desarrollo conceptual"
+          },
+          {
+            "id": "CE-A10",
+            "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+            "anchor": "ce-a10",
+            "role": "desarrollo conceptual"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": "Desarrollo consolidado en destinos Creative, Realization o registro de procedencia; verificación de referencias completada en etapa05.",
+        "audit_category": "parcial_distincion_no_desarrollada"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "CE-A05",
+            "path": "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+            "anchor": "ce-a05",
+            "role": "desarrollo conceptual"
+          },
+          {
+            "id": "CE-A10",
+            "path": "research/piece-08/consolidated/creative/juicio-referencias.md",
+            "anchor": "ce-a10",
+            "role": "desarrollo conceptual"
+          },
+          {
+            "id": "CE-F19",
+            "title": "Operación intelectual y distribución del trabajo entre persona y medio",
+            "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+            "anchor": "ce-f19",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H02"
+          },
+          {
+            "id": "RE-C01",
+            "title": "Una representación distribuye trabajo entre persona y medio",
+            "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+            "anchor": "re-c01",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H02"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "conservacion_critica_abreviada"
+        ],
+        "current_resolution": {
+          "finding": "H02",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "CE-F19 y RE-C01 desarrollan por qué recordar elementos ausentes, reconocer, comparar y actuar sobre opciones presentes no son tareas equivalentes. El máximo de cuatro no se deduce de memoria de trabajo; CE-A05/A10 conservan crítica compositiva y de cuotas.",
+          "checked_destinations": [
+            "CE-F19",
+            "RE-C01"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ARTNC-S017-04",
+      "audit_record_pointer": "/records/non_k/106/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-M02",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "oficio; integración por responsable RE"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": "Desarrollo consolidado en destinos Creative, Realization o registro de procedencia; verificación de referencias completada en etapa05.",
+        "audit_category": "parcial_distincion_no_desarrollada"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-M02",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "oficio; integración por responsable RE"
+          },
+          {
+            "id": "CE-F11",
+            "title": "Continuidad del valor entre modalidades y plataformas",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f11",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H01c"
+          },
+          {
+            "id": "RE-T06",
+            "title": "Dar acceso al tiempo significa preservar la posibilidad pertinente de recorrerlo",
+            "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+            "anchor": "re-t06",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H01c"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito"
+        ],
+        "current_resolution": {
+          "finding": "H01c",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "CE-F11 y RE-M02 distinguen pantalla, familia, entradas disponibles, entrada usada y combinación durante una actividad. Se conservan tableta con teclado, portátil táctil y sesión mixta; RE-T06 aporta continuidad temporal.",
+          "checked_destinations": [
+            "CE-F11",
+            "RE-M02",
+            "RE-T06"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ARTNC-S017-11",
+      "audit_record_pointer": "/records/non_k/113/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-M01",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m01",
+            "role": "oficio; integración por responsable RE"
+          },
+          {
+            "id": "RE-E01",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "evidencia y oficio; integración por responsable RE"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": "Desarrollo consolidado en destinos Creative, Realization o registro de procedencia; verificación de referencias completada en etapa05.",
+        "audit_category": "conservacion_critica_abreviada"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-M01",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m01",
+            "role": "oficio; integración por responsable RE",
+            "semantic_role": "Relación tipográfica complementaria; no localizador de los valores normativos 18/14 puntos."
+          },
+          {
+            "id": "RE-E01",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "evidencia y oficio; integración por responsable RE",
+            "semantic_role": "Desarrollo explícito de 18 puntos/14 puntos y distinción de píxeles; otras críticas se recuperan en S017."
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "conservacion_critica_abreviada",
+          "remision_documental"
+        ],
+        "current_resolution": {
+          "finding": "H04",
+          "kind": "discrepancia localizada con un localizador de auditoría",
+          "note": "Se precisa la localización de la nota artística: 18 puntos normales/14 en negrita están en RE-E01, ya enlazado, no en RE-M02. RE-M01 conserva relaciones tipográficas; 16 px y ampliación al 200 % siguen criticados en S017. No procede añadir RE-M02 como supuesto destino de esos valores.",
+          "checked_destinations": [
+            "RE-E01",
+            "RE-M02"
+          ],
+          "independent_assessment_preserved": true
+        }
+      }
+    },
+    {
+      "id": "S003-N08",
+      "audit_record_pointer": "/records/non_k/175/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "CE-J04",
+            "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+            "anchor": "ce-j04",
+            "role": "desarrollo_o_condición_conservada"
+          },
+          {
+            "id": "CE-F05",
+            "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+            "anchor": "ce-f05",
+            "role": "desarrollo_o_condición_conservada"
+          },
+          {
+            "id": "S003",
+            "path": "research/piece-08/analyses/S003-mblode-product-design.md",
+            "anchor": null,
+            "role": "procedencia_cobertura_y_límite_preservados_en_expediente_original"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "sustantiva_con_archivo_historico"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "CE-J04",
+            "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+            "anchor": "ce-j04",
+            "role": "desarrollo_o_condición_conservada"
+          },
+          {
+            "id": "CE-F05",
+            "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+            "anchor": "ce-f05",
+            "role": "desarrollo_o_condición_conservada"
+          },
+          {
+            "id": "S003",
+            "path": "research/piece-08/analyses/S003-mblode-product-design.md",
+            "anchor": null,
+            "role": "procedencia_cobertura_y_límite_preservados_en_expediente_original"
+          },
+          {
+            "id": "CE-F09",
+            "title": "Reversibilidad real, unidad de recuperación y lugar del efecto",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f09",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H04"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "remision_documental",
+          "conservacion_contextual_o_procedencia"
+        ],
+        "current_resolution": {
+          "finding": "H04",
+          "kind": "precisión de destinos ya desarrollados",
+          "note": "CE-J04 conserva estatuto no experimental; CE-F05 la condición de un canal y CE-F09 desarrolla el caso de nueve tickets. Los detalles de fixtures continúan en S003.",
+          "checked_destinations": [
+            "CE-F09"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S016-N01",
+      "audit_record_pointer": "/records/non_k/204/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "CE-F06",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f06",
+            "role": "desarrollo_o_condición_conservada"
+          },
+          {
+            "id": "CE-F11",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f11",
+            "role": "desarrollo_o_condición_conservada"
+          },
+          {
+            "id": "RE-O02",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "desarrollo_o_condición_conservada"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "parcial_RE"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "CE-F06",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f06",
+            "role": "desarrollo_o_condición_conservada"
+          },
+          {
+            "id": "CE-F11",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f11",
+            "role": "desarrollo_o_condición_conservada"
+          },
+          {
+            "id": "RE-O02",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "desarrollo_o_condición_conservada"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito"
+        ],
+        "current_resolution": {
+          "finding": "H01a",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "RE-O02 recupera las consecuencias divergentes de foco, selección y compromiso, cardinalidad y retorno; CE-F06 sigue siendo el desarrollo conceptual y CE-F11 conserva adaptación situada.",
+          "checked_destinations": [
+            "RE-O02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S016-N06",
+      "audit_record_pointer": "/records/non_k/209/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "CE-F07",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f07",
+            "role": "desarrollo_o_condición_conservada"
+          },
+          {
+            "id": "CE-J01",
+            "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+            "anchor": "ce-j01",
+            "role": "desarrollo_o_condición_conservada"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "sustantiva_CE"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "CE-F07",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f07",
+            "role": "desarrollo_o_condición_conservada"
+          },
+          {
+            "id": "CE-J01",
+            "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+            "anchor": "ce-j01",
+            "role": "desarrollo_o_condición_conservada"
+          },
+          {
+            "id": "RE-O02",
+            "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H01b"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "conservacion_critica_abreviada"
+        ],
+        "current_resolution": {
+          "finding": "H01b",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "La excepción conservada en CE-F07 se relaciona ahora con RE-O02, que desarrolla sus consecuencias de oficio sin imponer o prohibir modalidades. CE-J01 conserva crítica de alcance.",
+          "checked_destinations": [
+            "RE-O02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ROOTNC-LIN02",
+      "audit_record_pointer": "/records/non_k/339/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "path": "research/piece-08/consolidated/research-context.md",
+            "anchor": "doc12",
+            "role": "desarrollo contextual explícito"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": "Desarrollado en contexto consolidado; fuentes originales conservadas",
+        "audit_category": "contextual/metadatos legítimamente en registro"
+      },
+      "after": {
+        "destinations": [
+          {
+            "path": "research/piece-08/consolidated/research-context.md",
+            "anchor": "doc12",
+            "role": "desarrollo contextual explícito"
+          }
+        ],
+        "additional_source_paths": [
+          "research/piece-08/14-candidate-reconciliation.md"
+        ],
+        "forms": [
+          "conservacion_contextual_o_procedencia"
+        ],
+        "current_resolution": {
+          "finding": "H03",
+          "kind": "precisión de procedencia",
+          "note": "Alias, diferencia de línea de licencia del paquete y atribución OOUX. Se mantiene la ruta original y se añade la fuente inmediata del detalle.",
+          "checked_source_paths": [
+            "research/piece-08/14-candidate-reconciliation.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ROOTNC-COV01",
+      "audit_record_pointer": "/records/non_k/341/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "path": "research/piece-08/consolidated/research-context.md",
+            "anchor": "doc13",
+            "role": "desarrollo contextual explícito"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": "Desarrollado en contexto consolidado; fuentes originales conservadas",
+        "audit_category": "contextual/metadatos legítimamente en registro"
+      },
+      "after": {
+        "destinations": [
+          {
+            "path": "research/piece-08/consolidated/research-context.md",
+            "anchor": "doc13",
+            "role": "desarrollo contextual explícito"
+          }
+        ],
+        "additional_source_paths": [
+          "research/piece-08/26-stage04-discovery-register.md"
+        ],
+        "forms": [
+          "conservacion_contextual_o_procedencia"
+        ],
+        "current_resolution": {
+          "finding": "H03",
+          "kind": "precisión de procedencia",
+          "note": "Estado histórico de las 764 rutas pendientes de pertinencia/linaje. Se mantiene la ruta original y se añade la fuente inmediata del detalle.",
+          "checked_source_paths": [
+            "research/piece-08/26-stage04-discovery-register.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ROOTNC-COV02",
+      "audit_record_pointer": "/records/non_k/342/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "path": "research/piece-08/consolidated/research-context.md",
+            "anchor": "doc13",
+            "role": "desarrollo contextual explícito"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": "Desarrollado en contexto consolidado; fuentes originales conservadas",
+        "audit_category": "contextual/metadatos legítimamente en registro"
+      },
+      "after": {
+        "destinations": [
+          {
+            "path": "research/piece-08/consolidated/research-context.md",
+            "anchor": "doc13",
+            "role": "desarrollo contextual explícito"
+          }
+        ],
+        "additional_source_paths": [
+          "research/piece-08/20-generative-discovery-register.md"
+        ],
+        "forms": [
+          "conservacion_contextual_o_procedencia"
+        ],
+        "current_resolution": {
+          "finding": "H03",
+          "kind": "precisión de procedencia",
+          "note": "Pistas de búsqueda sin cobertura primaria, entre ellas Hypernatural. Se mantiene la ruta original y se añade la fuente inmediata del detalle.",
+          "checked_source_paths": [
+            "research/piece-08/20-generative-discovery-register.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "RE-N-S004-02",
+      "audit_record_pointer": "/records/non_k/370/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-C03",
+            "title": "Evidencia, interpretación y posición requieren continuidad propia",
+            "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+            "anchor": "re-c03",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-E01",
+            "title": "La evidencia debe corresponder a la afirmación que se quiere sostener",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "destino_explicito_fuera_de_la_fila"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-C03",
+            "title": "Evidencia, interpretación y posición requieren continuidad propia",
+            "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+            "anchor": "re-c03",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-E01",
+            "title": "La evidencia debe corresponder a la afirmación que se quiere sostener",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-E03",
+            "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e03",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H04"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito"
+        ],
+        "current_resolution": {
+          "finding": "H04",
+          "kind": "precisión de destinos ya desarrollados",
+          "note": "RE-C03 conserva límites de inferir estados; RE-E01 distingue clases de afirmación y RE-E03 localiza la cautela específica sobre opiniones, tickets y población.",
+          "checked_destinations": [
+            "RE-E03"
+          ]
+        }
+      }
+    },
+    {
+      "id": "RE-N-S009-02",
+      "audit_record_pointer": "/records/non_k/390/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-E01",
+            "title": "La evidencia debe corresponder a la afirmación que se quiere sostener",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-E07",
+            "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e07",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "destino_explicito_fuera_de_la_fila"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-E01",
+            "title": "La evidencia debe corresponder a la afirmación que se quiere sostener",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation.",
+            "semantic_role": "Relación complementaria: correspondencia entre evidencia y afirmación; tickets/población se desarrolla en RE-E03."
+          },
+          {
+            "id": "RE-E07",
+            "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e07",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation.",
+            "semantic_role": "Contexto de alcance y cierre de revisión; no desarrollo específico sobre tickets/población."
+          },
+          {
+            "id": "RE-E03",
+            "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e03",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H03"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito"
+        ],
+        "current_resolution": {
+          "finding": "H03",
+          "kind": "precisión de destinos ya desarrollados",
+          "note": "RE-E03 contiene la cautela sobre tickets, opiniones y población. RE-E01 mantiene proporcionalidad de evidencia y RE-E07 límites de revisión, como relaciones complementarias.",
+          "checked_destinations": [
+            "RE-E03"
+          ]
+        }
+      }
+    },
+    {
+      "id": "RE-N-S010-08",
+      "audit_record_pointer": "/records/non_k/398/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-M02",
+            "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-T06",
+            "title": "Dar acceso al tiempo significa preservar la posibilidad pertinente de recorrerlo",
+            "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+            "anchor": "re-t06",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-E07",
+            "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e07",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "parcial_distincion_no_desarrollada"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-M02",
+            "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-T06",
+            "title": "Dar acceso al tiempo significa preservar la posibilidad pertinente de recorrerlo",
+            "path": "research/piece-08/consolidated/realization/02-time-sound-and-expressive-development.md",
+            "anchor": "re-t06",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-E07",
+            "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e07",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "CE-F11",
+            "title": "Continuidad del valor entre modalidades y plataformas",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f11",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H01c"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "conservacion_contextual_o_procedencia"
+        ],
+        "current_resolution": {
+          "finding": "H01c",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "El matiz ancho/entrada se desarrolla en RE-M02 y CE-F11 con ejemplos concretos. RE-T06 conserva acceso a la actividad y RE-E07 versiones/alcance; no se atribuye a estos últimos toda la especialización de entrada.",
+          "checked_destinations": [
+            "RE-M02",
+            "CE-F11"
+          ]
+        }
+      }
+    },
+    {
+      "id": "RE-N-S015-04",
+      "audit_record_pointer": "/records/non_k/416/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-E03",
+            "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e03",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-E07",
+            "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e07",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "parcial_distincion_no_desarrollada"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-E03",
+            "title": "La crítica puede reparar una relación sin deshacer las virtudes de la obra",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e03",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-E07",
+            "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e07",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-C01",
+            "title": "Una representación distribuye trabajo entre persona y medio",
+            "path": "research/piece-08/consolidated/realization/04-representations-and-computation.md",
+            "anchor": "re-c01",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H02"
+          },
+          {
+            "id": "CE-F19",
+            "title": "Operación intelectual y distribución del trabajo entre persona y medio",
+            "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+            "anchor": "ce-f19",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H02"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "conservacion_critica_abreviada"
+        ],
+        "current_resolution": {
+          "finding": "H02",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "RE-C01 desarrolla la crítica de la extrapolación a cuatro opciones y sus consecuencias materiales, con CE-F19 como fundamento conceptual. RE-E03/E07 conservan juicio y alcance; no se los presenta como localizadores de esa precisión cognitiva.",
+          "checked_destinations": [
+            "RE-C01",
+            "CE-F19"
+          ]
+        }
+      }
+    },
+    {
+      "id": "RE-N-S016-04",
+      "audit_record_pointer": "/records/non_k/421/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-O02",
+            "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-M05",
+            "title": "La identidad puede ser continua aunque cambien composición y protagonismo",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m05",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "parcial_RE"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-O02",
+            "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-M05",
+            "title": "La identidad puede ser continua aunque cambien composición y protagonismo",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m05",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "CE-F07",
+            "title": "Contexto de acción, navegación y transformación de información",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f07",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H01b"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "conservacion_critica_abreviada"
+        ],
+        "current_resolution": {
+          "finding": "H01b",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "RE-O02 explica ahora modalidades breves y actividad modal compleja: operaciones disponibles, contexto interrumpido, salida, continuidad y recuperación. CE-F07 mantiene la precisión conceptual; RE-M05 conserva relación con identidad, sin ser el desarrollo de esta excepción.",
+          "checked_destinations": [
+            "RE-O02",
+            "CE-F07"
+          ]
+        }
+      }
+    },
+    {
+      "id": "RE-N-S017-01",
+      "audit_record_pointer": "/records/non_k/423/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-M02",
+            "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-E01",
+            "title": "La evidencia debe corresponder a la afirmación que se quiere sostener",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "conservacion_critica_abreviada"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-M02",
+            "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation.",
+            "semantic_role": "Contexto de unidades y entorno; no pasaje que enuncia los valores 18/14 puntos."
+          },
+          {
+            "id": "RE-E01",
+            "title": "La evidencia debe corresponder a la afirmación que se quiere sostener",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation.",
+            "semantic_role": "Desarrollo explícito de la corrección 18/14 puntos; el detalle del mínimo 16 px se conserva por remisión a S017."
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "conservacion_critica_abreviada",
+          "remision_documental"
+        ],
+        "current_resolution": {
+          "finding": "H04",
+          "kind": "discrepancia localizada con un localizador de auditoría",
+          "note": "La nota artística atribuye los valores 18/14 pt a RE-M02; el pasaje preciso está en RE-E01, ya enlazado. RE-M02 conserva la diferencia general entre unidades y plataformas. La crítica de 16 px universal permanece abreviada en traza/origen.",
+          "checked_destinations": [
+            "RE-E01",
+            "RE-M02"
+          ],
+          "independent_assessment_preserved": true
+        }
+      }
+    },
+    {
+      "id": "RE-N-S017-05",
+      "audit_record_pointer": "/records/non_k/427/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-O01",
+            "title": "Un estado se realiza desde su causa y su alcance, no desde su apariencia",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o01",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-M02",
+            "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-E01",
+            "title": "La evidencia debe corresponder a la afirmación que se quiere sostener",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "parcial_distincion_no_desarrollada"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-O01",
+            "title": "Un estado se realiza desde su causa y su alcance, no desde su apariencia",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o01",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-M02",
+            "title": "Dibujo, área de acción y geometría significativa pueden ser diferentes",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m02",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-E01",
+            "title": "La evidencia debe corresponder a la afirmación que se quiere sostener",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "CE-F11",
+            "title": "Continuidad del valor entre modalidades y plataformas",
+            "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+            "anchor": "ce-f11",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H01c"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "conservacion_critica_abreviada",
+          "remision_documental"
+        ],
+        "current_resolution": {
+          "finding": "H01c",
+          "kind": "desarrollo localizado y contraste posterior",
+          "note": "Fila compuesta: RE-M02 y CE-F11 desarrollan entradas mixtas; RE-O01 explicita el límite de bajo riesgo y recuperación efectiva del optimismo; RE-E01 distingue lectura de código y comportamiento. Los snippets concretos siguen en origen y no se presentan ejecutados.",
+          "checked_destinations": [
+            "CE-F11"
+          ]
+        }
+      }
+    },
+    {
+      "id": "RE-N-S019-02",
+      "audit_record_pointer": "/records/non_k/434/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-O03",
+            "title": "Recuperar exige una unidad comprensible y un efecto realmente recuperable",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o03",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-O04",
+            "title": "Transferir contenido decide qué sobrevive y quién controla los cambios futuros",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o04",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "destino_explicito_fuera_de_la_fila"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-O03",
+            "title": "Recuperar exige una unidad comprensible y un efecto realmente recuperable",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o03",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation.",
+            "semantic_role": "Relación complementaria: alcance de deshacer y recuperación; la distinción pertenencia/entidad está en RE-O02."
+          },
+          {
+            "id": "RE-O04",
+            "title": "Transferir contenido decide qué sobrevive y quién controla los cambios futuros",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o04",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation.",
+            "semantic_role": "Relación complementaria: transferencia, vínculo y copia; la distinción pertenencia/entidad está en RE-O02."
+          },
+          {
+            "id": "RE-O02",
+            "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H03"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito"
+        ],
+        "current_resolution": {
+          "finding": "H03",
+          "kind": "precisión de destinos ya desarrollados",
+          "note": "RE-O02 desarrolla retirar pertenencia frente a borrar entidad; RE-O03 aporta recuperación y RE-O04 transferencia/copia. El contenido ya existía: se corrige el acceso.",
+          "checked_destinations": [
+            "RE-O02"
+          ]
+        }
+      }
+    },
+    {
+      "id": "RE-N-S019-03",
+      "audit_record_pointer": "/records/non_k/435/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-M06",
+            "title": "La escritura materializa acción, voz y condición de conocimiento",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m06",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-O02",
+            "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-E07",
+            "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e07",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "desarrollo_parcial_y_documental"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-M06",
+            "title": "La escritura materializa acción, voz y condición de conocimiento",
+            "path": "research/piece-08/consolidated/realization/01-material-form-and-identity.md",
+            "anchor": "re-m06",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-O02",
+            "title": "La continuidad depende de qué permanece siendo lo mismo, para quién y en qué contexto",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o02",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-E07",
+            "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e07",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-A04",
+            "title": "Una mediación compartida puede conservar diferencias y cambiar de función",
+            "path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+            "anchor": "re-a04",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H04"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "remision_documental",
+          "conservacion_contextual_o_procedencia"
+        ],
+        "current_resolution": {
+          "finding": "H04",
+          "kind": "precisión de destinos ya desarrollados",
+          "note": "RE-A04 desarrolla vocabularios distintos entre prácticas; RE-M06 conserva escritura situada y RE-O02 identidad. Los quince/dieciséis pasos y el libro no leído permanecen como procedencia en fuente/traza; RE-E07 es contexto de alcance.",
+          "checked_destinations": [
+            "RE-A04"
+          ]
+        }
+      }
+    },
+    {
+      "id": "RE-N-C001-02",
+      "audit_record_pointer": "/records/non_k/475/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-O06",
+            "title": "Las relaciones mantenidas y los controles continuos necesitan fijaciones explícitas",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o06",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "desarrollo_parcial_con_destino_fuera"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-O06",
+            "title": "Las relaciones mantenidas y los controles continuos necesitan fijaciones explícitas",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o06",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation.",
+            "semantic_role": "Desarrollo explícito de fijaciones; la semántica distinta de un mismo verbo está en RE-O05."
+          },
+          {
+            "id": "RE-O05",
+            "title": "Una operación persistente conserva la deliberación local mientras cambia el criterio general",
+            "path": "research/piece-08/consolidated/realization/03-operations-state-and-continuity.md",
+            "anchor": "re-o05",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H03"
+          },
+          {
+            "id": "CE-F25",
+            "title": "Fijaciones y libertades que abren un espacio de acción",
+            "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+            "anchor": "ce-f25",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H03"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "mecanismo_con_detalle_en_origen"
+        ],
+        "current_resolution": {
+          "finding": "H03",
+          "kind": "precisión de destinos ya desarrollados",
+          "note": "RE-O05 desarrolla semánticas distintas bajo el mismo verbo; RE-O06 conserva fijaciones y relaciones mantenidas. CE-F25 permite recuperar la distinción respecto de currying; el detalle terminológico permanece en C001.",
+          "checked_destinations": [
+            "RE-O05",
+            "CE-F25"
+          ]
+        }
+      }
+    },
+    {
+      "id": "RE-N-C005-04",
+      "audit_record_pointer": "/records/non_k/492/audit_reviews/0/record",
+      "before": {
+        "destinations": [
+          {
+            "id": "RE-E01",
+            "title": "La evidencia debe corresponder a la afirmación que se quiere sostener",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          },
+          {
+            "id": "RE-E07",
+            "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e07",
+            "role": "aplicación de oficio desarrollada; detalle específico conservado también en esta fila y en origen"
+          }
+        ],
+        "additional_source_paths": [],
+        "integration_status": null,
+        "audit_category": "documental_con_aplicacion_general"
+      },
+      "after": {
+        "destinations": [
+          {
+            "id": "RE-E01",
+            "title": "La evidencia debe corresponder a la afirmación que se quiere sostener",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e01",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-E07",
+            "title": "Cerrar una revisión significa delimitar qué quedó resuelto y qué sigue sin evidencia",
+            "path": "research/piece-08/consolidated/realization/06-material-evidence-and-craft-judgment.md",
+            "anchor": "re-e07",
+            "role": "Relación de oficio declarada; tipo y alcance de conservación precisados en semantic_conservation."
+          },
+          {
+            "id": "RE-A04",
+            "title": "Una mediación compartida puede conservar diferencias y cambiar de función",
+            "path": "research/piece-08/consolidated/realization/05-shared-agency.md",
+            "anchor": "re-a04",
+            "role": "Destino preciso añadido en etapa 06; alcance en semantic_conservation.current_resolution.",
+            "stage06_finding": "H04"
+          }
+        ],
+        "additional_source_paths": [],
+        "forms": [
+          "desarrollo_explicito",
+          "remision_documental",
+          "conservacion_contextual_o_procedencia"
+        ],
+        "current_resolution": {
+          "finding": "H04",
+          "kind": "precisión de destinos ya desarrollados",
+          "note": "RE-A04 explicita el caso etnográfico de Lee; RE-E01/E07 conservan diferencias de evidencia y versión. El desglose de los tres fundamentos, páginas y figuras se recupera en C005 y la fila.",
+          "checked_destinations": [
+            "RE-A04"
+          ]
+        }
+      }
+    }
+  ],
+  "verification_record": "traceability-verification.json"
+}

@@ -1,0 +1,89 @@
+{
+  "format": "valiris-archive-parts-v1",
+  "output": "releases/VALIRIS_Integration_01_operational.zip",
+  "bytes": 61995666,
+  "sha256": "230dd6fe922a8575fc4d56afbe8dee95041ac1904a80f4b21c664574e84548b0",
+  "parts": [
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-001",
+      "bytes": 4194304,
+      "sha256": "b941e84ec59ee15caab03013ef097b967817a127fb46df7514c5675215859555"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-002",
+      "bytes": 4194304,
+      "sha256": "96dd6dc249e8f1c995280055f103c2c929828c04fcacf058374738e3ac904361"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-003",
+      "bytes": 4194304,
+      "sha256": "43c28f4e996130edf2625c1251723848128503b282d6f81e3e459e4cb47318e9"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-004",
+      "bytes": 4194304,
+      "sha256": "ec114de63ddaa8458642c71f8c100384c9076927e402315cbf5252d345d2af23"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-005",
+      "bytes": 4194304,
+      "sha256": "1158fa26228347efc0c0c595a6bcec91dd30758b93e9e483051f2adcefdd515c"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-006",
+      "bytes": 4194304,
+      "sha256": "ab5969e8caaee6fda06377738c86391778108d7f74060638aee6e1917b3ca373"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-007",
+      "bytes": 4194304,
+      "sha256": "afd11644f52f27618ba28e63d3514287b25d381ffc9aeaafc0e0b0609e213583"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-008",
+      "bytes": 4194304,
+      "sha256": "c0b1b1a44a1f5dc070756027ce32c2d3b0eaf487d238929d92f5827e27dfae55"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-009",
+      "bytes": 4194304,
+      "sha256": "0312071a868878d9793eddd280fcbf7a87a78624968f70b807b62f8a7f5d737c"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-010",
+      "bytes": 4194304,
+      "sha256": "385320759916c1529e04b671b06a70eb83374d873481a483ceaf87c6721546d0"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-011",
+      "bytes": 4194304,
+      "sha256": "60454b89539b0c0b48a77e9a8b002223e743ca87d37496c32fc02e94ba9811c3"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-012",
+      "bytes": 4194304,
+      "sha256": "ad39e3d613bcafa06bfb73087ec4ecca1af9baf8a09cd7e27537a7cec3c38668"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-013",
+      "bytes": 4194304,
+      "sha256": "8357e398093b19f9a43bc6fd64c9f8e3cfb8665c2cacef0cc6464e1df664d82b"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-014",
+      "bytes": 4194304,
+      "sha256": "e35b07a495b8113225ccf236e7ac998b4b78a53d942a4f059e19c120ff888811"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_operational.zip.part-015",
+      "bytes": 3275410,
+      "sha256": "67ec3f3324abd230e3a1f4a5ad15c9d09fe763f81d49497c88a603e692713db7"
+    }
+  ],
+  "provenance": {
+    "source_commit": "0a43948ac034767d3e4413d2a325419acc2b09ba",
+    "profile": "operational",
+    "original_zip_not_recompressed": true
+  },
+  "materialize_from_repository_root": "python3 integration/01/releases/materialize_archive.py integration/01/releases/operational.parts.json"
+}

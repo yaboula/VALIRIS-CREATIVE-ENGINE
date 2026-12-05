@@ -1,0 +1,2004 @@
+{
+  "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+  "date": "2026-12-02",
+  "meaning": "Lecturas documentales de consolidación; no nuevos estudios de fuentes externas. Recuperar171blobs no significa leer cada uno. Los hashes de borradores cruzados son los de la versión efectivamente revisada, no necesariamente los de la entrega final.",
+  "source_dossiers": [
+    {
+      "dossier": "S001",
+      "path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+      "k_count": 7,
+      "zero_k": false,
+      "source_blob_sha": "f0cb8d6e8148e2a4634d052c90a054963844ebc0",
+      "sha256": "e77ca44c4efaf871b1481552565926ecd78fbb08d3c04267665e8d54f8ae10b9",
+      "lines": 32,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S001",
+        "path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+        "bytes": 14627,
+        "words": 1893,
+        "lines": 32,
+        "sha256": "e77ca44c4efaf871b1481552565926ecd78fbb08d3c04267665e8d54f8ae10b9",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "f0cb8d6e8148e2a4634d052c90a054963844ebc0",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+        "canonical_origin_count": 7,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+        "sha256": "e77ca44c4efaf871b1481552565926ecd78fbb08d3c04267665e8d54f8ae10b9",
+        "lines": 32,
+        "words": 1893,
+        "stage05_read_ranges": [
+          [
+            1,
+            32
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S002",
+      "path": "research/piece-08/analyses/S002-interfaces-that-feel.md",
+      "k_count": 5,
+      "zero_k": false,
+      "source_blob_sha": "08d50c10be424b96f0491259bc04f5248a415ba0",
+      "sha256": "34f315548671eecc55320979495fbd50c9461a60eeea92e036a26c73a00ef7a1",
+      "lines": 27,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S002",
+        "path": "research/piece-08/analyses/S002-interfaces-that-feel.md",
+        "bytes": 11393,
+        "words": 1508,
+        "lines": 27,
+        "sha256": "34f315548671eecc55320979495fbd50c9461a60eeea92e036a26c73a00ef7a1",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "08d50c10be424b96f0491259bc04f5248a415ba0",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S002-interfaces-that-feel.md",
+        "canonical_origin_count": 5,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S002-interfaces-that-feel.md",
+        "sha256": "34f315548671eecc55320979495fbd50c9461a60eeea92e036a26c73a00ef7a1",
+        "lines": 27,
+        "words": 1508,
+        "stage05_read_ranges": [
+          [
+            1,
+            27
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S003",
+      "path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "k_count": 8,
+      "zero_k": false,
+      "source_blob_sha": "32bec2a74b8cde2175a98d85038da85b42ad185e",
+      "sha256": "f9b67a5b09aa800aec8ecc62b7c102ee4aeb4e3534315372e2374f8915a03f58",
+      "lines": 52,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S003",
+        "path": "research/piece-08/analyses/S003-mblode-product-design.md",
+        "sha256": "f9b67a5b09aa800aec8ecc62b7c102ee4aeb4e3534315372e2374f8915a03f58",
+        "lines": 52,
+        "words": 2602,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S003-K01",
+          "S003-K02",
+          "S003-K03",
+          "S003-K04",
+          "S003-K05",
+          "S003-K06",
+          "S003-K07",
+          "S003-K08"
+        ],
+        "underlying_scope_note": "Unidad documental completa; contrastes normativos selectivos; evals y fixtures leídos, no ejecutados.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S003-mblode-product-design.md",
+        "sha256": "f9b67a5b09aa800aec8ecc62b7c102ee4aeb4e3534315372e2374f8915a03f58",
+        "lines": 52,
+        "words": 2602,
+        "stage05_read_ranges": [
+          [
+            1,
+            52
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S004",
+      "path": "research/piece-08/analyses/S004-product-brainstorming.md",
+      "k_count": 6,
+      "zero_k": false,
+      "source_blob_sha": "0fb42f98e08557c22502c9e0370a6eb7c9788089",
+      "sha256": "ddca9be2fee7ce144c643c2aacaa887a506dc57a6ccc39c331caf005ac125127",
+      "lines": 32,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S004",
+        "path": "research/piece-08/analyses/S004-product-brainstorming.md",
+        "sha256": "ddca9be2fee7ce144c643c2aacaa887a506dc57a6ccc39c331caf005ac125127",
+        "lines": 32,
+        "words": 1643,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S004-K01",
+          "S004-K02",
+          "S004-K03",
+          "S004-K04",
+          "S004-K05",
+          "S004-K06"
+        ],
+        "underlying_scope_note": "Unidad y licencia locales completas; marcos nombrados no validados empíricamente por esta lectura.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S004-product-brainstorming.md",
+        "sha256": "ddca9be2fee7ce144c643c2aacaa887a506dc57a6ccc39c331caf005ac125127",
+        "lines": 32,
+        "words": 1643,
+        "stage05_read_ranges": [
+          [
+            1,
+            32
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S005",
+      "path": "research/piece-08/analyses/S005-variant.md",
+      "k_count": 5,
+      "zero_k": false,
+      "source_blob_sha": "80e1adcb604897ec95d07547bd8a907023e1440d",
+      "sha256": "e3f0cb795f056a8c4f20cede97e121422b337cb1044e108f8668d3c8e167b6e1",
+      "lines": 27,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S005",
+        "path": "research/piece-08/analyses/S005-variant.md",
+        "sha256": "e3f0cb795f056a8c4f20cede97e121422b337cb1044e108f8668d3c8e167b6e1",
+        "lines": 27,
+        "words": 1415,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S005-K01",
+          "S005-K02",
+          "S005-K03",
+          "S005-K04",
+          "S005-K05"
+        ],
+        "underlying_scope_note": "Cuatro archivos locales íntegros; criterios hermanos no leídos; arnés y código sin ejecución.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S005-variant.md",
+        "sha256": "e3f0cb795f056a8c4f20cede97e121422b337cb1044e108f8668d3c8e167b6e1",
+        "lines": 27,
+        "words": 1415,
+        "stage05_read_ranges": [
+          [
+            1,
+            27
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S006",
+      "path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+      "k_count": 6,
+      "zero_k": false,
+      "source_blob_sha": "8e9c3052da1e9a2c4d8167cd35550d77940a86b8",
+      "sha256": "d47e481db4a2bd52f680debb59c67c4c142669ea686684b29f7335521bbe4d45",
+      "lines": 80,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S006",
+        "path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+        "bytes": 9171,
+        "words": 1144,
+        "lines": 80,
+        "sha256": "d47e481db4a2bd52f680debb59c67c4c142669ea686684b29f7335521bbe4d45",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "8e9c3052da1e9a2c4d8167cd35550d77940a86b8",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+        "canonical_origin_count": 6,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S006-audit-reference-originality.md",
+        "sha256": "d47e481db4a2bd52f680debb59c67c4c142669ea686684b29f7335521bbe4d45",
+        "lines": 80,
+        "words": 1144,
+        "stage05_read_ranges": [
+          [
+            1,
+            80
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S007",
+      "path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "k_count": 8,
+      "zero_k": false,
+      "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "sha256": "dc16a5ffa8b4d6b9c8427e30f4eb6ab203142e3c7adcac836e9f6fd015c7d2dd",
+      "lines": 81,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S007",
+        "path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+        "bytes": 22191,
+        "words": 2944,
+        "lines": 81,
+        "sha256": "dc16a5ffa8b4d6b9c8427e30f4eb6ab203142e3c7adcac836e9f6fd015c7d2dd",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+        "canonical_origin_count": 8,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S007-avoid-ai-design.md",
+        "sha256": "dc16a5ffa8b4d6b9c8427e30f4eb6ab203142e3c7adcac836e9f6fd015c7d2dd",
+        "lines": 81,
+        "words": 2944,
+        "stage05_read_ranges": [
+          [
+            1,
+            81
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S008",
+      "path": "research/piece-08/analyses/S008-iterate-until-verified.md",
+      "k_count": 5,
+      "zero_k": false,
+      "source_blob_sha": "595c8f33ba7bb2e373ba0ea40daf6c9d39ee234c",
+      "sha256": "c43df1d9da661dfc4661a1a0d1fac48fa24c0f3a80303728a643da51f7e10577",
+      "lines": 37,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S008",
+        "path": "research/piece-08/analyses/S008-iterate-until-verified.md",
+        "sha256": "c43df1d9da661dfc4661a1a0d1fac48fa24c0f3a80303728a643da51f7e10577",
+        "lines": 37,
+        "words": 1225,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S008-K01",
+          "S008-K02",
+          "S008-K03",
+          "S008-K04",
+          "S008-K05"
+        ],
+        "underlying_scope_note": "Cuatro textos locales íntegros; referencia X sin contenido legible; sin ejecución ni validación.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S008-iterate-until-verified.md",
+        "sha256": "c43df1d9da661dfc4661a1a0d1fac48fa24c0f3a80303728a643da51f7e10577",
+        "lines": 37,
+        "words": 1225,
+        "stage05_read_ranges": [
+          [
+            1,
+            37
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S009",
+      "path": "research/piece-08/analyses/S009-anthropic-design-critique.md",
+      "k_count": 4,
+      "zero_k": false,
+      "source_blob_sha": "1156f27e01d8d56edc0d8f838950252fd62ecf0f",
+      "sha256": "198f9b7ce64ea7a29f2d75459aa5f43bedc0b181c0e2eb24d56dd83036a846da",
+      "lines": 34,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S009",
+        "path": "research/piece-08/analyses/S009-anthropic-design-critique.md",
+        "bytes": 9344,
+        "words": 1190,
+        "lines": 34,
+        "sha256": "198f9b7ce64ea7a29f2d75459aa5f43bedc0b181c0e2eb24d56dd83036a846da",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "1156f27e01d8d56edc0d8f838950252fd62ecf0f",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S009-anthropic-design-critique.md",
+        "canonical_origin_count": 4,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S009-anthropic-design-critique.md",
+        "sha256": "198f9b7ce64ea7a29f2d75459aa5f43bedc0b181c0e2eb24d56dd83036a846da",
+        "lines": 34,
+        "words": 1190,
+        "stage05_read_ranges": [
+          [
+            1,
+            34
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S010",
+      "path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "k_count": 10,
+      "zero_k": false,
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "sha256": "118512f28d55a697437e3cfad8e31fc5734519f24d70684c99a6971838fc9582",
+      "lines": 124,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S010",
+        "path": "research/piece-08/analyses/S010-mobile-design-director.md",
+        "sha256": "118512f28d55a697437e3cfad8e31fc5734519f24d70684c99a6971838fc9582",
+        "lines": 124,
+        "words": 2567,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S010-K01",
+          "S010-K02",
+          "S010-K03",
+          "S010-K04",
+          "S010-K05",
+          "S010-K06",
+          "S010-K07",
+          "S010-K08",
+          "S010-K09",
+          "S010-K10"
+        ],
+        "underlying_scope_note": "18/18 textos del corpus localizado; licencia MIT declarada sin LICENSE localizado; normas selectivas y código no probado.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S010-mobile-design-director.md",
+        "sha256": "118512f28d55a697437e3cfad8e31fc5734519f24d70684c99a6971838fc9582",
+        "lines": 124,
+        "words": 2567,
+        "stage05_read_ranges": [
+          [
+            1,
+            124
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S011",
+      "path": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+      "k_count": 5,
+      "zero_k": false,
+      "source_blob_sha": "1e971dc3dee3c3f517a8eb9049e3d4b8baa092ce",
+      "sha256": "227bc6dd162bd13c70ca745a1fef0b47ab497c4d948ad920f2a7cb7c474b9e21",
+      "lines": 156,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S011",
+        "path": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+        "bytes": 23571,
+        "words": 3024,
+        "lines": 156,
+        "sha256": "227bc6dd162bd13c70ca745a1fef0b47ab497c4d948ad920f2a7cb7c474b9e21",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "1e971dc3dee3c3f517a8eb9049e3d4b8baa092ce",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+        "canonical_origin_count": 5,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+        "sha256": "227bc6dd162bd13c70ca745a1fef0b47ab497c4d948ad920f2a7cb7c474b9e21",
+        "lines": 156,
+        "words": 3024,
+        "stage05_read_ranges": [
+          [
+            1,
+            156
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S012",
+      "path": "research/piece-08/analyses/S012-illustration-style.md",
+      "k_count": 2,
+      "zero_k": false,
+      "source_blob_sha": "c131b902be7305341a9a911c4e4077963e7455d3",
+      "sha256": "a2320b5551e499e5d5a76e09b2890bd46729f8e3897ab95b89f3e6a848fe4af7",
+      "lines": 82,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S012",
+        "path": "research/piece-08/analyses/S012-illustration-style.md",
+        "bytes": 12958,
+        "words": 1652,
+        "lines": 82,
+        "sha256": "a2320b5551e499e5d5a76e09b2890bd46729f8e3897ab95b89f3e6a848fe4af7",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "c131b902be7305341a9a911c4e4077963e7455d3",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S012-illustration-style.md",
+        "canonical_origin_count": 2,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S012-illustration-style.md",
+        "sha256": "a2320b5551e499e5d5a76e09b2890bd46729f8e3897ab95b89f3e6a848fe4af7",
+        "lines": 82,
+        "words": 1652,
+        "stage05_read_ranges": [
+          [
+            1,
+            82
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S013",
+      "path": "research/piece-08/analyses/S013-shreyas-design-critique.md",
+      "k_count": 0,
+      "zero_k": true,
+      "source_blob_sha": "bfabfa2529a3c4ee28d89b1614f13cffe0831d80",
+      "sha256": "c03b76860fec0e5880ad7dad05a893784a62f6749bce37576820e63ccb1e4fac",
+      "lines": 82,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S013",
+        "path": "research/piece-08/analyses/S013-shreyas-design-critique.md",
+        "bytes": 10943,
+        "words": 1431,
+        "lines": 82,
+        "sha256": "c03b76860fec0e5880ad7dad05a893784a62f6749bce37576820e63ccb1e4fac",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "bfabfa2529a3c4ee28d89b1614f13cffe0831d80",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S013-shreyas-design-critique.md",
+        "canonical_origin_count": 0,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S013-shreyas-design-critique.md",
+        "sha256": "c03b76860fec0e5880ad7dad05a893784a62f6749bce37576820e63ccb1e4fac",
+        "lines": 82,
+        "words": 1431,
+        "stage05_read_ranges": [
+          [
+            1,
+            82
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S014",
+      "path": "research/piece-08/analyses/S014-taste-skill.md",
+      "k_count": 0,
+      "zero_k": true,
+      "source_blob_sha": "fad072ee110712b853bfc4af4f36ee38fc48da2a",
+      "sha256": "22143aae4a6fa07ed22df270a68f5438ae19db57ae55a853e0bf03d0d9714c10",
+      "lines": 191,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S014",
+        "path": "research/piece-08/analyses/S014-taste-skill.md",
+        "bytes": 27435,
+        "words": 3889,
+        "lines": 191,
+        "sha256": "22143aae4a6fa07ed22df270a68f5438ae19db57ae55a853e0bf03d0d9714c10",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "fad072ee110712b853bfc4af4f36ee38fc48da2a",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S014-taste-skill.md",
+        "canonical_origin_count": 0,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S014-taste-skill.md",
+        "sha256": "22143aae4a6fa07ed22df270a68f5438ae19db57ae55a853e0bf03d0d9714c10",
+        "lines": 191,
+        "words": 3889,
+        "stage05_read_ranges": [
+          [
+            1,
+            191
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S015",
+      "path": "research/piece-08/analyses/S015-impeccable.md",
+      "k_count": 4,
+      "zero_k": false,
+      "source_blob_sha": "6a35262e256be2bb5f34ca0f6e4ff12ac4cb5f44",
+      "sha256": "cb30e0b97c2b93ec668bc66481e8167782fb5d1b532f2cd032474d41d75bfd86",
+      "lines": 204,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S015",
+        "path": "research/piece-08/analyses/S015-impeccable.md",
+        "bytes": 35692,
+        "words": 4464,
+        "lines": 204,
+        "sha256": "cb30e0b97c2b93ec668bc66481e8167782fb5d1b532f2cd032474d41d75bfd86",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "6a35262e256be2bb5f34ca0f6e4ff12ac4cb5f44",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S015-impeccable.md",
+        "canonical_origin_count": 4,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S015-impeccable.md",
+        "sha256": "cb30e0b97c2b93ec668bc66481e8167782fb5d1b532f2cd032474d41d75bfd86",
+        "lines": 204,
+        "words": 4464,
+        "stage05_read_ranges": [
+          [
+            1,
+            204
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S016",
+      "path": "research/piece-08/analyses/S016-apple-design-skill.md",
+      "k_count": 5,
+      "zero_k": false,
+      "source_blob_sha": "0076a20e8b27ffd275876b202452ed4d2009e3f1",
+      "sha256": "1bc9d0cefd6bfb3620823a144834856266167062131f65e912c4051d48e9998a",
+      "lines": 137,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S016",
+        "path": "research/piece-08/analyses/S016-apple-design-skill.md",
+        "sha256": "1bc9d0cefd6bfb3620823a144834856266167062131f65e912c4051d48e9998a",
+        "lines": 137,
+        "words": 2679,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S016-K01",
+          "S016-K02",
+          "S016-K03",
+          "S016-K04",
+          "S016-K05"
+        ],
+        "underlying_scope_note": "Biblioteca parcial:29 contenidos/30rutas,19HIG;105HIG y visuales originales pendientes. MIT del autor no se extiende a Apple.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S016-apple-design-skill.md",
+        "sha256": "1bc9d0cefd6bfb3620823a144834856266167062131f65e912c4051d48e9998a",
+        "lines": 137,
+        "words": 2679,
+        "stage05_read_ranges": [
+          [
+            1,
+            137
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S017",
+      "path": "research/piece-08/analyses/S017-shreyas-design-ui.md",
+      "k_count": 2,
+      "zero_k": false,
+      "source_blob_sha": "3be012b6452e7e0dc47b212058c3d1148a7e7b61",
+      "sha256": "ffa33a99870143024d046f6a77a48936399e1b6c286df57e3eeb75e7f303f5fe",
+      "lines": 104,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S017",
+        "path": "research/piece-08/analyses/S017-shreyas-design-ui.md",
+        "bytes": 15773,
+        "words": 2120,
+        "lines": 104,
+        "sha256": "ffa33a99870143024d046f6a77a48936399e1b6c286df57e3eeb75e7f303f5fe",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "3be012b6452e7e0dc47b212058c3d1148a7e7b61",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S017-shreyas-design-ui.md",
+        "canonical_origin_count": 2,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S017-shreyas-design-ui.md",
+        "sha256": "ffa33a99870143024d046f6a77a48936399e1b6c286df57e3eeb75e7f303f5fe",
+        "lines": 104,
+        "words": 2120,
+        "stage05_read_ranges": [
+          [
+            1,
+            104
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S018",
+      "path": "research/piece-08/analyses/S018-product-breadboarding.md",
+      "k_count": 5,
+      "zero_k": false,
+      "source_blob_sha": "2195805ac4ab9564e15f63e4811901d2c8a3c885",
+      "sha256": "9e6ed66fa87e1af68e221c328b6ab0313ce9f34f002b9492c334ab2eb54ef942",
+      "lines": 124,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S018",
+        "path": "research/piece-08/analyses/S018-product-breadboarding.md",
+        "sha256": "9e6ed66fa87e1af68e221c328b6ab0313ce9f34f002b9492c334ab2eb54ef942",
+        "lines": 124,
+        "words": 2729,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S018-K01",
+          "S018-K02",
+          "S018-K03",
+          "S018-K04",
+          "S018-K05"
+        ],
+        "underlying_scope_note": "Ocho archivos pertinentes por lectura o equivalencia; review contextual, diagramas no renderizados y enlaces externos no cubiertos.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S018-product-breadboarding.md",
+        "sha256": "9e6ed66fa87e1af68e221c328b6ab0313ce9f34f002b9492c334ab2eb54ef942",
+        "lines": 124,
+        "words": 2729,
+        "stage05_read_ranges": [
+          [
+            1,
+            124
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S019",
+      "path": "research/piece-08/analyses/S019-ooux-facilitator.md",
+      "k_count": 5,
+      "zero_k": false,
+      "source_blob_sha": "b270dc47128c78d3c84870cae4faeea6eceb97dc",
+      "sha256": "6d653b76c19e073a53b3af80c66104dadcc494c690c3f79b04794ab51a2165d8",
+      "lines": 130,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S019",
+        "path": "research/piece-08/analyses/S019-ooux-facilitator.md",
+        "sha256": "6d653b76c19e073a53b3af80c66104dadcc494c690c3f79b04794ab51a2165d8",
+        "lines": 130,
+        "words": 2604,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S019-K01",
+          "S019-K02",
+          "S019-K03",
+          "S019-K04",
+          "S019-K05"
+        ],
+        "underlying_scope_note": "Cinco textos y ZIP estático completos; adaptación independiente15pasos no identidad con fuente oficial16pasos/libro no leído.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S019-ooux-facilitator.md",
+        "sha256": "6d653b76c19e073a53b3af80c66104dadcc494c690c3f79b04794ab51a2165d8",
+        "lines": 130,
+        "words": 2604,
+        "stage05_read_ranges": [
+          [
+            1,
+            130
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S020",
+      "path": "research/piece-08/analyses/S020-data-visualization.md",
+      "k_count": 4,
+      "zero_k": false,
+      "source_blob_sha": "1cf459d3f3499050ab98bf38672e2b2e603fe1d2",
+      "sha256": "c7deb6160915661097880689371c12f21623f4aa078885796b25c728b85df6fe",
+      "lines": 118,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S020",
+        "path": "research/piece-08/analyses/S020-data-visualization.md",
+        "sha256": "c7deb6160915661097880689371c12f21623f4aa078885796b25c728b85df6fe",
+        "lines": 118,
+        "words": 2432,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S020-K01",
+          "S020-K02",
+          "S020-K03",
+          "S020-K04"
+        ],
+        "underlying_scope_note": "Principal y README completos; Cleveland/McGill resumen/introducción y d3-force selectivos; SvaraNova/OpenAI preliminares independientes.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S020-data-visualization.md",
+        "sha256": "c7deb6160915661097880689371c12f21623f4aa078885796b25c728b85df6fe",
+        "lines": 118,
+        "words": 2432,
+        "stage05_read_ranges": [
+          [
+            1,
+            118
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary.",
+        "reading_note": "Initial batched output truncated; standalone full rereading completed without truncation."
+      }
+    },
+    {
+      "dossier": "S021",
+      "path": "research/piece-08/analyses/S021-oma-brainstorm-triz-lite.md",
+      "k_count": 1,
+      "zero_k": false,
+      "source_blob_sha": "48299ba322f054cbf841a3478086e8f0dc97424c",
+      "sha256": "2069ac035ebcb5c5f97d46fe0d1a16e714856a7a2ae97ef1279eac92d2ebf602",
+      "lines": 95,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S021",
+        "path": "research/piece-08/analyses/S021-oma-brainstorm-triz-lite.md",
+        "sha256": "2069ac035ebcb5c5f97d46fe0d1a16e714856a7a2ae97ef1279eac92d2ebf602",
+        "lines": 95,
+        "words": 2012,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S021-K01"
+        ],
+        "underlying_scope_note": "Núcleo,workflow y dependencias de interpretación delimitados;17textos. Runtime,visuales benchmark y ejecutables excluidos.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S021-oma-brainstorm-triz-lite.md",
+        "sha256": "2069ac035ebcb5c5f97d46fe0d1a16e714856a7a2ae97ef1279eac92d2ebf602",
+        "lines": 95,
+        "words": 2012,
+        "stage05_read_ranges": [
+          [
+            1,
+            95
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S022",
+      "path": "research/piece-08/analyses/S022-storylet-system.md",
+      "k_count": 2,
+      "zero_k": false,
+      "source_blob_sha": "5e4944f64e17664feac740c6a6e47306f63a31b9",
+      "sha256": "ce3ff8b6859222eb390b07627a9bcd9c1f08c7e62c077df7026f9a89cdb4d0ac",
+      "lines": 120,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S022",
+        "path": "research/piece-08/analyses/S022-storylet-system.md",
+        "sha256": "ce3ff8b6859222eb390b07627a9bcd9c1f08c7e62c077df7026f9a89cdb4d0ac",
+        "lines": 120,
+        "words": 2781,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S022-K01",
+          "S022-K02"
+        ],
+        "underlying_scope_note": "Cuatro textos,README y ZIP equivalente; Short cuerpo leído sin todos medios/enlaces; D052 contextual sin paquete completo.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S022-storylet-system.md",
+        "sha256": "ce3ff8b6859222eb390b07627a9bcd9c1f08c7e62c077df7026f9a89cdb4d0ac",
+        "lines": 120,
+        "words": 2781,
+        "stage05_read_ranges": [
+          [
+            1,
+            120
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S023",
+      "path": "research/piece-08/analyses/S023-scene-distillation-zine.md",
+      "k_count": 2,
+      "zero_k": false,
+      "source_blob_sha": "7e14dfcbb79e35cd04aaac0d4f21ae3ee69b7489",
+      "sha256": "208b540e55e7f0f9e8b24d4c5bb7375ad087fdc7c98186ba2d2fa1efe8448b1f",
+      "lines": 133,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S023",
+        "path": "research/piece-08/analyses/S023-scene-distillation-zine.md",
+        "bytes": 24618,
+        "words": 3140,
+        "lines": 133,
+        "sha256": "208b540e55e7f0f9e8b24d4c5bb7375ad087fdc7c98186ba2d2fa1efe8448b1f",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "7e14dfcbb79e35cd04aaac0d4f21ae3ee69b7489",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S023-scene-distillation-zine.md",
+        "canonical_origin_count": 2,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S023-scene-distillation-zine.md",
+        "sha256": "208b540e55e7f0f9e8b24d4c5bb7375ad087fdc7c98186ba2d2fa1efe8448b1f",
+        "lines": 133,
+        "words": 3140,
+        "stage05_read_ranges": [
+          [
+            1,
+            133
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S024",
+      "path": "research/piece-08/analyses/S024-idea-to-visual.md",
+      "k_count": 0,
+      "zero_k": true,
+      "source_blob_sha": "5d940a704915391f16c252cffca9b32f9da622c7",
+      "sha256": "9b24804275b54d4182bca0b7ac7d6431117071fb6df914d1a809a718100d3068",
+      "lines": 89,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S024",
+        "path": "research/piece-08/analyses/S024-idea-to-visual.md",
+        "sha256": "9b24804275b54d4182bca0b7ac7d6431117071fb6df914d1a809a718100d3068",
+        "lines": 89,
+        "words": 1904,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [],
+        "underlying_scope_note": "Ocho textos completos, sin imágenes materializadas ni generadores ejecutados;0K no elimina su contenido.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S024-idea-to-visual.md",
+        "sha256": "9b24804275b54d4182bca0b7ac7d6431117071fb6df914d1a809a718100d3068",
+        "lines": 89,
+        "words": 1904,
+        "stage05_read_ranges": [
+          [
+            1,
+            89
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S025",
+      "path": "research/piece-08/analyses/S025-music-composition.md",
+      "k_count": 4,
+      "zero_k": false,
+      "source_blob_sha": "87c8d703024edff3a47fc0f28c4311eef31fdade",
+      "sha256": "e43e41f3fea4d8e15933a51ccac37278b3f20b6b39ab27b0defeb78a4b428bd5",
+      "lines": 211,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S025",
+        "path": "research/piece-08/analyses/S025-music-composition.md",
+        "bytes": 38301,
+        "words": 4755,
+        "lines": 211,
+        "sha256": "e43e41f3fea4d8e15933a51ccac37278b3f20b6b39ab27b0defeb78a4b428bd5",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "87c8d703024edff3a47fc0f28c4311eef31fdade",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/analyses/S025-music-composition.md",
+        "canonical_origin_count": 4,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S025-music-composition.md",
+        "sha256": "e43e41f3fea4d8e15933a51ccac37278b3f20b6b39ab27b0defeb78a4b428bd5",
+        "lines": 211,
+        "words": 4755,
+        "stage05_read_ranges": [
+          [
+            1,
+            211
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S026",
+      "path": "research/piece-08/analyses/S026-thinking-triz.md",
+      "k_count": 2,
+      "zero_k": false,
+      "source_blob_sha": "7cce7687cd175ac9240242ac7694a3ef961baef3",
+      "sha256": "f17f79fb3da7de4933ed262ae2c387c86b06cb32eeab9edba6a9d94977d1114c",
+      "lines": 97,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S026",
+        "path": "research/piece-08/analyses/S026-thinking-triz.md",
+        "sha256": "f17f79fb3da7de4933ed262ae2c387c86b06cb32eeab9edba6a9d94977d1114c",
+        "lines": 97,
+        "words": 2171,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S026-K01",
+          "S026-K02"
+        ],
+        "underlying_scope_note": "Unidad local completa y contexto evaluativo delimitado; evidence.json selectivo; ausencia de medición no efecto nulo.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S026-thinking-triz.md",
+        "sha256": "f17f79fb3da7de4933ed262ae2c387c86b06cb32eeab9edba6a9d94977d1114c",
+        "lines": 97,
+        "words": 2171,
+        "stage05_read_ranges": [
+          [
+            1,
+            97
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S027",
+      "path": "research/piece-08/analyses/S027-generative-thinking.md",
+      "k_count": 2,
+      "zero_k": false,
+      "source_blob_sha": "eda0e56fd78078b4760f1d3f25250e4d26d3e0f2",
+      "sha256": "ab96c00ea19deb28f184945c7d3f0e3847341a5f96ff3659fb56dacb29a0f0b8",
+      "lines": 108,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S027",
+        "path": "research/piece-08/analyses/S027-generative-thinking.md",
+        "sha256": "ab96c00ea19deb28f184945c7d3f0e3847341a5f96ff3659fb56dacb29a0f0b8",
+        "lines": 108,
+        "words": 2402,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S027-K01",
+          "S027-K02"
+        ],
+        "underlying_scope_note": "Seis textos locales/contextuales completos y distribución equivalente; bibliografía selectiva enC004, obras/sesión/ZIP fuera.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S027-generative-thinking.md",
+        "sha256": "ab96c00ea19deb28f184945c7d3f0e3847341a5f96ff3659fb56dacb29a0f0b8",
+        "lines": 108,
+        "words": 2402,
+        "stage05_read_ranges": [
+          [
+            1,
+            108
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S028",
+      "path": "research/piece-08/analyses/S028-information-state.md",
+      "k_count": 2,
+      "zero_k": false,
+      "source_blob_sha": "af01913d75e9277efb0ee8b9f04bde408b9d1503",
+      "sha256": "9dd7b99d205d2208cc79dcc140c21f74a667648737950a983ea322cb7560a4f7",
+      "lines": 109,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S028",
+        "path": "research/piece-08/analyses/S028-information-state.md",
+        "sha256": "9dd7b99d205d2208cc79dcc140c21f74a667648737950a983ea322cb7560a4f7",
+        "lines": 109,
+        "words": 2360,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S028-K01",
+          "S028-K02"
+        ],
+        "underlying_scope_note": "Cuatro textos,README y ZIP equivalente completos; sin bibliografía o experimentos asociados; licencia sin resolver.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S028-information-state.md",
+        "sha256": "9dd7b99d205d2208cc79dcc140c21f74a667648737950a983ea322cb7560a4f7",
+        "lines": 109,
+        "words": 2360,
+        "stage05_read_ranges": [
+          [
+            1,
+            109
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S029",
+      "path": "research/piece-08/analyses/S029-negotiation-skill.md",
+      "k_count": 2,
+      "zero_k": false,
+      "source_blob_sha": "7b4d78b28a8f6cd201c6467c9ad41a3d2c5c6945",
+      "sha256": "ac86c5b69ba8857adc9ad16ee3141f4b6ab30bb3df158277963aeed1148ca7cc",
+      "lines": 121,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S029",
+        "path": "research/piece-08/analyses/S029-negotiation-skill.md",
+        "sha256": "ac86c5b69ba8857adc9ad16ee3141f4b6ab30bb3df158277963aeed1148ca7cc",
+        "lines": 121,
+        "words": 3110,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S029-K01",
+          "S029-K02"
+        ],
+        "underlying_scope_note": "7/7archivos completos; PONglosario y artículo profesional delimitados; manual/casos empresariales no verificados.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S029-negotiation-skill.md",
+        "sha256": "ac86c5b69ba8857adc9ad16ee3141f4b6ab30bb3df158277963aeed1148ca7cc",
+        "lines": 121,
+        "words": 3110,
+        "stage05_read_ranges": [
+          [
+            1,
+            121
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S030",
+      "path": "research/piece-08/analyses/S030-live-programming-holes.md",
+      "k_count": 1,
+      "zero_k": false,
+      "source_blob_sha": "7aedd32651002116f37040be9790447e7d8543ef",
+      "sha256": "69cdb3b44ba6e549a5b4bf2c2825326a145de31e3da160e3367a0227fba4118b",
+      "lines": 107,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S030",
+        "path": "research/piece-08/analyses/S030-live-programming-holes.md",
+        "sha256": "69cdb3b44ba6e549a5b4bf2c2825326a145de31e3da160e3367a0227fba4118b",
+        "lines": 107,
+        "words": 2581,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "S030-K01"
+        ],
+        "underlying_scope_note": "Unidad y fundamento local completos,5textos; Hazel/Grove/tipado primarios parciales,vecinas no leídas y artefactos no ejecutados.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S030-live-programming-holes.md",
+        "sha256": "69cdb3b44ba6e549a5b4bf2c2825326a145de31e3da160e3367a0227fba4118b",
+        "lines": 107,
+        "words": 2581,
+        "stage05_read_ranges": [
+          [
+            1,
+            107
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "S031",
+      "path": "research/piece-08/analyses/S031-what-if-oracle.md",
+      "k_count": 0,
+      "zero_k": true,
+      "source_blob_sha": "2840c5a991ba43cc297cc1ccb92f944004138aef",
+      "sha256": "c8e2f240d642ead0af017988a0fee768f41c42f0a7eb1e233a9a4111b5c73f19",
+      "lines": 94,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "S031",
+        "path": "research/piece-08/analyses/S031-what-if-oracle.md",
+        "sha256": "c8e2f240d642ead0af017988a0fee768f41c42f0a7eb1e233a9a4111b5c73f19",
+        "lines": 94,
+        "words": 1435,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [],
+        "underlying_scope_note": "2/2unidadlocal más contexto/donante,5textos; preprints/libros no estudiados; licencia específicaCCBYNCSA no MITgeneral.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/analyses/S031-what-if-oracle.md",
+        "sha256": "c8e2f240d642ead0af017988a0fee768f41c42f0a7eb1e233a9a4111b5c73f19",
+        "lines": 94,
+        "words": 1435,
+        "stage05_read_ranges": [
+          [
+            1,
+            94
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "C001",
+      "path": "research/piece-08/complementary/C001-instrumental-interaction.md",
+      "k_count": 3,
+      "zero_k": false,
+      "source_blob_sha": "eb86adbab3565e64a2bd5323c4a14f5a10c08c53",
+      "sha256": "6421ead6373d55bcab857c95846a916c61a082400bd630e2a4653fa94c4d97d7",
+      "lines": 149,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "C001",
+        "path": "research/piece-08/complementary/C001-instrumental-interaction.md",
+        "sha256": "6421ead6373d55bcab857c95846a916c61a082400bd630e2a4653fa94c4d97d7",
+        "lines": 149,
+        "words": 3616,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "C001-K01",
+          "C001-K02",
+          "C001-K03"
+        ],
+        "underlying_scope_note": "Dos artículos2000 completos y borrador2024de40p completo con figuras; no final2025 ni estudios referenciados por extensión.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/complementary/C001-instrumental-interaction.md",
+        "sha256": "6421ead6373d55bcab857c95846a916c61a082400bd630e2a4653fa94c4d97d7",
+        "lines": 149,
+        "words": 3616,
+        "stage05_read_ranges": [
+          [
+            1,
+            149
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "C002",
+      "path": "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md",
+      "k_count": 2,
+      "zero_k": false,
+      "source_blob_sha": "c3219cb75470675f3f2660609bf03ca4e4b3e449",
+      "sha256": "468efaf3ec0082124a6d2b7dec50ee321fb9d3aae081972cfada8300277fa66b",
+      "lines": 96,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "C002",
+        "path": "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md",
+        "sha256": "468efaf3ec0082124a6d2b7dec50ee321fb9d3aae081972cfada8300277fa66b",
+        "lines": 96,
+        "words": 2230,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "C002-K01",
+          "C002-K02"
+        ],
+        "underlying_scope_note": "Tres textos primarios completos; formalismo extraído con pérdidas y figuras seleccionadas; interacción/audio/código no ejecutados.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md",
+        "sha256": "468efaf3ec0082124a6d2b7dec50ee321fb9d3aae081972cfada8300277fa66b",
+        "lines": 96,
+        "words": 2230,
+        "stage05_read_ranges": [
+          [
+            1,
+            96
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "C003",
+      "path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+      "k_count": 3,
+      "zero_k": false,
+      "source_blob_sha": "2e01670bded6d74700088f7fde19a8bf25e69f06",
+      "sha256": "743bd7a6482e1935d3ed1c3bc319516a097d2bf69512a0c7ca2020b3ce386189",
+      "lines": 133,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "C003",
+        "path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+        "bytes": 22019,
+        "words": 2982,
+        "lines": 133,
+        "sha256": "743bd7a6482e1935d3ed1c3bc319516a097d2bf69512a0c7ca2020b3ce386189",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "2e01670bded6d74700088f7fde19a8bf25e69f06",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+        "canonical_origin_count": 3,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+        "sha256": "743bd7a6482e1935d3ed1c3bc319516a097d2bf69512a0c7ca2020b3ce386189",
+        "lines": 133,
+        "words": 2982,
+        "stage05_read_ranges": [
+          [
+            1,
+            133
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "C004",
+      "path": "research/piece-08/complementary/C004-generative-thinking-evidence.md",
+      "k_count": 0,
+      "zero_k": true,
+      "source_blob_sha": "ddab5b69ebc8a0f7e6885ca838329b090c8736e5",
+      "sha256": "ffa4608e1f771364c27eec59590af2610d36c8a8b2bd89b6cbefa2f9493668da",
+      "lines": 88,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "C004",
+        "path": "research/piece-08/complementary/C004-generative-thinking-evidence.md",
+        "sha256": "ffa4608e1f771364c27eec59590af2610d36c8a8b2bd89b6cbefa2f9493668da",
+        "lines": 88,
+        "words": 1797,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [],
+        "underlying_scope_note": "Cuatro artículos científicos selectivos y artículo profesional delimitado completo; bibliografía y restantes activos parciales;0K.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/complementary/C004-generative-thinking-evidence.md",
+        "sha256": "ffa4608e1f771364c27eec59590af2610d36c8a8b2bd89b6cbefa2f9493668da",
+        "lines": 88,
+        "words": 1797,
+        "stage05_read_ranges": [
+          [
+            1,
+            88
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "C005",
+      "path": "research/piece-08/complementary/C005-shared-agency.md",
+      "k_count": 3,
+      "zero_k": false,
+      "source_blob_sha": "f2a6f99dd4a2810c3fae05d241360491ba957627",
+      "sha256": "de1d2fcbdabe086d6e5aaa540c99e30e7fcd387274e3e33a4ffbde5fe8ec4e61",
+      "lines": 145,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "C005",
+        "path": "research/piece-08/complementary/C005-shared-agency.md",
+        "sha256": "de1d2fcbdabe086d6e5aaa540c99e30e7fcd387274e3e33a4ffbde5fe8ec4e61",
+        "lines": 145,
+        "words": 3971,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "C005-K01",
+          "C005-K02",
+          "C005-K03"
+        ],
+        "underlying_scope_note": "Tres primarias completas en versiones fijadas con figuras declaradas; Fischer versiónautor7p no identidad con final5p; cualificaciones separadas.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/complementary/C005-shared-agency.md",
+        "sha256": "de1d2fcbdabe086d6e5aaa540c99e30e7fcd387274e3e33a4ffbde5fe8ec4e61",
+        "lines": 145,
+        "words": 3971,
+        "stage05_read_ranges": [
+          [
+            1,
+            145
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "C006",
+      "path": "research/piece-08/complementary/C006-computational-possibilities.md",
+      "k_count": 2,
+      "zero_k": false,
+      "source_blob_sha": "3e70c2dfd8e00c9113a99e626dd19aa94cbeaa0f",
+      "sha256": "50765b78fc5ec638117e008962b5f59a57e5a1e2d650eaee41e259455c2eb148",
+      "lines": 150,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "C006",
+        "path": "research/piece-08/complementary/C006-computational-possibilities.md",
+        "sha256": "50765b78fc5ec638117e008962b5f59a57e5a1e2d650eaee41e259455c2eb148",
+        "lines": 150,
+        "words": 3791,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "C006-K01",
+          "C006-K02"
+        ],
+        "underlying_scope_note": "SnS2019texto12p completo con visuales selectivos; Apparatus5páginas y3imágenes; hilo/código/videos/apéndice no completos.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/complementary/C006-computational-possibilities.md",
+        "sha256": "50765b78fc5ec638117e008962b5f59a57e5a1e2d650eaee41e259455c2eb148",
+        "lines": 150,
+        "words": 3791,
+        "stage05_read_ranges": [
+          [
+            1,
+            150
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "C007",
+      "path": "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+      "k_count": 0,
+      "zero_k": true,
+      "source_blob_sha": "61a65bd2050f0aa9381ca2fd4d03fec0aba02f9c",
+      "sha256": "a45d837c73a7fc82e219df64afb5d5de0ccf4a204a03c87bb0a841e841bd014f",
+      "lines": 226,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "C007",
+        "path": "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+        "bytes": 38894,
+        "words": 5332,
+        "lines": 226,
+        "sha256": "a45d837c73a7fc82e219df64afb5d5de0ccf4a204a03c87bb0a841e841bd014f",
+        "stage05_read_scope": "Entire dossier read, including metadata, analysis, examples, limits, unnumbered content and cursors. No new claim of external-source coverage.",
+        "read_date": "2026-12-02",
+        "source_blob_sha": "61a65bd2050f0aa9381ca2fd4d03fec0aba02f9c",
+        "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+        "scope_role": "perímetro principal; texto íntegro del expediente",
+        "source_path": "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+        "canonical_origin_count": 0,
+        "path_scope": "path es ruta local relativa al workspace; source_path es ruta canónica en el repositorio."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+        "sha256": "a45d837c73a7fc82e219df64afb5d5de0ccf4a204a03c87bb0a841e841bd014f",
+        "lines": 226,
+        "words": 5332,
+        "stage05_read_ranges": [
+          [
+            1,
+            226
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    },
+    {
+      "dossier": "C008",
+      "path": "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md",
+      "k_count": 2,
+      "zero_k": false,
+      "source_blob_sha": "64962ffea9f985d48ec66a128c98db2f4b239724",
+      "sha256": "f11a306278f956005335dd80c99a79377efcfa9eaac73028f8ca0b0c98feedfe",
+      "lines": 123,
+      "stage05_dossier_read": "íntegro en frente especializado y frente Realization",
+      "external_scope": "No ampliado; conserva el alcance del expediente.",
+      "specialist_reading": {
+        "id": "C008",
+        "path": "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md",
+        "sha256": "f11a306278f956005335dd80c99a79377efcfa9eaac73028f8ca0b0c98feedfe",
+        "lines": 123,
+        "words": 3113,
+        "stage05_read_status": "full",
+        "underlying_sources_scope": "See original dossier: full reading of dossier does not extend its source coverage.",
+        "own_K_ids": [
+          "C008-K01",
+          "C008-K02"
+        ],
+        "underlying_scope_note": "Cinco primarias prosa completa y figuras selectivas; fórmulas/extracciones no auditoría integral; animación/datos/código no reanalizados.",
+        "scope_assertion": "La lectura completa en etapa05 corresponde al expediente original propio, no a una ampliación de sus fuentes externas."
+      },
+      "realization_reading": {
+        "file": "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md",
+        "sha256": "f11a306278f956005335dd80c99a79377efcfa9eaac73028f8ca0b0c98feedfe",
+        "lines": 123,
+        "words": 3113,
+        "stage05_read_ranges": [
+          [
+            1,
+            123
+          ]
+        ],
+        "status": "read_complete_current_snapshot",
+        "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+      }
+    }
+  ],
+  "realization_prior_dossiers": [
+    {
+      "file": "research/piece-08/18-realization-knowledge-dossier.md",
+      "sha256": "49224300fea976959c92be5057511d82530d4b16f64dae541eb9668b0b18d73b",
+      "lines": 74,
+      "words": 1678,
+      "stage05_read_ranges": [
+        [
+          1,
+          74
+        ]
+      ],
+      "status": "read_complete_current_snapshot",
+      "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+    },
+    {
+      "file": "research/piece-08/24-realization-generative-increment.md",
+      "sha256": "f245b7003be8bf9a04119bf8aba24e671665382cc4ff818bd20afb08341d0d56",
+      "lines": 75,
+      "words": 2083,
+      "stage05_read_ranges": [
+        [
+          1,
+          75
+        ]
+      ],
+      "status": "read_complete_current_snapshot",
+      "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+    },
+    {
+      "file": "research/piece-08/30-stage04-realization-increment.md",
+      "sha256": "9b409aef27feb18cb3f2e2106866071e00fdaacc9840f4663f00d94237163bdf",
+      "lines": 88,
+      "words": 2188,
+      "stage05_read_ranges": [
+        [
+          1,
+          88
+        ]
+      ],
+      "status": "read_complete_current_snapshot",
+      "prior_reading": "Earlier stages contain readings, but this register does not infer current full coverage from a title or a prior summary."
+    }
+  ],
+  "specialist_cross_readings": [
+    {
+      "source_path": "research/piece-08/analyses/S005-variant.md",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "read_date": "2026-12-02",
+      "scope": "Texto íntegro del documento; lectura de conexión, no asignación de todas sus K al perímetro artístico.",
+      "sha256": "e3f0cb795f056a8c4f20cede97e121422b337cb1044e108f8668d3c8e167b6e1",
+      "source_blob_sha": "80e1adcb604897ec95d07547bd8a907023e1440d"
+    },
+    {
+      "source_path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "read_date": "2026-12-02",
+      "scope": "Texto íntegro del documento; lectura de conexión, no asignación de todas sus K al perímetro artístico.",
+      "sha256": "118512f28d55a697437e3cfad8e31fc5734519f24d70684c99a6971838fc9582",
+      "source_blob_sha": "a020e06a9606cb022e7cf0e2723c37958e509065"
+    },
+    {
+      "source_path": "research/piece-08/analyses/S024-idea-to-visual.md",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "read_date": "2026-12-02",
+      "scope": "Texto íntegro del documento; lectura de conexión, no asignación de todas sus K al perímetro artístico.",
+      "sha256": "9b24804275b54d4182bca0b7ac7d6431117071fb6df914d1a809a718100d3068",
+      "source_blob_sha": "5d940a704915391f16c252cffca9b32f9da622c7"
+    },
+    {
+      "source_path": "research/strategic-pause/04-analogy-finder-study.md",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "read_date": "2026-12-02",
+      "scope": "Texto íntegro del documento; lectura de conexión, no asignación de todas sus K al perímetro artístico.",
+      "sha256": "941b1a7a8d533d4f45e48ab152e077b6e7484de1f48b3d1d034195000e54dda4",
+      "source_blob_sha": "31d112cda724e186173700ca5dae1d1ddac8de67"
+    },
+    {
+      "source_path": "research/piece-07/06-p07-operational-closure.md",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "read_date": "2026-12-02",
+      "scope": "Texto íntegro del documento; lectura de conexión, no asignación de todas sus K al perímetro artístico.",
+      "sha256": "79bbc298e62b94a99bf1f63537eb3de9cd609d7a72db067dfb131dfb911db117",
+      "source_blob_sha": "6f69cd413e40baa85cead80a213c7855697d8a67"
+    },
+    {
+      "source_path": "research/piece-07/02-research-deliberation-and-design.md",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "read_date": "2026-12-02",
+      "scope": "Texto íntegro del documento; lectura de conexión, no asignación de todas sus K al perímetro artístico.",
+      "sha256": "14cea561c82f0e31b085c3ebfa7ec9d118f387a227060908821acaa75544e23d",
+      "source_blob_sha": "0c467a5d9efc13e4cf60e640f5e74cf2b1da9db8"
+    },
+    {
+      "source_path": "research/piece-08/18-realization-knowledge-dossier.md",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "read_date": "2026-12-02",
+      "scope": "Texto íntegro del documento; lectura de conexión, no asignación de todas sus K al perímetro artístico.",
+      "sha256": "49224300fea976959c92be5057511d82530d4b16f64dae541eb9668b0b18d73b",
+      "source_blob_sha": "e51378eacff6440a9788659838ada3e9b69d6a3d"
+    },
+    {
+      "source_path": "research/piece-08/24-realization-generative-increment.md",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "read_date": "2026-12-02",
+      "scope": "Texto íntegro del documento; lectura de conexión, no asignación de todas sus K al perímetro artístico.",
+      "sha256": "f245b7003be8bf9a04119bf8aba24e671665382cc4ff818bd20afb08341d0d56",
+      "source_blob_sha": "ab7bc1098155067e2269810f73aa241e1f8b10b4"
+    },
+    {
+      "source_path": "research/piece-08/30-stage04-realization-increment.md",
+      "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+      "read_date": "2026-12-02",
+      "scope": "Texto íntegro del documento; lectura de conexión, no asignación de todas sus K al perímetro artístico.",
+      "sha256": "9b409aef27feb18cb3f2e2106866071e00fdaacc9840f4663f00d94237163bdf",
+      "source_blob_sha": "92fb9e5c8e710a2f96ed04aa9530d7852c6d6cf2"
+    }
+  ],
+  "conception_cross_readings": [
+    {
+      "path": "research/piece-08/21-generative-knowledge-synthesis.md",
+      "sha256_at_review": "f66681c6e4b43bbe7b06197bafe91c6d46e1fd77b5cfb6833472cbb6ea719764",
+      "scope": "Lectura íntegra para contrastar deltas de consolidación."
+    },
+    {
+      "path": "research/piece-08/27-stage04-knowledge-synthesis.md",
+      "sha256_at_review": "84ef393c77f960f0012cc15b4a84e374abdc70cb45ad7f39af73a5f258f6a1b4",
+      "scope": "Lectura íntegra para contrastar deltas de consolidación."
+    },
+    {
+      "path": "research/piece-08/35-intellectual-enrichments.md",
+      "sha256_at_review": "4dd37e546b545829caa566d482024d9938501de301b07095079fa4b3ed68ac4b",
+      "scope": "Lectura localizada completa de EN02,EN03,EN05,EN06; revisión comunicada a raíz, no autoría ni auditoría integral del documento."
+    }
+  ],
+  "realization_historical_full_readings": [
+    {
+      "file": "research/piece-01/11-p01-operational-closure.md",
+      "sha256": "0e095ed5763142a4913fb5c4bda77edf998dd789ce8cc8d686904e67d5aaf855",
+      "lines": 24,
+      "read_ranges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "status": "read_in_full"
+    },
+    {
+      "file": "research/piece-02/06-p02-operational-closure.md",
+      "sha256": "5d488e3699e89fc18c40993a72a5f00002bb4a9a3c480c5406a755aa37296a10",
+      "lines": 17,
+      "read_ranges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "status": "read_in_full"
+    },
+    {
+      "file": "research/piece-03/06-p03-operational-closure.md",
+      "sha256": "7e084cdde72ffff34484ce883c9b399676f58b8345dcacfb9956406b03b8eca7",
+      "lines": 14,
+      "read_ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "status": "read_in_full"
+    },
+    {
+      "file": "research/piece-04/06-p04-operational-closure.md",
+      "sha256": "46d7a489f0ccea141f5fc6b2df25fdfd1460d4fd6712a071d316dd1f86ae0334",
+      "lines": 14,
+      "read_ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "status": "read_in_full"
+    },
+    {
+      "file": "research/piece-05/06-p05-operational-closure.md",
+      "sha256": "98d456230a72a488152e90c9e59f4c9ad4a1d1aec267d09dde78ae4b1bb1834f",
+      "lines": 14,
+      "read_ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "status": "read_in_full"
+    },
+    {
+      "file": "research/piece-06/06-p06-operational-closure.md",
+      "sha256": "0cd5b2818a5f099c0068edce43b3dce3bc2a0906649096908299415f94208341",
+      "lines": 14,
+      "read_ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "status": "read_in_full"
+    },
+    {
+      "file": "research/piece-07/06-p07-operational-closure.md",
+      "sha256": "79bbc298e62b94a99bf1f63537eb3de9cd609d7a72db067dfb131dfb911db117",
+      "lines": 16,
+      "read_ranges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "status": "read_in_full"
+    },
+    {
+      "file": "research/piece-01/06-design-candidate.md",
+      "sha256": "954d578d307db71d09aa00018d7e5db5fd1431c817c3f25701517854ef7ef7ed",
+      "lines": 19,
+      "read_ranges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "status": "read_in_full"
+    },
+    {
+      "file": "research/piece-02/02-research-deliberation-and-design.md",
+      "sha256": "6262a39deb5107d22421b128720298be1ae98e12a9e9fe30ed002ee01e2f475e",
+      "lines": 27,
+      "read_ranges": [
+        [
+          1,
+          27
+        ]
+      ],
+      "status": "read_in_full"
+    },
+    {
+      "file": "research/strategic-pause/18-closure-and-strategic-decision.md",
+      "sha256": "ada06450d42a5b29ba16443866c183db15bc16ef76b6bc69cc426df14ac57fb6",
+      "lines": 52,
+      "read_ranges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "status": "read_in_full"
+    }
+  ],
+  "root_documentary_readings": [
+    {
+      "source_path": "research/piece-08/32-stage05-consolidation-mandate.md",
+      "source_blob_sha": "365ac5c1fc417b3ec354db1a1e7dc404667561b3",
+      "scope": "íntegro; cotejado con adjunto original"
+    },
+    {
+      "source_path": "research/piece-08/11-transversal-knowledge-recap.md",
+      "source_blob_sha": "c0a5b3ad153e99d732233631f5fb3d4e5b098a8e",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/piece-08/12-transfer-knowledge-annex.md",
+      "source_blob_sha": "1e7c2a4f54dfb0479c2f7d5bebc0edb34d9a3a9c",
+      "scope": "íntegro; segmentos recuperados tras truncación de salida"
+    },
+    {
+      "source_path": "research/piece-08/14-candidate-reconciliation.md",
+      "source_blob_sha": "96b11faad59050a323782bed7ca5ccf7a0160e9f",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/piece-08/15-search-coverage.md",
+      "source_blob_sha": "af2f0ee155c0e351603bb312a8f99c0a45075262",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/piece-08/16-incremental-knowledge-synthesis.md",
+      "source_blob_sha": "19f43413367f9c0a9b6a9b8906b6508b106b4591",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/piece-08/20-generative-discovery-register.md",
+      "source_blob_sha": "3a8412c942cbbcdb2e2d482f976b47e97a9108f8",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/piece-08/21-generative-knowledge-synthesis.md",
+      "source_blob_sha": "efc17694169a688efc3bf3532a3122ac6f404682",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/piece-08/26-stage04-discovery-register.md",
+      "source_blob_sha": "ae80151e1d7893a9c24dd8300427c53ede6655ef",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/piece-08/27-stage04-knowledge-synthesis.md",
+      "source_blob_sha": "883c7c5c2173da2213591bf2b847879c4ee7860e",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/piece-08/28-stage04-coverage.md",
+      "source_blob_sha": "3473d8074638c0d26ef1c6356862fac726942893",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/piece-08/29-stage04-culmination-assessment.md",
+      "source_blob_sha": "0bb41f4ecaa7cd2d041235e119571e8559b1675f",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/piece-08/31-study-checkpoint.md",
+      "source_blob_sha": "1c344bb50a55c3ae71977b454bba75c3faf5a5cf",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/piece-08/evidence/stage04-collaboration-observations.md",
+      "source_blob_sha": "f624b6b4e0f46401c65c415b3d7d7c423de2368b",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/28-creative-engine-collection-decision.md",
+      "source_blob_sha": "a3457963ff9fbb8b600b37bcb2d5839215c7ec6e",
+      "scope": "íntegro"
+    },
+    {
+      "source_path": "research/29-creative-engine-master-transfer.md",
+      "source_blob_sha": "fad1c8431179ca5938041225ec7623aa3b9f8914",
+      "scope": "relectura de secciones1–6,8 y anexoB; contratos canónicos recuperados íntegros por separado; no se atribuye aquí una relectura completa de este archivo"
+    },
+    {
+      "source_path": "research/piece-01/06-design-candidate.md",
+      "source_blob_sha": "adc827c74ab868113c7c9fe425e3b81be8911d71",
+      "scope": "íntegro para R01–R03"
+    },
+    {
+      "source_path": "research/piece-02/02-research-deliberation-and-design.md",
+      "source_blob_sha": "65f539ccaaebe5494b8e368dad9f2463e0cdd62f",
+      "scope": "íntegro para R04 y deliberación"
+    },
+    {
+      "source_path": "research/piece-01/11-p01-operational-closure.md",
+      "source_blob_sha": "43e4c530d579fd3f9c1d0abbcc9a16eeecbba365",
+      "scope": "íntegro; contrato histórico intacto"
+    },
+    {
+      "source_path": "research/piece-02/06-p02-operational-closure.md",
+      "source_blob_sha": "1f972d6a3ea5cde35759fafb6408560a5ef10786",
+      "scope": "íntegro; contrato histórico intacto"
+    },
+    {
+      "source_path": "research/piece-03/06-p03-operational-closure.md",
+      "source_blob_sha": "0f4c426992c3d232fd94a002cefc37b52ca7a578",
+      "scope": "íntegro; contrato histórico intacto"
+    },
+    {
+      "source_path": "research/piece-04/06-p04-operational-closure.md",
+      "source_blob_sha": "8ab4e44abae415ac7e209e0c3e3e51af5e0f6e1d",
+      "scope": "íntegro; contrato histórico intacto"
+    },
+    {
+      "source_path": "research/piece-05/06-p05-operational-closure.md",
+      "source_blob_sha": "36c5565648e7b15286d3a4a333cd753dae711866",
+      "scope": "íntegro; contrato histórico intacto"
+    },
+    {
+      "source_path": "research/piece-06/06-p06-operational-closure.md",
+      "source_blob_sha": "b3fc93e235664d1f69a793f49d690a3c248f1bd8",
+      "scope": "íntegro; contrato histórico intacto"
+    },
+    {
+      "source_path": "research/piece-07/06-p07-operational-closure.md",
+      "source_blob_sha": "6f69cd413e40baa85cead80a213c7855697d8a67",
+      "scope": "íntegro; contrato histórico intacto"
+    }
+  ],
+  "external_partial_scope": {
+    "S007": "Núcleo documental completo y ejemplos parciales: 11 textos centrales íntegros,7 HTML estáticos parciales y capturas no verificadas, según expediente.",
+    "S014": "15/1631 archivos de unidad; 1616 pendientes. README y LICENSE elevan textos completos a 17. Diez archivos contextuales pertinentes pendientes; 1594 assets no inspeccionados.",
+    "S015": "14/63 archivos de unidad:entrada y 13 referencias.37 referencias y 12 scripts/datos pendientes. Cuatro textos de raíz y dos imágenes vistos; catálogo/runtime no completos.",
+    "S025": "22/137 archivos leídos; 115 pendientes. No audio, composición, ejecución, pruebas o evaluación musical.",
+    "C003": "Seis textos primarios completos; tres imágenes de notación; no escucha, obras musicales citadas o materia física de Albers.",
+    "C007": "Nueve páginas primarias:ocho completas y una parcial; cinco fichas BMA; 12 imágenes publicadas y 16 fotogramas estáticos de extracto 115,16 s; no audio, reproducción continua u obra completa. Cinco de 22 estados de Matisse; tres obras distintas de LeWitt.",
+    "S016": "29 contenidos en30rutas;19HIG recuperadas y105HIG pendientes. Unidad externa parcial. Próximo references/hig/multitasking.md. Textos del autor y derechos de Apple se mantienen separados; ver expediente y evidencia de cobertura."
+  },
+  "read_scope_rule": "La unidad documental delimitada, el repositorio completo, su bibliografía y los medios sensoriales se mantienen como alcances diferentes.",
+  "draft_review_record": "Las revisiones cruzadas35/36 corrigieron inferencias causales, valores frente a modelos, comprensión situada, apertura artística, cambio de medio, Grove y tipado incremental. Son comprobaciones propias, no etapa06."
+}

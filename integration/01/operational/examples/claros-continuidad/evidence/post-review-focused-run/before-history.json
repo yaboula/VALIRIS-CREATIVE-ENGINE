@@ -1,0 +1,46 @@
+[
+  {
+    "id": "4b890ef4-fd1c-43ba-b8f2-69f7f5b218cd",
+    "essayId": "27ea3adb-f43d-4e78-9803-b5aa276f3897",
+    "field": "notes",
+    "value": "Ya he medido mi espacio. Esta nota debe poder recuperarse.",
+    "base": "674f0c93-31cd-4918-8a8b-ce86ca8ad429",
+    "writer": "f66ddf6d-4114-4631-8db2-80f5677304b5",
+    "createdAt": "2026-12-05T14:08:18.244Z",
+    "outcome": "current",
+    "documentRevision": 3
+  },
+  {
+    "id": "d61df4e2-e77f-4b18-836f-72957cf774be",
+    "essayId": "27ea3adb-f43d-4e78-9803-b5aa276f3897",
+    "field": "intention",
+    "value": "Averiguar qué puedo conservar de mi macetero",
+    "base": "33b6f691-6d1c-4c71-8037-0262e0f0f111",
+    "writer": "f66ddf6d-4114-4631-8db2-80f5677304b5",
+    "createdAt": "2026-12-05T14:08:18.180Z",
+    "outcome": "current",
+    "documentRevision": 2
+  },
+  {
+    "id": "33b6f691-6d1c-4c71-8037-0262e0f0f111",
+    "essayId": "27ea3adb-f43d-4e78-9803-b5aa276f3897",
+    "field": "intention",
+    "value": "",
+    "base": null,
+    "writer": "migration",
+    "createdAt": "2026-12-05T14:08:17.738Z",
+    "documentRevision": 0,
+    "outcome": "initial"
+  },
+  {
+    "id": "674f0c93-31cd-4918-8a8b-ce86ca8ad429",
+    "essayId": "27ea3adb-f43d-4e78-9803-b5aa276f3897",
+    "field": "notes",
+    "value": "",
+    "base": null,
+    "writer": "migration",
+    "createdAt": "2026-12-05T14:08:17.738Z",
+    "documentRevision": 0,
+    "outcome": "initial"
+  }
+]

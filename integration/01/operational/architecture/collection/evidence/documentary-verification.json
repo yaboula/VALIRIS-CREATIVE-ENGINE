@@ -1,0 +1,90 @@
+{
+  "status": "Comprobación documental completada; arquitectura propuesta, no aprobada",
+  "date": "2026-12-02",
+  "timezone": "Europe/Madrid",
+  "source_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "correspondence": {
+    "expected_CE": 53,
+    "actual_CE": 53,
+    "unique_CE": 53,
+    "sets": [
+      "CE-F01–CE-F38",
+      "CE-A01–CE-A10",
+      "CE-J01–CE-J05"
+    ],
+    "expected_EN": 8,
+    "actual_EN": 8,
+    "unique_EN": 8,
+    "enrichment_set": "EN01–EN08",
+    "title_mismatches": [],
+    "missing_explicit_CE_anchors": [],
+    "empty_depth_fields": [],
+    "markdown_json_discrepancies": [],
+    "enrichment_link_scope": "Documento 35 completo, sin anclas inventadas",
+    "fields_checked": [
+      "direct",
+      "transversal_transformation",
+      "contextual_depth",
+      "relations_and_responsibilities",
+      "intellectual_transformation",
+      "preserved_boundary"
+    ],
+    "reviewed_sha256": {
+      "evidence/knowledge-correspondence.json": "27188eafe0dd8b2815e150e466db7b6b81529c4591444410cfff3d0b024b9232",
+      "07-integral-correspondence.md": "d517bebef05debebb19d55dcb428fe5644c38228792fc6e2064146b5f336a784",
+      "10-owner-report.md": "affe78fe91fd32660d0ace0c5ec954a5a8969fb5588377281a97bc40672fde0e"
+    }
+  },
+  "relative_markdown_links": {
+    "markdown_files": 15,
+    "links_checked": 132,
+    "distinct_targets": 55,
+    "fragments_checked": 11,
+    "fragments_without_available_content": 0,
+    "exclusions": {
+      "references": 5,
+      "targets": [
+        "evidence/publication-receipt.json",
+        "evidence/documentary-verification.json"
+      ],
+      "reason": "Archivos de verificación generados después de la revisión; existencia final comprobada en la publicación."
+    },
+    "broken_paths": [],
+    "broken_fragments": [],
+    "method": "Resolución de rutas contra la carpeta entregable, fuentes canonical/research y árbol canónico; fragmentos contra anclas explícitas y encabezados. No navegación remota."
+  },
+  "intellectual_reviews": [
+    {
+      "scope": "Documentos 03 y 10",
+      "result": "Sin contradicciones sustantivas adicionales con contratos o mandato ni superioridad injustificada",
+      "clarifications": [
+        "Confirmaciones efectivas y alcance de decisiones",
+        "Consulta exploratoria temprana pendiente de deliberación",
+        "Guía de colección como recurso, no octava autoridad",
+        "Activación y delegación dependientes del entorno"
+      ]
+    },
+    {
+      "scope": "Documentos 07, 10 y JSON de correspondencia",
+      "result": "Cobertura exacta, profundidad preservada, P08 y Realization independientes"
+    }
+  ],
+  "lucid": {
+    "documentId": "1938d0af-3d3b-4fec-a331-9a5df4ecfdea",
+    "revision": 112,
+    "pages": 4,
+    "editorial_shapes": 53,
+    "lines": 18,
+    "url_actions": 12,
+    "readback_mismatches": 0,
+    "pngs_observed": 4,
+    "click_navigation_tested": false,
+    "historical_H05_certified": false,
+    "evidence": "lucid/persistence-comparison.json"
+  },
+  "limits": [
+    "Esta comprobación no demuestra eficacia creativa ni superioridad de una arquitectura.",
+    "No constituye nueva auditoría semántica P08 ni aprobación del propietario.",
+    "La persistencia de GitHub se acredita separadamente en publication-receipt.json."
+  ]
+}

@@ -1,0 +1,1154 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "agent": "p08_discovery",
+  "base_private_commit": "a4613cb991a23520abfe78f459a36561a982f134",
+  "base_private_tree_sha": "b20f3ec428d5bf2039286d2d5bdda2a547225d11",
+  "authorization": "Mandato adjunto Texto pegado.txt, 291 líneas, leído íntegro; investigación conceptual; sin ejecución externa, instalación, arquitectura, contratos ni Creative Behavior.",
+  "counts": {
+    "studies": 3,
+    "new_candidate_formulations": 5,
+    "complementary_dossiers": 1,
+    "complementary_new_K": 0,
+    "contextual_candidate_without_S": 1,
+    "query_calls": 6,
+    "query_hits_before_deduplication": 36,
+    "public_source_file_read_entries": 32,
+    "private_history_file_read_entries": 5
+  },
+  "candidates": [
+    {
+      "candidate_id": "D044",
+      "historical_790_row": null,
+      "study_id": "S021",
+      "repo": "first-fluke/oh-my-agent",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "commit_date": "2026-12-01T00:21:23Z",
+      "tree_sha": "e522eaa7e22a40f6787fda7aea84444057412d36",
+      "tree_truncated": false,
+      "tree_entries": 6603,
+      "path": ".agents/skills/oma-brainstorm/SKILL.md",
+      "blob_sha": "b4657d85c0cd7b71a685aca88fdbd0dde2874055",
+      "license": "MIT; LICENSE raíz leído; Eunkwang Shin y Gahyun Kim (2026)",
+      "proposed_status": "completo: unidad intelectual y dependencias de interpretación; runtime no auditado",
+      "previous_status": "preliminar / entrada y TRIZ-lite leídos",
+      "knowledge_ids": [
+        "S021-K01"
+      ],
+      "report": "research/piece-08/analyses/S021-oma-brainstorm-triz-lite.md",
+      "files": [
+        {
+          "path": ".agents/skills/oma-brainstorm/SKILL.md",
+          "role": "entrada principal",
+          "blob_sha": "b4657d85c0cd7b71a685aca88fdbd0dde2874055",
+          "bytes": 7497,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/oma-brainstorm/SKILL.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": ".agents/skills/oma-brainstorm/resources/triz-lite.md",
+          "role": "núcleo generador",
+          "blob_sha": "75a34f05169270dd34c1196cf0ddc55eb15612b4",
+          "bytes": 5007,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/oma-brainstorm/resources/triz-lite.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": ".agents/workflows/brainstorm.md",
+          "role": "workflow invocado",
+          "blob_sha": "194507a7292b11bfc6df2e5f2d00b80fe9ecb74a",
+          "bytes": 11232,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/workflows/brainstorm.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": ".agents/skills/_shared/core/context-loading.md",
+          "role": "dependencia de interpretación",
+          "blob_sha": "2b0f41c6adcc7d6f49fba8e60e50383c8b9d633f",
+          "bytes": 2734,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/_shared/core/context-loading.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": ".agents/skills/_shared/core/clarification-protocol.md",
+          "role": "dependencia de interpretación",
+          "blob_sha": "716d1b31fa1301949ba3cdf050027fbd5e200d92",
+          "bytes": 2310,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/_shared/core/clarification-protocol.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": ".agents/skills/_shared/core/quality-principles.md",
+          "role": "dependencia de interpretación",
+          "blob_sha": "1c69aa0cde1cbaee4d79470dcd78164f6125da9f",
+          "bytes": 1241,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/_shared/core/quality-principles.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": ".agents/skills/_shared/core/skill-routing.md",
+          "role": "dependencia de interpretación",
+          "blob_sha": "733d10916e277ada10a13e22d143f04773f75dae",
+          "bytes": 3198,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/_shared/core/skill-routing.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": ".agents/skills/_shared/core/execution-policy.md",
+          "role": "dependencia de interpretación",
+          "blob_sha": "50cf00c7fa542a029581021d4eeee400c396f812",
+          "bytes": 5000,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/_shared/core/execution-policy.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": ".agents/skills/_shared/core/code-intelligence.md",
+          "role": "dependencia de interpretación",
+          "blob_sha": "05915ed0202ba7d814c1bcdc9e7d11f0e258bf42",
+          "bytes": 2160,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/_shared/core/code-intelligence.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": ".agents/skills/_shared/runtime/memory-protocol.md",
+          "role": "dependencia de interpretación / persistencia",
+          "blob_sha": "3040e685b211aca28aba8387f8046180f3a146ce",
+          "bytes": 5188,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/_shared/runtime/memory-protocol.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": ".agents/skills/_shared/runtime/event-spec.md",
+          "role": "dependencia de interpretación / persistencia",
+          "blob_sha": "fcef4ec53c8bea667b6b55e54d3d3cf3c5614571",
+          "bytes": 10773,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/_shared/runtime/event-spec.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "LICENSE",
+          "role": "licencia",
+          "blob_sha": "f07f5a943f102c993bf39fe9a566cd35309c80a6",
+          "bytes": 1082,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/LICENSE",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "README.md",
+          "role": "contexto y distribución",
+          "blob_sha": "04db832fc1cb41cabd3d566a8d936a467f52c35d",
+          "bytes": 46895,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/README.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "skills/oma-brainstorm/SKILL.md",
+          "role": "variante comparada",
+          "blob_sha": "53872a3d27a2829852a1c16faddcb3cbbfc45655",
+          "bytes": 7537,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/skills/oma-brainstorm/SKILL.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": ".claude-plugin/directory/skills/oma-brainstorm/SKILL.md",
+          "role": "variante comparada",
+          "blob_sha": "f8c46bb79514e066d3258bf8d7c54429034f23de",
+          "bytes": 7497,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.claude-plugin/directory/skills/oma-brainstorm/SKILL.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "benchmarks/runs/oma/.agents/skills/oma-brainstorm/SKILL.md",
+          "role": "variante histórica de benchmark",
+          "blob_sha": "c1f81bb9a132b3f6dc7f133133b4fa9ea867b811",
+          "bytes": 6906,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/benchmarks/runs/oma/.agents/skills/oma-brainstorm/SKILL.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "benchmarks/README.md",
+          "role": "alcance de evidencia declarada",
+          "blob_sha": "aa816149274a1f589870c0dbfb328aa1bb49562c",
+          "bytes": 11147,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/benchmarks/README.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        }
+      ],
+      "excluded": "CLI, proveedores, instaladores, hooks, skills de revisión completas, código/imágenes de benchmark; no necesarios para interpretación del núcleo generador",
+      "cursor": "ninguna dependencia de contenido intelectual delimitado pendiente; eficacia no evaluada"
+    },
+    {
+      "candidate_id": "D050",
+      "historical_790_row": null,
+      "study_id": "S026",
+      "repo": "tjboudreaux/cc-thinking-skills",
+      "commit": "7b8fece345dfaa11773be7152ccd194589cb5437",
+      "commit_date": "2026-08-07T18:53:19Z",
+      "tree_sha": "d90d7a5e4b609f797880256bc03de38001a3ff2e",
+      "tree_truncated": false,
+      "tree_entries": 469,
+      "path": "skills/thinking-triz/SKILL.md",
+      "blob_sha": "95753f1f867cff1a3cd827da74fc01b614543341",
+      "license": "MIT; LICENSE raíz leído; TJ Boudreaux (2025)",
+      "proposed_status": "completo de unidad; auditoría declarada y datos pertinentes contrastados; evidence.json lectura parcial explícita",
+      "previous_status": "candidata nueva cualificada",
+      "knowledge_ids": [
+        "S026-K01",
+        "S026-K02"
+      ],
+      "report": "research/piece-08/analyses/S026-thinking-triz.md",
+      "files": [
+        {
+          "path": "skills/thinking-triz/SKILL.md",
+          "role": "unidad generadora",
+          "blob_sha": "95753f1f867cff1a3cd827da74fc01b614543341",
+          "bytes": 3860,
+          "url": "https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-triz/SKILL.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "LICENSE",
+          "role": "licencia",
+          "blob_sha": "4ead38f9978d6ca578345aec423a597df2f7bb29",
+          "bytes": 1069,
+          "url": "https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/LICENSE",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "README.md",
+          "role": "contexto",
+          "blob_sha": "2faac2f9be0626f408bcf184276f3c2693ba7cb3",
+          "bytes": 7644,
+          "url": "https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/README.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "evals/README.md",
+          "role": "diseño de evaluación",
+          "blob_sha": "0509d67be1b6d52eb534bcb8c141a2c23b36314c",
+          "bytes": 2320,
+          "url": "https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/evals/README.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "evals/contracts/thinking-triz.json",
+          "role": "contrato de evaluación",
+          "blob_sha": "6cd79b4c95e38e1d633a9917adb92e1aad0eb9b5",
+          "bytes": 1562,
+          "url": "https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/evals/contracts/thinking-triz.json",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "evals/datasets/behavioral/thinking-triz.json",
+          "role": "25 casos completos",
+          "blob_sha": "6efb435a5e45c0a70781d6bb1ab2716aadc9e133",
+          "bytes": 26548,
+          "url": "https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/evals/datasets/behavioral/thinking-triz.json",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "analysis/AUDIT.md",
+          "role": "auditoría declarada",
+          "blob_sha": "7c7dfdef15738d54627174e7310c4426d2f03ee0",
+          "bytes": 18406,
+          "url": "https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/analysis/AUDIT.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "analysis/evidence.json",
+          "role": "evidencia declarada, sólo partes pertinentes",
+          "blob_sha": "31cd30f37b4ea467c17a69f505d3600bff8d990b",
+          "bytes": 100000,
+          "url": "https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/analysis/evidence.json",
+          "read_status": "partial",
+          "read_scope": "policy, summary pertinente, fila thinking-triz y portfolio_gate; resto recuperado pero no leído",
+          "local_cache_blob_verified": true
+        }
+      ],
+      "excluded": "otros métodos del catálogo; router/harness/runtime; resto de evidence.json; no llamadas de evaluación ejecutadas",
+      "cursor": "unidad generadora y casos completos; efecto incremental permanece no medido según propia evidencia; portfolio en cuarentena manual",
+      "repository_metadata_fork": false,
+      "repository_metadata_scope": "campo fork=false de metadata primaria consultada; no historia completa de derivaciones"
+    },
+    {
+      "candidate_id": "D051",
+      "historical_790_row": null,
+      "study_id": "S027",
+      "repo": "oaustegard/claude-skills",
+      "commit": "5f5e754cedb3f0c6ba92ff2775e9d28fb5374125",
+      "commit_date": "2026-11-30T22:59:05Z",
+      "tree_sha": "c5131423a454ff3c0be84ebe796181c42b95b2be",
+      "tree_truncated": false,
+      "tree_entries": 2461,
+      "path": "generative-thinking/SKILL.md",
+      "blob_sha": "09cf3d6b41992605cd8bf02e277edd9b4092d510",
+      "license": "MIT; LICENSE raíz leído; Oskar Austegard (2025)",
+      "proposed_status": "completo de unidad local; contraste bibliográfico parcial separado C004",
+      "previous_status": "candidata nueva cualificada",
+      "knowledge_ids": [
+        "S027-K01",
+        "S027-K02"
+      ],
+      "report": "research/piece-08/analyses/S027-generative-thinking.md",
+      "files": [
+        {
+          "path": "generative-thinking/SKILL.md",
+          "role": "unidad generadora",
+          "blob_sha": "09cf3d6b41992605cd8bf02e277edd9b4092d510",
+          "bytes": 23117,
+          "url": "https://github.com/oaustegard/claude-skills/blob/5f5e754cedb3f0c6ba92ff2775e9d28fb5374125/generative-thinking/SKILL.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "generative-thinking/README.md",
+          "role": "alcance y atribución",
+          "blob_sha": "064be9e02b8ba65d14d1b9ef0071af0e95282d6d",
+          "bytes": 2874,
+          "url": "https://github.com/oaustegard/claude-skills/blob/5f5e754cedb3f0c6ba92ff2775e9d28fb5374125/generative-thinking/README.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "generative-thinking/CHANGELOG.md",
+          "role": "linaje declarado",
+          "blob_sha": "69b19d40e3618d3eee85884b8bbc9671509a414c",
+          "bytes": 2809,
+          "url": "https://github.com/oaustegard/claude-skills/blob/5f5e754cedb3f0c6ba92ff2775e9d28fb5374125/generative-thinking/CHANGELOG.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "generative-thinking/references/stimulus-vocabulary.md",
+          "role": "única referencia local de contenido",
+          "blob_sha": "07dad86140342087427ceab0ed9726f694450bbf",
+          "bytes": 3311,
+          "url": "https://github.com/oaustegard/claude-skills/blob/5f5e754cedb3f0c6ba92ff2775e9d28fb5374125/generative-thinking/references/stimulus-vocabulary.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "README.md",
+          "role": "contexto y distribución",
+          "blob_sha": "6f9be33c2d455e8342a6699bf7dcede79efd13d3",
+          "bytes": 3072,
+          "url": "https://github.com/oaustegard/claude-skills/blob/5f5e754cedb3f0c6ba92ff2775e9d28fb5374125/README.md",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        },
+        {
+          "path": "LICENSE",
+          "role": "licencia",
+          "blob_sha": "7faa7b23bd9147d42593956924cf22bdaecf58f6",
+          "bytes": 1072,
+          "url": "https://github.com/oaustegard/claude-skills/blob/5f5e754cedb3f0c6ba92ff2775e9d28fb5374125/LICENSE",
+          "read_status": "full",
+          "read_scope": null,
+          "local_cache_blob_verified": true
+        }
+      ],
+      "excluded": "ZIP de releases; instaladores; skills complementarias no dependientes; libros completos; artículo CHI; episodio original/issue llm-as-computer#120 no verificado",
+      "cursor": "sin dependencia local de contenido pendiente; bibliografía y evidencia parcial detalladas en C004; ninguna adopción de política/ritual"
+    },
+    {
+      "candidate_id": "D056",
+      "historical_790_row": null,
+      "study_id": null,
+      "repo": "rondoflow/rondoflow",
+      "commit": "2ad96f34c275f892e416ca71d0262af7034fc76a",
+      "tree_sha": null,
+      "tree_verification": "no consultado",
+      "path": "packages/catalog/content/skills/analogy-structure-mapping/SKILL.md",
+      "blob_sha": "39066dfe4fc0d2a073b5bb1ae3e28f640b4685e1",
+      "url": "https://github.com/rondoflow/rondoflow/blob/2ad96f34c275f892e416ca71d0262af7034fc76a/packages/catalog/content/skills/analogy-structure-mapping/SKILL.md",
+      "license": "no verificada",
+      "proposed_status": "entrada completa leída; contextual, sin estudio S",
+      "previous_status": "resultado de descubrimiento",
+      "knowledge_ids": [],
+      "files": [
+        {
+          "path": "packages/catalog/content/skills/analogy-structure-mapping/SKILL.md",
+          "blob_sha": "39066dfe4fc0d2a073b5bb1ae3e28f640b4685e1",
+          "read_status": "full_entry_only",
+          "local_cache_blob_verified": true
+        }
+      ],
+      "explanation": "comparación de actores, relaciones, dinámica y finalidad; roturas y predicciones; predominio analítico/validación de analogía, contenido ya cubierto por R02",
+      "cursor": "README, licencia, árbol/dependencias y linaje no auditados; no afirmación de unidad completa"
+    }
+  ],
+  "equivalences": {
+    "S021": [
+      {
+        "comparison": "skills/oma-brainstorm/SKILL.md vs .agents principal",
+        "result": "normalizados frontmatter YAML y rutas references/_shared, mismo cuerpo"
+      },
+      {
+        "comparison": ".claude-plugin/directory/skills/oma-brainstorm/SKILL.md vs .agents principal",
+        "result": "mismo cuerpo tras normalización del frontmatter"
+      },
+      {
+        "comparison": ".claude-plugin/domains/frontend/skills/oma-brainstorm/SKILL.md",
+        "result": "blob idéntico al de directory; no lectura independiente necesaria",
+        "blob_sha": "f8c46bb79514e066d3258bf8d7c54429034f23de"
+      },
+      {
+        "comparison": "cuatro resources/triz-lite.md actuales",
+        "result": "todos comparten blob 75a34f05169270dd34c1196cf0ddc55eb15612b4"
+      },
+      {
+        "comparison": "com.firstfluke.oma/workflows/brainstorm.md",
+        "result": "blob idéntico al workflow principal 194507a7292b11bfc6df2e5f2d00b80fe9ecb74a"
+      },
+      {
+        "comparison": "benchmarks/runs/oma/.agents/skills/oma-brainstorm/SKILL.md",
+        "result": "variante anterior distinta sin TRIZ; árbol de benchmark sin recurso TRIZ; benchmark no mide este añadido"
+      }
+    ],
+    "S027": [
+      {
+        "paths": [
+          "generative-thinking",
+          "plugins/ai-and-reasoning/skills/generative-thinking"
+        ],
+        "tree_sha": "58efa02a14141c0d77d1253a6e2b909c1cead633",
+        "result": "mismo subtree y los cuatro blobs idénticos; una unidad, dos distribuciones"
+      }
+    ]
+  },
+  "queries": [
+    {
+      "id": "GF-D01",
+      "date": "2026-12-02",
+      "tool": "Firecrawl developer_search",
+      "parameters": {
+        "query": "agent skill TRIZ contradiction inventive principles functional invention",
+        "skills": "only",
+        "k": 6
+      },
+      "objective": "[deep-research] Identify and critically study agent skills with concrete generative mechanisms for functional invention, causal analogy, recombination and transforming constraints; separate orchestration from transferable intellectual content.",
+      "result_count": 6,
+      "status": "fulfilled",
+      "feedback": "no request/job ID devuelto; feedback no aplicable a developer_search",
+      "results": [
+        {
+          "url": "https://github.com/a5c-ai/babysitter/blob/feb68abe397acc14f32b34984975c48fedba2b33/library/specializations/domains/science/scientific-discovery/skills/triz-contradiction-solver/SKILL.md",
+          "title": "TRIZ Contradiction Solver Skill",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "sólo extracto; enumera pasos/principios sin mecanismo desarrollado en el resultado; no estudio individual"
+        },
+        {
+          "url": "https://www.skills.sh/tjboudreaux/cc-thinking-skills/thinking-triz",
+          "title": "thinking-triz",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "D050/S026; del directorio a fuente primaria congelada; estudio completo de unidad"
+        },
+        {
+          "url": "https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/triz-trace-small/SKILL.md",
+          "title": "TRIZ Reasoning Reasoning Trace Small",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "sólo extracto; wrapper de trazas y nombres de operaciones; contenido/linaje/licencia primaria no verificados"
+        },
+        {
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/skills/oma-brainstorm/resources/triz-lite.md",
+          "title": "TRIZ-lite (Optional Approach Seeding)",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "D044/S021; contenido primario y dependencias completados; duplicados no cuentan como unidades nuevas"
+        },
+        {
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/oma-brainstorm/SKILL.md",
+          "title": "Brainstorm - Design-First Ideation",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "D044/S021; contenido primario y dependencias completados; duplicados no cuentan como unidades nuevas"
+        },
+        {
+          "url": "https://github.com/davila7/claude-code-templates/blob/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/scientific-brainstorming/references/brainstorming_methods.md",
+          "title": "Advanced Brainstorming Methodologies",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "sólo extracto; posible contenido vendor; linaje no resuelto; no cuenta como corroboración"
+        }
+      ]
+    },
+    {
+      "id": "GF-D02",
+      "date": "2026-12-02",
+      "tool": "Firecrawl developer_search",
+      "parameters": {
+        "query": "agent skill design by analogy causal structure functional mapping recombination",
+        "skills": "only",
+        "k": 6
+      },
+      "objective": "[deep-research] Identify and critically study agent skills with concrete generative mechanisms for functional invention, causal analogy, recombination and transforming constraints; separate orchestration from transferable intellectual content.",
+      "result_count": 6,
+      "status": "fulfilled",
+      "feedback": "no request/job ID devuelto; feedback no aplicable a developer_search",
+      "results": [
+        {
+          "url": "https://github.com/rondoflow/rondoflow/blob/2ad96f34c275f892e416ca71d0262af7034fc76a/packages/catalog/content/skills/analogy-structure-mapping/SKILL.md",
+          "title": "Analogy Structure Mapping",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "D056; entrada primaria completa; contextual/redundante con R02; licencia, README, árbol y dependencias no auditados"
+        },
+        {
+          "url": "https://github.com/openraiser/nanoresearch/blob/584fd06f295bda51712311794e63ee7b7a68f930/skills/vendor-ai-research/creative-thinking-for-research/SKILL.md",
+          "title": "Creative Thinking for Research",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "sólo extracto; posible contenido vendor; linaje no resuelto; no cuenta como corroboración"
+        },
+        {
+          "url": "https://github.com/github/awesome-copilot/blob/c6c7ee0fccacd621aa968a4aa2a486caafe6e794/skills/agent-architecture/references/capability-design.md",
+          "title": "Domain Capabilities and Skill Structure",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://github.com/oaustegard/claude-skills/blob/5f5e754cedb3f0c6ba92ff2775e9d28fb5374125/generative-thinking/SKILL.md",
+          "title": "Generative Thinking — One Move, Committed",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "D051/S027; entrada y tres textos locales más contexto/licencia leídos; distribución equivalente"
+        },
+        {
+          "url": "https://github.com/oaustegard/claude-skills/blob/5f5e754cedb3f0c6ba92ff2775e9d28fb5374125/generative-thinking/README.md",
+          "title": "generative-thinking",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "D051/S027; entrada y tres textos locales más contexto/licencia leídos; distribución equivalente"
+        },
+        {
+          "url": "https://github.com/rondoflow/rondoflow/blob/2ad96f34c275f892e416ca71d0262af7034fc76a/packages/catalog/content/skills/analogy/SKILL.md",
+          "title": "Analogy",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "sólo extracto de router/vecina; no se atribuye lectura íntegra"
+        }
+      ]
+    },
+    {
+      "id": "GF-D03",
+      "date": "2026-12-02",
+      "tool": "Firecrawl developer_search",
+      "parameters": {
+        "query": "agent skill systematic inventive thinking closed world subtraction task unification",
+        "skills": "only",
+        "k": 6
+      },
+      "objective": "[deep-research] Identify and critically study agent skills with concrete generative mechanisms for functional invention, causal analogy, recombination and transforming constraints; separate orchestration from transferable intellectual content.",
+      "result_count": 6,
+      "status": "fulfilled",
+      "feedback": "no request/job ID devuelto; feedback no aplicable a developer_search",
+      "results": [
+        {
+          "url": "https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/systematic-inventive-thinking-trace-small/SKILL.md",
+          "title": "Systematic Inventive Thinking Reasoning Trace Small",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "sólo extracto; wrapper de trazas y nombres de operaciones; contenido/linaje/licencia primaria no verificados"
+        },
+        {
+          "url": "https://www.skills.sh/ruvnet/ruflo/v3-memory-unification",
+          "title": "V3 Memory Unification",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://www.skills.sh/k-dense-ai/scientific-agent-skills/scientific-critical-thinking",
+          "title": "scientific-critical-thinking",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "sólo extracto; evaluación crítica, no generador funcional seleccionado"
+        },
+        {
+          "url": "https://www.skills.sh/affaan-m/ecc/scientific-thinking-literature-review",
+          "title": "scientific-thinking-literature-review",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://www.skills.sh/christofferbergj/agent-skills",
+          "title": "christofferbergj/agent-skills",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://github.com/a5c-ai/babysitter/blob/feb68abe397acc14f32b34984975c48fedba2b33/library/specializations/domains/science/scientific-discovery/skills/triz-contradiction-solver/SKILL.md",
+          "title": "TRIZ Contradiction Solver Skill",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "sólo extracto; enumera pasos/principios sin mecanismo desarrollado en el resultado; no estudio individual"
+        }
+      ]
+    },
+    {
+      "id": "GF-D04",
+      "date": "2026-12-02",
+      "tool": "Firecrawl developer_search",
+      "parameters": {
+        "query": "agent skill \"C-K\" \"design\" concept invention",
+        "skills": "only",
+        "k": 6
+      },
+      "objective": "[deep-research] Identify and critically study agent skills with concrete generative mechanisms for functional invention, causal analogy, recombination and transforming constraints; separate orchestration from transferable intellectual content.",
+      "result_count": 6,
+      "status": "fulfilled",
+      "feedback": "no request/job ID devuelto; feedback no aplicable a developer_search",
+      "results": [
+        {
+          "url": "https://www.skills.sh/anthropics/claude-for-legal/invention-intake",
+          "title": "invention-intake",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://github.com/wanshuiyin/auto-claude-code-research-in-sleep/blob/0c9813cb6ee892a946e00446a95eb37c487d48dd/skills/skills-codex/invention-structuring/SKILL.md",
+          "title": "Invention Structuring",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-concept-diagrams",
+          "title": "Concept Diagrams",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://www.skills.sh/gustavo-fior/craft/craft-design-engineering",
+          "title": "craft-design-engineering",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://github.com/wanshuiyin/auto-claude-code-research-in-sleep/blob/0c9813cb6ee892a946e00446a95eb37c487d48dd/skills/skills-codex/patent-pipeline/SKILL.md",
+          "title": "Patent Pipeline: From Invention to Filing",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://www.skills.sh/wanshuiyin/auto-claude-code-research-in-sleep/prior-art-search",
+          "title": "prior-art-search",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        }
+      ]
+    },
+    {
+      "id": "GF-D05",
+      "date": "2026-12-02",
+      "tool": "Firecrawl developer_search",
+      "parameters": {
+        "query": "agent skill \"function behavior structure\" generative design",
+        "skills": "only",
+        "k": 6
+      },
+      "objective": "[deep-research] Identify and critically study agent skills with concrete generative mechanisms for functional invention, causal analogy, recombination and transforming constraints; separate orchestration from transferable intellectual content.",
+      "result_count": 6,
+      "status": "fulfilled",
+      "feedback": "no request/job ID devuelto; feedback no aplicable a developer_search",
+      "results": [
+        {
+          "url": "https://github.com/tencentcloudbase/cloudbase-mcp/blob/978b4cbb4e59a3e43af1d1dcc0aafccbec66c4a9/skills/skill-authoring/references/structure-patterns.md",
+          "title": "Structure Patterns",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://github.com/aiskillstore/marketplace/blob/687c52e9af4ebd16f43b711963390721ee6f4a56/skills/aaronabuusama/subagent-factory/research/existing-patterns.md",
+          "title": "Existing Patterns Research - Agent and Skill Structures",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://agent-layer.dev/cli-skill-design/",
+          "title": "CLI Skill Design for AI Coding Agents | Agent Layer",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://github.com/aiskillstore/marketplace/blob/687c52e9af4ebd16f43b711963390721ee6f4a56/skills/moldea-ai/moldea/references/skill-design.md",
+          "title": "Agent Skill design",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://www.arcblock.io/en/docs/aigne-cli/core-concepts-agents-and-skills-cdbd13/",
+          "title": "core concepts agents and skills cdbd13",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://www.skills.sh/samuraigpt/generative-media-skills/muapi-ui-design",
+          "title": "muapi-ui-design",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        }
+      ]
+    },
+    {
+      "id": "GF-D06",
+      "date": "2026-12-02",
+      "tool": "Firecrawl developer_search",
+      "parameters": {
+        "query": "agent skill \"attribute dependency\" \"subtraction\" inventive",
+        "skills": "only",
+        "k": 6
+      },
+      "objective": "[deep-research] Identify and critically study agent skills with concrete generative mechanisms for functional invention, causal analogy, recombination and transforming constraints; separate orchestration from transferable intellectual content.",
+      "result_count": 6,
+      "status": "fulfilled",
+      "feedback": "no request/job ID devuelto; feedback no aplicable a developer_search",
+      "results": [
+        {
+          "url": "https://www.skills.sh/tjboudreaux/cc-thinking-skills/thinking-via-negativa",
+          "title": "thinking-via-negativa",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "sólo extracto; cercanía a sustracción ya estudiada en S003; no estudio nuevo"
+        },
+        {
+          "url": "https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/systematic-inventive-thinking-trace-small/SKILL.md",
+          "title": "Systematic Inventive Thinking Reasoning Trace Small",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "sólo extracto; wrapper de trazas y nombres de operaciones; contenido/linaje/licencia primaria no verificados"
+        },
+        {
+          "url": "https://github.com/a5c-ai/babysitter/blob/feb68abe397acc14f32b34984975c48fedba2b33/library/specializations/domains/science/scientific-discovery/skills/triz-contradiction-solver/SKILL.md",
+          "title": "TRIZ Contradiction Solver Skill",
+          "index_license": "MIT",
+          "index_license_is_primary_verified": false,
+          "qualification": "sólo extracto; enumera pasos/principios sin mecanismo desarrollado en el resultado; no estudio individual"
+        },
+        {
+          "url": "https://docs.jaan.to/docs/skills/DEPENDENCIES",
+          "title": "Skill Dependencies | jaan.to Docs",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://www.skillsdirectory.com/skills/armanzeroeight-terraform-dependency-analyzer",
+          "title": "Terraform Dependency Analyzer (Grade A) - Claude Skill | Skills Directory",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "resultado inspeccionado por extracto; no pertinente para el mecanismo buscado o insuficiente para cualificar unidad"
+        },
+        {
+          "url": "https://www.skills.sh/jwynia/agent-skills",
+          "title": "jwynia/agent-skills",
+          "index_license": null,
+          "index_license_is_primary_verified": false,
+          "qualification": "directorio de colección histórica; no nueva unidad por aparecer como resultado"
+        }
+      ]
+    }
+  ],
+  "complementary_sources": [
+    {
+      "id": "AR",
+      "url": "https://arxiv.org/html/2605.11258v1",
+      "title": "Unlocking LLM Creativity in Science through Analogical Reasoning",
+      "retrieved_date": "2026-12-02",
+      "http_status": 200,
+      "scrape_job_id": "01a236cf-080f-7219-adbf-5c9b7698016d",
+      "read_status": "partial",
+      "read_scope": "abstract; cuerpo §§1–7; A,B,C1–C3;F1;G1 prompts decodificados como texto",
+      "excluded": "D implementaciones completo; G2–G8; H/I completos; código y figuras visuales",
+      "license": "CC BY 4.0",
+      "feedback": {
+        "endpoint": "scrape",
+        "job_id": "01a236cf-080f-7219-adbf-5c9b7698016d",
+        "status": "submitted_successfully",
+        "rating": "good",
+        "note": "feedback enviado tras lectura/cobertura en esta sesión; éxito observado; no nueva ejecución de feedback por duplicado"
+      },
+      "redistribution": "texto externo mantenido fuera del snapshot Git; sólo análisis propio C004 se propone para persistencia"
+    },
+    {
+      "id": "VS-old",
+      "url": "https://arxiv.org/html/2510.01171v3",
+      "title": "Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity",
+      "retrieved_date": "2026-12-02",
+      "http_status": 200,
+      "scrape_job_id": "01a236d0-413a-726d-b2b7-60422d50aebf",
+      "read_status": "inventory_only",
+      "read_scope": "inventario antes de corregir a v4",
+      "excluded": "cuerpo de v3 no leído como estudio",
+      "license": "CC BY-NC-ND 4.0",
+      "feedback": {
+        "endpoint": "scrape",
+        "job_id": "01a236d0-413a-726d-b2b7-60422d50aebf",
+        "status": "submitted_successfully",
+        "rating": "good",
+        "note": "feedback enviado tras lectura/cobertura en esta sesión; éxito observado; no nueva ejecución de feedback por duplicado"
+      },
+      "redistribution": "texto externo mantenido fuera del snapshot Git; sólo análisis propio C004 se propone para persistencia"
+    },
+    {
+      "id": "EXTRAP",
+      "url": "https://arxiv.org/html/2110.09485v1",
+      "title": "Learning in High Dimension Always Amounts to Extrapolation",
+      "retrieved_date": "2026-12-02",
+      "http_status": 200,
+      "scrape_job_id": "01a236d0-4160-736b-88de-a1585c4ae880",
+      "read_status": "partial",
+      "read_scope": "abstract; cuerpo §§1–4; ecuaciones textuales; tramos truncados recuperados",
+      "excluded": "demostraciones no rederivadas; figuras visuales; bibliografía original y código",
+      "license": "CC BY 4.0",
+      "feedback": {
+        "endpoint": "scrape",
+        "job_id": "01a236d0-4160-736b-88de-a1585c4ae880",
+        "status": "submitted_successfully",
+        "rating": "good",
+        "note": "feedback enviado tras lectura/cobertura en esta sesión; éxito observado; no nueva ejecución de feedback por duplicado"
+      },
+      "redistribution": "texto externo mantenido fuera del snapshot Git; sólo análisis propio C004 se propone para persistencia"
+    },
+    {
+      "id": "SSOT-old",
+      "url": "https://arxiv.org/html/2510.21150v1",
+      "title": "String Seed of Thought: Prompting LLMs for Distribution-Faithful and Diverse Generation",
+      "retrieved_date": "2026-12-02",
+      "http_status": 200,
+      "scrape_job_id": "01a236d0-415c-745c-a939-66dcf08cfe7f",
+      "read_status": "inventory_only",
+      "read_scope": "inventario antes de corregir a v3",
+      "excluded": "cuerpo de v1 no leído como estudio",
+      "license": "arXiv perpetual non-exclusive license",
+      "feedback": {
+        "endpoint": "scrape",
+        "job_id": "01a236d0-415c-745c-a939-66dcf08cfe7f",
+        "status": "submitted_successfully",
+        "rating": "good",
+        "note": "feedback enviado tras lectura/cobertura en esta sesión; éxito observado; no nueva ejecución de feedback por duplicado"
+      },
+      "redistribution": "texto externo mantenido fuera del snapshot Git; sólo análisis propio C004 se propone para persistencia"
+    },
+    {
+      "id": "DEBONO",
+      "url": "https://www.debono.com/serious-creativity-article",
+      "title": "Serious Creativity Article | deBono",
+      "retrieved_date": "2026-12-02",
+      "http_status": 200,
+      "scrape_job_id": "01a236d0-4132-752a-bcff-e7015f090d49",
+      "read_status": "full_delimited_article",
+      "read_scope": "texto del artículo íntegro; tramo intermedio releído",
+      "excluded": "libros y otras obras de de Bono no leídos por extensión",
+      "license": "copyright Association for Quality and Participation; reproducción con permiso; no licencia abierta inferida",
+      "feedback": {
+        "endpoint": "scrape",
+        "job_id": "01a236d0-4132-752a-bcff-e7015f090d49",
+        "status": "submitted_successfully",
+        "rating": "good",
+        "note": "feedback enviado tras lectura/cobertura en esta sesión; éxito observado; no nueva ejecución de feedback por duplicado"
+      },
+      "redistribution": "texto externo mantenido fuera del snapshot Git; sólo análisis propio C004 se propone para persistencia"
+    },
+    {
+      "id": "SSOT",
+      "url": "https://arxiv.org/html/2510.21150v3",
+      "title": "String Seed of Thought: Prompting LLMs for Distribution-Faithful and Diverse Generation",
+      "retrieved_date": "2026-12-02",
+      "http_status": 200,
+      "scrape_job_id": "01a236d2-26d7-77af-9ea3-265541336635",
+      "read_status": "partial",
+      "read_scope": "abstract; introducción; §3; introducción experimental;§5.1.1;§§5.2–5.3;conclusión/límites;D5;D6 narrativa/tabla",
+      "excluded": "teoría §4; pruebas; resto §5.1;prompts;D6 código posterior no leído ni ejecutado;figuras visuales",
+      "license": "arXiv perpetual non-exclusive license",
+      "feedback": {
+        "endpoint": "scrape",
+        "job_id": "01a236d2-26d7-77af-9ea3-265541336635",
+        "status": "submitted_successfully",
+        "rating": "good",
+        "note": "feedback enviado tras lectura/cobertura en esta sesión; éxito observado; no nueva ejecución de feedback por duplicado"
+      },
+      "redistribution": "texto externo mantenido fuera del snapshot Git; sólo análisis propio C004 se propone para persistencia"
+    },
+    {
+      "id": "VS",
+      "url": "https://arxiv.org/html/2510.01171v4",
+      "title": "Verbalized Sampling:How to Mitigate Mode Collapse and Unlock LLM Diversity",
+      "retrieved_date": "2026-12-02",
+      "http_status": 200,
+      "scrape_job_id": "01a236d2-2817-73dc-a20b-e74a8eebdbb7",
+      "read_status": "partial",
+      "read_scope": "§§4–5;límites B; F4 definiciones y F5 umbrales; tareas creativas cubiertas por§5",
+      "excluded": "prueba formal D;todos los prompts;otras tareas/código;figuras visuales",
+      "license": "CC BY-NC-ND 4.0",
+      "feedback": {
+        "endpoint": "scrape",
+        "job_id": "01a236d2-2817-73dc-a20b-e74a8eebdbb7",
+        "status": "submitted_successfully",
+        "rating": "good",
+        "note": "feedback enviado tras lectura/cobertura en esta sesión; éxito observado; no nueva ejecución de feedback por duplicado"
+      },
+      "redistribution": "texto externo mantenido fuera del snapshot Git; sólo análisis propio C004 se propone para persistencia"
+    },
+    {
+      "id": "SSOT-version",
+      "url": "https://arxiv.org/abs/2510.21150",
+      "title": "[2510.21150] String Seed of Thought: Prompting LLMs for Distribution-Faithful and Diverse Generation",
+      "retrieved_date": "2026-12-02",
+      "http_status": 200,
+      "scrape_job_id": "01a236d1-69a3-7039-8355-4e5fbf978c86",
+      "read_status": "metadata_and_version_history",
+      "read_scope": "abstract, autores/licencia e historialv1–v3",
+      "excluded": "no es lectura separada del cuerpo",
+      "license": "arXiv perpetual non-exclusive license",
+      "feedback": {
+        "endpoint": "scrape",
+        "job_id": "01a236d1-69a3-7039-8355-4e5fbf978c86",
+        "status": "submitted_successfully",
+        "rating": "good",
+        "note": "feedback enviado tras lectura/cobertura en esta sesión; éxito observado; no nueva ejecución de feedback por duplicado"
+      },
+      "redistribution": "texto externo mantenido fuera del snapshot Git; sólo análisis propio C004 se propone para persistencia"
+    },
+    {
+      "id": "VS-version",
+      "url": "https://arxiv.org/abs/2510.01171",
+      "title": "[2510.01171] Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity",
+      "retrieved_date": "2026-12-02",
+      "http_status": 200,
+      "scrape_job_id": "01a236d1-698f-735a-ad75-95c3f2a636d1",
+      "read_status": "metadata_and_version_history",
+      "read_scope": "abstract, autores/licencia e historialv1–v4",
+      "excluded": "no es lectura separada del cuerpo",
+      "license": "CC BY-NC-ND 4.0",
+      "feedback": {
+        "endpoint": "scrape",
+        "job_id": "01a236d1-698f-735a-ad75-95c3f2a636d1",
+        "status": "submitted_successfully",
+        "rating": "good",
+        "note": "feedback enviado tras lectura/cobertura en esta sesión; éxito observado; no nueva ejecución de feedback por duplicado"
+      },
+      "redistribution": "texto externo mantenido fuera del snapshot Git; sólo análisis propio C004 se propone para persistencia"
+    },
+    {
+      "id": "AR-version",
+      "url": "https://arxiv.org/abs/2605.11258",
+      "title": "[2605.11258] Unlocking LLM Creativity in Science through Analogical Reasoning",
+      "retrieved_date": "2026-12-02",
+      "http_status": 200,
+      "scrape_job_id": "01a236d1-69dd-7133-a037-7d10d1f51008",
+      "read_status": "metadata_and_version_history",
+      "read_scope": "abstract, autores/licencia e historialv1",
+      "excluded": "no es lectura separada del cuerpo",
+      "license": "CC BY 4.0",
+      "feedback": {
+        "endpoint": "scrape",
+        "job_id": "01a236d1-69dd-7133-a037-7d10d1f51008",
+        "status": "submitted_successfully",
+        "rating": "good",
+        "note": "feedback enviado tras lectura/cobertura en esta sesión; éxito observado; no nueva ejecución de feedback por duplicado"
+      },
+      "redistribution": "texto externo mantenido fuera del snapshot Git; sólo análisis propio C004 se propone para persistencia"
+    }
+  ],
+  "private_history_files": [
+    {
+      "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+      "commit": "a4613cb991a23520abfe78f459a36561a982f134",
+      "path": "research/piece-02/02-research-deliberation-and-design.md",
+      "blob_sha": "65f539ccaaebe5494b8e368dad9f2463e0cdd62f",
+      "reason": "R04 literal y límites de activación",
+      "read_status": "full",
+      "access": "GitHub autorizado, sin enviar contenidos a búsquedas públicas",
+      "local_cache_blob_verified": true
+    },
+    {
+      "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+      "commit": "a4613cb991a23520abfe78f459a36561a982f134",
+      "path": "research/piece-02/05-p02-01-result.md",
+      "blob_sha": "b8ad15f98436b84d5d942819e756ebc6c194da5e",
+      "reason": "resultado P02-01, capacidad y límites",
+      "read_status": "full",
+      "access": "GitHub autorizado, sin enviar contenidos a búsquedas públicas",
+      "local_cache_blob_verified": true
+    },
+    {
+      "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+      "commit": "a4613cb991a23520abfe78f459a36561a982f134",
+      "path": "research/strategic-pause/04-analogy-finder-study.md",
+      "blob_sha": "31d112cda724e186173700ca5dae1d1ddac8de67",
+      "reason": "R02: objetos, operadores, invariantes, dinámica, precondiciones",
+      "read_status": "full",
+      "access": "GitHub autorizado, sin enviar contenidos a búsquedas públicas",
+      "local_cache_blob_verified": true
+    },
+    {
+      "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+      "commit": "a4613cb991a23520abfe78f459a36561a982f134",
+      "path": "research/strategic-pause/15-hermes-creative-ideation-study.md",
+      "blob_sha": "84e4001456be7672d4e2dac996ebe90952c43f6d",
+      "reason": "provocación, ficción y transferencia; evita contar novedad falsa",
+      "read_status": "full",
+      "access": "GitHub autorizado, sin enviar contenidos a búsquedas públicas",
+      "local_cache_blob_verified": true
+    },
+    {
+      "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+      "commit": "a4613cb991a23520abfe78f459a36561a982f134",
+      "path": "research/strategic-pause/17-sp-05-hermes-pataphysics-result.md",
+      "blob_sha": "98acdb059c6ab179ecdf73204ca00185042a4c18",
+      "reason": "resultado SP-05: transferencias legítimas sin ventaja comparativa; exclusión operativa preservada",
+      "read_status": "full",
+      "access": "GitHub autorizado, sin enviar contenidos a búsquedas públicas",
+      "local_cache_blob_verified": true
+    }
+  ],
+  "blocks_and_limits": [
+    "No bloqueos de acceso primario en las unidades seleccionadas.",
+    "Salida de herramientas truncada al leer ciertos artículos largos; las secciones declaradas completas se recuperaron con lecturas específicas. Lo demás conserva alcance parcial.",
+    "Versiones antiguas de VS y SSoT se recuperaron antes de comprobar historial; no se cuentan como lecturas completas ni corroboración independiente.",
+    "Consultas C-K y function-behavior-structure no devolvieron unidad pertinente entre seis resultados de cada una; eso no demuestra ausencia.",
+    "Rondoflow no tiene licencia, árbol ni dependencias verificadas; sólo entrada completa.",
+    "Las 790 rutas históricas no se reinterpretan como 790 skills; D044/50/51/56 son adiciones separadas que integra root.",
+    "Los textos completos externos y las fuentes privadas recuperadas permanecen fuera del snapshot; persistir análisis propio y metadatos, no volcar fuentes."
+  ],
+  "handoff": "Root integra estados y persistencia GitHub. Este registro consolida la rama sin modificar registros compartidos.",
+  "source_cache_verification": {
+    "files_checked": 37,
+    "git_blob_hash_match": true,
+    "note": "Copias locales normalizadas eliminando exclusivamente un salto final añadido por escritura cuando ello reproduce exactamente el blob remoto; no cambió contenido analítico."
+  },
+  "context_read": [
+    {
+      "source_name": "Texto pegado.txt",
+      "read_scope": "full,291 líneas",
+      "source_kind": "mandato adjunto",
+      "persistent_counterpart": "research/piece-08/19-generative-research-mandate.md",
+      "counterpart_note": "ruta de persistencia del mandato; la lectura registrada corresponde al adjunto"
+    },
+    {
+      "repository_path": "research/piece-08/13-research-coverage-and-questions.md",
+      "read_scope": "full"
+    },
+    {
+      "repository_path": "research/piece-08/16-incremental-knowledge-synthesis.md",
+      "read_scope": "full"
+    },
+    {
+      "repository_path": "research/piece-08/17-study-checkpoint.md",
+      "read_scope": "full"
+    },
+    {
+      "repository_path": "research/piece-08/18-realization-knowledge-dossier.md",
+      "read_scope": "full"
+    },
+    {
+      "source_name": "29-creative-engine-master-transfer.md",
+      "read_scope": "full en tanda anterior; contexto preservado",
+      "source_kind": "documento de transferencia adjunto"
+    },
+    {
+      "source_name": "12-transfer-knowledge-annex.md",
+      "read_scope": "full en tanda anterior; contexto preservado",
+      "source_kind": "documento de transferencia adjunto"
+    },
+    {
+      "repository_path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "read_scope": "full en tanda anterior; contexto conservado"
+    },
+    {
+      "repository_path": "research/piece-08/analyses/S004-product-brainstorming.md",
+      "read_scope": "full en tanda anterior; esta tanda referencias pertinentes y títulos"
+    }
+  ],
+  "historical_register_reconciliation": {
+    "repository_path": "research/piece-08/08-path-register.csv",
+    "searched_case_insensitive": [
+      "rondoflow",
+      "tjboudreaux",
+      "oaustegard",
+      "first-fluke"
+    ],
+    "matches": 0,
+    "date": "2026-12-02",
+    "meaning": "Las unidades asignadas D044/D050/D051/D056 no tienen fila por esos nombres de repositorio en las 790 rutas; no se convierten en 790 skills."
+  },
+  "register_scope": "Registro consolidado de lecturas, versiones, licencias, linajes, búsquedas, resultados y cursores. Contiene metadatos y análisis propios; no textos completos de terceros. Los pasajes brutos de búsqueda y cachés temporales no forman parte del artefacto persistido.",
+  "read_claim_convention": {
+    "full": "archivo textual leído íntegramente dentro de la unidad delimitada",
+    "partial": "secciones explícitas leídas; no autoriza afirmar lectura de todo el documento",
+    "full_entry_only": "entrada completa, sin resolver contexto/licencia/dependencias de la unidad",
+    "inventory_only": "inventario/encabezados; no cuerpo leído como estudio",
+    "metadata_and_version_history": "metadata e historial; no lectura científica adicional"
+  }
+}

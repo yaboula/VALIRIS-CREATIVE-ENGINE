@@ -1,0 +1,36 @@
+{
+  "kind": "actual-distribution-and-exposure-boundary-checks",
+  "checks": [
+    {
+      "check": "source",
+      "passed": true,
+      "observed": "Output must be outside the source repository and cannot be its ancestor."
+    },
+    {
+      "check": "ancestor",
+      "passed": true,
+      "observed": "Output must be outside the source repository and cannot be its ancestor."
+    },
+    {
+      "check": "inside_source",
+      "passed": true,
+      "observed": "Output must be outside the source repository and cannot be its ancestor."
+    },
+    {
+      "check": "nonempty_destination",
+      "passed": true,
+      "observed": "Output must be absent or empty; no existing work is overwritten."
+    },
+    {
+      "check": "repeat_exposure_is_identical",
+      "passed": true
+    },
+    {
+      "check": "unmanaged_orientation_preserved",
+      "passed": true,
+      "observed": "Existing AGENTS.md is not managed by this collection; refusing to overwrite it."
+    }
+  ],
+  "passed": true,
+  "scope": "Packaging boundaries and idempotent project exposure; not native discovery"
+}

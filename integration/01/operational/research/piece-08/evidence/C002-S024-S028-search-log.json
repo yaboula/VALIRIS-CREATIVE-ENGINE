@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-02",
+  "scope": "Root representation and external-cognition discovery, in addition to three parallel read-registers. Search results are pointers, not full primary readings.",
+  "query_batches": [
+    {
+      "id": "GR-D01",
+      "date": "2026-12-02",
+      "engine": "Firecrawl developer_search",
+      "parameters": {
+        "query": "Invent new information representations external cognition diagrammatic reasoning visual encoding design space sketching",
+        "skills": "only",
+        "k": 7,
+        "objective": "[deep-research] Discover generative knowledge in agent skills for creative software conception and information representation."
+      },
+      "status": "fulfilled",
+      "results": [
+        {
+          "id": "doc:https://github.com/curiositech/some_claude_skills/blob/f3688811a5be25896a1522bb3161532728d2db30/website/docs/skills/diagramming_expert/index.md",
+          "url": "https://github.com/curiositech/some_claude_skills/blob/f3688811a5be25896a1522bb3161532728d2db30/website/docs/skills/diagramming_expert/index.md",
+          "title": "✍️ Diagramming Expert",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        },
+        {
+          "id": "doc:https://github.com/cathrynlavery/diagram-design/blob/8007a1d6b5c758f6c7eeb41e2aa0950e969bc0f9/skills/diagram-design/SKILL.md",
+          "url": "https://github.com/cathrynlavery/diagram-design/blob/8007a1d6b5c758f6c7eeb41e2aa0950e969bc0f9/skills/diagram-design/SKILL.md",
+          "title": "Diagram Design",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        },
+        {
+          "id": "doc:https://www.skillsdirectory.com/skills/erichowens-diagramming-expert",
+          "url": "https://www.skillsdirectory.com/skills/erichowens-diagramming-expert",
+          "title": "Diagramming Expert (Grade A) - Claude Skill | Skills Directory",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": null
+        },
+        {
+          "id": "doc:https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/docs/design/visualize.md",
+          "url": "https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/docs/design/visualize.md",
+          "title": "CONTEXT PROTOCOL HEADER",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        },
+        {
+          "id": "doc:https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/multi-agent-debate-reasoning/SKILL.md",
+          "url": "https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/multi-agent-debate-reasoning/SKILL.md",
+          "title": "/multi-agent-debate-reasoning G�� Multi-Agent Debate Meta-Reasoner",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        },
+        {
+          "id": "doc:https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/autoreasoner/SKILL.md",
+          "url": "https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/autoreasoner/SKILL.md",
+          "title": "/autoreasoner — Vidbyte Reasoning Strategy Auto-Executor",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "GR-D02",
+      "date": "2026-12-02",
+      "engine": "Firecrawl developer_search",
+      "parameters": {
+        "query": "Cartography data visualization visual metaphors glyph design generative mapping perceptual variables",
+        "skills": "only",
+        "k": 7,
+        "objective": "[deep-research] Discover generative knowledge in agent skills for creative software conception and information representation."
+      },
+      "status": "fulfilled",
+      "results": [
+        {
+          "id": "doc:https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/geospatial-and-cartographic-visualization/SKILL.md",
+          "url": "https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/geospatial-and-cartographic-visualization/SKILL.md",
+          "title": "Geospatial and Cartographic Visualization",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": null
+        },
+        {
+          "id": "doc:https://github.com/a5c-ai/babysitter/blob/feb68abe397acc14f32b34984975c48fedba2b33/library/specializations/domains/social-sciences-humanities/humanities/skills/gis-mapping-humanities/SKILL.md",
+          "url": "https://github.com/a5c-ai/babysitter/blob/feb68abe397acc14f32b34984975c48fedba2b33/library/specializations/domains/social-sciences-humanities/humanities/skills/gis-mapping-humanities/SKILL.md",
+          "title": "GIS Mapping for Humanities",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        },
+        {
+          "id": "doc:https://github.com/aboul3ata/lazyweb-skill/blob/6e653280d7bd1c8091c8e38e202297edf5581ce2/skills/lazyweb-apply-design-best-practices/SKILL.md",
+          "url": "https://github.com/aboul3ata/lazyweb-skill/blob/6e653280d7bd1c8091c8e38e202297edf5581ce2/skills/lazyweb-apply-design-best-practices/SKILL.md",
+          "title": "Lazyweb Apply Design Best Practices",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        },
+        {
+          "id": "doc:https://github.com/aiskillstore/marketplace/blob/687c52e9af4ebd16f43b711963390721ee6f4a56/skills/tseringyuu/anyviz/README.en.md",
+          "url": "https://github.com/aiskillstore/marketplace/blob/687c52e9af4ebd16f43b711963390721ee6f4a56/skills/tseringyuu/anyviz/README.en.md",
+          "title": "README.en",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": null
+        },
+        {
+          "id": "doc:https://docs.mapbox.com/location-ai/agent-skills/",
+          "url": "https://docs.mapbox.com/location-ai/agent-skills/",
+          "title": "Mapbox Agent Skills",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": null
+        },
+        {
+          "id": "doc:https://github.com/danielmiessler/lifeos/blob/94bd8f25a2d4375f7e98be17b3a87acee3691be5/LifeOS/install/skills/Art/Intents/Visualize.md",
+          "url": "https://github.com/danielmiessler/lifeos/blob/94bd8f25a2d4375f7e98be17b3a87acee3691be5/LifeOS/install/skills/Art/Intents/Visualize.md",
+          "title": "Visualize",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        },
+        {
+          "id": "doc:https://github.com/xfstudio/skills/blob/8d20c94b47a864fe4e3f2f23329ee219ef719a06/baoyu-slide-deck/references/styles/editorial-infographic.md",
+          "url": "https://github.com/xfstudio/skills/blob/8d20c94b47a864fe4e3f2f23329ee219ef719a06/baoyu-slide-deck/references/styles/editorial-infographic.md",
+          "title": "editorial-infographic",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": null
+        }
+      ]
+    },
+    {
+      "id": "GR-D03",
+      "date": "2026-12-02",
+      "engine": "Firecrawl developer_search",
+      "parameters": {
+        "query": "Invent representation distributed cognition epistemic actions multiple coordinated views dynamic representations visual query uncertainty",
+        "skills": "only",
+        "k": 6,
+        "objective": "[deep-research] Discover generative knowledge in agent skills for creative software conception and information representation."
+      },
+      "status": "fulfilled",
+      "results": [
+        {
+          "id": "doc:https://www.skills.sh/dembrandt/dembrandt-skills/coordinated-data-views",
+          "url": "https://www.skills.sh/dembrandt/dembrandt-skills/coordinated-data-views",
+          "title": "coordinated-data-views",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": null
+        },
+        {
+          "id": "doc:https://github.com/danielmiessler/lifeos/blob/94bd8f25a2d4375f7e98be17b3a87acee3691be5/LifeOS/install/skills/IterativeDepth/ScientificFoundation.md",
+          "url": "https://github.com/danielmiessler/lifeos/blob/94bd8f25a2d4375f7e98be17b3a87acee3691be5/LifeOS/install/skills/IterativeDepth/ScientificFoundation.md",
+          "title": "Iterative Depth — Scientific Foundation",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "GR-D04",
+      "date": "2026-12-02",
+      "engine": "Firecrawl developer_search",
+      "parameters": {
+        "query": "Construct visual languages notations diagrammatic reasoning cognitive dimensions semiotics generative design representation",
+        "skills": "only",
+        "k": 6,
+        "objective": "[deep-research] Discover generative knowledge in agent skills for creative software conception and information representation."
+      },
+      "status": "fulfilled",
+      "results": [
+        {
+          "id": "doc:https://github.com/yunusemrejr/pocketharness/blob/b4824a7178b0f2d3a282c59d30dfcdef7f9676b2/skills/code-first-video/references/visual-language.md",
+          "url": "https://github.com/yunusemrejr/pocketharness/blob/b4824a7178b0f2d3a282c59d30dfcdef7f9676b2/skills/code-first-video/references/visual-language.md",
+          "title": "Visual language: concepts as working systems",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": null
+        },
+        {
+          "id": "doc:https://github.com/curiositech/some_claude_skills/blob/f3688811a5be25896a1522bb3161532728d2db30/website/docs/skills/diagramming_expert/index.md",
+          "url": "https://github.com/curiositech/some_claude_skills/blob/f3688811a5be25896a1522bb3161532728d2db30/website/docs/skills/diagramming_expert/index.md",
+          "title": "✍️ Diagramming Expert",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        },
+        {
+          "id": "doc:https://github.com/cathrynlavery/diagram-design/blob/8007a1d6b5c758f6c7eeb41e2aa0950e969bc0f9/skills/diagram-design/SKILL.md",
+          "url": "https://github.com/cathrynlavery/diagram-design/blob/8007a1d6b5c758f6c7eeb41e2aa0950e969bc0f9/skills/diagram-design/SKILL.md",
+          "title": "Diagram Design",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        },
+        {
+          "id": "doc:https://github.com/muratcankoylan/agent-skills-for-context-engineering/blob/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1/skills/bdi-mental-states/SKILL.md",
+          "url": "https://github.com/muratcankoylan/agent-skills-for-context-engineering/blob/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1/skills/bdi-mental-states/SKILL.md",
+          "title": "BDI Mental State Modeling",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        },
+        {
+          "id": "doc:https://www.skillsdirectory.com/skills/erichowens-diagramming-expert",
+          "url": "https://www.skillsdirectory.com/skills/erichowens-diagramming-expert",
+          "title": "Diagramming Expert (Grade A) - Claude Skill | Skills Directory",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": null
+        },
+        {
+          "id": "doc:https://github.com/curiositech/some_claude_skills/blob/f3688811a5be25896a1522bb3161532728d2db30/website/docs/skills/design_critic/design_critic.md",
+          "url": "https://github.com/curiositech/some_claude_skills/blob/f3688811a5be25896a1522bb3161532728d2db30/website/docs/skills/design_critic/design_critic.md",
+          "title": "🎨 Design Critic",
+          "status": "discovery_result_only_unless_promoted_in_study_register",
+          "license_catalogue_claim": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "GR-W01",
+      "date": "2026-12-02",
+      "engine": "web system1",
+      "queries": [
+        "\"SKILL.md\" \"visualization\" \"design space\"",
+        "\"SKILL.md\" \"visual metaphor\" \"concept\""
+      ],
+      "results_attribution": "returned combined for batch, not assigned to a specific query",
+      "results": [
+        {
+          "title": "design-space-visualization - Agent skill by yogsoth-ai | RuleSkill",
+          "url": "https://ruleskill.com/skills/yogsoth-ai/design-space-visualization",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "Design Space Mapping · yogsoth-ai | DecimalAI",
+          "url": "https://app.decimal.ai/skills/yogsoth-ai-design-space-mapping",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "Design Space Visualization · yogsoth-ai | DecimalAI",
+          "url": "https://app.decimal.ai/skills/yogsoth-ai-design-space-visualization",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "Pick a visual metaphor: AI video skill | Hypernatural",
+          "url": "https://hypernatural.ai/skill/hn/llm-pick-a-visual-metaphor",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "idea-to-visual | dedene/skills Agent Skill | SkillsMP",
+          "url": "https://skillsmp.com/creators/dedene/skills/skills-idea-to-visual",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "visual-ip-illustrations · Skills · MCP Field",
+          "url": "https://mcpfield.com/en/skills/visual-ip-illustrations",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "Static-Ads/.claude/skills/static-ads/SKILL.md at master · keith-wohnv/Static-Ads · GitHub",
+          "url": "https://github.com/keith-wohnv/Static-Ads/blob/master/.claude/skills/static-ads/SKILL.md",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "skills/skills/infographic-design/SKILL.md at main · leoluyi/skills · GitHub",
+          "url": "https://github.com/leoluyi/skills/blob/main/skills/infographic-design/SKILL.md",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "baoyu-skills/skills/baoyu-cover-image/SKILL.md at 6fffe252c02101287a10f8ba2ff87a4af14f3f3a - baoyu-skills - Gitea: Git with a cup of tea",
+          "url": "https://git.seahi.me/seahi/baoyu-skills/src/commit/6fffe252c02101287a10f8ba2ff87a4af14f3f3a/skills/baoyu-cover-image/SKILL.md",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        }
+      ]
+    },
+    {
+      "id": "GR-W02",
+      "date": "2026-12-02",
+      "engine": "web system1",
+      "queries": [
+        "Larkin Simon 1987 Why a diagram is sometimes worth ten thousand words pdf",
+        "Zhang Norman representations distributed cognitive tasks 1994 pdf",
+        "Bret Victor Drawing Dynamic Visualizations 2013 Stop Drawing Dead Fish Explorable Explanations"
+      ],
+      "results_attribution": "returned combined for batch, not assigned to a specific query",
+      "results": [
+        {
+          "title": "PII: S0364-0213(87)80026-5",
+          "url": "https://mechanism.ucsd.edu/bill/teaching/F12/cs200/Readings/larkin.whyadiagramissometimesworth.1987.pdf#page=1",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "PII: S0364-0213(87)80026-5",
+          "url": "https://mechanism.ucsd.edu/bill/teaching/F12/cs200/Readings/larkin.whyadiagramissometimesworth.1987.pdf#page=34",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "PII: 0364-0213(94)90021-3",
+          "url": "https://pages.ucsd.edu/~scoulson/203/zhang.pdf#page=1",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "A 1987 36 Larkin - Why A Diagram Is Sometimes Worth Ten Thousand Words | PDF | Diagram | Information",
+          "url": "https://www.scribd.com/document/1051362414/A-1987-36-Larkin-Why-a-Diagram-is-Sometimes-Worth-Ten-Thousand-Words",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "Bret Victor: Drawing Dynamic Visualizations · Stanford HCI Seminar",
+          "url": "https://hci.cs.stanford.edu/courses/cs547/speaker.php?date=2013-02-01",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "Stop Drawing Dead Fish – San Francisco ACM SIGGRAPH",
+          "url": "https://san-francisco.siggraph.org/2012/05/25/stop-drawing-dead-fish/",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "Jiajie Zhang & Donald A. Norman (1994). Representations in Distributed Cognitive Tasks. Cognitive Science, 18, 87-122.",
+          "url": "https://www.jstage.jst.go.jp/article/jcss/2/4/2_4_4_117/_article",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "Why a Diagram is (Sometimes) Worth Ten Thousand Words",
+          "url": "https://doi.org/10.1111/j.1551-6708.1987.tb00863.x",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        },
+        {
+          "title": "dblp: Cognitive Science, Volume 18, 1994",
+          "url": "https://dblp.org/db/journals/cogsci/cogsci18.html",
+          "status": "search_result_only_unless_promoted_in_read_register"
+        }
+      ]
+    }
+  ],
+  "qualifications": [
+    {
+      "source": "dedene/skills skills/idea-to-visual",
+      "status": "S024 complete bounded unit, D048, zero new K"
+    },
+    {
+      "source": "openai/plugins build-web-data-visualization",
+      "status": "D032/0636 preliminary; three additional foundation texts, no S"
+    },
+    {
+      "source": "Larkin/Simon 1987; Zhang/Norman1994; Bret Victor Explorable Explanations",
+      "status": "C002 primary reading with declared visual/interactive limits"
+    },
+    {
+      "source": "Hypernatural visual metaphor",
+      "status": "search pointer only, no primary reading, no D/S/K"
+    },
+    {
+      "source": "Stanford2013 Drawing Dynamic Visualizations; SIGGRAPH2012 Stop Drawing Dead Fish",
+      "status": "talk abstracts only, full videos not watched, not a fully studied source"
+    }
+  ],
+  "limits": [
+    "Query retrieval does not establish global absence of a skill or exhaust a discipline.",
+    "Catalogue excerpts do not establish licensing, completeness or efficacy; only primary units qualified in dossiers were studied.",
+    "No scripts or skills executed; no interaction or audio from Victor examples tested."
+  ]
+}

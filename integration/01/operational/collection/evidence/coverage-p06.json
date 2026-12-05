@@ -1,0 +1,485 @@
+{
+  "specialization": "P06",
+  "read_sources": [
+    "collection/docs/00-owner-mandate.md",
+    "architecture/12-owner-architecture-approval.md",
+    "architecture/deliberation-02/02-architecture-recommendation.md",
+    "architecture/deliberation-02/03-generative-activation-and-collaboration.md",
+    "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+    "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+    "architecture/deliberation-02/06-context-authority-and-sufficiency.md",
+    "architecture/deliberation-02/08-source-correspondence-delta.md",
+    "architecture/deliberation-02/evidence/contracts-adaptation.json",
+    "research/29-creative-engine-master-transfer.md",
+    "research/piece-06/01-scope-and-contract.md",
+    "research/piece-06/02-research-deliberation-and-design.md",
+    "research/piece-06/05-p06-01-result.md",
+    "research/piece-06/06-p06-operational-closure.md",
+    "research/piece-07/01-scope-and-contract.md",
+    "research/piece-07/02-research-deliberation-and-design.md",
+    "research/piece-07/05-p07-01-result.md",
+    "research/piece-07/06-p07-operational-closure.md",
+    "research/piece-08/consolidated/creative/realidades-relaciones.md",
+    "research/piece-08/consolidated/creative/accion-continuidad.md",
+    "research/piece-08/consolidated/creative/tiempo-memoria.md",
+    "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+    "research/piece-08/consolidated/creative/observacion-transformacion.md",
+    "research/piece-08/consolidated/creative/juicio-referencias.md",
+    "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+    "research/piece-08/consolidated/creative/expresion-significado.md",
+    "research/piece-08/consolidated/creative/atlas-materiales.md",
+    "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+    "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+    "research/piece-08/consolidated/creative/creacion-compartida.md",
+    "research/piece-08/consolidated/creative/juicio-evidencia.md",
+    "research/piece-08/35-intellectual-enrichments.md",
+    "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md",
+    "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+    "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+    "research/piece-08/analyses/S020-data-visualization.md",
+    "research/piece-08/analyses/S024-idea-to-visual.md",
+    "research/piece-08/analyses/S025-music-composition.md"
+  ],
+  "reading_scope": {
+    "research/29-creative-engine-master-transfer.md": "Decisiones generales y contratos literales P06/P07; no se declara lectura íntegra de sus anexos históricos ajenos al cometido.",
+    "research/piece-08/consolidated/creative/realidades-relaciones.md": "CE-F01–CE-F03 íntegros; resto del capítulo no se declara leído.",
+    "research/piece-08/consolidated/creative/accion-continuidad.md": "CE-F06 y CE-F08–CE-F11 íntegros; CE-F07 no se declara leído.",
+    "architecture/deliberation-02/evidence/contracts-adaptation.json": "Objetos P06 y P07 íntegros, con las ocho clause_mappings de cada uno.",
+    "material_sources": "Lectura completa de dossiers y atlas, sin nueva inspección de imágenes, escucha, reproducción de vídeo ni lectura de toda su bibliografía externa."
+  },
+  "units": [
+    {
+      "id": "CE-F01",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#identidad-pregunta-canal",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referente-y-transformacion",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#identidad-y-pregunta",
+      "contribution": "Separa identidad del referente, proyecciones y apariencia; permite conservar objeto a través de vistas con atributos distintos.",
+      "preserved_limits": "Semejanza visual no prueba procedencia; no obliga a mostrar todos los atributos.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F03",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#semantica-y-capacidad",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#modelo-expresado-y-capacidad",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#forma-y-consecuencia",
+      "contribution": "Relaciona fuente, transformación y resultado para hacer discutible una consecuencia; evita cerrar con una etiqueta IA un mecanismo ausente.",
+      "preserved_limits": "Animación o explicación plausible no acredita proceso real ni causalidad.",
+      "adaptation": "Una capacidad puede inventarse junto con la representación, explicando fundamento y condiciones; no requiere función previamente cerrada."
+    },
+    {
+      "id": "CE-F06",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#semantica-y-capacidad",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#modelo-expresado-y-capacidad",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#forma-y-consecuencia",
+      "contribution": "Distingue foco, selección y compromiso por sus consecuencias; hace pensable la acción sobre lo representado.",
+      "preserved_limits": "El instrumento directo puede reunir gesto y efecto; no impone previa ni confirmación universal.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F08",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#identidad-pregunta-canal",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referente-y-transformacion",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#identidad-y-pregunta",
+      "contribution": "Conserva pregunta y referencia pertinente al compartir una vista: objetos, consulta, versión, escala, permisos y denominador pueden divergir.",
+      "preserved_limits": "Enlace persistente no prueba contexto idéntico; no impone congelar datos ni acceso total.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F10",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#semantica-y-capacidad",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#modelo-expresado-y-capacidad",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#forma-y-consecuencia",
+      "contribution": "Da significado diferenciado al vacío y separa respuesta local de operación concluida.",
+      "preserved_limits": "No convierte todo encargo en taxonomía de estados ni acredita efecto externo por feedback.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F11",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#identidad-pregunta-canal",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referente-y-transformacion",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#identidad-y-pregunta",
+      "contribution": "Concibe acceso a la actividad y a su razonamiento, con modalidades que pueden ofrecer caminos propios.",
+      "preserved_limits": "Tamaño de pantalla no determina entrada; operabilidad propuesta no demuestra accesibilidad; no promete equivalencia sensible.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F19",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#medio-de-pensamiento",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#trabajo-mental-y-topologia",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#trabajo-y-topologia",
+      "contribution": "Exterioriza memoria, comparación y seguimiento en relaciones estables; contempla simultaneidad útil y medio estático.",
+      "preserved_limits": "Visibilidad no prueba reconocimiento; imponer imposibilidad geométrica puede cerrar negociación legítima.",
+      "adaptation": "Se convierte en núcleo generador: representar puede revelar una capacidad y dar origen al producto."
+    },
+    {
+      "id": "CE-F20",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#medio-de-pensamiento",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#trabajo-mental-y-topologia",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#trabajo-y-topologia",
+      "contribution": "Compara topologías por inferencias: árbol, matriz, grafo y secuencia conservan relaciones y pérdidas diferentes.",
+      "preserved_limits": "Proximidad no prueba comunidad, flecha no prueba causalidad, arriba no prueba prioridad; no exige múltiples vistas.",
+      "adaptation": "La matriz del ejemplo escénico abre una hipótesis funcional, sin atribuir capacidad existente."
+    },
+    {
+      "id": "CE-F21",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#identidad-pregunta-canal",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referente-y-transformacion",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#identidad-y-pregunta",
+      "contribution": "Mantiene cuatro decisiones: identidad/proyección, fenómeno/granularidad, pregunta/canal y semántica de datos.",
+      "preserved_limits": "Promedio puede borrar hueco; tabla completa no garantiza tendencia practicable; mismo aspecto puede cambiar versión o base.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F22",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#semantica-y-capacidad",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#modelo-expresado-y-capacidad",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#forma-y-consecuencia",
+      "contribution": "Examina el modelo implícito de acumulación, habilitación o competencia; texto e imagen pueden contribuir relaciones diferentes.",
+      "preserved_limits": "No exige metáfora ni que cada forma tenga utilidad; apariencia nueva no prueba relación conceptual nueva.",
+      "adaptation": "La metáfora puede inventar mecanismo como propuesta, además de expresar uno conocido."
+    },
+    {
+      "id": "CE-F23",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#construcciones-y-libertades",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#construccion-editable",
+      "contribution": "Hace disponible operación persistente, alcance y excepción para volver a una decisión y cambiarla con contexto.",
+      "preserved_limits": "No expone una construcción compleja para todo ajuste local; mantiene excepción deliberada.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F24",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#construcciones-y-libertades",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#construccion-editable",
+      "contribution": "Distingue línea visual, relación activa, pertenencia e herencia de valor, estructura o expresión.",
+      "preserved_limits": "Una señal no hace computable ni vigente una relación; cambiar geometría no renegocia compromisos.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F25",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#construcciones-y-libertades",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#construccion-editable",
+      "contribution": "Concibe fijaciones de material, parámetro o trayectoria como libertades cualitativamente distintas.",
+      "preserved_limits": "Más libertad no siempre mejor; mismos extremos no dan misma experiencia; admite control por teclado o número.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F26",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#construcciones-y-libertades",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#construccion-editable",
+      "contribution": "Parte de resultado deseado para descubrir causas editables alternativas y hacerlas perceptibles.",
+      "preserved_limits": "No hay inversa única; imagen final no permite recuperar exactamente su genealogía.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F27",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#construcciones-y-libertades",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#construccion-editable",
+      "contribution": "Distingue nueva operación de copia/preset y concibe entradas, dependencias y referencias capturadas.",
+      "preserved_limits": "Generalización puede perder virtud singular; adopción comunitaria es otra decisión.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F28",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#modelos-y-aperturas",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#construcciones-y-libertades",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#formas-de-apertura",
+      "contribution": "Conserva expresión residual y contexto alrededor de un hueco deliberado sin sustituirlo por cero.",
+      "preserved_limits": "Dato ausente, contradicción y hueco autoral no equivalen; cálculo parcial no autoriza efectos externos.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F29",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f29",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#modelos-y-aperturas",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#evidencia-y-argumento",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#evidencia-modelo-decision",
+      "contribution": "Separa evidencia, afirmación, interpretación, apoyo y decisión en una representación discutible.",
+      "preserved_limits": "Compartir no adhiere, ver no comprende, silencio no consiente; no formaliza toda conversación.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F30",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f30",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#modelos-y-aperturas",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#evidencia-y-argumento",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#evidencia-modelo-decision",
+      "contribution": "Recompone sólo consecuencias dependientes de nueva información, conservando las demás con su razón.",
+      "preserved_limits": "Corregir fecha no altera automáticamente permisos; cálculo actualizado no cambia acuerdos humanos.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F31",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f31",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#modelos-y-aperturas",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#evidencia-y-argumento",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#evidencia-modelo-decision",
+      "contribution": "Propone argumentos con premisas cuestionables y distingue variar parámetros de revisar modelo o criterio de éxito.",
+      "preserved_limits": "Interacción no implica contestabilidad; predicción no demuestra hecho ni autoridad.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F32",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f32",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#modelos-y-aperturas",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#evidencia-y-argumento",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#evidencia-modelo-decision",
+      "contribution": "Hace visible que iguales marginales pueden producir comparaciones conjuntas distintas; conserva el contraejemplo numérico.",
+      "preserved_limits": "Independencia inventada genera escenarios falsos; condicional no es intervención causal; no convierte escenas en probabilidades.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F33",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#modelos-y-aperturas",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#evidencia-y-argumento",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#evidencia-modelo-decision",
+      "contribution": "Sitúa decisión frente a familias de explicaciones y valores; examina qué observación realmente discrimina.",
+      "preserved_limits": "Robustez sólo en casos examinados; más modelos no son más evidencia; desacuerdo de valores no se reduce a predicción.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F34",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referencias-y-compromisos",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#trabajo-compartido",
+      "contribution": "Repara referencia común mediante demostración, contexto y versión cuando hay discrepancia real.",
+      "preserved_limits": "Comprensión no adopta; no exige confirmación repetida de toda operación.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F35",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#medio-de-pensamiento",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referencias-y-compromisos",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#trabajo-compartido",
+      "contribution": "Admite mediaciones parciales entre topologías de prácticas distintas y reconoce autoridad de categorías.",
+      "preserved_limits": "Formulario compartido puede desplazar una práctica; sincronizar no confiere autoridad organizadora.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F36",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referencias-y-compromisos",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#trabajo-compartido",
+      "contribution": "Representa propuesta conjunta y dependencia de contribuciones; recombinación puede cambiar el compromiso.",
+      "preserved_limits": "Aceptar parte o versión no acepta todas; compatibilidad calculada no obtiene voluntad.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F37",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f37",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referencias-y-compromisos",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#trabajo-compartido",
+      "contribution": "Separa previsión de futuro y acuerdo sobre consecuencia de una contingencia observable.",
+      "preserved_limits": "No impone expectativa común para acordar contingencias ni deduce compromiso de una simulación.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-F38",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referencias-y-compromisos",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#trabajo-compartido",
+      "contribution": "Distingue invención local, instrumento y adopción/sostenimiento por comunidad.",
+      "preserved_limits": "No presupone derechos de reuso ni mantenimiento; puede ser innecesario en trabajo individual.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-A08",
+      "source": "research/piece-08/consolidated/creative/expresion-significado.md#ce-a08",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#semantica-y-capacidad",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#modelo-expresado-y-capacidad",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#forma-y-consecuencia",
+      "contribution": "Permite valor y apertura de imagen junto con significado operativo preciso; señala cuándo una forma afirma estado.",
+      "preserved_limits": "No fuerza la imagen a representar datos; desaparición no prueba envío ni progreso.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-J01",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#concepcion-y-juicio",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#juicio-y-continuidad-creativa",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#juicio-y-virtudes",
+      "contribution": "Relaciona alcance, decisión e incertidumbre con la evidencia que realmente necesita la afirmación.",
+      "preserved_limits": "No completa brief universal ni exige investigación por toda intuición.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-J02",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#concepcion-y-juicio",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#juicio-y-continuidad-creativa",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#juicio-y-virtudes",
+      "contribution": "Explora diferencias sustanciales cuando existe disyuntiva, manteniendo convenciones, ausencia de intervención y medios no digitales.",
+      "preserved_limits": "No cuota ni novedad obligatoria; variación conjunta no permite atribuir causa única.",
+      "adaptation": "Invariantes son decisiones adoptadas, no todas las hipótesis de las piezas precedentes."
+    },
+    {
+      "id": "CE-J03",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j03",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#concepcion-y-juicio",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#juicio-y-continuidad-creativa",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#juicio-y-virtudes",
+      "contribution": "Compara por relación, pérdidas y material apropiado a la pregunta, no por fidelidad aislada.",
+      "preserved_limits": "Boceto no demuestra comprensión, escala/duración pueden ser decisivas; preferencia no causalidad.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-J04",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#concepcion-y-juicio",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#juicio-y-continuidad-creativa",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#juicio-y-virtudes",
+      "contribution": "Mantiene correspondencia entre afirmación y evidencia; aprobación no acredita efectos y estudio no hereda eficacia.",
+      "preserved_limits": "Sin prueba no comprensión, accesibilidad, usabilidad ni viabilidad verificadas; resultado P06 no prueba colección nueva.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "CE-J05",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#concepcion-y-juicio",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#juicio-y-continuidad-creativa",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#juicio-y-virtudes",
+      "contribution": "Critica causa y alcance preservando virtudes, admitiendo reparación local o replanteamiento conceptual.",
+      "preserved_limits": "No confunde preferencia con defecto ni laguna con cierre; no prescribe mezcla ni rediseño completo.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "EN01",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#identidad-pregunta-canal",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referente-y-transformacion",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#identidad-y-pregunta",
+      "contribution": "Conserva fuente/referente y admite que retorno e historia cambien significado del encuentro.",
+      "preserved_limits": "No obliga a repetir vista, enriquecer cada retorno ni inventar memoria observada.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "EN02",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referencias-y-compromisos",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#trabajo-compartido",
+      "contribution": "Convierte una propuesta conjunta en material editable con versiones y dependencias representables.",
+      "preserved_limits": "Compatibilidad no compromiso; editar la propuesta no modifica acuerdos vigentes.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "EN03",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#modelos-y-aperturas",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#construcciones-y-libertades",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#formas-de-apertura",
+      "contribution": "Distingue hueco, dato desconocido, incompatibilidad, variación, interpretación y compromiso como fuentes de trabajos diferentes.",
+      "preserved_limits": "No impone taxonomía a todo encargo ni estado único abierto/completo.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "EN05",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#relaciones-operables",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#construcciones-y-libertades",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#construccion-editable",
+      "contribution": "Conecta obra, nueva operación e instrumento compartido con decisiones propias y posible pérdida de singularidad.",
+      "preserved_limits": "No generaliza por obligación ni impone mantenimiento o reuso comunitario.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "EN06",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#modelos-y-aperturas",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#evidencia-y-argumento",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#evidencia-modelo-decision",
+      "contribution": "Permite cuestionar resultado, explicación, valor y autoridad mediante una representación discutible.",
+      "preserved_limits": "Slider no cambia modelo ni valores; cálculo robusto no confiere autoridad.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "EN07",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#concepcion-y-juicio",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#juicio-y-continuidad-creativa",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#juicio-y-virtudes",
+      "contribution": "Recupera una virtud separable de una alternativa descartada examinando sus dependencias y la pérdida aceptada.",
+      "preserved_limits": "No mezcla obligatoria; textura/escala u otras virtudes pueden ser inseparables.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    },
+    {
+      "id": "EN08",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia",
+      "skill_section": "collection/skills/valiris-conceptos-interfaz/SKILL.md#identidad-pregunta-canal",
+      "constitution_section": "collection/skills/valiris-conceptos-interfaz/references/constitution.md#referente-y-transformacion",
+      "question_section": "collection/skills/valiris-conceptos-interfaz/references/questions.md#identidad-y-pregunta",
+      "contribution": "Separa continuidad de acción, pensamiento y expresión al concebir otro medio.",
+      "preserved_limits": "Preservar valores o controles no acredita razonamiento ni misma experiencia sensible.",
+      "adaptation": "Reconstrucción intelectual y ejemplos propios; no modifica la unidad canónica ni la convierte en regla universal."
+    }
+  ],
+  "contracts": [
+    {
+      "id": "R2-P06-ENTRY",
+      "implementation": "collection/skills/valiris-conceptos-interfaz/SKILL.md#ambito",
+      "transformation": "Conserva objeto representacional y abre inicio sin P01–P05 cerradas; la interfaz puede originar producto."
+    },
+    {
+      "id": "R2-P06-AUTHORITY",
+      "implementation": "collection/skills/valiris-conceptos-interfaz/SKILL.md#ambito",
+      "transformation": "Conserva alcance real de decisiones, composición y restricciones; permite desarrollar alternativa sin adoptarla ni pedir permiso para pensar."
+    },
+    {
+      "id": "R2-P06-CORE",
+      "implementation": "collection/skills/valiris-conceptos-interfaz/SKILL.md#medio-de-pensamiento",
+      "transformation": "Conserva realidad perceptible, relaciones, orientación y acción; su representación puede descubrir capacidad en vez de recibir modelo cerrado."
+    },
+    {
+      "id": "R2-P06-TRUTH",
+      "implementation": "collection/skills/valiris-conceptos-interfaz/SKILL.md#semantica-y-capacidad",
+      "transformation": "Conserva honestidad semántica distinguiendo capacidad propuesta, disponible y comprobada; forma no acredita causalidad ni autoridad."
+    },
+    {
+      "id": "R2-P06-ALTERNATIVES",
+      "implementation": "collection/skills/valiris-conceptos-interfaz/SKILL.md#concepcion-y-juicio",
+      "transformation": "Conserva invariantes adoptados, razones y pérdidas; permite transformar conjuntamente hipótesis abiertas sin cuota ni equivalencia falsa por mismos datos."
+    },
+    {
+      "id": "R2-P06-PRECISION",
+      "implementation": "collection/skills/valiris-conceptos-interfaz/SKILL.md#concepcion-y-juicio",
+      "transformation": "Conserva libertad de material y precisión proporcional; una muestra puede activar juicio artístico o interactivo sin imponer prototipo o componentes."
+    },
+    {
+      "id": "R2-P06-SCOPE",
+      "implementation": "collection/skills/valiris-conceptos-interfaz/SKILL.md#colaboracion-y-continuidad",
+      "transformation": "Retira reserva temporal del arte; mantiene su juicio diferenciado y frontera con producción, sin deducir suficiencia artística de claridad."
+    },
+    {
+      "id": "R2-P06-HANDOFF",
+      "implementation": "collection/skills/valiris-conceptos-interfaz/SKILL.md#colaboracion-y-continuidad",
+      "transformation": "Retira traspaso obligatorio a P07; arte puede originar o co-concebir y un trabajo parcial puede concluir. Adopción no valida usabilidad ni viabilidad."
+    }
+  ],
+  "scope_note": "La cobertura corresponde a mecanismos desarrollados en esta especialización. Las rutas adicionales de consulta no se cuentan como incorporación constitutiva ni como evaluación de eficacia."
+}

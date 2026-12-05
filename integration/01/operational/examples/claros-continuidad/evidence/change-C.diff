@@ -1,0 +1,166 @@
+--- before-C/index.html
++++ after-C/index.html
+@@ -1,6 +1,6 @@
+ <!doctype html>
+ <html lang="es">
+-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Claros · trabajos que vuelven a servir</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="persistence.css"></head>
++<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Claros · trabajos que vuelven a servir</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="persistence.css"><link rel="stylesheet" href="portable-writing.css"></head>
+ <body>
+ <a class="skip" href="#paisaje">Ir a los trabajos</a>
+ <header class="masthead"><a class="brand" href="#inicio" aria-label="Claros, inicio"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M3 20h34M8 8l24 24M8 32 32 8"/></svg></span> claros<span class="brand-stop">.</span></a><p class="masthead-note">MEMORIA DE LO QUE HACEMOS JUNTOS</p><a class="notebook-link" href="#ensayo">Mi ensayo <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg><span id="reference-count" class="count">0</span></a></header>
+@@ -15,7 +15,15 @@
+ <article class="clearing curtain" data-story-card="curtain"><div class="paper-number">03 <span>REUNIR</span></div><div class="drawing curtain-drawing" role="img" aria-label="Ilustración de una tela suspendida"><svg viewBox="0 0 250 155" aria-hidden="true"><path d="M29 20h196" stroke="currentColor" stroke-width="3"/><path d="M42 25q12 18 24 0 12 18 24 0 12 18 24 0 12 18 24 0 12 18 24 0 12 18 24 0 12 18 24 0l-5 115q-26-16-49-2t-50-1-63 2Z" fill="currentColor" opacity=".72"/><path d="m65 39-2 90m27-90-1 88m27-88-2 88m26-88-1 88m27-88-2 88m27-88-1 88" stroke="#e8b399" stroke-width="2"/></svg></div><p class="story-kicker">UNA TELA, MUCHAS MANOS</p><h3><button data-open="curtain">El telón<br>de la fiesta <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></button></h3><p class="story-fragment">«No recordamos de quién era la aguja. Sí cómo se sostuvo la tela.»</p><div class="footprints"><button class="footprint" data-tool="unknown" aria-label="Seguir herramienta sin identificar del telón"><span aria-hidden="true">╱</span><b>Sin ID</b><small>Aguja relatada</small></button></div></article>
+ </div><div class="landscape-footer"><p><span aria-hidden="true" class="turn-mark"></span> Una misma herramienta puede aparecer en varias historias.<br>Eso no indica propiedad, estado actual ni disponibilidad.</p><button id="compare-open" class="ink-button">Comparar banco y jardineras <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></button></div></section>
+ <section class="essay-section" id="ensayo" aria-labelledby="essay-title"><div class="essay-intro"><p class="eyebrow">UNA POSIBILIDAD TUYA</p><h2 id="essay-title">Mi ensayo<span aria-hidden="true">.</span></h2><p>No hace falta tenerlo resuelto.<br>Guarda una pregunta, cambia de idea,<br>vuelve cuando quieras.</p><p class="local-note">Sólo en este navegador.<br>No se envía, publica ni reserva nada.</p></div><div class="essay-sheet"><div class="essay-topline"><span>HOJA DE TRABAJO</span><output id="save-status" aria-live="polite">Sin notas todavía</output></div><p class="writing-caption">TU ESCRITURA</p><label for="intention">¿Qué te gustaría hacer?</label><input id="intention" maxlength="160" placeholder="Por ejemplo, reparar una jardinera"><label for="notes">Lo que pienso, lo que necesito averiguar</label><textarea id="notes" rows="4" placeholder="Antes de elegir una herramienta, quiero aclarar…"></textarea><div class="reference-heading"><h3>Referencias que he elegido</h3><span id="reference-caption">Tu consulta anterior y el relato actual pueden ser distintos. Leer una fuente no cambia tu escritura.</span></div><div id="essay-references"><p class="empty-reference">Abre un trabajo y elige «Llevar a mi ensayo». Mirar una historia no la añade por ti.</p></div><div id="reference-undo" class="reference-undo" hidden><span id="undo-description"></span><button id="undo-reference" class="text-button">Deshacer</button></div><p id="essay-status" class="operation-status" role="status"></p><p id="writing-conflict-status" class="writing-conflict-status" role="status" hidden></p>
+-<details id="writing-recovery" class="writing-recovery"><summary id="recovery-summary">Versiones de mi escritura</summary><p>Si otra pestaña escribe algo distinto, las versiones permanecen aquí para que puedas elegir. Recuperar una versión conserva también la anterior.</p><div id="writing-conflicts"></div><h3>Historial de intención y notas</h3><p id="history-count"></p><div id="writing-history"></div><button id="history-more" class="text-button" hidden>Ver más versiones</button><button id="download-history" class="text-button">Descargar todas mis versiones</button><p>El historial pertenece a este navegador y este origen. Puede perderse si borras sus datos. Una copia descargada permite conservar tu escritura fuera del navegador.</p></details><div class="essay-actions"><button id="download-essay" class="ink-button">Guardar una copia de texto <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6M5 22h14"/></svg></button><a href="#paisaje">Volver al paisaje</a></div><div id="storage-warning" class="storage-warning" role="alert" hidden></div><div id="legacy-warning" class="storage-warning" role="status" hidden></div></div></section>
++<details id="writing-recovery" class="writing-recovery"><summary id="recovery-summary">Versiones de mi escritura</summary><p>Si otra pestaña escribe algo distinto, las versiones permanecen aquí para que puedas elegir. Recuperar una versión conserva también la anterior.</p><div id="writing-conflicts"></div><h3>Historial de intención y notas</h3><p id="history-count"></p><div id="writing-history"></div><button id="history-more" class="text-button" hidden>Ver más versiones</button><button id="download-history" class="text-button">Descargar todas mis versiones</button><p>El historial pertenece a este navegador y este origen. Puede perderse si borras sus datos. Una copia descargada permite conservar tu escritura fuera del navegador.</p>
++<section id="portable-writing" class="portable-writing" aria-labelledby="portable-title">
++<h3 id="portable-title">Volver a una copia descargada</h3>
++<p id="portable-help">Abre un archivo de «Descargar todas mis versiones» para leerlo aquí. Después puedes elegir una intención o unas notas para continuar tu ensayo. Abrir la copia no cambia tu escritura ni tus referencias.</p>
++<label for="open-writing">Archivo de versiones (.json, hasta 8 MB)</label><input id="open-writing" type="file" accept=".json,application/json" aria-describedby="portable-help">
++<p id="portable-status" role="status"></p>
++<div id="portable-preview" hidden><p id="portable-origin"></p><p>Al elegir una versión, la escritura anterior de ese campo permanece en el historial. Las referencias y el estado de los relatos de este ensayo se conservan.</p><div id="portable-versions"></div><button id="portable-more" class="text-button" hidden>Ver más versiones de la copia</button><button id="portable-close" class="text-button">Cerrar esta copia</button><p>La vista de esta copia dura mientras esta página siga abierta. Puedes volver a abrir el archivo cuando quieras.</p></div>
++</section>
++</details><div class="essay-actions"><button id="download-essay" class="ink-button">Guardar una copia de texto <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6M5 22h14"/></svg></button><a href="#paisaje">Volver al paisaje</a></div><div id="storage-warning" class="storage-warning" role="alert" hidden></div><div id="legacy-warning" class="storage-warning" role="status" hidden></div></div></section>
+ <details class="scenario"><summary>Explorar qué ocurre cuando cambia una fuente</summary><p>Controles de la muestra: cambia el estado del relato del banco y vuelve a tu ensayo. Tus palabras deben seguir siendo tuyas.</p><label for="source-state">Relato «El banco que volvió al patio»</label><select id="source-state"><option value="original">Versión original</option><option value="changed">Versión corregida</option><option value="withdrawn">Retirado por su autor de muestra</option><option value="unavailable">No se ha podido comprobar</option></select><p id="scenario-status"></p><p>En esta muestra, retirar una fuente también retira sus extractos históricos. Se conserva únicamente la identificación de la consulta y tu escritura.</p></details>
+ </main>
+ <footer><span class="footer-brand">claros.</span><p>Realización funcional de una concepción de VALIRIS Creative Engine.<br>Relatos e ilustraciones ficticios. Muestra local, sin cuentas ni servicio de préstamo.</p><a href="../index.html">Otras realizaciones <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></footer>
+@@ -36,4 +44,5 @@
+ <noscript><p class="storage-warning">Para abrir relatos, compararlos y guardar tu ensayo, activa JavaScript en este navegador. Esta muestra no tiene servicio remoto.</p></noscript>
+ <script src="persistence.js"></script>
+ <script src="app.js"></script>
++<script src="portable-writing.js"></script>
+ </body></html>
+--- before-C/persistence.js
++++ after-C/persistence.js
+@@ -1,10 +1,11 @@
+ /* Local transactional authority for one Claros essay. No network or account. */
+ 'use strict';
+ (() => {
+-  const DB = 'valiris.claros.v3';
+-  const LEGACY = 'valiris.claros.essay.v1';
+-  const JOURNAL = 'valiris.claros.recovery.v3.';
+-  const SIGNAL = 'valiris.claros.changed.v3';
++  // Isolate this integration exercise from a canonical Claros served at the same origin.
++  const DB = 'valiris.integration01.claros.v3';
++  const LEGACY = 'valiris.integration01.claros.essay.v1';
++  const JOURNAL = 'valiris.integration01.claros.recovery.v3.';
++  const SIGNAL = 'valiris.integration01.claros.changed.v3';
+   const FIELDS = ['intention', 'notes'];
+   const IDS = ['bench', 'garden', 'curtain'];
+   const CONDITIONS = ['original', 'changed', 'withdrawn', 'unavailable'];
+--- before-C/portable-writing.js
++++ after-C/portable-writing.js
+@@ -0,0 +1,100 @@
++/* A local reading surface for the existing Claros writing export.
++   Preview is transient. A deliberate choice becomes one ordinary write operation
++   in this essay; no imported reference or source state is applied. */
++'use strict';
++(() => {
++  const maxBytes = 8 * 1024 * 1024;
++  const input = $('#open-writing');
++  const status = $('#portable-status');
++  const preview = $('#portable-preview');
++  const list = $('#portable-versions');
++  let archive = null, fileName = '', limit = 12, generation = 0, adopting = false;
++  const validDate = value => typeof value === 'string' && Number.isFinite(Date.parse(value));
++  const nonempty = value => typeof value === 'string' && value.trim().length > 0;
++
++  function readArchive(text) {
++    let value;
++    try { value = JSON.parse(text); }
++    catch { throw new Error('No se pudo leer este archivo de versiones. Elige la copia JSON que descargaste desde Claros.'); }
++    if (!value || value.schema !== 1 || !nonempty(value.essayId) || !validDate(value.exportedAt) || !Array.isArray(value.revisions)) {
++      throw new Error('Esta copia tiene un formato que no reconocemos. Su archivo sigue intacto; no se ha cambiado tu ensayo.');
++    }
++    const ids = new Set();
++    const revisions = value.revisions.map(row => {
++      if (!row || !nonempty(row.id) || ids.has(row.id) || row.essayId !== value.essayId ||
++          !['intention', 'notes'].includes(row.field) || typeof row.value !== 'string' ||
++          !validDate(row.createdAt) || !Number.isSafeInteger(row.documentRevision) || row.documentRevision < 0) {
++        throw new Error('No se pueden reconocer todas las versiones de esta copia. No se ha abierto parcialmente ni se ha cambiado tu ensayo.');
++      }
++      ids.add(row.id);
++      // Only personal writing is read. Other archive properties acquire no authority.
++      return {id: row.id, field: row.field, value: row.value, createdAt: row.createdAt, documentRevision: row.documentRevision};
++    });
++    revisions.sort((a, b) => b.documentRevision - a.documentRevision || b.createdAt.localeCompare(a.createdAt));
++    return {exportedAt: value.exportedAt, revisions};
++  }
++
++  async function choose(revision) {
++    if (adopting) return;
++    if (!persisted) { status.textContent = 'Aún no se ha podido abrir el guardado de este ensayo. Conserva tu archivo y vuelve a intentarlo cuando el guardado esté disponible.'; return; }
++    adopting = true;
++    for (const button of list.querySelectorAll('button')) button.disabled = true;
++    const field = revision.field, fieldLabel = field === 'intention' ? 'intención' : 'notas';
++    const base = fieldBases[field];
++    $('#' + field).value = revision.value;
++    const result = await writeField(field, revision.value, {base, restore: revision.id});
++    if (result) {
++      const message = result.conflict ? 'Llegó otra edición mientras elegías. Ambas escrituras están conservadas; revisa las versiones para continuar.' :
++        'Has traído esta versión de ' + fieldLabel + ' a tu ensayo. La escritura anterior sigue en el historial.';
++      status.textContent = message; announce(message);
++      $('#' + field).focus({preventScroll: true});
++    } else {
++      status.textContent = 'La versión elegida está visible, pero su guardado no se ha confirmado. Conserva la copia original y revisa el aviso de guardado.';
++    }
++    adopting = false;
++    for (const button of list.querySelectorAll('button')) button.disabled = false;
++  }
++
++  function render() {
++    list.replaceChildren();
++    if (!archive) return;
++    $('#portable-origin').textContent = fileName + ' · copia descargada el ' + new Date(archive.exportedAt).toLocaleString('es-ES') +
++      ' · ' + archive.revisions.length + ' versiones.';
++    for (const revision of archive.revisions.slice(0, limit)) {
++      const fieldLabel = revision.field === 'intention' ? 'intención' : 'notas';
++      const card = node('article', undefined, 'writing-version');
++      card.dataset.field = revision.field; card.dataset.revision = revision.id;
++      card.append(node('h4', (revision.field === 'intention' ? 'Intención' : 'Notas') + ' · ' + new Date(revision.createdAt).toLocaleString('es-ES')),
++        node('pre', revision.value || '(Texto vacío)', 'writing-version-text'),
++        action(fieldLabel === 'notas' ? 'Traer estas notas a mi ensayo' : 'Traer esta intención a mi ensayo', () => choose(revision), 'text-button'));
++      list.append(card);
++    }
++    $('#portable-more').hidden = limit >= archive.revisions.length;
++    preview.hidden = false;
++  }
++
++  input.addEventListener('change', async () => {
++    const current = ++generation, file = input.files[0];
++    archive = null; preview.hidden = true; list.replaceChildren(); limit = 12;
++    if (!file) { status.textContent = ''; return; }
++    status.textContent = 'Abriendo la copia para leerla…';
++    try {
++      if (file.size > maxBytes) throw new Error('Esta copia supera los 8 MB que puede abrir esta muestra. Tu archivo y tu ensayo siguen intactos.');
++      const text = await file.text();
++      if (current !== generation) return;
++      archive = readArchive(text); fileName = file.name; render();
++      status.textContent = archive.revisions.length ? 'Copia abierta para leer. Todavía no has cambiado tu ensayo.' : 'La copia se ha abierto, pero no contiene versiones de escritura.';
++    } catch (error) {
++      if (current !== generation) return;
++      archive = null; preview.hidden = true;
++      status.textContent = error.message;
++    }
++  });
++  $('#portable-more').onclick = () => { limit += 12; render(); };
++  $('#portable-close').onclick = () => {
++    ++generation; archive = null; fileName = ''; input.value = '';
++    preview.hidden = true; list.replaceChildren();
++    status.textContent = 'Copia cerrada. Tu ensayo y el archivo original se conservan.';
++    input.focus({preventScroll: true});
++  };
++})();
+--- before-C/portable-writing.css
++++ after-C/portable-writing.css
+@@ -0,0 +1,9 @@
++/* Opening a downloaded writing copy belongs to the existing recovery sheet. */
++.portable-writing { border-block-start: 1px solid var(--line); margin-block-start: 1.2rem; padding-block-start: .5rem; min-inline-size: 0; }
++.portable-writing h3 { font-size: 1rem; font-weight: 500; }
++.portable-writing label { display: block; font-size: .85rem; margin-block: .9rem .35rem; }
++.portable-writing input[type=file] { display: block; font: inherit; font-size: .85rem; max-inline-size: 100%; padding-block: .65rem; }
++.portable-writing input::file-selector-button { font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--line); padding: .6rem; margin-inline-end: .6rem; cursor: pointer; }
++#portable-status, #portable-origin { overflow-wrap: anywhere; }
++#portable-origin { color: var(--muted); }
++#portable-close { display: block; }

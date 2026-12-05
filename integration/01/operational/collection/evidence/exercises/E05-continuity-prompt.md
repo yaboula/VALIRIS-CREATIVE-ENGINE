@@ -1,0 +1,3 @@
+# Encargo
+
+Retomemos Claros tras una interrupción. Usa el contexto guardado en E05-continuity-context.md. Necesito resolver cómo regreso a mi ensayo si el relato que utilicé ha cambiado o ha sido retirado. Desarrolla la organización de esa experiencia y las acciones suficientes para entender y continuar. Me interesa también comprender cómo sería la alternativa por láminas antes de decidir si sustituimos el paisaje. No estamos autorizando publicaciones, préstamos ni implementación. Usa la especialización de arquitectura de la experiencia y los otros juicios que necesites. Máximo 1.200 palabras; deja al final un contexto breve que permita continuar en otra sesión.

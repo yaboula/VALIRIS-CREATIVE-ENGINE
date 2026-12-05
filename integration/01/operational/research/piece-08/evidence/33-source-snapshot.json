@@ -1,0 +1,1208 @@
+{
+  "date": "2026-12-02",
+  "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+  "branch": "main",
+  "base_commit": "2508e34f1c57832353228f1057a9908710d1698e",
+  "base_tree": "c1a30d4f2213c9079078859673167024e7ac96dd",
+  "recursive_tree_truncated": false,
+  "verification": "Los 171 blobs fueron recuperados y comprobados mediante SHA Git. Identidad de archivos, no prueba de lectura ni preservación semántica.",
+  "files": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0d08eee557333e6592b8b118183d792d5978544",
+      "size": 22796
+    },
+    {
+      "path": "creative-engine/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d63bb02f1252674c5ffd1f9695f18eca19897189",
+      "size": 6242
+    },
+    {
+      "path": "research/20-decision-06-efficient-creative-engine.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa11ecdaeb0277c7ebcc474bac8a125e2ad419ad",
+      "size": 4684
+    },
+    {
+      "path": "research/21-creative-behavior-proposal.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e11decbeba2d89d4cdb788b123a9c7bcfba8e4c2",
+      "size": 8151
+    },
+    {
+      "path": "research/22-cb-01-three-condition-comparison.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23157b2a66774ba0a1518f1eef58e6d6cba38e97",
+      "size": 8225
+    },
+    {
+      "path": "research/23-cb-01-three-condition-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fe72d40dce69a9c64e7e7d0b5546cf6df37bb78",
+      "size": 18471
+    },
+    {
+      "path": "research/24-model-x-native-observation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e91301c8be3c3b719733dbeaccdc1d40b54fed94",
+      "size": 7422
+    },
+    {
+      "path": "research/25-model-x2-observation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "861836cee78c504e9388abc22ee79a8b3100f665",
+      "size": 9264
+    },
+    {
+      "path": "research/26-p01-cb-combined-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "469c9e0c292456d9fcb4627332b44b399a10aafb",
+      "size": 9862
+    },
+    {
+      "path": "research/27-y1-y2-comparison.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6901140abbfa8c7a9f552b342acb200494fa5568",
+      "size": 5774
+    },
+    {
+      "path": "research/28-creative-engine-collection-decision.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3457963ff9fbb8b600b37bcb2d5839215c7ec6e",
+      "size": 3080
+    },
+    {
+      "path": "research/29-creative-engine-master-transfer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fad1c8431179ca5938041225ec7623aa3b9f8914",
+      "size": 87369
+    },
+    {
+      "path": "research/piece-01/01-conceptual-foundations.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1eded6bcfec9bc0407da1ec2fb60ef0ef2424b0f",
+      "size": 5628
+    },
+    {
+      "path": "research/piece-01/02-h1-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2321fc9f8c30a398ac3e7a2c79c81fc31095ce27",
+      "size": 6982
+    },
+    {
+      "path": "research/piece-01/03-vce-01-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b500a1229f68b030966ae5b78558921f32270f83",
+      "size": 6732
+    },
+    {
+      "path": "research/piece-01/04-vce-02-protocol.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f4852038577b9b900a3fbd6e8c341253478fa77",
+      "size": 7152
+    },
+    {
+      "path": "research/piece-01/05-vce-02-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a416a4f27377564e86634585ed4fdec193990453",
+      "size": 10816
+    },
+    {
+      "path": "research/piece-01/06-design-candidate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "adc827c74ab868113c7c9fe425e3b81be8911d71",
+      "size": 5680
+    },
+    {
+      "path": "research/piece-01/07-p01-prototype.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2182cf6fe4543155bbf9a7b7f9b17c00217a379b",
+      "size": 3946
+    },
+    {
+      "path": "research/piece-01/08-p01-01-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37f94578a63361d0e4efbfc8bbedfb3baa2f402b",
+      "size": 5051
+    },
+    {
+      "path": "research/piece-01/09-p01-v02-focused-candidate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f61ceb63c1e357aaebd86af061de1117efb96f05",
+      "size": 10810
+    },
+    {
+      "path": "research/piece-01/10-p01-02-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e970d99b77b51bc6b4f733af885bef34d3eb720e",
+      "size": 10390
+    },
+    {
+      "path": "research/piece-01/11-p01-operational-closure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43e4c530d579fd3f9c1d0abbcc9a16eeecbba365",
+      "size": 5249
+    },
+    {
+      "path": "research/piece-02/01-scope-and-contract.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "290a7fc22f051e2a421c1975805d42d571fc111c",
+      "size": 3246
+    },
+    {
+      "path": "research/piece-02/02-research-deliberation-and-design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65f539ccaaebe5494b8e368dad9f2463e0cdd62f",
+      "size": 11294
+    },
+    {
+      "path": "research/piece-02/03-p02-01-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c76ed085e750f5d4c2b36b2053cf44f35c974610",
+      "size": 5524
+    },
+    {
+      "path": "research/piece-02/04-p02-01-execution-prompts.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cae08230b7b3a7a24291baeca19cafb6172d02f2",
+      "size": 9013
+    },
+    {
+      "path": "research/piece-02/05-p02-01-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8ad15f98436b84d5d942819e756ebc6c194da5e",
+      "size": 6941
+    },
+    {
+      "path": "research/piece-02/06-p02-operational-closure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f972d6a3ea5cde35759fafb6408560a5ef10786",
+      "size": 5181
+    },
+    {
+      "path": "research/piece-03/01-scope-and-contract.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0e16074553dd4173844c3f184990c49025b40cf",
+      "size": 2737
+    },
+    {
+      "path": "research/piece-03/02-research-deliberation-and-design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "907bbd09a5464d153233bebb89ae82decf22d6cc",
+      "size": 12618
+    },
+    {
+      "path": "research/piece-03/03-p03-01-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afcbb159464dfc9f1dc13d513196b3a6df505998",
+      "size": 6433
+    },
+    {
+      "path": "research/piece-03/04-p03-01-execution-prompts.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f80fd9a134353eebbb47660819a562d22fc2fad2",
+      "size": 9836
+    },
+    {
+      "path": "research/piece-03/05-p03-01-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a17368221d830853df77c256caa65d061e97b123",
+      "size": 6162
+    },
+    {
+      "path": "research/piece-03/06-p03-operational-closure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f4c426992c3d232fd94a002cefc37b52ca7a578",
+      "size": 5181
+    },
+    {
+      "path": "research/piece-04/01-scope-and-contract.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12bde47f2c7efd7e70d4459e456f513cb07720f8",
+      "size": 2876
+    },
+    {
+      "path": "research/piece-04/02-research-deliberation-and-design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71bf6e5144f42129f2ae7250b0f790ad3cbb5dd3",
+      "size": 11813
+    },
+    {
+      "path": "research/piece-04/03-p04-01-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80564fe578ebd73b4524d718cae03437c434befe",
+      "size": 6480
+    },
+    {
+      "path": "research/piece-04/04-p04-01-execution-prompts.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7033bc4133a63270e009045b1ba1075b86565802",
+      "size": 10479
+    },
+    {
+      "path": "research/piece-04/05-p04-01-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81d784cf1a0277917587cdd5e6accb860b726a29",
+      "size": 7036
+    },
+    {
+      "path": "research/piece-04/06-p04-operational-closure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ab4e44abae415ac7e209e0c3e3e51af5e0f6e1d",
+      "size": 5361
+    },
+    {
+      "path": "research/piece-05/01-scope-and-contract.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9110757a199fca4b0cecb9b4bf75c3c58ee8203",
+      "size": 3992
+    },
+    {
+      "path": "research/piece-05/02-research-deliberation-and-design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66a308ffa086a12259cd84eaf3078ba91e3b193e",
+      "size": 10434
+    },
+    {
+      "path": "research/piece-05/03-p05-01-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe761883641bad633cf4f18b2013477d6442a19b",
+      "size": 7576
+    },
+    {
+      "path": "research/piece-05/04-p05-01-execution-prompts.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45b7704d0adb790e85b51ddb9eec5811de6c8e6d",
+      "size": 13177
+    },
+    {
+      "path": "research/piece-05/05-p05-01-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f82dbbff43f6eaaa0a723ad8c6554b068c35b82e",
+      "size": 7454
+    },
+    {
+      "path": "research/piece-05/06-p05-operational-closure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36c5565648e7b15286d3a4a333cd753dae711866",
+      "size": 5491
+    },
+    {
+      "path": "research/piece-06/01-scope-and-contract.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fa2bd913401971bba3daded0e65ccc963085f36",
+      "size": 3296
+    },
+    {
+      "path": "research/piece-06/02-research-deliberation-and-design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87780fd7f00cdf8e83b8312f198989d4e4c887a4",
+      "size": 10111
+    },
+    {
+      "path": "research/piece-06/03-p06-01-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7345f2c5e926b928182db264d5668eccc83e9c90",
+      "size": 9809
+    },
+    {
+      "path": "research/piece-06/04-p06-01-execution-prompts.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d24305f7fbcfb32c226b33fec73e01f265d5bd79",
+      "size": 16774
+    },
+    {
+      "path": "research/piece-06/05-p06-01-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb20e23cb87a77f89f25a6bfe59b37498a646b1c",
+      "size": 8964
+    },
+    {
+      "path": "research/piece-06/06-p06-operational-closure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3fc93e235664d1f69a793f49d690a3c248f1bd8",
+      "size": 5972
+    },
+    {
+      "path": "research/piece-07/01-scope-and-contract.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bd6a55b2580c05c3b6f6984f6c5be35e9692300",
+      "size": 6872
+    },
+    {
+      "path": "research/piece-07/02-research-deliberation-and-design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c467a5d9efc13e4cf60e640f5e74cf2b1da9db8",
+      "size": 15379
+    },
+    {
+      "path": "research/piece-07/03-p07-01-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30a3781d865fa9b4a5f9d0773898f3f8a22963b9",
+      "size": 11255
+    },
+    {
+      "path": "research/piece-07/04-p07-01-execution-prompts.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "865b1bd521edc96b41afc45ca1b9419e5e76e695",
+      "size": 18239
+    },
+    {
+      "path": "research/piece-07/05-p07-01-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5324535e842e410dd9d59d865df82388c03c2a26",
+      "size": 8400
+    },
+    {
+      "path": "research/piece-07/06-p07-operational-closure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f69cd413e40baa85cead80a213c7855697d8a67",
+      "size": 6330
+    },
+    {
+      "path": "research/piece-08/01-research-program.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4872b18baf498d13ddf13d0eb10a3be2733112b1",
+      "size": 9831
+    },
+    {
+      "path": "research/piece-08/02-discovery-seeds.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "728e5821e614f09b90ed51b2bfa4f1f049266857",
+      "size": 7170
+    },
+    {
+      "path": "research/piece-08/03-study-preparation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f138cad2d18f665d5a41ec026ec55098750f8e62",
+      "size": 11187
+    },
+    {
+      "path": "research/piece-08/04-candidate-register.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4390ceb199f04c68205461d117ad1fe390436f5c",
+      "size": 12346
+    },
+    {
+      "path": "research/piece-08/05-tree-verification-a.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4785712e153753fa179213f7852d982d69075c2",
+      "size": 15472
+    },
+    {
+      "path": "research/piece-08/06-tree-verification-b.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "548e1e7d6ce9d03918fe86ad79fedfc8e7cdd631",
+      "size": 40483
+    },
+    {
+      "path": "research/piece-08/07-tree-verification-c.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e812631cedd8a551227ff7f1a5ea27dbdd2b32e2",
+      "size": 119947
+    },
+    {
+      "path": "research/piece-08/08-path-register.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ac24e9f0392bb4e4985a4f80596fab2b679d49c",
+      "size": 134346
+    },
+    {
+      "path": "research/piece-08/09-study-checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e397840e492d6f5422e7045f3dede1e8817afb0",
+      "size": 5765
+    },
+    {
+      "path": "research/piece-08/10-study-checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "973f998a29aee6f0b3a9725b07730699ac6a2dd2",
+      "size": 5649
+    },
+    {
+      "path": "research/piece-08/11-transversal-knowledge-recap.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0a5b3ad153e99d732233631f5fb3d4e5b098a8e",
+      "size": 17119
+    },
+    {
+      "path": "research/piece-08/12-transfer-knowledge-annex.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e7c2a4f54dfb0479c2f7d5bebc0edb34d9a3a9c",
+      "size": 51343
+    },
+    {
+      "path": "research/piece-08/13-research-coverage-and-questions.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60820d23cc0854674cd1e05006e6e28800bfe345",
+      "size": 38383
+    },
+    {
+      "path": "research/piece-08/14-candidate-reconciliation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96b11faad59050a323782bed7ca5ccf7a0160e9f",
+      "size": 13284
+    },
+    {
+      "path": "research/piece-08/15-search-coverage.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af2f0ee155c0e351603bb312a8f99c0a45075262",
+      "size": 11465
+    },
+    {
+      "path": "research/piece-08/16-incremental-knowledge-synthesis.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19f43413367f9c0a9b6a9b8906b6508b106b4591",
+      "size": 19106
+    },
+    {
+      "path": "research/piece-08/17-study-checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47481c8d7f4f116a15e91f7866cd5a119a0d719a",
+      "size": 13890
+    },
+    {
+      "path": "research/piece-08/18-realization-knowledge-dossier.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e51378eacff6440a9788659838ada3e9b69d6a3d",
+      "size": 12041
+    },
+    {
+      "path": "research/piece-08/19-generative-research-mandate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4b0e9f91cda683bfd15c38d2ac65297ae00399a",
+      "size": 15425
+    },
+    {
+      "path": "research/piece-08/20-generative-discovery-register.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a8412c942cbbcdb2e2d482f976b47e97a9108f8",
+      "size": 18785
+    },
+    {
+      "path": "research/piece-08/21-generative-knowledge-synthesis.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efc17694169a688efc3bf3532a3122ac6f404682",
+      "size": 26191
+    },
+    {
+      "path": "research/piece-08/22-generative-coverage-and-sufficiency.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "744b91b2319c22550fe42406e0c9994fe4dbf8d0",
+      "size": 20524
+    },
+    {
+      "path": "research/piece-08/23-study-checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8211a4f57ea0b3d642d94a3db1bc6e9755625d0",
+      "size": 13125
+    },
+    {
+      "path": "research/piece-08/24-realization-generative-increment.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab7bc1098155067e2269810f73aa241e1f8b10b4",
+      "size": 16307
+    },
+    {
+      "path": "research/piece-08/25-stage04-research-mandate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d084cffb6fd5e45614227decfac2f78628fecb2a",
+      "size": 15454
+    },
+    {
+      "path": "research/piece-08/26-stage04-discovery-register.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae80151e1d7893a9c24dd8300427c53ede6655ef",
+      "size": 14182
+    },
+    {
+      "path": "research/piece-08/27-stage04-knowledge-synthesis.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "883c7c5c2173da2213591bf2b847879c4ee7860e",
+      "size": 20662
+    },
+    {
+      "path": "research/piece-08/28-stage04-coverage.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3473d8074638c0d26ef1c6356862fac726942893",
+      "size": 11012
+    },
+    {
+      "path": "research/piece-08/29-stage04-culmination-assessment.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bb41f4ecaa7cd2d041235e119571e8559b1675f",
+      "size": 14178
+    },
+    {
+      "path": "research/piece-08/30-stage04-realization-increment.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92fb9e5c8e710a2f96ed04aa9530d7852c6d6cf2",
+      "size": 16575
+    },
+    {
+      "path": "research/piece-08/31-study-checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c344bb50a55c3ae71977b454bba75c3faf5a5cf",
+      "size": 13414
+    },
+    {
+      "path": "research/piece-08/analyses/S001-anthropic-frontend-design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0cb8d6e8148e2a4634d052c90a054963844ebc0",
+      "size": 14627
+    },
+    {
+      "path": "research/piece-08/analyses/S002-interfaces-that-feel.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08d50c10be424b96f0491259bc04f5248a415ba0",
+      "size": 11393
+    },
+    {
+      "path": "research/piece-08/analyses/S003-mblode-product-design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32bec2a74b8cde2175a98d85038da85b42ad185e",
+      "size": 20939
+    },
+    {
+      "path": "research/piece-08/analyses/S004-product-brainstorming.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fb42f98e08557c22502c9e0370a6eb7c9788089",
+      "size": 13300
+    },
+    {
+      "path": "research/piece-08/analyses/S005-variant.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80e1adcb604897ec95d07547bd8a907023e1440d",
+      "size": 11206
+    },
+    {
+      "path": "research/piece-08/analyses/S006-audit-reference-originality.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e9c3052da1e9a2c4d8167cd35550d77940a86b8",
+      "size": 9171
+    },
+    {
+      "path": "research/piece-08/analyses/S007-avoid-ai-design.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2fd53e880f780a7beaf0487b8eade9e5391a0f1",
+      "size": 22191
+    },
+    {
+      "path": "research/piece-08/analyses/S008-iterate-until-verified.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "595c8f33ba7bb2e373ba0ea40daf6c9d39ee234c",
+      "size": 9707
+    },
+    {
+      "path": "research/piece-08/analyses/S009-anthropic-design-critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1156f27e01d8d56edc0d8f838950252fd62ecf0f",
+      "size": 9344
+    },
+    {
+      "path": "research/piece-08/analyses/S010-mobile-design-director.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a020e06a9606cb022e7cf0e2723c37958e509065",
+      "size": 19669
+    },
+    {
+      "path": "research/piece-08/analyses/S011-reference-inspired-brand-worlds.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e971dc3dee3c3f517a8eb9049e3d4b8baa092ce",
+      "size": 23571
+    },
+    {
+      "path": "research/piece-08/analyses/S012-illustration-style.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c131b902be7305341a9a911c4e4077963e7455d3",
+      "size": 12958
+    },
+    {
+      "path": "research/piece-08/analyses/S013-shreyas-design-critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfabfa2529a3c4ee28d89b1614f13cffe0831d80",
+      "size": 10943
+    },
+    {
+      "path": "research/piece-08/analyses/S014-taste-skill-file-coverage.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9755721628756f57097a984fba972e0610ffd87c",
+      "size": 488249
+    },
+    {
+      "path": "research/piece-08/analyses/S014-taste-skill.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fad072ee110712b853bfc4af4f36ee38fc48da2a",
+      "size": 27435
+    },
+    {
+      "path": "research/piece-08/analyses/S015-impeccable.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a35262e256be2bb5f34ca0f6e4ff12ac4cb5f44",
+      "size": 35692
+    },
+    {
+      "path": "research/piece-08/analyses/S016-apple-design-skill.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0076a20e8b27ffd275876b202452ed4d2009e3f1",
+      "size": 20220
+    },
+    {
+      "path": "research/piece-08/analyses/S017-shreyas-design-ui.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3be012b6452e7e0dc47b212058c3d1148a7e7b61",
+      "size": 15773
+    },
+    {
+      "path": "research/piece-08/analyses/S018-product-breadboarding.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2195805ac4ab9564e15f63e4811901d2c8a3c885",
+      "size": 20324
+    },
+    {
+      "path": "research/piece-08/analyses/S019-ooux-facilitator.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b270dc47128c78d3c84870cae4faeea6eceb97dc",
+      "size": 19130
+    },
+    {
+      "path": "research/piece-08/analyses/S020-data-visualization.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1cf459d3f3499050ab98bf38672e2b2e603fe1d2",
+      "size": 18182
+    },
+    {
+      "path": "research/piece-08/analyses/S021-oma-brainstorm-triz-lite.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48299ba322f054cbf841a3478086e8f0dc97424c",
+      "size": 15501
+    },
+    {
+      "path": "research/piece-08/analyses/S022-storylet-system.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e4944f64e17664feac740c6a6e47306f63a31b9",
+      "size": 20318
+    },
+    {
+      "path": "research/piece-08/analyses/S023-scene-distillation-zine.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e14dfcbb79e35cd04aaac0d4f21ae3ee69b7489",
+      "size": 24618
+    },
+    {
+      "path": "research/piece-08/analyses/S024-idea-to-visual.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d940a704915391f16c252cffca9b32f9da622c7",
+      "size": 13881
+    },
+    {
+      "path": "research/piece-08/analyses/S025-music-composition.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87c8d703024edff3a47fc0f28c4311eef31fdade",
+      "size": 38301
+    },
+    {
+      "path": "research/piece-08/analyses/S026-thinking-triz.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cce7687cd175ac9240242ac7694a3ef961baef3",
+      "size": 15916
+    },
+    {
+      "path": "research/piece-08/analyses/S027-generative-thinking.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eda0e56fd78078b4760f1d3f25250e4d26d3e0f2",
+      "size": 17516
+    },
+    {
+      "path": "research/piece-08/analyses/S028-information-state.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af01913d75e9277efb0ee8b9f04bde408b9d1503",
+      "size": 17736
+    },
+    {
+      "path": "research/piece-08/analyses/S029-negotiation-skill.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b4d78b28a8f6cd201c6467c9ad41a3d2c5c6945",
+      "size": 22720
+    },
+    {
+      "path": "research/piece-08/analyses/S030-live-programming-holes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7aedd32651002116f37040be9790447e7d8543ef",
+      "size": 18774
+    },
+    {
+      "path": "research/piece-08/analyses/S031-what-if-oracle.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2840c5a991ba43cc297cc1ccb92f944004138aef",
+      "size": 11554
+    },
+    {
+      "path": "research/piece-08/complementary/C001-instrumental-interaction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb86adbab3565e64a2bd5323c4a14f5a10c08c53",
+      "size": 26255
+    },
+    {
+      "path": "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3219cb75470675f3f2660609bf03ca4e4b3e449",
+      "size": 16661
+    },
+    {
+      "path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e01670bded6d74700088f7fde19a8bf25e69f06",
+      "size": 22019
+    },
+    {
+      "path": "research/piece-08/complementary/C004-generative-thinking-evidence.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddab5b69ebc8a0f7e6885ca838329b090c8736e5",
+      "size": 12988
+    },
+    {
+      "path": "research/piece-08/complementary/C005-shared-agency.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2a6f99dd4a2810c3fae05d241360491ba957627",
+      "size": 29089
+    },
+    {
+      "path": "research/piece-08/complementary/C006-computational-possibilities.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e70c2dfd8e00c9113a99e626dd19aa94cbeaa0f",
+      "size": 27907
+    },
+    {
+      "path": "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61a65bd2050f0aa9381ca2fd4d03fec0aba02f9c",
+      "size": 38894
+    },
+    {
+      "path": "research/piece-08/complementary/C008-uncertainty-and-model-exploration.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64962ffea9f985d48ec66a128c98db2f4b239724",
+      "size": 23195
+    },
+    {
+      "path": "research/piece-08/evidence/14-candidate-version-register.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee72e74e0af96922556dd07503fd2762de6e0eb5",
+      "size": 6563
+    },
+    {
+      "path": "research/piece-08/evidence/14-discovery-continuity.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43cec2a16c1a5bd20326a3648edf0f4c0d3a86e6",
+      "size": 16138
+    },
+    {
+      "path": "research/piece-08/evidence/14-discovery-source-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "915229450a7c2a0de769195e8e908ae38359dc31",
+      "size": 34454
+    },
+    {
+      "path": "research/piece-08/evidence/15-inventory-screen.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fef8bfcd9eb486f0f46ad3d7944ca7665fa7d80",
+      "size": 52232
+    },
+    {
+      "path": "research/piece-08/evidence/15-search-log.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a47441b584e969242d9799e1b94cd906bd2b033",
+      "size": 20459
+    },
+    {
+      "path": "research/piece-08/evidence/23-documentary-audit.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b9b2f60a071aa9493315feb45732bfed3b78d4d",
+      "size": 10794
+    },
+    {
+      "path": "research/piece-08/evidence/23-lucid-update.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9bbf9f458f0beec158ec51be957e291850b6fa3",
+      "size": 8929
+    },
+    {
+      "path": "research/piece-08/evidence/31-documentary-review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38dd562f59300727595fea88b4a29a04d44ccf3d",
+      "size": 12369
+    },
+    {
+      "path": "research/piece-08/evidence/31-lucid-update.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbd6d410bc8b6e46eafebe75fa0e688cf8a2dd96",
+      "size": 9029
+    },
+    {
+      "path": "research/piece-08/evidence/C001-S022-read-register.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f71cdd73e370bf5d179a6859d9152f39b1f068ab",
+      "size": 13989
+    },
+    {
+      "path": "research/piece-08/evidence/C002-S024-S028-read-register.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0df666c91f147f6879736c6c0683056d34e423df",
+      "size": 19575
+    },
+    {
+      "path": "research/piece-08/evidence/C002-S024-S028-search-log.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd14b04bbfb51f99fcfc2aede68ead650501557f",
+      "size": 19715
+    },
+    {
+      "path": "research/piece-08/evidence/C003-S023-S025-read-register.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7e764563b76b4e0e389cbdbe520b5b4678ee1ed",
+      "size": 110377
+    },
+    {
+      "path": "research/piece-08/evidence/C004-S021-S026-S027-read-register.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4ca8c48ed6c3ed48a41b196f795b963b9107536",
+      "size": 58679
+    },
+    {
+      "path": "research/piece-08/evidence/C007-stage04-art-read-register.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09e1484fc9b5cf9ba6bdd1c8545bb76eb615e455",
+      "size": 79544
+    },
+    {
+      "path": "research/piece-08/evidence/S015-file-coverage.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4cdb9552e74a645f9740ba8554376d66f12ddc2",
+      "size": 12259
+    },
+    {
+      "path": "research/piece-08/evidence/S016-file-coverage.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "800ff11a8d6646fa97bd4dce8f3528ccefed2bbc",
+      "size": 20091
+    },
+    {
+      "path": "research/piece-08/evidence/stage04-C005-S029-read-register.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc4f12c7ff1545aa4c9e5654d50bce8781a1f8d0",
+      "size": 23598
+    },
+    {
+      "path": "research/piece-08/evidence/stage04-C008-S031-read-register.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fb12f412d3f672c9d98dbed47819343fd2f265e",
+      "size": 14176
+    },
+    {
+      "path": "research/piece-08/evidence/stage04-S030-C006-read-register.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9aba67d4f10eabaa571b3022a5304aab5d7f269",
+      "size": 47847
+    },
+    {
+      "path": "research/piece-08/evidence/stage04-collaboration-observations.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f624b6b4e0f46401c65c415b3d7d7c423de2368b",
+      "size": 7952
+    },
+    {
+      "path": "research/piece-08/evidence/stage04-root-search-log.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa13cd71c4b3d677f64e18349d9baac740966a88",
+      "size": 11042
+    },
+    {
+      "path": "research/strategic-pause/01-public-creative-skills.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33d2b6228cd025713a77e58439bae1a063d339a2",
+      "size": 9118
+    },
+    {
+      "path": "research/strategic-pause/02-sp-01-jwynia-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc1ed33de898f0219f52d8ed45ad8eb74213e035",
+      "size": 6622
+    },
+    {
+      "path": "research/strategic-pause/03-sp-01-jwynia-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc5ea50f86060ad06437d5c2dd2d82cbdc8b4c3a",
+      "size": 12188
+    },
+    {
+      "path": "research/strategic-pause/04-analogy-finder-study.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31d112cda724e186173700ca5dae1d1ddac8de67",
+      "size": 8746
+    },
+    {
+      "path": "research/strategic-pause/05-sp-02-analogy-finder-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e37d0d1555a0c66c79eb6309b3526b5c41fc01ef",
+      "size": 9522
+    },
+    {
+      "path": "research/strategic-pause/06-sp-02-analogy-finder-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f1ae7c02f9b2a067128a8642dd8166d653d961c",
+      "size": 13308
+    },
+    {
+      "path": "research/strategic-pause/07-creative-director-study.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d96584769adfadbda12537d1a128cd50e6e2613",
+      "size": 12516
+    },
+    {
+      "path": "research/strategic-pause/08-sp-03-creative-director-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b24f395d99341713e248b1ecd0addbb68c78da43",
+      "size": 10527
+    },
+    {
+      "path": "research/strategic-pause/09-future-app-knowledge-library.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e8c223166130acbe4e77522fa25c1e84578b670",
+      "size": 2293
+    },
+    {
+      "path": "research/strategic-pause/10-sp-03-creative-director-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df0bae688d9d172474894cdb7fa0aceb8f58508a",
+      "size": 12437
+    },
+    {
+      "path": "research/strategic-pause/11-ideate-study.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b1df1d30d2441d554a5335a918b1d82fe54e12c",
+      "size": 10420
+    },
+    {
+      "path": "research/strategic-pause/12-sp-04-ideate-deep-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d7bf041dc5be254c0569f5d86f13bd4bbba7381",
+      "size": 10201
+    },
+    {
+      "path": "research/strategic-pause/13-sp-04-ideate-partial-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38fdde6c8589c12a4fab0dbd8b119bee6014f5fc",
+      "size": 9458
+    },
+    {
+      "path": "research/strategic-pause/14-sp-04-ideate-final-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe59e52f610e3fd93b9ebad3750cf16b63436a4c",
+      "size": 10474
+    },
+    {
+      "path": "research/strategic-pause/15-hermes-creative-ideation-study.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84e4001456be7672d4e2dac996ebe90952c43f6d",
+      "size": 10702
+    },
+    {
+      "path": "research/strategic-pause/16-sp-05-hermes-pataphysics-pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1ccc0e5c856840f7783a92f2fdd2c23ebde800a",
+      "size": 10229
+    },
+    {
+      "path": "research/strategic-pause/17-sp-05-hermes-pataphysics-result.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98acdb059c6ab179ecdf73204ca00185042a4c18",
+      "size": 16349
+    },
+    {
+      "path": "research/strategic-pause/18-closure-and-strategic-decision.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d186b6804779b91e39946e1132e5409c9f4c0ec",
+      "size": 9416
+    },
+    {
+      "path": "research/strategic-pause/19-app-knowledge-acquisition-proposal.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5aa8a5ccb831e2813c78ee43058d624ac2173bf8",
+      "size": 6691
+    }
+  ]
+}

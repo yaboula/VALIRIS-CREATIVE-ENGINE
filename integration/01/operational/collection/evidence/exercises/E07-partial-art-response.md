@@ -1,0 +1,7 @@
+A partir de tu descripción, **abriría una fisura oblicua en la línea gruesa, cerca del extremo derecho**: una interrupción estrecha del color de fondo que atraviese todo su espesor, situada aproximadamente a cuatro quintas partes de su recorrido. El corte tendría bordes precisos; el tramo que queda a su derecha conservaría el peso y la alineación de la barra. Como punto de partida, daría a la abertura un ancho cercano al de una letra de la fecha.
+
+El título ancho y pesado sostendría la presión principal; la fecha pequeña ofrecería una pausa entre las dos masas. La incisión introduciría una excepción breve en ese orden compacto, aprovechando el contraste entre rojo oscuro y crema que ya pertenece a la dirección aprobada.
+
+De la alternativa descartada recuperaría la fricción entre una dirección oblicua y el orden horizontal. Aquí esa relación buscaría su fuerza en el contacto entre el corte ligero y la barra contundente. La abundancia de la cabecera sería precisamente lo que daría resistencia al gesto: una abertura pequeña dentro de algo que pesa.
+
+Aceptaría perder parte del cierre rotundo de la línea para introducir esa discontinuidad. La decisión para continuar es **conservar la masa y abrirla en un único punto**. Quedaría por afinar sobre una muestra el ancho de la fisura: suficiente para que se perciba intencional, contenido para que ambos tramos sigan perteneciendo a una misma línea. Su efecto sensible sigue siendo una hipótesis hasta verlo en la cabecera real.

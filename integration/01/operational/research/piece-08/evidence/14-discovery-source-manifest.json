@@ -1,0 +1,835 @@
+{
+  "date": "2026-12-02",
+  "scope": "Archivos directos seleccionados y preliminares. No inventario de todos los archivos de los repositorios; árboles completos se usaron para delimitar unidades. Las dependencias transitivas de preliminares no se consideran agotadas.",
+  "files": [
+    {
+      "repository": "shreyas-makes/agent-skills",
+      "path": "product-breadboarding/SKILL.md",
+      "commit": "3864a12cc72e5b74d77ab898a2102bad9a433ac1",
+      "blob": "f6a0d648de30aad84680437c0072f7f28e3cb39d",
+      "bytes": 61024,
+      "state": "leido_integro",
+      "reason": "S018"
+    },
+    {
+      "repository": "shreyas-makes/agent-skills",
+      "path": "product-breadboard-review/SKILL.md",
+      "commit": "3864a12cc72e5b74d77ab898a2102bad9a433ac1",
+      "blob": "99ab24c038879e71725567f5b9659a8f8ba663cf",
+      "bytes": 14211,
+      "state": "leido_integro",
+      "reason": "Contraste S018; no cierre independiente"
+    },
+    {
+      "repository": "shreyas-makes/agent-skills",
+      "path": "README.md",
+      "commit": "3864a12cc72e5b74d77ab898a2102bad9a433ac1",
+      "blob": "aec2fa34ca3d2523b0f7615f91cd5dc8bad555cd",
+      "bytes": 4771,
+      "state": "leido_integro",
+      "reason": "S018"
+    },
+    {
+      "repository": "rjs/shaping-skills",
+      "path": "breadboarding/skill.md",
+      "commit": "23e32c1ee2293595906d0d55f44424427afa7bac",
+      "blob": "61c4728710174bebbde060adaec8201231121b44",
+      "bytes": 60999,
+      "state": "comparado_integro_cuerpo_equivalente_ya_leido",
+      "reason": "Linaje de S018"
+    },
+    {
+      "repository": "rjs/shaping-skills",
+      "path": "breadboard-reflection/skill.md",
+      "commit": "23e32c1ee2293595906d0d55f44424427afa7bac",
+      "blob": "5e33fb29827ae1f73fe979cb2c2a04b18e3d37fe",
+      "bytes": 13884,
+      "state": "comparado_integro_cuerpo_equivalente_ya_leido",
+      "reason": "Linaje de S018"
+    },
+    {
+      "repository": "rjs/shaping-skills",
+      "path": "README.md",
+      "commit": "23e32c1ee2293595906d0d55f44424427afa7bac",
+      "blob": "43e3598a5144c5cf493929e8f4f8e090859bdb55",
+      "bytes": 3799,
+      "state": "leido_integro",
+      "reason": "Linaje de S018"
+    },
+    {
+      "repository": "rjs/shaping-skills",
+      "path": "hooks/shaping-ripple.sh",
+      "commit": "23e32c1ee2293595906d0d55f44424427afa7bac",
+      "blob": "3153851bb1a27e9f3ff11b2255f25d95bb61b9a6",
+      "bytes": 589,
+      "state": "leido_integro",
+      "reason": "Inspección estática sin ejecutar"
+    },
+    {
+      "repository": "rjs/shaping-skills",
+      "path": "test-gfm.sh",
+      "commit": "23e32c1ee2293595906d0d55f44424427afa7bac",
+      "blob": "26d1717a6916c0a7c2888eaeca4254612f573fd4",
+      "bytes": 1368,
+      "state": "leido_integro",
+      "reason": "Inspección estática sin ejecutar"
+    },
+    {
+      "repository": "s1dd4rth/ooux",
+      "path": "SKILL.md",
+      "commit": "317b318df270397cb00bdd506cc130d2029e067f",
+      "blob": "9525b398854081387105b508fd7e469ca1e1d289",
+      "bytes": 15549,
+      "state": "leido_integro",
+      "reason": "S019"
+    },
+    {
+      "repository": "s1dd4rth/ooux",
+      "path": "references/object-discovery.md",
+      "commit": "317b318df270397cb00bdd506cc130d2029e067f",
+      "blob": "0049abb1304d8498dd4fc07992d09a2114b00e51",
+      "bytes": 3312,
+      "state": "leido_integro",
+      "reason": "S019"
+    },
+    {
+      "repository": "s1dd4rth/ooux",
+      "path": "references/artifact-templates.md",
+      "commit": "317b318df270397cb00bdd506cc130d2029e067f",
+      "blob": "0026e60a000df0b13aec02d6ecfcc2f805764f15",
+      "bytes": 6690,
+      "state": "leido_integro",
+      "reason": "S019"
+    },
+    {
+      "repository": "s1dd4rth/ooux",
+      "path": "README.md",
+      "commit": "317b318df270397cb00bdd506cc130d2029e067f",
+      "blob": "6675c64f6ee6c05150edbd48b94229106cea0abb",
+      "bytes": 3193,
+      "state": "leido_integro",
+      "reason": "S019"
+    },
+    {
+      "repository": "s1dd4rth/ooux",
+      "path": "LICENSE",
+      "commit": "317b318df270397cb00bdd506cc130d2029e067f",
+      "blob": "efdaa32dc3b7d376b1694f12b9550d247f0e84a3",
+      "bytes": 1076,
+      "state": "leido_integro",
+      "reason": "S019"
+    },
+    {
+      "repository": "s1dd4rth/ooux",
+      "path": "ooux.skill",
+      "commit": "317b318df270397cb00bdd506cc130d2029e067f",
+      "blob": "6bf9d94d308e084b7fee0f75923c336bba3990a3",
+      "bytes": 11305,
+      "state": "contenedor_inspeccionado_y_comparado_sin_ejecucion",
+      "reason": "3 textos; refs equivalentes, main sin license frontmatter"
+    },
+    {
+      "repository": "NTCoding/claude-skillz",
+      "path": "data-visualization/SKILL.md",
+      "commit": "21c61010e6081ced1eac8e45e3f788b2c4358bcf",
+      "blob": "750aa1355af9946c8bff0cab6c7968c4e7c9e49e",
+      "bytes": 15430,
+      "state": "leido_integro",
+      "reason": "S020"
+    },
+    {
+      "repository": "NTCoding/claude-skillz",
+      "path": "README.md",
+      "commit": "21c61010e6081ced1eac8e45e3f788b2c4358bcf",
+      "blob": "f5b59755b088869a4f767417dd505cf129fc2ff9",
+      "bytes": 6593,
+      "state": "leido_integro",
+      "reason": "S020"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/SKILL.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "7ac5e20f09457bd6089b16512a895cd452815774",
+      "bytes": 20465,
+      "state": "leido_integro",
+      "reason": "Preliminar0636; deps externas pendientes"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/agents/openai.yaml",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "467e69bba9e47a2d9e4dc4bff6a3edac9b8fe4e9",
+      "bytes": 190,
+      "state": "leido_integro",
+      "reason": "Preliminar0636; deps externas pendientes"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/references/chart-selection-patterns.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "9f406e88c76f37bc2bca47ae1388f37372d57fea",
+      "bytes": 2793,
+      "state": "leido_integro",
+      "reason": "Preliminar0636; deps externas pendientes"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/references/critique-lenses.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "02807778faa318ea29156f9353665d49b297f516",
+      "bytes": 905,
+      "state": "leido_integro",
+      "reason": "Preliminar0636; deps externas pendientes"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/references/decision-framing.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "f14a4092bdae0627c9e0d3ae4aa7df6af39934c7",
+      "bytes": 864,
+      "state": "leido_integro",
+      "reason": "Preliminar0636; deps externas pendientes"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/references/tufte-munzner-cairo-synthesis.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "fa916ff01e62d0e4736cb8806bb8228d2d257b56",
+      "bytes": 1037,
+      "state": "leido_integro",
+      "reason": "Preliminar0636; deps externas pendientes"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "README.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "e901b40b9d643a5f878157158759fa0a6d3e2909",
+      "bytes": 1283,
+      "state": "leido_integro",
+      "reason": "Contexto repo"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/editorial-infographic-system.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "2b69f73680dbb35a42d09ca44f0f3558f63ff6b0",
+      "bytes": 16423,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/art-directed-interactive-visual-stories.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "f1795a6b4a3c8c8a6b13362029a28c4adf853fbc",
+      "bytes": 13189,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/meaning-preserving-visual-design-workflow.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "8891984a3f15def45607f9763baf81b1a8264e47",
+      "bytes": 19279,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/embedded-visualization-self-use.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "23bd506540a088138cead6505e55594eaf40ce43",
+      "bytes": 8854,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/fictional-data-story-simulation.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "95dfab0edefd675575dae4f666077c4147226791",
+      "bytes": 5343,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/sensitive-geopolitical-and-humanitarian-stories.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "e21c9c024725dfb4c2f6cece678aef9b354258ff",
+      "bytes": 8297,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/theory-and-principles.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "debeab44ce87ddddbb5cd5035c9bb76bd551558b",
+      "bytes": 2510,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/task-abstraction-and-chart-selection.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "b3a1cc745c58138ed2fef04c685794dbb6b28e44",
+      "bytes": 1475,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/mobile-first-responsive-visualization.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "ba56c76ebefb7f8ccee950d0d4dda1a3d0d816a3",
+      "bytes": 12652,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/operational-visualization-workspaces.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "280e2ed558e810cde2995f7dd2fc97204f03903b",
+      "bytes": 5514,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/domain-contextual-surfaces.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "ac2d8c3b27fd0514c5b9716534e15a17af4e11a6",
+      "bytes": 5362,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/storytelling-annotation-and-critique.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "fdc0ef0d46586bc6df37c4aae5627597ce1dca85",
+      "bytes": 2556,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/layout-hierarchy-and-self-explanatory-ux.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "4e5658bdd0c841ce04baa5a4000adad7bcce4494",
+      "bytes": 3564,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/interaction-models-and-progressive-disclosure.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "499b7fdceecd035f679177989373af2924ed3aab",
+      "bytes": 3798,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/references/foundations/implementation-design-and-tradeoffs.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "c4d24aeef001d678319889de4cad76cc9a60ba8f",
+      "bytes": 7269,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/assets/templates/advanced-interactive-visualization-contract.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "ac96e5f28813b081214a2e56f933c64c38baca59",
+      "bytes": 5616,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/gantt-chart-visualization/SKILL.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "c6152f7fbec0d6575ff3f735f136874dc6352232",
+      "bytes": 9414,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/uml-and-software-architecture-visualization/SKILL.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "cd9afdc6cf81cc9989dec65955e1b5c344ffca86",
+      "bytes": 12309,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/scrollytelling-and-parallax-data-visualization/SKILL.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "3d861c961dd48ef0ca8ff3334b72b1f19ae855e9",
+      "bytes": 9606,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/geospatial-and-cartographic-visualization/SKILL.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "51b926ba198cf89b4776a483de5534f596a4521e",
+      "bytes": 11203,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/accessibility-and-inclusive-visualization/SKILL.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "6cef595762177aa3aa1364037a9d417da824ae6d",
+      "bytes": 6445,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/data-visualization/SKILL.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "c7fcf094f16ad8052825d370f3c6891f60c98a4e",
+      "bytes": 11132,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "openai/plugins",
+      "path": "plugins/build-web-data-visualization/skills/reports-pdfs-and-slide-automation/SKILL.md",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "blob": "cb3d3753fa0f5afd2ddf019232b49a36fbd63b50",
+      "bytes": 8180,
+      "state": "pendiente_no_leido",
+      "reason": "Dependencia directa o adyacente; transitivas aún sin delimitar"
+    },
+    {
+      "repository": "SvaraNova/skills",
+      "path": "frontend/data-visualization/SKILL.md",
+      "commit": "11500cb05b44fc01eac8537ad656006727146abb",
+      "blob": "4e8c8021f0d3b8eeb8aa5e7deac1af4da598f75b",
+      "bytes": 15501,
+      "state": "leido_integro",
+      "reason": "Preliminar0734; no equivalente a S020"
+    },
+    {
+      "repository": "SvaraNova/skills",
+      "path": "frontend/data-visualization/references/chart-selection.md",
+      "commit": "11500cb05b44fc01eac8537ad656006727146abb",
+      "blob": "eea8e82fc4112e3dd4bab8e395164c27f3bf74aa",
+      "bytes": 6081,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "SvaraNova/skills",
+      "path": "frontend/data-visualization/references/color-and-accessibility.md",
+      "commit": "11500cb05b44fc01eac8537ad656006727146abb",
+      "blob": "e814ac606ec1daa6fea431802e0e45f3734d8b07",
+      "bytes": 8749,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "SvaraNova/skills",
+      "path": "frontend/data-visualization/references/dashboard-layout.md",
+      "commit": "11500cb05b44fc01eac8537ad656006727146abb",
+      "blob": "50baff991d1c05c30738e2d9c50413ffad38af29",
+      "bytes": 8608,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "SvaraNova/skills",
+      "path": "frontend/data-visualization/references/library-recipes.md",
+      "commit": "11500cb05b44fc01eac8537ad656006727146abb",
+      "blob": "0bedd9570e94a1206610af814e06d4f215fcb582",
+      "bytes": 12004,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "SvaraNova/skills",
+      "path": "LICENSE",
+      "commit": "11500cb05b44fc01eac8537ad656006727146abb",
+      "blob": "4e91bd679581e72d352f1672833da9189c95da49",
+      "bytes": 1066,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "SvaraNova/skills",
+      "path": "README.md",
+      "commit": "11500cb05b44fc01eac8537ad656006727146abb",
+      "blob": "ef4a123dc453531499952da29ed5ab7dd161e99e",
+      "bytes": 7665,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": ".agents/skills/oma-brainstorm/SKILL.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "b4657d85c0cd7b71a685aca88fdbd0dde2874055",
+      "bytes": 7497,
+      "state": "leido_integro",
+      "reason": "Preliminar invención funcional; sin S asignado"
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": ".agents/skills/oma-brainstorm/resources/triz-lite.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "75a34f05169270dd34c1196cf0ddc55eb15612b4",
+      "bytes": 5007,
+      "state": "leido_integro",
+      "reason": "Preliminar invención funcional; sin S asignado"
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": ".agents/skills/_shared/core/context-loading.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "2b0f41c6adcc7d6f49fba8e60e50383c8b9d633f",
+      "bytes": 2734,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": ".agents/skills/_shared/core/clarification-protocol.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "716d1b31fa1301949ba3cdf050027fbd5e200d92",
+      "bytes": 2310,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": ".agents/skills/_shared/core/quality-principles.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "1c69aa0cde1cbaee4d79470dcd78164f6125da9f",
+      "bytes": 1241,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": ".agents/skills/_shared/core/skill-routing.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "733d10916e277ada10a13e22d143f04773f75dae",
+      "bytes": 3198,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": ".agents/workflows/brainstorm.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "194507a7292b11bfc6df2e5f2d00b80fe9ecb74a",
+      "bytes": 11232,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": "LICENSE",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "f07f5a943f102c993bf39fe9a566cd35309c80a6",
+      "bytes": 1082,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": "README.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "04db832fc1cb41cabd3d566a8d936a467f52c35d",
+      "bytes": 46895,
+      "state": "pendiente_no_leido",
+      "reason": ""
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": "skills/oma-brainstorm/SKILL.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "53872a3d27a2829852a1c16faddcb3cbbfc45655",
+      "bytes": 7537,
+      "state": "pendiente_comparacion_linaje",
+      "reason": "Blobs distintos; no declarar equivalencia ni eficacia benchmark"
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": ".claude-plugin/directory/skills/oma-brainstorm/SKILL.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "f8c46bb79514e066d3258bf8d7c54429034f23de",
+      "bytes": 7497,
+      "state": "pendiente_comparacion_linaje",
+      "reason": "Blobs distintos; no declarar equivalencia ni eficacia benchmark"
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": ".claude-plugin/domains/frontend/skills/oma-brainstorm/SKILL.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "f8c46bb79514e066d3258bf8d7c54429034f23de",
+      "bytes": 7497,
+      "state": "pendiente_comparacion_linaje",
+      "reason": "Blobs distintos; no declarar equivalencia ni eficacia benchmark"
+    },
+    {
+      "repository": "first-fluke/oh-my-agent",
+      "path": "benchmarks/runs/oma/.agents/skills/oma-brainstorm/SKILL.md",
+      "commit": "7911db81de9a69094effe36a53692d8f080d5735",
+      "blob": "c1f81bb9a132b3f6dc7f133133b4fa9ea867b811",
+      "bytes": 6906,
+      "state": "pendiente_comparacion_linaje",
+      "reason": "Blobs distintos; no declarar equivalencia ni eficacia benchmark"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "SKILL.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "6831d2aaee31ca6aec1da03500a7b539c1814430",
+      "bytes": 12778,
+      "state": "leido_integro",
+      "reason": "Original chino; preliminar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "README.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "7d5191dfa07bc127e57e6b2a831beecacbad50dc",
+      "bytes": 18741,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "LICENSE",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "3c30469afe6f8d79a778f8c053998bea1d7bd8f5",
+      "bytes": 1066,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/user-preferences.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "6c7a0d43ccd473dd21e44fbe8829c30d65817064",
+      "bytes": 28208,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/wechat-cover.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "64e6ff6fae1f10cdf776c94b19a99ba97f3d9649",
+      "bytes": 5850,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/platform-covers.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "925b781274ccd39ab40311e581be8f9879113a80",
+      "bytes": 9850,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/platform-playbooks.json",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "e9c3e88fd4321f7c5f38ed671a9bed38a5097620",
+      "bytes": 28145,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/engineering-checklist.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "9d4676ad0d4e3428466874a69d09c6ce8ac988e9",
+      "bytes": 5279,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/style-preview.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "a35ccef0411583fca608bceda0a76bb439961d40",
+      "bytes": 20531,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/divergence-playbook.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "5955a0db472427c86402a939eae9035be46a9498",
+      "bytes": 5164,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/creative-prompting.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "58df4cb2a94f6d80b17450559026f369ca692294",
+      "bytes": 8151,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/craft-loop.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "5c89b70d23d88a8ecfb7d27f375ce06a17f3e015",
+      "bytes": 4652,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/preflight.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "23c46a6ea56b006716b7587d73fbf3493d3d31e0",
+      "bytes": 18870,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/carbon-foundations.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "59fbc051bf9734301f55f3ced247767e1208e5b6",
+      "bytes": 9023,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/carbon-components.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "75856f060e2803d9c702d13dc734e587dc39b151",
+      "bytes": 9479,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/carbon-patterns.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "02b62e46505ed5a74305afa108e5ebaeede4066b",
+      "bytes": 8672,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/carbon-data-visualization.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "5b4ef11a81b96a893250672e5f1904aae13ea29e",
+      "bytes": 5435,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/chinese-typography.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "110c860a44663949ecb7fb378a8a337b41aae95d",
+      "bytes": 5001,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/apple-fluid-interfaces.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "cfdb2606985860f02e2c1b7156f9df49a4ab55bb",
+      "bytes": 7682,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/motion-craft.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "954839d9cc4e7581815993c9f1c35605700ab46c",
+      "bytes": 9078,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/animation-vocabulary.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "abe941b70f9dace157974d8f1a88ac7aa45b73a1",
+      "bytes": 6489,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/motion-review.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "c82e11af43cd1b7a8d325655937b751abec0fe07",
+      "bytes": 5191,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/design-systems-catalog.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "fba4845de4223e940a48ee4a78600939ee2d8435",
+      "bytes": 7774,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/assets-and-readability.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "92e3bc506eca6163d83c6334340fba29deb91eac",
+      "bytes": 6832,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "references/evolution-protocol.md",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "1c4cd56194a59a55d8f4fc8bd81fe168e57176d4",
+      "bytes": 4035,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    },
+    {
+      "repository": "joeseesun/qiaomu-design",
+      "path": "scripts/qiaomu-design-preview-server.mjs",
+      "commit": "ccd9cecb5b1f1e994eebf7bd814f2f0c35fe3bea",
+      "blob": "fe4aabad2f99ba272eabe832e4715b9885e9ee01",
+      "bytes": 24131,
+      "state": "pendiente_no_leido",
+      "reason": "Directo desde principal; biblioteca de donantes y dependencias transitivas aún sin delimitar"
+    }
+  ],
+  "missing_paths": []
+}

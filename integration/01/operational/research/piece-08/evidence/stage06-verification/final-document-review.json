@@ -1,0 +1,266 @@
+{
+  "schema": "valiris-stage06-final-document-review-v1",
+  "executed_at_utc": "2026-12-02T18:37:20.596469+00:00",
+  "worktree_head": "628e246116ed437b4b101376a3d3df0e0fb947bf",
+  "status": "PASS",
+  "scope": "Revisión final acotada de seis documentos: enlaces locales, anclas explícitas, directorios, marcadores editoriales y concordancia de H05/publicaciones. No se repiten auditoría ni verificadores.",
+  "reviewed_files": [
+    {
+      "path": "README.md",
+      "bytes": 23955,
+      "sha256": "f8aaa5cb3aa22883f6f7a25f457e5cbc86c30db2a43314a69f9ccc1f06eca91f"
+    },
+    {
+      "path": "research/piece-08/42-stage06-findings-resolution.md",
+      "bytes": 23953,
+      "sha256": "0698453e5cb01e0b2254e70336b6408cd45c73191b994c3e6237488f3bc4a711"
+    },
+    {
+      "path": "research/piece-08/43-stage06-owner-report-and-checkpoint.md",
+      "bytes": 19680,
+      "sha256": "43f668ed4e79a8b0e76a54bc458ca42729c0b1156db679c6d9afead0f362fc54"
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/README.md",
+      "bytes": 16219,
+      "sha256": "3168df3bb37557bacb68191d12eaade2b3e79ce22058533d049d03df1c326961"
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/visual-review.md",
+      "bytes": 6112,
+      "sha256": "58c331eee4afe079d02d98fb4898806e833a8b642898de1fea2830c1dc27f76d"
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/visual-atlas-review.md",
+      "bytes": 8647,
+      "sha256": "d1671a1c49ec5abb06286f6d4cf712c7cb45d026aa2654863433436c91f1639b"
+    }
+  ],
+  "supporting_records": [
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/first-publication.json",
+      "bytes": 6708,
+      "sha256": "753bc169ae933a81d64bf36c93edd04165d13453305694a35b549fdc1c331111"
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-recovery/second-publication.json",
+      "bytes": 12924,
+      "sha256": "ba32525db2293992ef0e696680eca96ed2f3bb3a1e9bd99252186c2224acbe0f"
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/browser-observations.json",
+      "bytes": 5572,
+      "sha256": "9685d4a20e8f8aea2c7093a1d2280250dd8e231ed7a02d1bdd167e9762864c33"
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/verification-reload.json",
+      "bytes": 15768,
+      "sha256": "5f3b883d1feec8d0bdfa47d418aa1e67db86a5d8b1fb048c34d2f0fec4b55428"
+    },
+    {
+      "path": "research/piece-08/evidence/stage06-lucid/reload-acquisition.json",
+      "bytes": 2247,
+      "sha256": "a6dee8d06ea4f5d82c8f74a85d1268690f92f571137de860e9b8f4167407c751"
+    }
+  ],
+  "counts": {
+    "local_links": 197,
+    "external_links_not_reopened": 9,
+    "explicit_anchors": 14,
+    "directory_links": 5,
+    "reviewed_documents": 6,
+    "checks": 238,
+    "passed": 238,
+    "failed": 0
+  },
+  "directory_targets": [
+    "research/piece-08/analyses",
+    "research/piece-08/complementary",
+    "research/piece-08/consolidated/creative",
+    "research/piece-08/evidence/stage06-lucid/images",
+    "research/piece-08/evidence/stage06-lucid/scripts"
+  ],
+  "explicit_anchor_targets": [
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/creative/accion-continuidad.md#ce-f06"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/realization/03-operations-state-and-continuity.md#re-o02"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/creative/accion-continuidad.md#ce-f07"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/realization/01-material-form-and-identity.md#re-m02"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/realization/02-time-sound-and-expressive-development.md#re-t06"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/creative/representaciones-razonamiento.md#ce-f19"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/realization/04-representations-and-computation.md#re-c01"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/realization/03-operations-state-and-continuity.md#re-o02"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/realization/06-material-evidence-and-craft-judgment.md#re-e03"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/realization/03-operations-state-and-continuity.md#re-o05"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/creative/operaciones-construcciones.md#ce-f25"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/creative/lenguaje-composicion.md#ce-a06"
+    },
+    {
+      "document": "research/piece-08/42-stage06-findings-resolution.md",
+      "target": "consolidated/realization/02-time-sound-and-expressive-development.md#re-t03"
+    }
+  ],
+  "checks": [
+    {
+      "check": "local_link_exists",
+      "checked": 197,
+      "passed": 197,
+      "failed": 0
+    },
+    {
+      "check": "directory_link_without_fragment",
+      "checked": 5,
+      "passed": 5,
+      "failed": 0
+    },
+    {
+      "check": "explicit_anchor_exists",
+      "checked": 14,
+      "passed": 14,
+      "failed": 0
+    },
+    {
+      "check": "no_current_editorial_placeholders",
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "check": "first_publication_concordant",
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "check": "second_publication_concordant",
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "check": "43_publication_ids_and_trees_match",
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "check": "navigation_five_of_six_with37_reserve",
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "check": "navigation_checkpoint_concordant",
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "check": "mechanical_checks_not_finding_closure",
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "check": "final_remote_versions_concordant",
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "check": "hidden_link_provenance_explicit",
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "check": "37_reserve_explicit_in_document",
+      "checked": 5,
+      "passed": 5,
+      "failed": 0
+    },
+    {
+      "check": "42_43_64_checks_are_qualified",
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "check": "dates_consistent",
+      "checked": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "check": "reviewed_document_unchanged_during_check",
+      "checked": 6,
+      "passed": 6,
+      "failed": 0
+    }
+  ],
+  "errors": [],
+  "semantic_review": {
+    "finding05": "Verificado con reserva de navegación externa; no cierre íntegro.",
+    "navigation": "Cinco de seis recorridos; general→37 conserva URL y contenido correctos, pero render devolvió HTTP503.",
+    "mechanical": "64 condiciones de datos y estructura aprobadas; no deciden cierre de H05.",
+    "publication": "5bf86f7 y 628e246 corresponden a checkpoints publicados; ningún SHA final se anticipa.",
+    "dates": "2 de diciembre de 2026 en Europe/Madrid; tiempos UTC rotulados explícitamente.",
+    "placeholders": "No hay marcadores editoriales actuales. Pendientes estratégicos, reserva37 y referencias al estado intermedio se conservan legítimamente."
+  },
+  "limits": [
+    "No se abrieron nuevamente destinos remotos ni se rehicieron las pruebas de navegación o inspección visual.",
+    "Los enlaces hacia directorios se aceptan como destinos locales válidos; esta revisión no audita su contenido.",
+    "Los hashes fijan los documentos revisados; cualquier edición posterior requiere comprobar su delta.",
+    "El commit final queda para publicación y comprobación del responsable; estos resultados no prueban esa operación futura."
+  ],
+  "editorial_scan": {
+    "confirmed_placeholders": [],
+    "lexical_false_positives_rejected": 4,
+    "reason": "La palabra española «todo» en cuatro frases completas no es el marcador editorial «TODO». Se corrigió el escaneo para distinguir mayúsculas en ese marcador y se examinaron los candidatos."
+  },
+  "method": [
+    "Leer íntegramente los seis documentos enumerados y conservar sus hashes.",
+    "Resolver todos sus vínculos Markdown locales dentro del repositorio; aceptar archivos y directorios existentes, y comprobar literalmente las anclas HTML declaradas.",
+    "Buscar marcadores editoriales inequívocos y revisar sus candidatos; distinguir pendientes reales o históricos de contenido sin terminar.",
+    "Contrastar la narración de navegación, revisiones y checkpoints con cinco registros de evidencia, sin volver a ejecutar sus verificadores ni abrir el navegador.",
+    "Confirmar que los documentos no cambiaron durante la comprobación; derivar el estado final de los errores efectivos."
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "specialization": "P01",
+  "read_sources": [
+    "research/piece-01/01-conceptual-foundations.md",
+    "research/piece-01/06-design-candidate.md",
+    "research/piece-01/11-p01-operational-closure.md",
+    "research/piece-01/03-vce-01-result.md",
+    "research/piece-01/05-vce-02-result.md",
+    "research/piece-01/10-p01-02-result.md",
+    "research/piece-02/01-scope-and-contract.md",
+    "research/piece-02/02-research-deliberation-and-design.md",
+    "research/piece-02/05-p02-01-result.md",
+    "research/piece-02/06-p02-operational-closure.md",
+    "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+    "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+    "architecture/deliberation-02/08-source-correspondence-delta.md",
+    "architecture/deliberation-02/evidence/contracts-adaptation.json",
+    "architecture/collection/07-integral-correspondence.md",
+    "research/piece-08/consolidated/creative/realidades-relaciones.md",
+    "research/piece-08/consolidated/creative/accion-continuidad.md",
+    "research/piece-08/consolidated/creative/transformacion-funcional.md",
+    "research/piece-08/consolidated/creative/tiempo-memoria.md",
+    "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+    "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+    "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+    "research/piece-08/consolidated/creative/creacion-compartida.md",
+    "research/piece-08/consolidated/creative/juicio-evidencia.md",
+    "research/piece-08/consolidated/creative/observacion-transformacion.md",
+    "research/piece-08/consolidated/creative/expresion-significado.md",
+    "research/piece-08/consolidated/creative/juicio-referencias.md",
+    "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+    "research/piece-08/consolidated/creative/atlas-materiales.md",
+    "research/piece-08/35-intellectual-enrichments.md",
+    "research/piece-08/complementary/C006-computational-possibilities.md",
+    "research/piece-08/analyses/S030-live-programming-holes.md"
+  ],
+  "units": [
+    {
+      "id": "CE-F03",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#valor",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#valor",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-valor",
+      "contribution": "Concebir la idea como relación entre aportes, transformación y posibilidad; exigir mecanismo inteligible a la promesa sin imponer especificación exhaustiva.",
+      "preserved_limits": "Una descomposición funcional no agota el sentido artístico del conjunto y un mapa completo no acredita valor.",
+      "adaptation": "El conocimiento funcional participa en reconocer un concepto desde cualquier origen."
+    },
+    {
+      "id": "CE-F05",
+      "source": "research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f05",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#valor",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#valor",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-valor",
+      "contribution": "Localizar la causa de la carga para decidir si añadir, reducir, conservar densidad o dejar de intervenir abre valor.",
+      "preserved_limits": "Menos pasos no es ideal universal; trabajo desplazado y consentimiento siguen siendo distintos.",
+      "adaptation": "La reducción se juzga por relación con el propósito, incluido valor no instrumental."
+    },
+    {
+      "id": "CE-F12",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f12",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#transformaciones",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-tension",
+      "contribution": "Buscar el acoplamiento que produce una pérdida y concebir otra lógica, como separar exploración y compromiso con integración posterior.",
+      "preserved_limits": "Separar no elimina conflictos de intereses ni el coste de integrar.",
+      "adaptation": "La transformación puede generar la idea de producto, sin esperar una función cerrada."
+    },
+    {
+      "id": "CE-F13",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f13",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#transformaciones",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-tension",
+      "contribution": "Distribuir estabilidad y variación entre partes, tiempos o condiciones y exigir recomposición del beneficio.",
+      "preserved_limits": "Una referencia que varía no conserva estabilidad; confirmaciones pueden destruir inmediatez musical.",
+      "adaptation": "Se ofrece como posibilidad de concepción, no técnica universal ni secuencia."
+    },
+    {
+      "id": "CE-F14",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f14",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#transformaciones",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-tension",
+      "contribution": "Descubrir otra función en orden, historia, posición o relación sin añadir datos innecesarios.",
+      "preserved_limits": "Custodia no prueba estado, presencia no consentimiento y mantenimiento no es gratuito.",
+      "adaptation": "La reutilización puede cambiar la razón de existir del producto y debe conservar significado."
+    },
+    {
+      "id": "CE-F15",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f15",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#transformaciones",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-tension",
+      "contribution": "Explorar familias de variaciones hasta localizar cambios de régimen y dependencias ocultas.",
+      "preserved_limits": "Longitud cero de clave no aporta información nueva; extremos y autoridad no son parámetros equivalentes.",
+      "adaptation": "Se conserva el límite conceptual para no transformar una técnica en promesa."
+    },
+    {
+      "id": "CE-F16",
+      "source": "research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f16",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#transformaciones",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#transformaciones",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-tension",
+      "contribution": "Reconsiderar qué entidad porta un coste: fuente y receta pueden sustituir determinadas realizaciones transportadas.",
+      "preserved_limits": "Preservar versiones, aleatoriedad y condiciones; reconstrucción desplaza coste y no repite acontecimientos.",
+      "adaptation": "Se distingue de operación generalizada F27 y se admite valor de lo irrepetible."
+    },
+    {
+      "id": "CE-F18",
+      "source": "research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#retorno",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-retorno",
+      "contribution": "Concebir retorno que cambia capacidad o significado mediante memoria pertinente.",
+      "preserved_limits": "Rachas y novedad aleatoria no constituyen retorno significativo; no inferir emociones ni cambiar permisos.",
+      "adaptation": "La memoria puede originar un concepto artístico o relacional."
+    },
+    {
+      "id": "CE-F19",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-representacion",
+      "contribution": "Reconocer que externalizar memoria, búsqueda e inferencia puede producir una actividad nueva y cambiar el concepto.",
+      "preserved_limits": "Interacción y dinamismo no garantizan potencia; una tabla estática puede bastar.",
+      "adaptation": "P06 puede descubrir la idea generadora sin traducirla primero a un brief de P01."
+    },
+    {
+      "id": "CE-F20",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-representacion",
+      "contribution": "Examinar cómo matriz, árbol o red permiten o impiden pensar relaciones y alteran el valor posible.",
+      "preserved_limits": "Pertenencia única, proximidad y flechas pueden fabricar exclusividad, semejanza o causalidad.",
+      "adaptation": "La topología se considera fuente de concepción y se preserva el juicio representacional."
+    },
+    {
+      "id": "CE-F22",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-representacion",
+      "contribution": "Examinar qué mundo y actividad propone una metáfora; permitir tensiones entre texto e imagen.",
+      "preserved_limits": "La metáfora no es obligatoria ni explica todo; la literalidad puede empobrecer una obra.",
+      "adaptation": "Se reconoce su capacidad generadora sin convertirla en decoración ni marco rígido."
+    },
+    {
+      "id": "CE-F27",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#autoria",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-autoria",
+      "contribution": "Reconocer cuándo una construcción puede generalizarse eligiendo entradas, fronteras, dependencias e invariantes.",
+      "preserved_limits": "Guardar resultado o receta no basta; el primer caso puede esconder restricciones accidentales.",
+      "adaptation": "La operación nacida en otro juicio puede transformar el concepto de producto."
+    },
+    {
+      "id": "CE-F33",
+      "source": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-representacion",
+      "contribution": "Concebir capacidad para comparar acciones entre modelos y hacer discutible lo que organiza una decisión.",
+      "preserved_limits": "Robustez sólo en casos explorados; más modelos no acreditan causalidad ni evidencia adicional.",
+      "adaptation": "La exploración de modelos puede revelar una idea de producto sin prometer certeza."
+    },
+    {
+      "id": "CE-F38",
+      "source": "research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#autoria",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-autoria",
+      "contribution": "Separar creación, instrumento y evolución de prácticas; concebir adopción y mantenimiento como capacidades propias.",
+      "preserved_limits": "Base útil, distribución de trabajo y derecho a no codiseñar; adopción no automática.",
+      "adaptation": "Se evita reducir comunidad a etiqueta de valor o requisito universal."
+    },
+    {
+      "id": "CE-A01",
+      "source": "research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a01",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte",
+      "contribution": "Tomar relaciones situadas de una escena, ritmo o modo de atención como germen suficiente.",
+      "preserved_limits": "Nombrar un tema no realiza transformación; no exigir finalidad instrumental previa.",
+      "adaptation": "El origen artístico tiene el mismo derecho de entrada que una necesidad funcional."
+    },
+    {
+      "id": "CE-A02",
+      "source": "research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte",
+      "contribution": "Dejar que el trabajo material cambie intención y haga aparecer una idea; reconocer reorganización, no sólo simplificación.",
+      "preserved_limits": "Prueba propuesta no observada; fotogramas y reproducciones conservan límites sensibles.",
+      "adaptation": "La exploración material puede constituir la idea, no sólo verificar un plan."
+    },
+    {
+      "id": "CE-A03",
+      "source": "research/piece-08/consolidated/creative/juicio-referencias.md#ce-a03",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-eleccion",
+      "contribution": "Distinguir referencia como inspiración, precedente, evidencia o autoridad; transformar atribuyendo relaciones.",
+      "preserved_limits": "Atribución, originalidad, derechos y calidad son distintos; rasgos pueden depender del conjunto.",
+      "adaptation": "La referencia nutre concepción sin convertirse en permiso para copia ni prueba de valor."
+    },
+    {
+      "id": "CE-A06",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte",
+      "contribution": "Distinguir desarrollo, recontextualización y contrapunto para concebir el carácter temporal del producto.",
+      "preserved_limits": "No exigir clímax, crecimiento o múltiples voces; lectura musical no equivale a escucha.",
+      "adaptation": "Puede originar la idea o transformar un retorno sin reducirlo a retención."
+    },
+    {
+      "id": "CE-A07",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte",
+      "contribution": "Concebir campos de realizaciones posibles con identidad, condiciones y juicio sobre manifestaciones.",
+      "preserved_limits": "Cumplir una regla no garantiza interés; una obra fijada puede ser preferible.",
+      "adaptation": "No exigir seleccionar una variante única ni convertir apertura en obligación."
+    },
+    {
+      "id": "CE-A08",
+      "source": "research/piece-08/consolidated/creative/expresion-significado.md#ce-a08",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte",
+      "contribution": "Conservar apertura de sentido con consecuencias operativas comprensibles y reconocer transformación entre medios.",
+      "preserved_limits": "Tiempo real no es curva expresiva; acceso alternativo no equivale a toda experiencia sensorial.",
+      "adaptation": "La ambigüedad artística conserva legitimidad sin encubrir efectos."
+    },
+    {
+      "id": "CE-A09",
+      "source": "research/piece-08/consolidated/creative/juicio-referencias.md#ce-a09",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-eleccion",
+      "contribution": "Juzgar alternativas según intención situada y distinguir defecto, intención fallida y preferencia legítima.",
+      "preserved_limits": "Comparaciones con cambios simultáneos no aíslan causas; no imponer puntuación universal.",
+      "adaptation": "P01 puede recomendar sin apropiarse del juicio artístico final."
+    },
+    {
+      "id": "CE-A10",
+      "source": "research/piece-08/consolidated/creative/juicio-referencias.md#ce-a10",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-eleccion",
+      "contribution": "Criticar genericidad convencional y fórmulas de singularidad según su daño al propósito.",
+      "preserved_limits": "Frecuencia no demuestra defecto; rareza, detectores y bibliotecas de estilo no acreditan originalidad.",
+      "adaptation": "Se evita sustituir diferencia sustancial por novedad superficial."
+    },
+    {
+      "id": "CE-J01",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#valor",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-evidencia",
+      "contribution": "Localizar radio y tipo de incertidumbre para decidir profundidad e investigación pertinente.",
+      "preserved_limits": "Propósito, preferencia y ausencia de datos requieren tratamientos distintos.",
+      "adaptation": "El contexto suficiente depende de la afirmación presente, sin brief completo obligatorio."
+    },
+    {
+      "id": "CE-J02",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#valor",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#valor",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-eleccion",
+      "contribution": "Comparar ideas por diferencias sustanciales conservando condiciones pertinentes, incluida una práctica sin aplicación.",
+      "preserved_limits": "No cuota de alternativas ni comparar como equivalentes propuestas que responden otras preguntas.",
+      "adaptation": "Se conserva recomendación fundada en colaboración dinámica."
+    },
+    {
+      "id": "CE-J03",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j03",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-eleccion",
+      "contribution": "Usar comparación situada para reconocer virtudes, sacrificios y razones de elección.",
+      "preserved_limits": "Preferencia observada o argumentada no acredita causalidad universal.",
+      "adaptation": "El juicio puede ser concreto y útil antes de recepción comprobada."
+    },
+    {
+      "id": "CE-J04",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-evidencia",
+      "contribution": "Hacer corresponder afirmación y evidencia: lectura, inspección, ejecución y observación sostienen cosas distintas.",
+      "preserved_limits": "No atribuir validación con usuarios, encaje de mercado ni novedad mundial sin evidencia.",
+      "adaptation": "La aprobación conceptual y la circulación entre juicios no elevan estatuto empírico."
+    },
+    {
+      "id": "CE-J05",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-eleccion",
+      "contribution": "Corregir por causas conservando virtudes y razones que siguen importando.",
+      "preserved_limits": "No convertir reparación local en ley ni cambiar criterios para justificar la última versión.",
+      "adaptation": "La crítica alimenta transformación del concepto sin borrar dirección vigente."
+    },
+    {
+      "id": "EN01",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#retorno",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-retorno",
+      "contribution": "Relacionar continuidad referencial y transformación sensible para concebir productos de retorno.",
+      "preserved_limits": "Identidad técnica no conserva toda experiencia; interpretación nueva no cambia permisos.",
+      "adaptation": "El retorno puede ser origen de valor, no sólo continuidad de archivo."
+    },
+    {
+      "id": "EN02",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#autoria",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-autoria",
+      "contribution": "Concebir una propuesta compartida como material editable con dependencias.",
+      "preserved_limits": "Entender, modificar, aceptar y ejecutar no son equivalentes; una recombinación puede ser propuesta nueva.",
+      "adaptation": "Se reconoce una idea de producto nacida de construcción y agencia conjunta."
+    },
+    {
+      "id": "EN03",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#retorno",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-retorno",
+      "contribution": "Distinguir cálculo incompleto, hipótesis incierta y apertura compositiva para decidir qué trabajo produce cada una.",
+      "preserved_limits": "No rellenar automáticamente una obra abierta ni llamar libertad a un permiso ausente.",
+      "adaptation": "Permite desarrollar una posibilidad parcial sin simular producto acabado."
+    },
+    {
+      "id": "EN04",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#retorno",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-retorno",
+      "contribution": "Conservar dos juicios sobre encuentros: posibilidad funcional y carácter sensible.",
+      "preserved_limits": "Reglas coherentes pueden producir encuentros pobres; secuencia fija y final son legítimos.",
+      "adaptation": "La concepción integra relaciones sin reducir arte a elegibilidad."
+    },
+    {
+      "id": "EN05",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#autoria",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-autoria",
+      "contribution": "Diferenciar obra, operación nueva y práctica compartida al reconocer productos que amplían instrumentos.",
+      "preserved_limits": "Ninguna transformación posterior es requisito de valor de la anterior.",
+      "adaptation": "La creación singular conserva fin propio y puede engendrar capacidad."
+    },
+    {
+      "id": "EN06",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#medios",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-representacion",
+      "contribution": "Concebir representación que haga discutibles supuestos, estructura y papel de una decisión.",
+      "preserved_limits": "Controles pueden simular apertura; valores y autoridad no se deducen del cálculo.",
+      "adaptation": "El producto puede cambiar de presentar resultados a posibilitar deliberación."
+    },
+    {
+      "id": "EN07",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#juicio",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-eleccion",
+      "contribution": "Transferir una relación fértil desde una alternativa rechazada sin mezclar todos sus rasgos.",
+      "preserved_limits": "La virtud puede depender del conjunto; sumar lo mejor no garantiza conservarlo.",
+      "adaptation": "La elección conserva aprendizaje sin reescribir criterios."
+    },
+    {
+      "id": "EN08",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#medios",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte",
+      "contribution": "Reconocer que cambiar de medio puede conservar una pregunta y abrir otra experiencia.",
+      "preserved_limits": "Comparación textual no reproduce timbre, respiración ni duración vivida.",
+      "adaptation": "La traducción puede reformular el concepto sin prometer equivalencia sensible."
+    },
+    {
+      "id": "ATLAS",
+      "source": "research/piece-08/consolidated/creative/atlas-materiales.md#c007-matisse-estados",
+      "skill_section": "collection/skills/valiris-concepto-creativo/SKILL.md#origen-artistico",
+      "constitution_section": "collection/skills/valiris-concepto-creativo/references/constitution.md#arte",
+      "question_section": "collection/skills/valiris-concepto-creativo/references/questions.md#q-arte",
+      "contribution": "Ofrecer estudios situados de reorganización en Matisse, huellas en Kentridge y relación instrucción/manifestación en LeWitt, junto a sus límites, como materiales que pueden originar conceptos.",
+      "preserved_limits": "Lectura textual de observaciones históricas no es nueva observación visual o sonora; no inferir ritmo de fotogramas, color de monocromía ni gobernanza de imágenes ilustrativas.",
+      "adaptation": "Se ofrece acceso fértil por propiedad a estudiar; no se copian materiales ni se convierten en reglas estéticas."
+    }
+  ],
+  "contracts": [
+    {
+      "id": "R2-P01-RESPONSIBILITY",
+      "implementation": "collection/skills/valiris-concepto-creativo/SKILL.md#responsabilidad",
+      "transformation": "Conserva juicio sobre idea generadora y colaboración; permite reconocer y desarrollar un origen surgido en cualquier especialización, sin puerta P01."
+    },
+    {
+      "id": "R2-P01-CONTEXT",
+      "implementation": "collection/skills/valiris-concepto-creativo/SKILL.md#responsabilidad",
+      "transformation": "Usa contexto pertinente disponible e hipótesis explícitas; no exige brief completo y pregunta sólo cuando una ausencia cambia una decisión."
+    },
+    {
+      "id": "R2-P01-ARTISTIC_VALUE",
+      "implementation": "collection/skills/valiris-concepto-creativo/SKILL.md#valor",
+      "transformation": "Conserva diferencia sustancial y distingue apariencia intercambiable de experiencia artística constitutiva, con valor no instrumental."
+    },
+    {
+      "id": "R2-P01-SCOPE",
+      "implementation": "collection/skills/valiris-concepto-creativo/SKILL.md#contribucion",
+      "transformation": "Retira prohibiciones temporales de otros juicios; permite muestras y desarrollo conjunto sin exigir catálogo completo ni producción final."
+    },
+    {
+      "id": "R2-P01-AUTHORITY",
+      "implementation": "collection/skills/valiris-concepto-creativo/SKILL.md#contribucion",
+      "transformation": "Conserva autoridad de adopción del usuario y dirección vigente; explora con libertad ya autorizada y concreta cambios fuera de alcance antes de sustituir."
+    },
+    {
+      "id": "R2-P01-HANDOFF",
+      "implementation": "collection/skills/valiris-concepto-creativo/SKILL.md#contribucion",
+      "transformation": "Conserva visión, razones, propuestas y pendientes en contexto común para cualquier especialización, sin destino secuencial exclusivo P02."
+    },
+    {
+      "id": "R2-P01-QUALITY",
+      "implementation": "collection/skills/valiris-concepto-creativo/SKILL.md#juicio",
+      "transformation": "Mantiene recomendación fundada, disyuntivas sustanciales y límites de evidencia; prohíbe atribuir validación, mercado o novedad mundial sin fundamento."
+    }
+  ]
+}

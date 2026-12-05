@@ -1,0 +1,84 @@
+{
+  "changes": [
+    {
+      "row_id": "stage06",
+      "canvas_id": "i+4TFwwxCZA10o8GAn9WSRTz6kE=",
+      "before_text": "Siguiente etapa: auditoría independiente\nIntegridad, profundidad, coherencia, trazabilidad y suficiencia",
+      "after_text": "Etapa 06 · Auditoría favorable condicionada\nResolución y verificación de hallazgos · P08 abierta a aprobación",
+      "before_link": null,
+      "after_link": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/research/piece-08/42-stage06-findings-resolution.md"
+    }
+  ],
+  "allRowsPreservedExceptAuthorizedTexts": true,
+  "allNodeIdsParentsCollapseSidesColorsPreserved": true,
+  "validation": {
+    "issues": [],
+    "missingIds": []
+  },
+  "affected": [
+    {
+      "kind": "block",
+      "className": "IntelligentMindMapNodeBlock",
+      "label": "Etapa 06 · Auditoría favorable condicionada\nResolución y verificación de hallazgos · P08 abierta a aprobación",
+      "boundingBox": {
+        "x": 727.9847265624999,
+        "y": -2211.6452539062507,
+        "w": 594.4855859375,
+        "h": 83.56859375
+      },
+      "footprint": {
+        "x": 727.9847265624999,
+        "y": -2211.6452539062507,
+        "w": 594.4855859375,
+        "h": 83.56859375
+      },
+      "parent": "LQ2RrNhbd1LI",
+      "id": "i+4TFwwxCZA10o8GAn9WSRTz6kE=",
+      "pageId": "page1",
+      "properties": {
+        "FillColor": "#ffffffff",
+        "LineColor": "#000000ff",
+        "LineWidth": "0",
+        "StrokeStyle": "solid",
+        "TextAlign": "left",
+        "TextVAlign": "middle",
+        "Link": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/research/piece-08/42-stage06-findings-resolution.md",
+        "BoundingBox": "x: 727.9847265624999, y: -2211.6452539062507, w: 594.4855859375, h: 83.56859375",
+        "BlockClass": "IntelligentMindMapNodeBlock",
+        "TextAreas": [
+          {
+            "key": "t_Text",
+            "text": "Etapa 06 · Auditoría favorable condicionada\nResolución y verificación de hallazgos · P08 abierta a aprobación"
+          },
+          {
+            "key": "Placeholder",
+            "text": "Type something",
+            "textColor": "#979ea8"
+          }
+        ],
+        "ZOrder": "0"
+      },
+      "editableFields": {
+        "Text": "Etapa 06 · Auditoría favorable condicionada\nResolución y verificación de hallazgos · P08 abierta a aprobación",
+        "FillColor": "#ffffffff",
+        "LineColor": "#000000ff",
+        "LineWidth": 0,
+        "StrokeStyle": "solid",
+        "Opacity": 100,
+        "Rotation": 0,
+        "Shadow": null,
+        "TextAlign": "left",
+        "TextVAlign": "middle",
+        "TextWrap": "fit",
+        "ZOrder": 0,
+        "X": 727.9847265624999,
+        "Y": -2211.6452539062507,
+        "Width": 594.4855859375,
+        "Height": 83.56859375
+      },
+      "lockedStatus": {
+        "locked": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-02",
+  "scope": "13 consultas efectivas de descubrimiento y contraste; recuperaciones directas adicionales descritas en15-search-coverage.md",
+  "queries": [
+    {
+      "query_id": "P08D-Q01",
+      "date": "2026-12-02",
+      "tool": "firecrawl_developer_search",
+      "query": "agent skill product invention functional decomposition constraints analogy causal mechanism design",
+      "requested_limit": 6,
+      "search_id": null,
+      "actual_returned_results": 6,
+      "results": [
+        {
+          "position": 1,
+          "url": "https://github.com/ecnu-icalk/autoskill/blob/94c47ca488d4ba4117d20272e66d49b9877e68cf/SkillBank/ConvSkill/english_gpt3.5_8/detailed-system-decomposition-hierarchy/SKILL.md",
+          "title": "Detailed System Decomposition Hierarchy",
+          "index_license_claim": null
+        },
+        {
+          "position": 2,
+          "url": "https://github.com/xfstudio/skills/blob/8d20c94b47a864fe4e3f2f23329ee219ef719a06/multi-agent-brainstorming/SKILL.md",
+          "title": "Multi-Agent Brainstorming (Structured Design Review)",
+          "index_license_claim": null
+        },
+        {
+          "position": 3,
+          "url": "https://github.com/first-fluke/oh-my-agent/blob/7911db81de9a69094effe36a53692d8f080d5735/.agents/skills/oma-brainstorm/SKILL.md",
+          "title": "Brainstorm - Design-First Ideation",
+          "index_license_claim": "MIT"
+        },
+        {
+          "position": 4,
+          "url": "https://github.com/cerredz/vidbyte-skills/blob/ab0a17ca2e9f4f355bdf64ab46d63077196d2f78/skills/analogy/SKILL.md",
+          "title": "Analogy",
+          "index_license_claim": "MIT"
+        },
+        {
+          "position": 5,
+          "url": "https://github.com/wanshuiyin/auto-claude-code-research-in-sleep/blob/0c9813cb6ee892a946e00446a95eb37c487d48dd/skills/skills-codex/invention-structuring/SKILL.md",
+          "title": "Invention Structuring",
+          "index_license_claim": "MIT"
+        },
+        {
+          "position": 6,
+          "url": "https://github.com/rysweet/amplihack/blob/84424457d588fce4e492abfebfd03432ec647a56/docs/claude/skills/engineer-analyst/README.md",
+          "title": "Engineer Analyst Skill",
+          "index_license_claim": null
+        }
+      ],
+      "assessment": "Devuelve seis pistas heterogéneas; se sigue oma-brainstorm/TRIZ-lite por contradicción técnica/UX. El resto queda en descubrimiento, no se excluye por snippet.",
+      "scope": "Solo consultas genéricas públicas; sin nombres ni datos privados del proyecto."
+    },
+    {
+      "query_id": "P08D-Q02",
+      "date": "2026-12-02",
+      "tool": "firecrawl_developer_search",
+      "query": "agent skill information architecture conceptual model direct manipulation state machine creative tools",
+      "requested_limit": 6,
+      "search_id": null,
+      "actual_returned_results": 6,
+      "results": [
+        {
+          "position": 1,
+          "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-archify",
+          "title": "Archify (upstream-maintained)",
+          "index_license_claim": null
+        },
+        {
+          "position": 2,
+          "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/creative/creative-architecture-diagram",
+          "title": "Architecture Diagram Skill",
+          "index_license_claim": null
+        },
+        {
+          "position": 3,
+          "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-anatomy",
+          "title": "Anatomy",
+          "index_license_claim": null
+        },
+        {
+          "position": 4,
+          "url": "https://docs.sogni.ai/sogni-intelligence/creative-agent-skill/",
+          "title": "Sogni Creative Agent Skill",
+          "index_license_claim": null
+        },
+        {
+          "position": 5,
+          "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-design-md",
+          "title": "DESIGN.md Skill",
+          "index_license_claim": null
+        },
+        {
+          "position": 6,
+          "url": "https://github.com/a2ui-project/a2ui/blob/36725eee042da90c526f469f94246f96e16fdc35/.agents/skills/public-documentation/references/concepts-and-diagrams.md",
+          "title": "Conceptual pages and diagrams",
+          "index_license_claim": "Apache-2.0"
+        }
+      ],
+      "assessment": "Deriva hacia diagramas técnicos, catálogos y generación visual. Cobertura insuficiente; no demuestra ausencia de skills de arquitectura o manipulación.",
+      "scope": "Solo consultas genéricas públicas; sin nombres ni datos privados del proyecto."
+    },
+    {
+      "query_id": "P08D-Q03",
+      "date": "2026-12-02",
+      "tool": "firecrawl_developer_search",
+      "query": "agent skill uncertainty visualization external cognition visual encoding sensemaking",
+      "requested_limit": 6,
+      "search_id": null,
+      "actual_returned_results": 6,
+      "results": [
+        {
+          "position": 1,
+          "url": "https://github.com/k-dense-ai/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/docs/skill-guides/scientific-visualization.md",
+          "title": "Scientific visualization",
+          "index_license_claim": "MIT"
+        },
+        {
+          "position": 2,
+          "url": "https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/build-web-data-visualization/skills/statistical-and-uncertainty-visualization/SKILL.md",
+          "title": "Statistical and Uncertainty Visualization",
+          "index_license_claim": null
+        },
+        {
+          "position": 3,
+          "url": "https://www.skills.sh/christofferbergj/agent-skills",
+          "title": "christofferbergj/agent-skills",
+          "index_license_claim": null
+        },
+        {
+          "position": 4,
+          "url": "https://www.skills.sh/kmalakoff/sensemaking",
+          "title": "kmalakoff/sensemaking",
+          "index_license_claim": null
+        },
+        {
+          "position": 5,
+          "url": "https://github.com/aboul3ata/lazyweb-skill/blob/6e653280d7bd1c8091c8e38e202297edf5581ce2/skills/lazyweb-apply-design-best-practices/SKILL.md",
+          "title": "Lazyweb Apply Design Best Practices",
+          "index_license_claim": "MIT"
+        },
+        {
+          "position": 6,
+          "url": "https://claudemarketplaces.com/skills/k-dense-ai/scientific-agent-skills/scientific-visualization",
+          "title": "Scientific Visualization",
+          "index_license_claim": null
+        }
+      ],
+      "assessment": "Localiza fila 0631, directorios de sensemaking/ciencia y referencia cruzada a NTCoding; se verifica esa fuente primaria.",
+      "scope": "Solo consultas genéricas públicas; sin nombres ni datos privados del proyecto."
+    },
+    {
+      "query_id": "P08D-Q04",
+      "date": "2026-12-02",
+      "tool": "firecrawl_search",
+      "query": "\"SKILL.md\" \"object-oriented UX\"",
+      "requested_limit": null,
+      "search_id": "01a23678-678e-70a9-a39f-ad64365d5553",
+      "actual_returned_results": 5,
+      "results": [
+        {
+          "position": 1,
+          "url": "https://github.com/s1dd4rth/ooux-skill",
+          "title": "s1dd4rth/ooux: An AI agent skill that facilitates Object-Oriented ...",
+          "description": "An AI agent skill that facilitates Object-Oriented UX ... Object-Oriented UX (OOUX) sessions — guiding ... Skill Structure. ooux-skill/ ├── SKILL.md ..."
+        },
+        {
+          "position": 2,
+          "url": "https://mcpmarket.com/es/tools/skills/structured-ui-prototyping-workflow",
+          "title": "Prototype Workflow Claude Code Skill | Structured UI Design",
+          "description": "It guides developers through clarifying user needs, conducting deep competitive research, mapping object-oriented UX structures, and generating multiple ..."
+        },
+        {
+          "position": 3,
+          "url": "https://www.youtube.com/watch?v=veoZJupAEdU",
+          "title": "Object Oriented UX (OOUX) на практике",
+          "description": "Object Oriented UX (OOUX) на практике. @vanillatimenow 91 likes ... SKILL.MD Optimization for designers. Vanilla Time•320 views · 16:23. Go ..."
+        },
+        {
+          "position": 4,
+          "url": "https://lexkonovalov.com/glossary/",
+          "title": "Product Design Glossary — Architectural Lexicon & Systems ...",
+          "description": "Agent Skills (SKILL.md) · Agentic AI · Agentic UX · AI Agent · AI Grounding · AI ... Object-Oriented UX · OOUX Prototyping and Testing · Operational UX · ORCA ..."
+        },
+        {
+          "position": 5,
+          "url": "https://denote.cool/docs/working-with-claude-code/writing-intelligence/",
+          "title": "Writing your own intelligence — Denote Docs",
+          "description": "Each skill has its own directory with a SKILL.md ... object-oriented-ux/ (entity analysis ... Create a directory at intelligence/skills/<name>/ and put a SKILL.md ..."
+        }
+      ],
+      "assessment": "Localiza implementación OOUX. Alias antiguo redirige; se verifica nombre canónico, versión y contenido completo.",
+      "scope": "Solo consultas genéricas públicas; sin nombres ni datos privados del proyecto."
+    },
+    {
+      "query_id": "P08D-Q05",
+      "date": "2026-12-02",
+      "tool": "firecrawl_search",
+      "query": "\"SKILL.md\" \"direct manipulation\" \"undo\"",
+      "requested_limit": null,
+      "search_id": "01a23678-6807-7758-abf1-8a7edb694d69",
+      "actual_returned_results": 2,
+      "results": [
+        {
+          "position": 1,
+          "url": "https://arxiv.org/html/2610.02369v1",
+          "title": "Automating the Application of HCI Principles",
+          "description": "direct-manipulation.skill.md encodes Shneiderman's three criteria ... User control & freedom → \\rightarrow Undo, edit, remove, rollback."
+        },
+        {
+          "position": 2,
+          "url": "https://uichemy.com/design-skills/design-everyday-things/",
+          "title": "Design of Everyday Things Skill: Install, Use",
+          "description": "The design-everyday-things skill is a SKILL.md in wondelai/skills that ... undo. Feedback thresholdsDirect manipulation needs a response within 0.1 ..."
+        }
+      ],
+      "assessment": "Localiza un paper de posición y directorio de una skill Norman. El paper no confirma una biblioteca publicada; queda complementario, no evidencia experimental.",
+      "scope": "Solo consultas genéricas públicas; sin nombres ni datos privados del proyecto."
+    },
+    {
+      "query_id": "P08D-Q06",
+      "date": "2026-12-02",
+      "tool": "firecrawl_search",
+      "query": "\"SKILL.md\" \"juicio estético\" OR \"创意\" \"交互\"",
+      "requested_limit": null,
+      "search_id": "01a23678-6799-76e8-b7a6-85c0f838eb80",
+      "actual_returned_results": 5,
+      "results": [
+        {
+          "position": 1,
+          "url": "https://hermes-agent.nousresearch.com/docs/zh-Hans/user-guide/skills/bundled/creative/creative-p5js",
+          "title": "P5Js — p5 - Hermes Agent",
+          "description": "# p5.js 生产流水线\n## 创意方向 [​](https://hermes-agent.nousresearch.com/docs/zh-Hans/user-guide/skills/bundled/creative/creative-p5js#%E5%88%9B%E6%84%8F%E6%96%B9%E5%90%91)\n### 美学维度 [​](https://hermes-agent.nousresearch.com/docs/zh-Hans/user-guide/skills/bundled/creative/creative-p5js#%E7%BE%8E%E5%AD%A6%E7%BB%B4%E5%BA%A6)\n| 维度 | 选项 | 参考 |\n|-|-|-|\n| **交互模型** | 鼠标跟随、点击生成、拖拽、键盘状态、滚动驱动、麦克风输入 | `references/interaction.md` |"
+        },
+        {
+          "position": 2,
+          "url": "https://github.com/joeseesun/qiaomu-design/blob/main/SKILL.md",
+          "title": "SKILL.md - joeseesun/qiaomu-design",
+          "description": "审计信息层级、空间节奏、核心任务、情绪、响应式和现有交互状态。 重设计必须先 ... 把已选方向编译成短build brief：产品与受众、功能契约、目标情绪、灵感转译、3–5 个 ..."
+        },
+        {
+          "position": 3,
+          "url": "https://skillsllm.com/skill/qiaomu-design",
+          "title": "qiaomu-design - AI Agents on GitHub | SkillsLLM",
+          "description": "本skill 没有必需环境变量。交互预览只在本机回环地址启动临时服务，并会在项目内写入 design-previews/ ；正式实现会修改用户明确放入范围的项目文件。"
+        },
+        {
+          "position": 4,
+          "url": "https://zhuanlan.zhihu.com/p/2042561443728471166",
+          "title": "6 个实用Skills 推荐，Codex 和Claude Code 都能用",
+          "description": "微交互、状态反馈、过渡动画，是它的强项。 我让它给登录页加一个“密码 ... SKILL.md 是入口文件; YAML Frontmatter 定义元数据; Markdown 内容是 ..."
+        },
+        {
+          "position": 5,
+          "url": "https://learn.microsoft.com/zh-cn/azure/foundry/agents/how-to/tools/skills",
+          "title": "将技能与Microsoft Foundry 代理配合使用（预览版）",
+          "description": "交互式学习、认证和直接访问专家都位于一个位置。 ... txt `-- skills/ |-- greeting/ | `-- SKILL.md # your greeting skill `-- joke/ `-- SKILL.md ..."
+        }
+      ],
+      "assessment": "Cobertura multilingüe efectiva: principal chino qiaomu-design leído; las dependencias impiden considerarlo estudio completo.",
+      "scope": "Solo consultas genéricas públicas; sin nombres ni datos privados del proyecto."
+    },
+    {
+      "query_id": "P08D-Q07",
+      "date": "2026-12-02",
+      "tool": "firecrawl_search",
+      "query": "\"SKILL.md\" \"art direction\" \"visual grammar\"",
+      "requested_limit": null,
+      "search_id": "01a23678-67a3-76db-925d-ea31ef12494f",
+      "actual_returned_results": 4,
+      "results": [
+        {
+          "position": 1,
+          "url": "https://github.com/ur-grue/autopunk-media-skills/blob/main/skills/image-prompting/art-direction/visual-identity-prompt/SKILL.md",
+          "title": "ur-grue/autopunk-media-skills - Visual Identity Prompt",
+          "description": "... SKILL.md at main · ur ... art-direction. version, 1.0 ... The visual grammar of a serious documentary, not a social media reel."
+        },
+        {
+          "position": 2,
+          "url": "https://www.skillsdirectory.com/skills/janpereira-dev-frontend-design-visual-direction-art-direction",
+          "title": "Frontend Design Visual Direction Art Direction (Grade A) - Claude Skill",
+          "description": "SKILL.md --- id: frontend.design.visual-direction-art-direction name ... visual grammar. - Specify rules for typography, shape, color ..."
+        },
+        {
+          "position": 3,
+          "url": "https://www.typingmind.com/skills/calesthio-visual-style-direction",
+          "title": "Visual Style Direction - AI Skill for Any LLM",
+          "description": "Use for art direction, reference analysis without ... A SKILL.md file the model loads on demand, so it ... Create a visual grammar that another ..."
+        },
+        {
+          "position": 4,
+          "url": "https://github.com/geekjourneyx/hyperframes-motion-director/blob/main/skills/hyperframes-motion-director/SKILL.md",
+          "title": "SKILL.md - hyperframes-motion-director",
+          "description": "Observed visual grammar: at least three concrete properties visible in that ... All generated assets in one video must share the same art direction ..."
+        }
+      ],
+      "assessment": "Pistas de art direction, visual identity y motion. Se conservan como localizadas, sin cualificación definitiva por no haberse leído sus principales.",
+      "scope": "Solo consultas genéricas públicas; sin nombres ni datos privados del proyecto."
+    },
+    {
+      "query_id": "P08D-Q08",
+      "date": "2026-12-02",
+      "tool": "firecrawl_developer_search",
+      "query": "\"breadboarding\" \"blocking test\" \"SKILL.md\"",
+      "requested_limit": 5,
+      "search_id": null,
+      "actual_returned_results": 5,
+      "results": [
+        {
+          "position": 1,
+          "url": "https://github.com/google/boringssl/blob/e9c7cc6aa4d3b755410958b2b9432b3e1e770956/_agents/skills/run_pre_upload_checks/SKILL.md",
+          "title": "Running Pre-Upload Checks",
+          "index_license_claim": "Apache-2.0"
+        },
+        {
+          "position": 2,
+          "url": "https://github.com/donchitos/claude-code-game-studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/studio-tests/skills/analysis/test-evidence-review.md",
+          "title": "Skill Test Spec: /test-evidence-review",
+          "index_license_claim": "MIT"
+        },
+        {
+          "position": 3,
+          "url": "https://github.com/agricidaniel/claude-skills/blob/554fcd968b6ab1041ff23b90d35330784f2e158f/documentation/TEST_COVERAGE_ANALYSIS.md",
+          "title": "Test Coverage Analysis",
+          "index_license_claim": null
+        },
+        {
+          "position": 4,
+          "url": "https://www.skillsdirectory.com/skills/oimiragieo-skill-creator",
+          "title": "Skill Creator (Grade A) - Claude Skill | Skills Directory",
+          "index_license_claim": null
+        },
+        {
+          "position": 5,
+          "url": "https://github.com/krypticmouse/dsrs/blob/72b247e2bddc7337f923461fb27b4127c7d104f3/docs/specs/modules/skills/shaping/SKILL.md",
+          "title": "Shaping Methodology",
+          "index_license_claim": "Apache-2.0"
+        }
+      ],
+      "assessment": "Búsqueda exacta del desarrollador devuelve resultados no pertinentes. Se recurre a motor web más fuerte y aparece rjs.",
+      "scope": "Solo consultas genéricas públicas; sin nombres ni datos privados del proyecto."
+    },
+    {
+      "query_id": "P08D-Q09a",
+      "date": "2026-12-02",
+      "tool": "web_search_system1",
+      "query": "\"breadboarding\" \"SKILL.md\" \"Blocking Test\"",
+      "domain_filter": [
+        "github.com"
+      ],
+      "result_urls": [
+        "https://github.com/rjs/shaping-skills/blob/main/breadboarding/skill.md",
+        "https://github.com/rjs/shaping-skills/pulls"
+      ],
+      "assessment": "Fuente primaria localizada; se recuperan commit, árbol, README, main, reflection y scripts; diff completo demuestra cuerpo equivalente."
+    },
+    {
+      "query_id": "P08D-Q09b",
+      "date": "2026-12-02",
+      "tool": "web_search_system1",
+      "query": "site.ooux.com \"16\" \"ORCA\"",
+      "result_urls": [
+        "https://ooux.com/",
+        "https://ooux.com/offerings/selfpacedoouxmasterclass"
+      ],
+      "assessment": "Atribución y material oficial; primera consulta no resuelve número de pasos. Nueva consulta focalizada."
+    },
+    {
+      "query_id": "P08D-Q09c",
+      "date": "2026-12-02",
+      "tool": "web_search_system1",
+      "query": "\"Cleveland\" \"McGill\" \"Graphical perception\" 1984 paper",
+      "result_urls": [
+        "https://doi.org/10.1080/01621459.1984.10478080",
+        "https://faculty.washington.edu/aragon/classes/hcde511/s12/readings/cleveland84.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/17777913/"
+      ],
+      "assessment": "Solo resumen/introducción 1984 usado para limitar alcance a extracción cuantitativa. Artículo 1985 localizado, no utilizado para corroboración adicional."
+    },
+    {
+      "query_id": "P08D-Q10a",
+      "date": "2026-12-02",
+      "tool": "web_search_system2",
+      "query": "site.ooux.com \"16-step\" OR \"16 steps\" OR \"16 steps of ORCA\"",
+      "result_urls": [
+        "https://ooux.com/offerings/xrayux",
+        "https://ooux.com/advanced"
+      ],
+      "assessment": "Página X-ray UX abierta: 16 pasos actuales. No se leyó libro ni curso; no se atribuye omisión concreta a la adaptación de 15."
+    },
+    {
+      "query_id": "P08D-Q10b",
+      "date": "2026-12-02",
+      "tool": "web_search_system2",
+      "query": "site.d3js.org/d3-force \"velocity Verlet\"",
+      "result_urls": [
+        "https://d3js.org/d3-force",
+        "https://github.com/d3/d3-force",
+        "https://d3js.org/d3-force/simulation"
+      ],
+      "assessment": "Documentación oficial confirma descripción específica del integrador; no usar catálogo abreviado de skill como documentación algorítmica exacta."
+    }
+  ]
+}

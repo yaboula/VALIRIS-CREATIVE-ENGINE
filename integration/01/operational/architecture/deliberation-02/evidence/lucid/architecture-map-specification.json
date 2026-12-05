@@ -1,0 +1,2397 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "componentes",
+      "title": "01 / Una colección, distintos modos de atención",
+      "shapes": [
+        {
+          "id": "componentes-title",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 40,
+            "w": 1920,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:23pt;color:#19383E;text-align:center\">01 / Una colección, distintos modos de atención</p>"
+        },
+        {
+          "id": "componentes-approved",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 220,
+            "w": 920,
+            "h": 170
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>MODELO 4 · DIRECCIÓN APROBADA</b></span><br><br>Cualquier origen. Sin secuencia universal<br>ni participación simultánea obligatoria.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E7F4E9"
+            },
+            "stroke": {
+              "color": "#35724C",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "componentes-proposed",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 220,
+            "w": 920,
+            "h": 170
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>PRECISIONES ARQUITECTÓNICAS · PROPUESTAS</b></span><br><br>Componentes y condiciones para deliberar.<br>Su eficacia creativa no está demostrada.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "componentes-estudio",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 2010,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>SEGUNDA DELIBERACIÓN</b></span><br><br>GitHub · fuentes y propuesta</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/architecture/deliberation-02",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "componentes-v1",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 580,
+            "y": 2010,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>ARQUITECTURA ANTERIOR</b></span><br><br>Lucid · antecedente v1</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/1938d0af-3d3b-4fec-a331-9a5df4ecfdea/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "componentes-general",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 2010,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>MAPA GENERAL</b></span><br><br>Lucid · contexto del proyecto</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "componentes-atlas",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1580,
+            "y": 2010,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>ATLAS INTELECTUAL P08</b></span><br><br>Lucid · patrimonio común</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "r-responsabilidad",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 490,
+            "w": 560,
+            "h": 220
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>RESPONSABILIDAD</b></span><br><br>Qué forma de excelencia se conserva.<br>No equivale a una etapa.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "r-foco",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 760,
+            "y": 490,
+            "w": 560,
+            "h": 220
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>FOCO INTELECTUAL</b></span><br><br>Qué juicios trabajan ahora sobre una posibilidad.<br>Puede ser compartido.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3EDF7"
+            },
+            "stroke": {
+              "color": "#6E4C91",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "r-carga",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1440,
+            "y": 490,
+            "w": 560,
+            "h": 220
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>CARGA TÉCNICA</b></span><br><br>Qué instrucciones y recursos expone el entorno.<br>No demuestra ejercicio de juicio.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3F5F5"
+            },
+            "stroke": {
+              "color": "#627478",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "siete",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 850,
+            "w": 560,
+            "h": 700
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>SIETE ESPECIALIZACIONES</b></span><br><br>P01 · Concepto creativo<br>P02 · Soluciones funcionales<br>P03 · Arquitectura de experiencia<br>P04 · Experiencia del usuario<br>P05 · Interacción<br>P06 · Interfaz y representación<br>P07 · Dirección artística<br><br>Profundidad propia y origen abierto.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "objeto-comun",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 760,
+            "y": 850,
+            "w": 560,
+            "h": 330
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>POSIBILIDAD Y CONCEPCIÓN COMPARTIDAS</b></span><br><br>Un gesto, relación, disposición o mecanismo<br>puede transformarse con otros juicios.<br>El origen no concede autoridad sobre el conjunto.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#19383E"
+            },
+            "stroke": {
+              "color": "#19383E",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "patrimonio-r2",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1440,
+            "y": 850,
+            "w": 560,
+            "h": 290
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>PATRIMONIO COMÚN</b></span><br><br>13 capítulos · 53 unidades CE<br>8 enriquecimientos · atlas de casos<br>Constitución propia y acceso a profundidad.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "continuidad-r2",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 760,
+            "y": 1300,
+            "w": 560,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>CONTINUIDAD</b></span><br><br>La ejerce el agente activo.<br>Conserva significado y alcance.<br>Subagentes opcionales; sin octava skill.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "contexto-r2",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1440,
+            "y": 1260,
+            "w": 560,
+            "h": 290
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>CONTEXTO CREATIVO VIVO</b></span><br><br>Relaciones, decisiones y fundamentos.<br>Base actual, alternativas e incertidumbres.<br>Lo que sigue condicionando el trabajo.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#19383E"
+            },
+            "stroke": {
+              "color": "#19383E",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "orientacion-r2",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1680,
+            "w": 1920,
+            "h": 220
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>ORIENTACIÓN EFECTIVAMENTE VISIBLE</b></span><br><br>Capacidades reconocibles, libertad de origen, autoridad y rutas al conocimiento.<br>El host debe exponerla: un archivo presente pero nunca leído no cumple esta función.<br>Es un soporte intelectual, no otro director creativo.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "id": "r2-l1",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "siete",
+            "position": {
+              "x": 1,
+              "y": 0.2
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "objeto-comun",
+            "position": {
+              "x": 0,
+              "y": 0.42
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "r2-l2",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "objeto-comun",
+            "position": {
+              "x": 1,
+              "y": 0.44
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "patrimonio-r2",
+            "position": {
+              "x": 0,
+              "y": 0.5
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "r2-l3",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "objeto-comun",
+            "position": {
+              "x": 0.5,
+              "y": 1
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "continuidad-r2",
+            "position": {
+              "x": 0.5,
+              "y": 0
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "r2-l4",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "objeto-comun",
+            "position": {
+              "x": 1,
+              "y": 0.84
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "contexto-r2",
+            "position": {
+              "x": 0,
+              "y": 0.15
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "desarrollo",
+      "title": "02 / Otro juicio transforma la misma posibilidad",
+      "shapes": [
+        {
+          "id": "desarrollo-title",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 40,
+            "w": 1920,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:23pt;color:#19383E;text-align:center\">02 / Otro juicio transforma la misma posibilidad</p>"
+        },
+        {
+          "id": "desarrollo-approved",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 220,
+            "w": 920,
+            "h": 170
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>MODELO 4 · DIRECCIÓN APROBADA</b></span><br><br>Cualquier origen. Sin secuencia universal<br>ni participación simultánea obligatoria.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E7F4E9"
+            },
+            "stroke": {
+              "color": "#35724C",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "desarrollo-proposed",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 220,
+            "w": 920,
+            "h": 170
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>PRECISIONES ARQUITECTÓNICAS · PROPUESTAS</b></span><br><br>Componentes y condiciones para deliberar.<br>Su eficacia creativa no está demostrada.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "desarrollo-estudio",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 2140,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>SEGUNDA DELIBERACIÓN</b></span><br><br>GitHub · fuentes y propuesta</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/architecture/deliberation-02",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "desarrollo-v1",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 580,
+            "y": 2140,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>ARQUITECTURA ANTERIOR</b></span><br><br>Lucid · antecedente v1</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/1938d0af-3d3b-4fec-a331-9a5df4ecfdea/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "desarrollo-general",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 2140,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>MAPA GENERAL</b></span><br><br>Lucid · contexto del proyecto</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "desarrollo-atlas",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1580,
+            "y": 2140,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>ATLAS INTELECTUAL P08</b></span><br><br>Lucid · patrimonio común</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "ejemplo-campo",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 490,
+            "w": 1920,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>EJERCICIO CONCEPTUAL · UN CAMPO DE FRASES</b></span><br><br>Una disposición permite percibir afinidades. Todavía no decide si será lectura, instrumento u otra experiencia.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "juicio-p06",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 780,
+            "w": 560,
+            "h": 300
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>REPRESENTACIÓN · P06</b></span><br><br>Qué relación se hace perceptible.<br>Distinguir afinidad, procedencia y efecto real.<br>La disposición puede cambiar al volverse operable.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "juicio-p07",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1440,
+            "y": 780,
+            "w": 560,
+            "h": 300
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>DIRECCIÓN ARTÍSTICA · P07</b></span><br><br>Qué cualidad merece permanecer.<br>Modificar intervalos o silencios puede conservar las voces.<br>También puede empobrecer el encuentro.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3EDF7"
+            },
+            "stroke": {
+              "color": "#6E4C91",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "juicio-p05",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1220,
+            "w": 560,
+            "h": 300
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>INTERACCIÓN · P05</b></span><br><br>Qué podría hacerse con esa relación.<br>Acercar dos frases puede abrir otra acción.<br>La intención y su efecto deben comprenderse.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "juicio-p02",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1440,
+            "y": 1220,
+            "w": 560,
+            "h": 300
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>SOLUCIONES FUNCIONALES · P02</b></span><br><br>Qué capacidad sería posible.<br>Concebir operaciones y límites.<br>Una proximidad visual no inventa causalidad ni permiso.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "objeto-transformable",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 760,
+            "y": 1030,
+            "w": 560,
+            "h": 340
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>EL OBJETO PUEDE CAMBIAR</b></span><br><br>La disposición puede volverse una relación modificable<br>entre frases, intervalos y silencios.<br>Cambia lo que se está concibiendo;<br>no sólo cómo se presenta.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#19383E"
+            },
+            "stroke": {
+              "color": "#19383E",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "posibilidad-instrumento",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1680,
+            "w": 920,
+            "h": 260
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>DESARROLLAR OTRA CAPACIDAD</b></span><br><br>La relación puede convertirse en material de composición.<br>Necesita alcance de acción, operaciones y manifestaciones<br>suficientes para juzgarla.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "posibilidad-contemplacion",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 1680,
+            "w": 920,
+            "h": 260
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>CONSERVAR EL ENCUENTRO CONTEMPLATIVO</b></span><br><br>Renunciar a la manipulación puede conservar una virtud.<br>La simplicidad y una composición fija son alternativas legítimas.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3EDF7"
+            },
+            "stroke": {
+              "color": "#6E4C91",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "desarrollo-nota",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 2000,
+            "w": 1920,
+            "h": 80
+          },
+          "text": "<p style=\"font-size:11pt;color:#19383E;text-align:center\">Aportaciones y desenlaces posibles: sin turnos ni recorrido obligatorio.<br>La imaginación verbal no acredita sonido, movimiento ni recepción material.</p>"
+        }
+      ],
+      "lines": [
+        {
+          "id": "r2-l5",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "juicio-p06",
+            "position": {
+              "x": 1,
+              "y": 0.75
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "objeto-transformable",
+            "position": {
+              "x": 0,
+              "y": 0.22
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "r2-l6",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "juicio-p07",
+            "position": {
+              "x": 0,
+              "y": 0.75
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "objeto-transformable",
+            "position": {
+              "x": 1,
+              "y": 0.22
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "r2-l7",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "juicio-p05",
+            "position": {
+              "x": 1,
+              "y": 0.25
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "objeto-transformable",
+            "position": {
+              "x": 0,
+              "y": 0.78
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "r2-l8",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "juicio-p02",
+            "position": {
+              "x": 0,
+              "y": 0.25
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "objeto-transformable",
+            "position": {
+              "x": 1,
+              "y": 0.78
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "autoridad",
+      "title": "03 / Continuidad, autoridad y suficiencia",
+      "shapes": [
+        {
+          "id": "autoridad-title",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 40,
+            "w": 1920,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:23pt;color:#19383E;text-align:center\">03 / Continuidad, autoridad y suficiencia</p>"
+        },
+        {
+          "id": "autoridad-approved",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 220,
+            "w": 920,
+            "h": 170
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>MODELO 4 · DIRECCIÓN APROBADA</b></span><br><br>Cualquier origen. Sin secuencia universal<br>ni participación simultánea obligatoria.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E7F4E9"
+            },
+            "stroke": {
+              "color": "#35724C",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "autoridad-proposed",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 220,
+            "w": 920,
+            "h": 170
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>PRECISIONES ARQUITECTÓNICAS · PROPUESTAS</b></span><br><br>Componentes y condiciones para deliberar.<br>Su eficacia creativa no está demostrada.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "autoridad-estudio",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 2340,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>SEGUNDA DELIBERACIÓN</b></span><br><br>GitHub · fuentes y propuesta</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/architecture/deliberation-02",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "autoridad-v1",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 580,
+            "y": 2340,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>ARQUITECTURA ANTERIOR</b></span><br><br>Lucid · antecedente v1</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/1938d0af-3d3b-4fec-a331-9a5df4ecfdea/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "autoridad-general",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 2340,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>MAPA GENERAL</b></span><br><br>Lucid · contexto del proyecto</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "autoridad-atlas",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1580,
+            "y": 2340,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>ATLAS INTELECTUAL P08</b></span><br><br>Lucid · patrimonio común</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "base-actual",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 490,
+            "w": 920,
+            "h": 290
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>BASE ACTUAL DE TRABAJO</b></span><br><br>La concepción que guía el trabajo ahora.<br>Puede incluir desarrollos e hipótesis explícitos.<br>Estar en la base actual no equivale a aprobación.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "confirmado",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 490,
+            "w": 920,
+            "h": 290
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>DECISIONES CONFIRMADAS</b></span><br><br>El propietario decide dentro de un alcance reconocible.<br>Se conservan decisión, fundamento y consecuencias.<br>Una autorización ya dada no exige pedirla de nuevo.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E7F4E9"
+            },
+            "stroke": {
+              "color": "#35724C",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "contexto-estatutos",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 920,
+            "w": 1920,
+            "h": 250
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>UN CONTEXTO QUE CONSERVA DIFERENCIAS</b></span><br><br>Posibilidad, hipótesis, desarrollo, propuesta y decisión confirmada pueden coexistir.<br>Conservar referentes, cualidades, dependencias e incertidumbres relevantes.<br>Una colección de entregables no sustituye esta comprensión.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#19383E"
+            },
+            "stroke": {
+              "color": "#19383E",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "alternativa-abierta",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1320,
+            "w": 920,
+            "h": 290
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>ALTERNATIVA EN EXPLORACIÓN</b></span><br><br>Puede transformar varias dimensiones sin sustituir la versión vigente.<br>Se desarrolla para hacer comprensibles sus efectos.<br>Si modifica una decisión confirmada, el propietario delibera.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "compatible",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 1320,
+            "w": 920,
+            "h": 290
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>DESARROLLO COMPATIBLE</b></span><br><br>El agente actúa dentro del encargo y de la autorización efectiva.<br>Explorar no exige aprobación de cada pensamiento.<br>La nueva contribución no amplía por sí sola el alcance.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "suficiencia-parcial",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1760,
+            "w": 920,
+            "h": 300
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>SUFICIENCIA PARCIAL</b></span><br><br>Resolver el objeto pedido y sus consecuencias pertinentes.<br>Conservar la visión vigente en lo que siga siendo válido.<br>Una mejora local puede revelar una dependencia no local.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "suficiencia-global",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 1760,
+            "w": 920,
+            "h": 300
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>SUFICIENCIA GLOBAL</b></span><br><br>Sostener lo que se afirma del producto y sus situaciones decisivas.<br>Profundidad según la finalidad del encargo.<br>No se acredita contando siete visitas ni siete archivos.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3EDF7"
+            },
+            "stroke": {
+              "color": "#6E4C91",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "autoridad-nota",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 2150,
+            "w": 1920,
+            "h": 100
+          },
+          "text": "<p style=\"font-size:11pt;color:#19383E;text-align:center\">Estos son estatutos y criterios, no una máquina de estados ni una secuencia de cierre.<br>La arquitectura busca reducir riesgos; no garantiza detectar toda dimensión inadvertida.</p>"
+        }
+      ],
+      "lines": [
+        {
+          "id": "r2-l9",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "base-actual",
+            "position": {
+              "x": 0.5,
+              "y": 1
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "contexto-estatutos",
+            "position": {
+              "x": 0.24,
+              "y": 0
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "r2-l10",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "confirmado",
+            "position": {
+              "x": 0.5,
+              "y": 1
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "contexto-estatutos",
+            "position": {
+              "x": 0.76,
+              "y": 0
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "r2-l11",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "contexto-estatutos",
+            "position": {
+              "x": 0.24,
+              "y": 1
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "alternativa-abierta",
+            "position": {
+              "x": 0.5,
+              "y": 0
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        },
+        {
+          "id": "r2-l12",
+          "lineType": "straight",
+          "endpoint1": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "contexto-estatutos",
+            "position": {
+              "x": 0.76,
+              "y": 1
+            }
+          },
+          "endpoint2": {
+            "type": "shapeEndpoint",
+            "style": "none",
+            "shapeId": "compatible",
+            "position": {
+              "x": 0.5,
+              "y": 0
+            }
+          },
+          "stroke": {
+            "color": "#719293",
+            "width": 2,
+            "style": "solid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "evolucion",
+      "title": "04 / Lo que cambia y lo que debe ponerse a prueba",
+      "shapes": [
+        {
+          "id": "evolucion-title",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 40,
+            "w": 1920,
+            "h": 110
+          },
+          "text": "<p style=\"font-size:23pt;color:#19383E;text-align:center\">04 / Lo que cambia y lo que debe ponerse a prueba</p>"
+        },
+        {
+          "id": "evolucion-approved",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 220,
+            "w": 920,
+            "h": 170
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>MODELO 4 · DIRECCIÓN APROBADA</b></span><br><br>Cualquier origen. Sin secuencia universal<br>ni participación simultánea obligatoria.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#E7F4E9"
+            },
+            "stroke": {
+              "color": "#35724C",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "evolucion-proposed",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 220,
+            "w": 920,
+            "h": 170
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>PRECISIONES ARQUITECTÓNICAS · PROPUESTAS</b></span><br><br>Componentes y condiciones para deliberar.<br>Su eficacia creativa no está demostrada.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "evolucion-estudio",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 2410,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>SEGUNDA DELIBERACIÓN</b></span><br><br>GitHub · fuentes y propuesta</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/architecture/deliberation-02",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "evolucion-v1",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 580,
+            "y": 2410,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>ARQUITECTURA ANTERIOR</b></span><br><br>Lucid · antecedente v1</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/1938d0af-3d3b-4fec-a331-9a5df4ecfdea/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "evolucion-general",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 2410,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>MAPA GENERAL</b></span><br><br>Lucid · contexto del proyecto</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/11d7af78-b7c7-47e3-8fd1-05bd0e5cd467/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "evolucion-atlas",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1580,
+            "y": 2410,
+            "w": 420,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:10pt;text-align:center\"><span style=\"font-size:11pt\"><b>ATLAS INTELECTUAL P08</b></span><br><br>Lucid · patrimonio común</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFFFFF"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ],
+          "actions": [
+            {
+              "type": "url",
+              "url": "https://lucid.app/lucidchart/97430b24-8e7d-4e7e-aaa9-19e90c9e32b2/edit",
+              "newWindow": true
+            }
+          ]
+        },
+        {
+          "id": "se-conserva",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 490,
+            "w": 920,
+            "h": 290
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>SE CONSERVA</b></span><br><br>Siete responsabilidades y profundidad intelectual.<br>Patrimonio común, contexto vivo y continuidad del agente activo.<br>Autonomía, decisiones del propietario y frontera con Realization.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "se-perfecciona",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 490,
+            "w": 920,
+            "h": 290
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>SE PERFECCIONA · PROPUESTA</b></span><br><br>Posibilidades compartidas antes de un producto completo.<br>Dependencias pertinentes al alcance, orientación visible<br>y suficiencia sin recorrido universal.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "palabra-origen",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 920,
+            "w": 1920,
+            "h": 170
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>EJERCICIO CONCEPTUAL · LA PALABRA QUE REGRESA</b></span><br><br>Una palabra conserva su forma y cambia de relación al volver.<br>El valor artístico puede originar una capacidad y otra organización de la experiencia.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3EDF7"
+            },
+            "stroke": {
+              "color": "#6E4C91",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "arte-origina",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1230,
+            "w": 560,
+            "h": 290
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>VISIÓN ARTÍSTICA</b></span><br><br>Permanecer con una palabra mientras cambia su contexto.<br>La relectura y el silencio pueden constituir valor propio.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3EDF7"
+            },
+            "stroke": {
+              "color": "#6E4C91",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "funcion-experiencia",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 760,
+            "y": 1230,
+            "w": 560,
+            "h": 290
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>CAPACIDAD Y EXPERIENCIA</b></span><br><br>Concebir reencuentros con referentes reconocibles.<br>Distinguir recomposición, procedencia e historia real.<br>Puede cambiar organización y función.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#EDF7F5"
+            },
+            "stroke": {
+              "color": "#246B70",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "juicio-conjunto",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1440,
+            "y": 1230,
+            "w": 560,
+            "h": 290
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>JUICIO DEL CONJUNTO</b></span><br><br>Qué producto merece esta relación.<br>Una secuencia fija también puede ser mejor.<br>No prometer memoria ni efectos que no se han concebido.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#19383E"
+            },
+            "stroke": {
+              "color": "#19383E",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#FFFFFF"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "riesgos-r2",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 80,
+            "y": 1670,
+            "w": 920,
+            "h": 390
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>RIESGOS QUE PUEDEN REFUTAR LA PROPUESTA</b></span><br><br>El primer foco nunca cambia.<br>La posibilidad queda en adjetivos.<br>La apertura añade trabajo sin valor.<br>Una mejora local oculta una consecuencia decisiva.<br>Más lecturas no equivalen a mejor concepción.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#FFF1D6"
+            },
+            "stroke": {
+              "color": "#A86600",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "pendiente-r2",
+          "type": "rectangle",
+          "boundingBox": {
+            "x": 1080,
+            "y": 1670,
+            "w": 920,
+            "h": 390
+          },
+          "text": "<p style=\"font-size:11pt;text-align:center\"><span style=\"font-size:12pt\"><b>DECISIONES Y PRUEBAS PENDIENTES</b></span><br><br>Adaptación conceptual de contratos y dependencias.<br>Constitución intelectual y orientación realmente expuesta.<br>Contexto suficiente, acceso y persistencia por entorno.<br>Comparar descubrimiento, suficiencia y coste.<br>Sin ejecutar validación ni construir skills todavía.</p>",
+          "style": {
+            "fill": {
+              "type": "color",
+              "color": "#F3F5F5"
+            },
+            "stroke": {
+              "color": "#627478",
+              "width": 1.5,
+              "style": "solid"
+            },
+            "textColor": "#19383E"
+          },
+          "customData": [
+            {
+              "key": "mandate",
+              "value": "Modelo 4 aprobado como dirección; precisiones propuestas"
+            },
+            {
+              "key": "round",
+              "value": "deliberation-02"
+            }
+          ]
+        },
+        {
+          "id": "evolucion-nota",
+          "type": "text",
+          "boundingBox": {
+            "x": 80,
+            "y": 2160,
+            "w": 1920,
+            "h": 150
+          },
+          "text": "<p style=\"font-size:11pt;color:#19383E;text-align:center\">Modelo 4 define funcionamiento; A, B y C de v1 comparan particiones.<br>Siete responsabilidades no prueban superioridad de siete paquetes.<br>El ejemplo muestra relaciones recíprocas, no un itinerario artístico → funcional.</p>"
+        }
+      ],
+      "lines": []
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "checked_at_utc": "2026-12-02T15:37:03.563544+00:00",
+  "scope": "Comprobación localizada de la entrega propia de etapa05: identidades, enlaces y conservación de los 24 originales leídos. No auditoría final P08 ni prueba de preservación semántica.",
+  "counts": {
+    "original_dossiers": 24,
+    "mapped_K": 77,
+    "semantic_nonK_rows": 156,
+    "own_units": 43,
+    "own_chapters": 9,
+    "local_links_checked": 178,
+    "destinations_checked": 604,
+    "words": 21021
+  },
+  "checks": {
+    "all_24_original_hashes_match": true,
+    "canonical_origin_identities_match": true,
+    "mapped_K_set_exact": true,
+    "all_local_files_and_anchors_exist": true
+  },
+  "issues": [],
+  "chapters": [
+    {
+      "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+      "words": 2758,
+      "sha256": "4b83f3deadb7991874dc8425f072350ab0ba5c0c9d63d5cc77d70825500b8fa3",
+      "unit_anchors": 6
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+      "words": 2447,
+      "sha256": "96213afdcd8de07a0f32e3bb3e7e5d185d864edf412de7e5f7edd9c24e9da680",
+      "unit_anchors": 5
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+      "words": 2466,
+      "sha256": "5ba930212c9fd036cff041b769237e5f5ca35b2c3f50af02b45d14a754cfe2d8",
+      "unit_anchors": 5
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+      "words": 2852,
+      "sha256": "b3fd2aadd3030635a88cd9d92eb8faf558de6b25cfadf04a39c106faa8492841",
+      "unit_anchors": 5
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+      "words": 2797,
+      "sha256": "418d5bacb146f14ecdac908e31435bd15b0124e5ded568a48e910cb40a61bfbd",
+      "unit_anchors": 6
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+      "words": 2235,
+      "sha256": "a217bdd53c197c0cfd9e3091f5f56e96f037daa064ce755b2c3f5ecbe1954be1",
+      "unit_anchors": 5
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+      "words": 2104,
+      "sha256": "64be5b06468f3ff55821781a0c3e808a39eec028f5a267b5ee263ae7c676bf24",
+      "unit_anchors": 4
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/tiempo-memoria.md",
+      "words": 1079,
+      "sha256": "b061a1ac1891a98f59b3d1fb12363d38e53f8abd544df9821989bcf1de4b36f7",
+      "unit_anchors": 2
+    },
+    {
+      "path": "research/piece-08/consolidated/creative/transformacion-funcional.md",
+      "words": 2283,
+      "sha256": "9b207f6fb9da9efec0dbf3b7b6f01a3c8052acbd10ca59cc8b34234ddc8ea573",
+      "unit_anchors": 5
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "kind": "local-specification-to-svg-readback",
+  "source": "collection-map-standard-import.json",
+  "source_sha256": "5c3ae67445c511860ea394fd7136efaca8d532b8d901b15b95be8d867dedd5b3",
+  "lucid_document_created": false,
+  "lucid_export": false,
+  "limits": "Local geometry and text comparison. Does not verify Lucid rendering, native navigation, permissions, model execution or creative efficacy.",
+  "pages": [
+    {
+      "page": 1,
+      "title": "Responsabilidades y posibilidad compartida",
+      "source_page_id": "responsibilities",
+      "width": 2510,
+      "height": 2030,
+      "shapes": 12,
+      "connectors": 7,
+      "actions": [
+        {
+          "shape_id": "responsibilities-p07",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-direccion-artistica/SKILL.md"
+        },
+        {
+          "shape_id": "responsibilities-p05",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-conceptos-interaccion/SKILL.md"
+        },
+        {
+          "shape_id": "responsibilities-p02",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-soluciones-funcionales/SKILL.md"
+        },
+        {
+          "shape_id": "responsibilities-p03",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-arquitectura-experiencia/SKILL.md"
+        },
+        {
+          "shape_id": "responsibilities-p04",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-experiencia-usuario/SKILL.md"
+        },
+        {
+          "shape_id": "responsibilities-p01",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-concepto-creativo/SKILL.md"
+        },
+        {
+          "shape_id": "responsibilities-p06",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/skills/valiris-conceptos-interfaz/SKILL.md"
+        },
+        {
+          "shape_id": "responsibilities-principle",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/orientation.md"
+        },
+        {
+          "shape_id": "responsibilities-knowledge-link",
+          "target": "page-2-local.svg"
+        },
+        {
+          "shape_id": "responsibilities-continuity-link",
+          "target": "page-3-local.svg"
+        }
+      ],
+      "text_readback_mismatches": [],
+      "text_fit_issues": [],
+      "svg": "page-1-local.svg",
+      "png": "page-1-local.png",
+      "svg_sha256": "4a116abeb652146f8d42f563af5af82537fc0bf5b0d638189430f9fb24f85688",
+      "png_sha256": "670b19e4c9943190248cdfe1ecf8ad18cd8737e6c346ac53b541e80b016114e8"
+    },
+    {
+      "page": 2,
+      "title": "Patrimonio, exposición y distribución",
+      "source_page_id": "knowledge",
+      "width": 2510,
+      "height": 1660,
+      "shapes": 10,
+      "connectors": 6,
+      "actions": [
+        {
+          "shape_id": "knowledge-a",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/collection/skills"
+        },
+        {
+          "shape_id": "knowledge-b",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/interdisciplinary.md"
+        },
+        {
+          "shape_id": "knowledge-c",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/knowledge-index.md"
+        },
+        {
+          "shape_id": "knowledge-d",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/research/piece-08"
+        },
+        {
+          "shape_id": "knowledge-source",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/manifest.json"
+        },
+        {
+          "shape_id": "knowledge-exposure",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/AGENTS.md"
+        },
+        {
+          "shape_id": "knowledge-distribution",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/scripts/build.py"
+        },
+        {
+          "shape_id": "knowledge-reading",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/knowledge-index.md"
+        },
+        {
+          "shape_id": "knowledge-bundle",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/docs/02-integration-decisions.md"
+        }
+      ],
+      "text_readback_mismatches": [],
+      "text_fit_issues": [],
+      "svg": "page-2-local.svg",
+      "png": "page-2-local.png",
+      "svg_sha256": "47017e5c3aaa59eb58eebe5e3b924ac0d33ab325a0ee3b109120e6203ea90bfb",
+      "png_sha256": "4b0caa718861b521d84219613e4ea14ed7e81b80cbf410b14beeabc0eeda4a3f"
+    },
+    {
+      "page": 3,
+      "title": "Continuidad, frontera y clases de evidencia",
+      "source_page_id": "continuity",
+      "width": 2520,
+      "height": 1940,
+      "shapes": 15,
+      "connectors": 3,
+      "actions": [
+        {
+          "shape_id": "continuity-context",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/context.md"
+        },
+        {
+          "shape_id": "continuity-sufficiency",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/shared/orientation.md"
+        },
+        {
+          "shape_id": "continuity-boundary",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/research/piece-08/consolidated/realization/00-index.md"
+        },
+        {
+          "shape_id": "continuity-scope",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/manifest.json"
+        },
+        {
+          "shape_id": "continuity-documentary",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/collection/evidence"
+        },
+        {
+          "shape_id": "continuity-structural",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/main/collection/evidence"
+        },
+        {
+          "shape_id": "continuity-technical",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/evidence/native-discovery.json"
+        },
+        {
+          "shape_id": "continuity-conceptual",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/docs/02-integration-decisions.md"
+        },
+        {
+          "shape_id": "continuity-execution",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/evidence/exercises/README.md"
+        },
+        {
+          "shape_id": "continuity-qualitative",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/docs/05-verification-report.md"
+        },
+        {
+          "shape_id": "continuity-experimental",
+          "target": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/main/collection/manifest.json"
+        }
+      ],
+      "text_readback_mismatches": [],
+      "text_fit_issues": [],
+      "svg": "page-3-local.svg",
+      "png": "page-3-local.png",
+      "svg_sha256": "ff09afc1cb3a2732dc98cbf5bd31cc77898c17ec72a5e7577f1b96ac8906e6c1",
+      "png_sha256": "0d4f61c48dbdbd980cd1f974a3e3469ef4a5302dbf4dfe46be3185be136b904f"
+    }
+  ]
+}

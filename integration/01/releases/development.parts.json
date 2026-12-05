@@ -1,0 +1,59 @@
+{
+  "format": "valiris-archive-parts-v1",
+  "output": "releases/VALIRIS_Integration_01_development.zip",
+  "bytes": 37050374,
+  "sha256": "cf599ea8c450a33e13314e6e5ad56d0b5ef2c37baa02954eee5e62e53e5d2f4f",
+  "parts": [
+    {
+      "path": "releases/VALIRIS_Integration_01_development.zip.part-001",
+      "bytes": 4194304,
+      "sha256": "13e50143988096cea6950210dac4aed4d48731a7d14f560864306df18e81a6d0"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_development.zip.part-002",
+      "bytes": 4194304,
+      "sha256": "85704e1cc241a393cc07a502bfe7b2f44c92c760933ddab46569fa4bac2068a5"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_development.zip.part-003",
+      "bytes": 4194304,
+      "sha256": "facae904ec12eb0b01dab7be204acee72dff2a0481ea3cb7f78388347143cd83"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_development.zip.part-004",
+      "bytes": 4194304,
+      "sha256": "971719fd35c4b91cf0e66e8eb0f50b3f0193e76ac89962930c6d1d27d0784a0f"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_development.zip.part-005",
+      "bytes": 4194304,
+      "sha256": "128ce0d91b8eaf948dac863e548ca96a52cff461d4791fe950f1eb13ee13bc8d"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_development.zip.part-006",
+      "bytes": 4194304,
+      "sha256": "ba11adc3f7b88e17d4aae0529e4fc385f16268c0ddecec47bcc5d3b7b2e2d4ff"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_development.zip.part-007",
+      "bytes": 4194304,
+      "sha256": "05e35ce312b38a4576c07090b3e294c68da3980fac0cd142748bb31ca5f0a32b"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_development.zip.part-008",
+      "bytes": 4194304,
+      "sha256": "ed5f79c65dbccf11f4a5218321edce53a7c403dd74551b27b5d1925b2ee063f0"
+    },
+    {
+      "path": "releases/VALIRIS_Integration_01_development.zip.part-009",
+      "bytes": 3495942,
+      "sha256": "7b7426ccfae10bdfa00fa4393595cf1c3b913939f5b6de23018cf5f377a27c51"
+    }
+  ],
+  "provenance": {
+    "source_commit": "0a43948ac034767d3e4413d2a325419acc2b09ba",
+    "profile": "development",
+    "original_zip_not_recompressed": true
+  },
+  "materialize_from_repository_root": "python3 integration/01/releases/materialize_archive.py integration/01/releases/development.parts.json"
+}

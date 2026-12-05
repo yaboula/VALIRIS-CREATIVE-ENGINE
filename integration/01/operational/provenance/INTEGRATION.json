@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "source_base": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38",
+  "creative_source": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "creative_audit": "0b480053e4c03fd69d428c2c364fccea16ea0686",
+  "realization_audit": "a18748b226b825f27d772da2dd4ebf7ccb8829a9",
+  "creative_selection": {
+    "protected_originals": 417,
+    "files": 545,
+    "rule": "Complete approved Creative protected inventory plus full canonical collection and COLLECTION.md."
+  },
+  "realization_selection": {
+    "files": 570,
+    "coverage": {
+      "specializations": 5,
+      "proximal_references": 12,
+      "applied_mission01_chapters": 6,
+      "historical_units": 42,
+      "complete_protected_files": 279,
+      "applications": [
+        "Claros",
+        "PULSO"
+      ]
+    },
+    "rule": "Unmodified RC2 build_operational.py::select_sources() including complete local dependency closure."
+  },
+  "deduplicated_original_selection": 704,
+  "administrative_projections": {
+    "README.md": {
+      "source": "README.md",
+      "source_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "source_git_blob": "0fb54cd03a0cf11f554ce70accd248feb794765e",
+      "source_sha256": "f8aaa5cb3aa22883f6f7a25f457e5cbc86c30db2a43314a69f9ccc1f06eca91f",
+      "original_preserved_at": "provenance/original-navigation/root-README.md.txt",
+      "reason": "Administrative navigation/status projection for one autonomous integrated entry; intellectual sources unchanged."
+    },
+    "AGENTS.md": {
+      "source": "AGENTS.md",
+      "source_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "source_git_blob": "59c0329a12a7a0c2b18ac4cf683c6b274b3b6d70",
+      "source_sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+      "original_preserved_at": "provenance/original-navigation/root-AGENTS.md.txt",
+      "reason": "Administrative navigation/status projection for one autonomous integrated entry; intellectual sources unchanged."
+    },
+    "realization-engine/mission-02/AGENTS.md": {
+      "source": "realization-engine/mission-02/AGENTS.md",
+      "source_commit": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38",
+      "source_git_blob": "65f7f516e38637bf0f7238949c846e8a1cd55759",
+      "source_sha256": "1110944d41c1545cc853096055cd33197399dcc44f19b82ddcc7cc9fb93049ec",
+      "original_preserved_at": "provenance/original-navigation/realization-AGENTS.md.txt",
+      "reason": "Administrative navigation/status projection for one autonomous integrated entry; intellectual sources unchanged."
+    },
+    "realization-engine/mission-02/README.md": {
+      "source": "realization-engine/mission-02/README.md",
+      "source_commit": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38",
+      "source_git_blob": "401fd25faa022de7580155879e96635dde811de7",
+      "source_sha256": "0482d31e16a3864adb9500c09f23ba1c92b83617db366079805ea14c318e76c5",
+      "original_preserved_at": "provenance/original-navigation/realization-README.md.txt",
+      "reason": "Administrative navigation/status projection for one autonomous integrated entry; intellectual sources unchanged."
+    },
+    "realization-engine/mission-02/manifest.json": {
+      "source": "realization-engine/mission-02/manifest.json",
+      "source_commit": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38",
+      "source_git_blob": "49a1b5ce8ef3bf82f6fb32d53c6717001a9df71d",
+      "source_sha256": "250b2ba666591599a5228ea7305f869aa559f3a5f25fbbb5a1e5aed7189409e4",
+      "original_preserved_at": "provenance/original-navigation/realization-manifest.json.txt",
+      "reason": "Administrative navigation/status projection for one autonomous integrated entry; intellectual sources unchanged."
+    }
+  },
+  "intellectual_originals_modified": false,
+  "host_exposure_installed": false,
+  "historical_monolithic_creative": "Preserved as inert source, excluded from the twelve-entry active catalog.",
+  "no_external_knowledge_download_needed": true,
+  "historical_adapters": "Per-skill original agents metadata remains source data. No .agents exposure is installed."
+}

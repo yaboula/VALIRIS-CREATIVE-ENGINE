@@ -1,0 +1,66 @@
+{
+  "schema": "valiris-stage06-audit-equivalence-check-v1",
+  "audited_commit": "2e79471417775433cb6a2e09d4653fe6c0dfa5e7",
+  "executed_at_utc": "2026-12-02T18:36:28.729624+00:00",
+  "script": {
+    "path": "research/piece-08/evidence/stage06-verification/verify_audit_equivalence.py",
+    "sha256": "2c4c1f966abcde1bf154750bd0ac8e84d7dd8df22840c8729bc5ac0c8ed6dc67"
+  },
+  "method": [
+    "Read original HTML and JSON bytes; verify both fixed SHA-256 identities.",
+    "Extract the unique script element whose id is archive-data, without executing HTML or JavaScript.",
+    "Parse both JSON values and compare their Python objects and their sorted canonical JSON serializations.",
+    "Record all outcomes from the comparisons; any mismatch or parse/read error produces FAIL and a nonzero exit status."
+  ],
+  "inputs": {
+    "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Registro_Completo.html": {
+      "bytes": 4335671,
+      "sha256": "02e38f6539f83a5d85cb450c610c685e4d2d5e660bd016649dd70ab2c9fd029e",
+      "expected_sha256": "02e38f6539f83a5d85cb450c610c685e4d2d5e660bd016649dd70ab2c9fd029e"
+    },
+    "research/piece-08/audit/stage06-independent/originals/VALIRIS_P08_Evidencias_Auditoria.json": {
+      "bytes": 5671072,
+      "sha256": "8af22ea8276b2d32fa727ff2621ca6f44e273159876f3e94373eb50042a66c7a",
+      "expected_sha256": "8af22ea8276b2d32fa727ff2621ca6f44e273159876f3e94373eb50042a66c7a"
+    }
+  },
+  "checks": [
+    {
+      "id": "VALIRIS_P08_Registro_Completo.html: fixed original SHA-256",
+      "passed": true
+    },
+    {
+      "id": "VALIRIS_P08_Evidencias_Auditoria.json: fixed original SHA-256",
+      "passed": true
+    },
+    {
+      "id": "exactly_one_archive_data_element",
+      "passed": true
+    },
+    {
+      "id": "deep_object_equality",
+      "passed": true
+    },
+    {
+      "id": "canonical_json_equality",
+      "passed": true
+    },
+    {
+      "id": "fixed_audit_commit_in_both",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Equality of stored data does not re-audit the independent judgments or convert them into a new verdict.",
+    "No rendering, user interaction, remote retrieval or source beyond the two preserved original files is examined."
+  ],
+  "worktree_head_at_execution": "628e246116ed437b4b101376a3d3df0e0fb947bf",
+  "comparison": {
+    "embedded_json_source_bytes": 4311760,
+    "embedded_json_source_sha256": "77937722727b12025e164c874cec769cbeb7c50f0a163c7a0c097941b39e1e3c",
+    "embedded_canonical_sha256": "a156796f7da8a2f31ced5a02a35d04bc6ac5ba6eac55d6289ae6e3ad28ddaa6c",
+    "original_canonical_sha256": "a156796f7da8a2f31ced5a02a35d04bc6ac5ba6eac55d6289ae6e3ad28ddaa6c"
+  },
+  "status": "PASS"
+}

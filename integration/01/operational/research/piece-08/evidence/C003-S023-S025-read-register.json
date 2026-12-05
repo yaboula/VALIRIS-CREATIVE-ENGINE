@@ -1,0 +1,2049 @@
+{
+  "schema": "VALIRIS P08 source-reading and search register: C003, S023, S025 and D055",
+  "date": "2026-12-02",
+  "agent": "p08_art_sources",
+  "baseline": "20 S / 96 K / R01–R04 plus contracts; current continuation generative E/F",
+  "authorization_and_scope": "Static research, source reading and visual inspection. No source installation or execution; no architecture, new VALIRIS skills, contract changes or Creative Behavior.",
+  "deliverables": [
+    {
+      "path": "research/piece-08/analyses/S023-scene-distillation-zine.md",
+      "id": "S023",
+      "candidate": "D047",
+      "state": "complete delimited unit and two author-published cases",
+      "formulations": [
+        {
+          "id": "S023-K01",
+          "title": "Generar transformaciones desde una relación observada, explicitando qué cambia de sentido"
+        },
+        {
+          "id": "S023-K02",
+          "title": "Componer una apertura interpretativa mediante una relación precisa que permanece irresuelta"
+        }
+      ]
+    },
+    {
+      "path": "research/piece-08/analyses/S025-music-composition.md",
+      "id": "S025",
+      "candidate": "D049",
+      "state": "partial; 22 full text documents of 137 files, 115 pending",
+      "formulations": [
+        {
+          "id": "S025-K01",
+          "title": "Desarrollar una identidad mediante transformaciones que conservan relaciones perceptibles"
+        },
+        {
+          "id": "S025-K02",
+          "title": "Transformar la lectura de un elemento modificando sus relaciones, aunque el elemento permanezca"
+        },
+        {
+          "id": "S025-K03",
+          "title": "Crear riqueza mediante líneas con carácter propio y relaciones compuestas entre ellas"
+        },
+        {
+          "id": "S025-K04",
+          "title": "Componer un campo de posibilidades cuyo carácter persista entre realizaciones diversas"
+        }
+      ]
+    },
+    {
+      "path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+      "id": "C003",
+      "state": "complementary primary sources; 6 named texts fully read, selected media only",
+      "formulations": [
+        {
+          "id": "C003-K01",
+          "title": "Permitir que una posibilidad material descubierta transforme la intención artística"
+        },
+        {
+          "id": "C003-K02",
+          "title": "Comparar direcciones artísticas por lo que permiten vivir y desarrollar, sin fabricar una escala universal"
+        },
+        {
+          "id": "C003-K03",
+          "title": "Afinar el juicio mediante diferencias sensibles relacionadas, no sólo mediante categorías de estilo"
+        }
+      ]
+    }
+  ],
+  "counting_note": "6 candidate formulations from skills (S023=2,S025=4), plus 3 complementary formulations. These are situated extensions with explicit overlaps, not 9 independent discoveries, not proven capabilities. C003 does not increase skill S/K counts.",
+  "skills": [
+    {
+      "id": "D047",
+      "study": "S023",
+      "repository": "Zeejay0/gathered-scenes-zine-skill",
+      "unit": "skills/scene-distillation-zine-v1-3",
+      "commit": "b9edb836c9dd5c5d80995e89ebcaba34b75fd58f",
+      "tree": "86bc953f0fab2b07a0e825ac552eac0bfcef81fc",
+      "date": "2026-09-03T04:14:56Z",
+      "root_files": 41,
+      "tree_truncated": false,
+      "unit_files": 2,
+      "text_read": 8,
+      "images_seen": 4,
+      "coverage": "complete delimited skill plus all two published cases; other repo units not covered",
+      "license": "Gathered Scenes Zine Personal Non-Commercial License 1.0, 2026-08-08; full text read; organizational/commercial restrictions expressly stated",
+      "lineage": "Author Zeejay0; no independently verified borrowing/lineage; English README not independent corroboration; same-author cases not independent efficacy evidence",
+      "read_manifest": [
+        {
+          "path": "skills/scene-distillation-zine-v1-3/SKILL.md",
+          "blob_sha": "7be039d9ff3b047d401e63b9572ab9198f9b4a66",
+          "bytes": 30116,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/skills/scene-distillation-zine-v1-3/SKILL.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "skills/scene-distillation-zine-v1-3/agents/openai.yaml",
+          "blob_sha": "faa08c083d551f4d53da574ea0f2089a0c98edd9",
+          "bytes": 326,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/skills/scene-distillation-zine-v1-3/agents/openai.yaml",
+          "coverage": "full text read"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "3e9030e10c9a2bab4b1d802fcc0d2d15b5d91d21",
+          "bytes": 9358,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/README.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "README.en.md",
+          "blob_sha": "7c95f0248fce70ffb99baa236df6ee2cb4a503ab",
+          "bytes": 7663,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/README.en.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ac7b03ce03422d3895f85e3eb2139c28057c1829",
+          "bytes": 4749,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/LICENSE",
+          "coverage": "full text read"
+        },
+        {
+          "path": "examples/README.md",
+          "blob_sha": "bcfb755bb3362ca1533a270508107c860536e94b",
+          "bytes": 1893,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/examples/README.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "examples/image-distillation/01-time-waves-back/README.md",
+          "blob_sha": "d56349a30ba64b316de0ed8d400cd6aa3a0cd334",
+          "bytes": 878,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/examples/image-distillation/01-time-waves-back/README.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "examples/image-distillation/02-snow-falls-lightly/README.md",
+          "blob_sha": "2aa4d18e0e26fadb2f24cdd193ecd68414a564f7",
+          "bytes": 910,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/examples/image-distillation/02-snow-falls-lightly/README.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "examples/image-distillation/01-time-waves-back/source.jpg",
+          "blob_sha": "ab98adcfe90d774d41effe270c882dc3816c1a3d",
+          "bytes": 607120,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/examples/image-distillation/01-time-waves-back/source.jpg",
+          "coverage": "visual examination completed",
+          "width": 1200,
+          "height": 1800
+        },
+        {
+          "path": "examples/image-distillation/01-time-waves-back/result.jpg",
+          "blob_sha": "0b2db8a71e8d6995b3c4784b6679a08d67236252",
+          "bytes": 281222,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/examples/image-distillation/01-time-waves-back/result.jpg",
+          "coverage": "visual examination completed",
+          "width": 972,
+          "height": 1619
+        },
+        {
+          "path": "examples/image-distillation/02-snow-falls-lightly/source.jpg",
+          "blob_sha": "84c5fbf81a45827ace686ba02dd1f2f2cee1a3ac",
+          "bytes": 207386,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/examples/image-distillation/02-snow-falls-lightly/source.jpg",
+          "coverage": "visual examination completed",
+          "width": 1200,
+          "height": 1800
+        },
+        {
+          "path": "examples/image-distillation/02-snow-falls-lightly/result.jpg",
+          "blob_sha": "dacee4298e7242fb2884f2d8b5914762746b0211",
+          "bytes": 206523,
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/b9edb836c9dd5c5d80995e89ebcaba34b75fd58f/examples/image-distillation/02-snow-falls-lightly/result.jpg",
+          "coverage": "visual examination completed",
+          "width": 974,
+          "height": 1616
+        }
+      ],
+      "excluded": "Other zine/collage skills, Live Photo importer and scripts, promotional branding images/sites and collage cases; not dependencies of delimited unit.",
+      "operational_dependency": "External visual analysis and image-generation service named in source; not installed, invoked or audited.",
+      "access_blockers": []
+    },
+    {
+      "id": "D049",
+      "study": "S025",
+      "repository": "SJY051/music-composition",
+      "unit": "root SKILL.md and distributed references",
+      "commit": "07cecf9c8fd15249ea3da311dc9a7c7893ff801f",
+      "tree": "a08196728ef42010e32bc7976d0b1ebfc17f4160",
+      "date": "2026-04-28T08:43:31Z",
+      "root_files": 137,
+      "tree_truncated": false,
+      "text_read": 22,
+      "images_seen": 0,
+      "audio_auditioned": 0,
+      "license": "Documentation CC BY 4.0; script code MIT; LICENSE.md fully read; third-party songs/recordings not licensed by this statement",
+      "lineage": "Bibliography read as declared pointers, not evidence that every claim derives from the named works. No verified copying lineage. Belkin sources separately studied under C003, not asserted distributed dependencies.",
+      "read_manifest": [
+        {
+          "path": "SKILL.md",
+          "blob_sha": "5b9dfc0700af28d4af0b1f325ad4ab8aab208da4",
+          "bytes": 13875,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/SKILL.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "a19302bf2609bfc683007fbb2c7570fcd2749cd5",
+          "bytes": 13010,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/README.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "LICENSE.md",
+          "blob_sha": "5565599e6dff519786b9b5ddd680a83fb36b8e0e",
+          "bytes": 3400,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/LICENSE.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "KNOWN-LIMITATIONS.md",
+          "blob_sha": "b6076a45313a82de8972b0d485ee4ad4109b83cb",
+          "bytes": 6155,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/KNOWN-LIMITATIONS.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/00-navigation.md",
+          "blob_sha": "11bebde6b4be1282da9ca3f84fab1f817614f505",
+          "bytes": 26801,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/00-navigation.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/source-bibliography.md",
+          "blob_sha": "f28fa3d694cacd9f4c4263ec76978e48b0e5fc47",
+          "bytes": 13062,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/source-bibliography.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/melody/motivic-development.md",
+          "blob_sha": "03669face82510d360df74a146a7c8a891e5537a",
+          "bytes": 15444,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/melody/motivic-development.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/techniques/theme-and-variation.md",
+          "blob_sha": "3b59c7a6b204afa6bf73e9a08034a01fdaee1c80",
+          "bytes": 13249,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/techniques/theme-and-variation.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/techniques/constraint-based-composition.md",
+          "blob_sha": "eb8981960e094eb4a21714ebdb785a9d82be9cac",
+          "bytes": 15794,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/techniques/constraint-based-composition.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/form/narrative-and-transitions.md",
+          "blob_sha": "283f4d65e1944faa7a32f12c74feeafe562f2e96",
+          "bytes": 15916,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/form/narrative-and-transitions.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/counterpoint.md",
+          "blob_sha": "c215c6c0bd3024e32186c94616a281b51dd66135",
+          "bytes": 18409,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/counterpoint.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/creative-workflows/musical-brainstorming.md",
+          "blob_sha": "080e3022f11e077fd0e7e4fb3576e46411bd5d82",
+          "bytes": 13175,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/creative-workflows/musical-brainstorming.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/orchestration/voicing-and-texture.md",
+          "blob_sha": "e613feb83b3c9fcf112bee674ea609ac5b421809",
+          "bytes": 18044,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/orchestration/voicing-and-texture.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/production-aware/energy-and-dynamics.md",
+          "blob_sha": "8bcf75d5bc4c6b6932c93b2f1f052c88d29d3fbe",
+          "bytes": 14723,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/production-aware/energy-and-dynamics.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/melody/melodic-construction.md",
+          "blob_sha": "27362cc12c04c9416eb85e43190e99cb5155f859",
+          "bytes": 15866,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/melody/melodic-construction.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/melody/phrase-structure.md",
+          "blob_sha": "c63309b329cf315b04de0d8471e4ef26313cbac5",
+          "bytes": 14507,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/melody/phrase-structure.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/harmony/reharmonization.md",
+          "blob_sha": "c524747f068ad2aad747da7ac1e75fb4b4c72c89",
+          "bytes": 15890,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/harmony/reharmonization.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/workflow.md",
+          "blob_sha": "569ae0396cce0c7eca494c4e78499abf47d8bbf1",
+          "bytes": 17438,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/workflow.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "assets/musical-brainstorming-cards.md",
+          "blob_sha": "7d0e18e02b0c68938cc1b4494424165d57577aca",
+          "bytes": 5027,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/musical-brainstorming-cards.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/genres/game-music.md",
+          "blob_sha": "390c3bc736ff673694f374857116175f94731fc8",
+          "bytes": 20895,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/game-music.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/techniques/algorithmic-and-AI-assisted.md",
+          "blob_sha": "217cab8572c9184a12cba89438b028c6f45521ff",
+          "bytes": 21375,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/techniques/algorithmic-and-AI-assisted.md",
+          "coverage": "full text read"
+        },
+        {
+          "path": "references/techniques/20th-century-techniques.md",
+          "blob_sha": "a2a236e58996f842e0fef6e51a6ed2f9286a4f3a",
+          "bytes": 15383,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/techniques/20th-century-techniques.md",
+          "coverage": "full text read"
+        }
+      ],
+      "pending_manifest": [
+        {
+          "path": ".gitignore",
+          "blob_sha": "0d7279c38648f0d6f8c94d15f1887ddfd87d1700",
+          "bytes": 258,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/.gitignore",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "MAINTENANCE.md",
+          "blob_sha": "786bcdf85eff26778a62d59e75e077009be55c63",
+          "bytes": 25864,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/MAINTENANCE.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "RC1-v1.0-decision-memo-2026-04-27.md",
+          "blob_sha": "8e5cd2e2d7988dc3601574c85996c7d087b6e447",
+          "bytes": 4339,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/RC1-v1.0-decision-memo-2026-04-27.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "README.ko.md",
+          "blob_sha": "a08414d1e04b1b245abd0759a2ab4e705d2c1f91",
+          "bytes": 14327,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/README.ko.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "RELEASE-NOTES-RC1.md",
+          "blob_sha": "21ced99e76f778be7471f2f01ad141d42c14a0c8",
+          "bytes": 3194,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/RELEASE-NOTES-RC1.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "RELEASE-NOTES-v1.0.md",
+          "blob_sha": "40a833576a59fb47006f06e2977658dc3a07303c",
+          "bytes": 4189,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/RELEASE-NOTES-v1.0.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "RELEASE-ROADMAP.md",
+          "blob_sha": "f1a3aeb9b915082efd33537a8e66bd7f49ef96d2",
+          "bytes": 10706,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/RELEASE-ROADMAP.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "VALIDATION-RC1.md",
+          "blob_sha": "3ef813437547d9c1c4b1e3aabf52c016d7d11479",
+          "bytes": 3403,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/VALIDATION-RC1.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "VALIDATION-v1.0.md",
+          "blob_sha": "9229a5ceae5511dc9201ea3d798d2a336d0eeac9",
+          "bytes": 3861,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/VALIDATION-v1.0.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/cadence-reference.md",
+          "blob_sha": "94fc747b1e785be72eb8ec855a87387d44b11998",
+          "bytes": 7583,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/cadence-reference.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/chord-symbol-ambiguity-and-parsing.md",
+          "blob_sha": "7a7fc9a1f3b6e6817681f042d9e98bf17f29c692",
+          "bytes": 5843,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/chord-symbol-ambiguity-and-parsing.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/chord-symbol-conventions.md",
+          "blob_sha": "edf63778092fb111de4d67e8c7aac932be072b94",
+          "bytes": 11396,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/chord-symbol-conventions.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/diagnostic-checklists.md",
+          "blob_sha": "148d3050f7326b273cd79bb7de922492e7e9d00b",
+          "bytes": 9074,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/diagnostic-checklists.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/form-templates.md",
+          "blob_sha": "91fcf4d30a282d43aeb4d79ef12992506b546eb0",
+          "bytes": 10020,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/form-templates.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/intervals-and-scale-formulas.md",
+          "blob_sha": "43845cca8803d8f91e0bd0397443dbadae4ae2c4",
+          "bytes": 8435,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/intervals-and-scale-formulas.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/jazz-voicings.md",
+          "blob_sha": "bd78b26481f49331a012d1aabba5d796bae7a656",
+          "bytes": 10749,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/jazz-voicings.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/modes-cheatsheet.md",
+          "blob_sha": "ab473b08bf5bbda97d889c2282ba62f8938b783e",
+          "bytes": 9600,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/modes-cheatsheet.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/music-theory-audit-rubric.md",
+          "blob_sha": "307cbf6310ca8cdbc9f5150479cfbfbc7f2953cc",
+          "bytes": 4557,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/music-theory-audit-rubric.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/progressions-catalog.md",
+          "blob_sha": "c0b2508e525bdee43e8c7d720737cd6063632088",
+          "bytes": 15370,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/progressions-catalog.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/response-templates.md",
+          "blob_sha": "57229407d43ba2a698ea072b485cff1a3e5413da",
+          "bytes": 10145,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/response-templates.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/scale-degree-spelling-cheatsheet.md",
+          "blob_sha": "3684fd1f0d421d56aa8f4c11c2c7b65661ed30d3",
+          "bytes": 5206,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/scale-degree-spelling-cheatsheet.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/session-brief-and-decision-log.md",
+          "blob_sha": "840e7f269f5df262e36750abd31a0264b641861d",
+          "bytes": 1900,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/session-brief-and-decision-log.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/trend-and-reference-matrices.md",
+          "blob_sha": "02b0b5647bc3591154f2119859b64316c8235f50",
+          "bytes": 3036,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/trend-and-reference-matrices.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "assets/web-search-cheatsheet.md",
+          "blob_sha": "36fc471f7d534019c520a2f670fac57a0a54a89e",
+          "bytes": 7186,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/assets/web-search-cheatsheet.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/README.md",
+          "blob_sha": "864379bcacf1dc4a7c90bdb792d0ffbea8ebdd9d",
+          "bytes": 6392,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/README.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/charts/chart_cross_benchmark.png",
+          "blob_sha": "dbe1d7db656f0430ddfdef554fc94afd00bb37b9",
+          "bytes": 75866,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/charts/chart_cross_benchmark.png",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/charts/chart_glm_winners.png",
+          "blob_sha": "09bd5cc73bebac69edaf8818795d467dccc923d3",
+          "bytes": 52431,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/charts/chart_glm_winners.png",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/charts/chart_p8_boundary.png",
+          "blob_sha": "b6dae068ca3dfd948d2feb7b2b38d6b1912ad5f5",
+          "bytes": 86539,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/charts/chart_p8_boundary.png",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/make_charts.py",
+          "blob_sha": "53b14b32151112fb79fce68beffa251b1a5b0e87",
+          "bytes": 10078,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/make_charts.py",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/output/jinyangjo_24bak_main_motif_sketch.svg",
+          "blob_sha": "731706124457482f87d944fac1ed08ce93f6476e",
+          "bytes": 29381,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/output/jinyangjo_24bak_main_motif_sketch.svg",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/raw/opus-4-7-with-skill.txt",
+          "blob_sha": "867272a9ca099f3b84806d0bdc80519021192f33",
+          "bytes": 24578,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/raw/opus-4-7-with-skill.txt",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/raw/opus-4-7-without-skill.txt",
+          "blob_sha": "a0cb774c181554fa8ee5387240bebbd5e2b54df7",
+          "bytes": 15689,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/raw/opus-4-7-without-skill.txt",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/run_eval.py",
+          "blob_sha": "48729e41604f06277449916be78262b94841f2a7",
+          "bytes": 5903,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/run_eval.py",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/v1.0-blind.md",
+          "blob_sha": "5451f3ed70458f2a494be055690e2939a0a1def2",
+          "bytes": 45604,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/v1.0-blind.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/v1.0-claude.ko.md",
+          "blob_sha": "b6d7681aa9949e738edc79ff6914fe346b5dbb20",
+          "bytes": 20764,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/v1.0-claude.ko.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/v1.0-claude.md",
+          "blob_sha": "fc5d5229861c16616155b9074c4760bf1c74069e",
+          "bytes": 20211,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/v1.0-claude.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/v1.0-eval.ko.md",
+          "blob_sha": "fcbfe5d45c972687aef07797b935a2430f7c8315",
+          "bytes": 16659,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/v1.0-eval.ko.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/v1.0-eval.md",
+          "blob_sha": "e6ab15de7c235bd664c9b3ccf0c99ddfcbe0cdc1",
+          "bytes": 15885,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/v1.0-eval.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/v1.0-key.md",
+          "blob_sha": "454403c0b6dfd1e7a4c4e4521993fda739ae05b6",
+          "bytes": 715,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/v1.0-key.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/v1.0-run.jsonl",
+          "blob_sha": "60b48bcd7026281434d768734935cd3f3188078c",
+          "bytes": 50364,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/v1.0-run.jsonl",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "benchmarks/v1.0-run.md",
+          "blob_sha": "bed2c539346b42f46f76570779b0908f467f81a5",
+          "bytes": 45419,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/benchmarks/v1.0-run.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/analysis.md",
+          "blob_sha": "364f70afd7ed0a3fe43266c6a963e06f1e86c11a",
+          "bytes": 13609,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/analysis.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/creative-workflows/answer-calibration.md",
+          "blob_sha": "0ae53386c63cd66d1f8788173f83d4d88000d63b",
+          "bytes": 7171,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/creative-workflows/answer-calibration.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/creative-workflows/revision-and-feedback-loops.md",
+          "blob_sha": "b79c3c1c52950647b8bc57940db6861d5984a005",
+          "bytes": 5459,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/creative-workflows/revision-and-feedback-loops.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/creative-workflows/user-agent-collaboration.md",
+          "blob_sha": "fcd7e230e3a68d5c64f52e9872e875ef7d186773",
+          "bytes": 8972,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/creative-workflows/user-agent-collaboration.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/critique-and-feedback.md",
+          "blob_sha": "046d4d5f4f4d5161e6adc5076347620773ef56c9",
+          "bytes": 16952,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/critique-and-feedback.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/form/classical-forms.md",
+          "blob_sha": "9dc752936302bfcff3d465e89a0aa782b2ab6578",
+          "bytes": 16891,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/form/classical-forms.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/form/popular-song-forms.md",
+          "blob_sha": "24f5710e24dad73a3a6f7c3e4c751d5e1378c641",
+          "bytes": 16912,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/form/popular-song-forms.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/fundamentals/notation-and-conventions.md",
+          "blob_sha": "0eed61a8530f38f778445afaae2688a88584f356",
+          "bytes": 17419,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/fundamentals/notation-and-conventions.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/fundamentals/pitch-intervals-scales.md",
+          "blob_sha": "f701675cefbc713c3ceaca0640e344b692ebd2bb",
+          "bytes": 18011,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/fundamentals/pitch-intervals-scales.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/fundamentals/prosody-and-language.md",
+          "blob_sha": "b7cfdb154bafe855d6d4f9da41fb74f84cc3aaaa",
+          "bytes": 18900,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/fundamentals/prosody-and-language.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/fundamentals/rhythm-meter.md",
+          "blob_sha": "97bdf433a1a1a79794991c55becb468463385ccd",
+          "bytes": 14019,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/fundamentals/rhythm-meter.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/afrobeats-and-amapiano.md",
+          "blob_sha": "2f5624e31dffc9ec35cfa6355dbacefb21dff2f6",
+          "bytes": 7536,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/afrobeats-and-amapiano.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/brazilian-pop-and-funk.md",
+          "blob_sha": "c922957a086a3f2babe4cf6c112452472b5c73a0",
+          "bytes": 10467,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/brazilian-pop-and-funk.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/classical-periods.md",
+          "blob_sha": "09b0f5f083347c97469cfd24b96511297031a6f1",
+          "bytes": 15433,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/classical-periods.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/country-americana.md",
+          "blob_sha": "c395462ef5a8645bed9c87e28191cc572642f129",
+          "bytes": 10942,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/country-americana.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/cpop-and-southeast-asian-pop.md",
+          "blob_sha": "072f2322f7115eeabd2c907e1bbcc18d13a8e935",
+          "bytes": 20954,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/cpop-and-southeast-asian-pop.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/electronic-edm.md",
+          "blob_sha": "4c06b05e8aa4cda923c13ec3e853e567bacf98f3",
+          "bytes": 14424,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/electronic-edm.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/film-tv-scoring.md",
+          "blob_sha": "d2fdfb91fdb32904759ae6705eb73cf5f12c91d4",
+          "bytes": 16393,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/film-tv-scoring.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/folk-and-world.md",
+          "blob_sha": "ced42768d0181caae787a845f712f458aa1c1d24",
+          "bytes": 1295,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/folk-and-world.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/folk-roots-and-traditions.md",
+          "blob_sha": "ca47ac5291c1ae79ffb4f8985892ca6006171726",
+          "bytes": 7810,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/folk-roots-and-traditions.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/gospel-and-ccm.md",
+          "blob_sha": "4c1b63b90074dfb98f326164d906ab39518959dc",
+          "bytes": 9881,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/gospel-and-ccm.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/hip-hop-rnb.md",
+          "blob_sha": "d10272a367b64432e9828b50043b1df7de099739",
+          "bytes": 13421,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/hip-hop-rnb.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/jazz-styles.md",
+          "blob_sha": "103ee74a6b0a0491a074445c22815e987b3f2e7f",
+          "bytes": 13205,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/jazz-styles.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/korean-traditional.md",
+          "blob_sha": "1f4ee1b7359244fbafbddbe6f6bbba00d8d3b69f",
+          "bytes": 23962,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/korean-traditional.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/kpop-jpop.md",
+          "blob_sha": "bf9fc9332a42c8b7d717347c23345d51570e0e73",
+          "bytes": 14568,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/kpop-jpop.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/latin-pop-and-reggaeton.md",
+          "blob_sha": "dc7c919fa5208b9ead7a51ea21a44915481c3df9",
+          "bytes": 7977,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/latin-pop-and-reggaeton.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/media-and-commercial-music.md",
+          "blob_sha": "d2439b17b8425de121313f5effb1670fa4e1a773",
+          "bytes": 19390,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/media-and-commercial-music.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/mena-pop.md",
+          "blob_sha": "dcec670e43e012a39f144b2927389a9cb5af6b22",
+          "bytes": 8136,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/mena-pop.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/metal-punk-hardcore.md",
+          "blob_sha": "5d99773ad2ad7d0313a093ca0c168dec6138645d",
+          "bytes": 11090,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/metal-punk-hardcore.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/minor-and-hybrid-genres.md",
+          "blob_sha": "c6f6644a36971e71e4fe923e261a27f4f791cba7",
+          "bytes": 12206,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/minor-and-hybrid-genres.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/musical-theatre.md",
+          "blob_sha": "f983d2a8f379be9401048ac4ecb079d443c02726",
+          "bytes": 15587,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/musical-theatre.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/pop-rock.md",
+          "blob_sha": "a7c709d40b9c025207ab055a1a933d87c96a6010",
+          "bytes": 13780,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/pop-rock.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/regional-scene-starters.md",
+          "blob_sha": "e41419f7a2af68bd12a6dc064e6f51441320849a",
+          "bytes": 8409,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/regional-scene-starters.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/genres/south-asian-film-pop.md",
+          "blob_sha": "b08c7363390e432b77a10a87bcc36ca6e570b737",
+          "bytes": 8440,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/genres/south-asian-film-pop.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/harmony/chord-construction.md",
+          "blob_sha": "83966891426b0d9ba9567770b5d057ab36959d49",
+          "bytes": 13255,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/harmony/chord-construction.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/harmony/chromatic-harmony.md",
+          "blob_sha": "eead7bf3d16c45816d55c08927cedbb03098951a",
+          "bytes": 14645,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/harmony/chromatic-harmony.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/harmony/functional-harmony.md",
+          "blob_sha": "a7fcb77f68de964d18194a8ba226b6bc209d6347",
+          "bytes": 13681,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/harmony/functional-harmony.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/harmony/jazz-harmony.md",
+          "blob_sha": "784f939d5aa7e15fc709ec214acbeface0948d01",
+          "bytes": 15841,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/harmony/jazz-harmony.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/harmony/modal-harmony.md",
+          "blob_sha": "f0a140c49cb475171cf12d0a2be5b17bb7105874",
+          "bytes": 15267,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/harmony/modal-harmony.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/harmony/modulation.md",
+          "blob_sha": "773d767a1e90eea17e63d5b441b43b5f88da093b",
+          "bytes": 14097,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/harmony/modulation.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/harmony/voice-leading.md",
+          "blob_sha": "d5d69de6e3200ef6d19ec3532b56565a0532f23a",
+          "bytes": 15643,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/harmony/voice-leading.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/instrument-idiom/bass.md",
+          "blob_sha": "2fc1cdd8f7cb55d69b2a5f448a4213ed07234854",
+          "bytes": 4262,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/instrument-idiom/bass.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/instrument-idiom/brass.md",
+          "blob_sha": "3252bdcabd72a41fea38a958e44c48c00d697b53",
+          "bytes": 4015,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/instrument-idiom/brass.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/instrument-idiom/drums-percussion.md",
+          "blob_sha": "63f64c526694e21cf7f282fdba0b7635a87170e8",
+          "bytes": 5452,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/instrument-idiom/drums-percussion.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/instrument-idiom/guitar.md",
+          "blob_sha": "8da2033427c8c6e9a589eac2dcf1cc9ed7d5b98b",
+          "bytes": 4988,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/instrument-idiom/guitar.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/instrument-idiom/overview.md",
+          "blob_sha": "f8b0d3815b9ce391f51f2276279b8d956d1d04a8",
+          "bytes": 4610,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/instrument-idiom/overview.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/instrument-idiom/piano-keyboards.md",
+          "blob_sha": "49571bc5e72f1c15e818d380d507403f186ff63c",
+          "bytes": 4290,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/instrument-idiom/piano-keyboards.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/instrument-idiom/strings.md",
+          "blob_sha": "f2bacb18a349e507c2c66b229cddb903744142fb",
+          "bytes": 4864,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/instrument-idiom/strings.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/instrument-idiom/vocals.md",
+          "blob_sha": "f9429a435443341a80110903f270eed26a1a2a70",
+          "bytes": 6046,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/instrument-idiom/vocals.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/instrument-idiom/winds.md",
+          "blob_sha": "9173672997796888616bd68e8fe130264294198a",
+          "bytes": 4522,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/instrument-idiom/winds.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/orchestration/arrangement-density.md",
+          "blob_sha": "b14bf07e788ee050a00ea0aa7dba277adcccfa78",
+          "bytes": 16015,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/orchestration/arrangement-density.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/orchestration/choral-writing.md",
+          "blob_sha": "711c7d3dcb166b6b698c077104b51e7af597e6f7",
+          "bytes": 18593,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/orchestration/choral-writing.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/orchestration/instruments-ranges-character.md",
+          "blob_sha": "bb04a2b682ebb08ca5b142b387794981f0d97fd5",
+          "bytes": 19083,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/orchestration/instruments-ranges-character.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/production-aware/arrangement-for-mix.md",
+          "blob_sha": "3a1636329fc144fb919fe9bd416294c66ac0c060",
+          "bytes": 14335,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/production-aware/arrangement-for-mix.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/production-aware/pre-production-decisions.md",
+          "blob_sha": "43b07e49567fd21a7f64a56b13e5812eb52f4240",
+          "bytes": 17483,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/production-aware/pre-production-decisions.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/research/reference-track-digging.md",
+          "blob_sha": "e9233b0c61dae66e1e76d65e1c928d677e733354",
+          "bytes": 7956,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/research/reference-track-digging.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/research/regional-trend-evolution-analysis.md",
+          "blob_sha": "9b5dcbd6ec601889cdd85b470139efca5a5daf27",
+          "bytes": 12797,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/research/regional-trend-evolution-analysis.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/research/style-reference-and-copyright.md",
+          "blob_sha": "283ed6f4a165aed2fd08d81127259005781f9dc7",
+          "bytes": 9478,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/research/style-reference-and-copyright.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/research/user-listening-context-and-streaming-services.md",
+          "blob_sha": "b2a2f9163d83f5fe225e38ca0ecc3756ef279f38",
+          "bytes": 10491,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/research/user-listening-context-and-streaming-services.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/research/web-music-trend-research.md",
+          "blob_sha": "945c11ce0e4f55e6fdaa7f6518b160b29835a2fd",
+          "bytes": 8260,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/research/web-music-trend-research.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/rhythm-groove/groove-and-feel.md",
+          "blob_sha": "3702420f6e6c56261979e26108b7e82f456dae23",
+          "bytes": 15157,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/rhythm-groove/groove-and-feel.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/rhythm-groove/odd-meters-polyrhythm.md",
+          "blob_sha": "845434e25ecb389f42d0c84d91fa256b4dcb0cf7",
+          "bytes": 14375,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/rhythm-groove/odd-meters-polyrhythm.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/rhythm-groove/rhythmic-devices.md",
+          "blob_sha": "d213bb82c483162ae456d6cb0f0d732735706411",
+          "bytes": 13974,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/rhythm-groove/rhythmic-devices.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/songwriting/hooks-and-memorability.md",
+          "blob_sha": "7fecb1cb0338d576bbc28ed19718fe4b70aa4492",
+          "bytes": 13141,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/songwriting/hooks-and-memorability.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/songwriting/lyric-writing.md",
+          "blob_sha": "60a8ab74764763b30759c626b92dc7af548997c7",
+          "bytes": 15880,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/songwriting/lyric-writing.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/songwriting/topline-craft.md",
+          "blob_sha": "f64e798c66102bb5f209bfabdfea2b6e632c3dca",
+          "bytes": 15150,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/songwriting/topline-craft.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/teaching-composition.md",
+          "blob_sha": "78aa98fb66e35afeb250491f71509069c027dbe8",
+          "bytes": 17793,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/teaching-composition.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/techniques/microtonal.md",
+          "blob_sha": "1bd3ca41dc7c9b5e3f0927129feceafd88e0aec5",
+          "bytes": 17409,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/techniques/microtonal.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/validation/first-release-readiness.md",
+          "blob_sha": "32b6ea471adf831a33b97be39470d531bf208c8b",
+          "bytes": 6629,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/validation/first-release-readiness.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/validation/phase-b-correctness-pass.md",
+          "blob_sha": "bf2fde9c249a8ba93844dbb7099781c40e837eab",
+          "bytes": 6025,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/validation/phase-b-correctness-pass.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/validation/phase-c-smoke-test-results.md",
+          "blob_sha": "d9611338fda3ae7af5b350b9c8adaa92c65a6f21",
+          "bytes": 3691,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/validation/phase-c-smoke-test-results.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/validation/prompt-smoke-tests.md",
+          "blob_sha": "868e0feb4971e3389b5ef808ee44c7019a72dd18",
+          "bytes": 8113,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/validation/prompt-smoke-tests.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "references/validation/rc1-packaging-checklist.md",
+          "blob_sha": "2d34a54f856271dc1c2405cfe1ef532a3eff203d",
+          "bytes": 3117,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/references/validation/rc1-packaging-checklist.md",
+          "coverage": "not read or inspected"
+        },
+        {
+          "path": "scripts/music_theory_sanity_check.py",
+          "blob_sha": "80ab7041ab9ab521d84523ca406f32d752cbc090",
+          "bytes": 25789,
+          "url": "https://github.com/SJY051/music-composition/blob/07cecf9c8fd15249ea3da311dc9a7c7893ff801f/scripts/music_theory_sanity_check.py",
+          "coverage": "not read or inspected"
+        }
+      ],
+      "followup": {
+        "question": "What changes when duration, ordering, rules or interpretation remain open?",
+        "added_full_reads": [
+          "references/genres/game-music.md",
+          "references/techniques/algorithmic-and-AI-assisted.md",
+          "references/techniques/20th-century-techniques.md"
+        ],
+        "result": "K04 adds identity across possible realizations; does not adopt middleware architecture, automatic curation or historical attributions.",
+        "rejected": "Historical/genre simplifications, universal effects, obligatory smooth transitions, length quotas, AI capability/legal/economic assertions and fixed human/AI roles not verified/adopted."
+      },
+      "cursor": [
+        "references/orchestration/arrangement-density.md",
+        "references/rhythm-groove/odd-meters-polyrhythm.md",
+        "benchmarks/README.md"
+      ],
+      "access_blockers": [],
+      "pending_reason": "Question-led prioritization, not access failure. 137 counts heterogeneous files, not knowledge units.",
+      "media_limit": "README benchmark chart/SVG/transcripts not examined; no songs listened to, scores generated or benchmark claims validated."
+    },
+    {
+      "id": "D055",
+      "study": null,
+      "repository": "snowfrost/skill-movie",
+      "unit": "cinematic-audiovisual-language",
+      "commit": "69f6db670ecf305e84f199e418bddbf2c1d988fe",
+      "tree": "24ce61bb3e8c49793add2c13997eede2a62e4e97",
+      "date": "2026-08-23T01:34:19Z",
+      "root_files": 993,
+      "tree_truncated": false,
+      "entry_read": true,
+      "entry": {
+        "path": "cinematic-audiovisual-language/SKILL.md",
+        "blob_sha": "84cba40227e9769c51e8a870c489b0022d9c27e2",
+        "bytes": 26477,
+        "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/SKILL.md",
+        "coverage": "full entry text read"
+      },
+      "unit_manifest": [
+        {
+          "path": "cinematic-audiovisual-language/SKILL.md",
+          "blob_sha": "84cba40227e9769c51e8a870c489b0022d9c27e2",
+          "bytes": 26477,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/SKILL.md",
+          "coverage": "full entry text read"
+        },
+        {
+          "path": "cinematic-audiovisual-language/agents/openai.yaml",
+          "blob_sha": "2d2b888b0a970fe9baf61c85b3d8d0fb7fd9f692",
+          "bytes": 284,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/agents/openai.yaml",
+          "coverage": "pending"
+        },
+        {
+          "path": "cinematic-audiovisual-language/references/ai-video-shot-planning.md",
+          "blob_sha": "29c841362e52b8e29c5e4b50ac5e15054c438294",
+          "bytes": 5260,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/ai-video-shot-planning.md",
+          "coverage": "pending"
+        },
+        {
+          "path": "cinematic-audiovisual-language/references/continuity-space-editing.md",
+          "blob_sha": "c8fd683feae62269fb0a37f0171f68f365fb450d",
+          "bytes": 5026,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/continuity-space-editing.md",
+          "coverage": "pending"
+        },
+        {
+          "path": "cinematic-audiovisual-language/references/shot-function-grammar.md",
+          "blob_sha": "1b4d7c25defcc8258b418f6253ec5d73d5e3b44c",
+          "bytes": 3389,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/shot-function-grammar.md",
+          "coverage": "pending"
+        },
+        {
+          "path": "cinematic-audiovisual-language/references/sound-rhythm.md",
+          "blob_sha": "edcd815d7aeed82d3ddf4ea31730882b4fce0488",
+          "bytes": 2251,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/sound-rhythm.md",
+          "coverage": "pending"
+        },
+        {
+          "path": "cinematic-audiovisual-language/references/source-map.md",
+          "blob_sha": "bcdde40b918f99f6109c3de5c47a654b8b5b274a",
+          "bytes": 2862,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/source-map.md",
+          "coverage": "pending"
+        },
+        {
+          "path": "cinematic-audiovisual-language/references/staging-mise-en-scene.md",
+          "blob_sha": "7a4800acdd11d365f72efbe314946a2d9bcf469a",
+          "bytes": 3116,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-audiovisual-language/references/staging-mise-en-scene.md",
+          "coverage": "pending"
+        }
+      ],
+      "coverage": "qualified preliminary; 1 of 8 local unit files read; cross-unit dependencies pending; no S or K",
+      "license_status": "No repository-root or local unit LICENSE found in tree; licenses under unrelated units do not establish this unit's license. README not read.",
+      "lineage": "Source-map pending; personal preferences and cross-skill references do not establish provenance.",
+      "question": "How can a change in viewpoint, visible residue or sound transform anticipation rather than merely add spectacular motion?",
+      "potential": "Entry discusses temporal hinges as visible residue/present action/anticipatory cue/consequence, motivated viewpoint and camera-action-information coupling.",
+      "cautions": "Large prescriptive runtime and personal style anchors; mandatory movement/diversity gates not adopted. No visual or temporal examples inspected.",
+      "cursor": [
+        "cinematic-audiovisual-language/references/shot-function-grammar.md",
+        "cinematic-audiovisual-language/references/staging-mise-en-scene.md",
+        "cinematic-audiovisual-language/references/sound-rhythm.md",
+        "cinematic-audiovisual-language/references/source-map.md",
+        "cinematic-audiovisual-language/references/continuity-space-editing.md",
+        "cinematic-audiovisual-language/references/ai-video-shot-planning.md",
+        "cinematic-audiovisual-language/agents/openai.yaml"
+      ],
+      "cross_dependencies": [
+        {
+          "path": "action-choreography-reference/SKILL.md",
+          "blob_sha": "2af7f5445110d5d2d65c2d717f1a30b946db14d9",
+          "bytes": 33102,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/action-choreography-reference/SKILL.md",
+          "coverage": "pending"
+        },
+        {
+          "path": "action-showcase-direction/SKILL.md",
+          "blob_sha": "77fdcc24d1fbf08dabd9bb5ec8c0c750c1a3dbc2",
+          "bytes": 11024,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/action-showcase-direction/SKILL.md",
+          "coverage": "pending"
+        },
+        {
+          "path": "ai-material-realism/SKILL.md",
+          "blob_sha": "76bb6cfa1651a010205df227712c1577c6e5adcf",
+          "bytes": 15609,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/ai-material-realism/SKILL.md",
+          "coverage": "pending"
+        },
+        {
+          "path": "cinematic-music-sound-design/SKILL.md",
+          "blob_sha": "70088918b4d95c4819a0348476f4b46d6f806965",
+          "bytes": 8862,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/cinematic-music-sound-design/SKILL.md",
+          "coverage": "pending"
+        },
+        {
+          "path": "high-tension-shot-design/SKILL.md",
+          "blob_sha": "ab123feff4b995d92505322c8efb8bfc381c5946",
+          "bytes": 10511,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/high-tension-shot-design/SKILL.md",
+          "coverage": "pending"
+        },
+        {
+          "path": "master-shot-camera-planning/SKILL.md",
+          "blob_sha": "816ac5bf2badd64b321553f8dedaf81a5c5622cc",
+          "bytes": 7538,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/master-shot-camera-planning/SKILL.md",
+          "coverage": "pending"
+        },
+        {
+          "path": "shot-information-progression/SKILL.md",
+          "blob_sha": "e78d95a8c3a7e688d8ba6bc2474e239e0b16c572",
+          "bytes": 9182,
+          "url": "https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/shot-information-progression/SKILL.md",
+          "coverage": "pending"
+        }
+      ],
+      "unresolved_reference": "think-one-step-further: mentioned in entry; no matching top-level SKILL path identified in inspected tree.",
+      "access_blockers": []
+    }
+  ],
+  "complementary": {
+    "id": "C003",
+    "texts": [
+      {
+        "id": "P1",
+        "author": "Josef Albers",
+        "title": "Teaching Form Through Practice (Werklicher Formunterricht)",
+        "year": 1928,
+        "url": "https://www.albersfoundation.org/alberses/teaching/josef-albers/teaching-form-through-practice-werklicher-formunterricht",
+        "sha256": "cbc82ee0a49831c2d2eb5e149244b78883953ba2a5527200d7081aa8d06c2f7f",
+        "bytes": 71212,
+        "coverage": "full text of named web page read; not complete books or linked media",
+        "retrieved": "2026-12-02",
+        "license_status": "copyright; no open reuse license established; original critical synthesis only",
+        "snapshot_status": "Examined in the local research session; source snapshot not persisted in the repository."
+      },
+      {
+        "id": "P2",
+        "author": "Josef Albers",
+        "title": "Concerning Art Instruction",
+        "year": 1934,
+        "url": "https://www.albersfoundation.org/alberses/teaching/josef-albers/concerning-art-instruction",
+        "sha256": "a2ee586bff2eb5a57b8138d55ee7046c7e0c573c0f2fdcd1c4168239d28ba5f7",
+        "bytes": 63081,
+        "coverage": "full text of named web page read; not complete books or linked media",
+        "retrieved": "2026-12-02",
+        "license_status": "copyright; no open reuse license established; original critical synthesis only",
+        "snapshot_status": "Examined in the local research session; source snapshot not persisted in the repository."
+      },
+      {
+        "id": "P3",
+        "author": "Anni Albers",
+        "title": "Material as Metaphor",
+        "year": 1982,
+        "url": "https://www.albersfoundation.org/alberses/teaching/anni-albers/material-as-metaphor",
+        "sha256": "a19e030c4e71dbe703bdc7632b63be2d324da1452a7c5bc3b4fd7185d866b252",
+        "bytes": 44767,
+        "coverage": "full text of named web page read; not complete books or linked media",
+        "retrieved": "2026-12-02",
+        "license_status": "copyright; no open reuse license established; original critical synthesis only",
+        "snapshot_status": "Examined in the local research session; source snapshot not persisted in the repository."
+      },
+      {
+        "id": "P4",
+        "author": "Alan Belkin",
+        "title": "On the Art of Composition",
+        "url": "https://alanbelkinmusic.com/on-the-art-of-composition/",
+        "sha256": "b685431a23dd18c2fbbe296d38fb1bf0e63147755767d81a28e33617ae78863b",
+        "bytes": 75292,
+        "coverage": "full text of named web page read; not complete books or linked media",
+        "retrieved": "2026-12-02",
+        "license_status": "copyright; no open reuse license established; original critical synthesis only",
+        "snapshot_status": "Examined in the local research session; source snapshot not persisted in the repository."
+      },
+      {
+        "id": "P5",
+        "author": "Alan Belkin",
+        "title": "On Musical Ideas",
+        "url": "https://alanbelkinmusic.com/on-musical-ideas/",
+        "sha256": "fd1a3e9595499e356ff717d3a241d479f87b2fa33e38a6ec72f6020592826f90",
+        "bytes": 99531,
+        "coverage": "full text of named web page read; not complete books or linked media",
+        "retrieved": "2026-12-02",
+        "license_status": "copyright; no open reuse license established; original critical synthesis only",
+        "snapshot_status": "Examined in the local research session; source snapshot not persisted in the repository."
+      },
+      {
+        "id": "P6",
+        "author": "Alan Belkin",
+        "title": "Principles of Counterpoint — Relationships Between Line",
+        "url": "https://alanbelkinmusic.com/counterpoint-relationships-between-line/",
+        "sha256": "8ecaa3718d9dd8b57ea69a576de93b904896304eaad52a27cf2ee12360f8127f",
+        "bytes": 91344,
+        "coverage": "full text of named web page read; not complete books or linked media",
+        "retrieved": "2026-12-02",
+        "license_status": "copyright; no open reuse license established; original critical synthesis only",
+        "snapshot_status": "Examined in the local research session; source snapshot not persisted in the repository."
+      }
+    ],
+    "images": [
+      {
+        "source": "P5",
+        "file": "M-ID-image010.jpg",
+        "sha256": "0d5ff206eea785312815ab8c1088b87c76e5c5898e0c42427e7eb2c06d826401",
+        "bytes": 8586,
+        "description": "Example 5 notation; repeated attacks, ascending profile, accents and rests observed.",
+        "url": "https://alanbelkinmusic.com/wp-content/uploads/2024/09/M-ID-image010.jpg",
+        "coverage": "downloaded and visually inspected with view_image; no audio audition",
+        "snapshot_status": "Examined in the local research session; source snapshot not persisted in the repository."
+      },
+      {
+        "source": "P5",
+        "file": "M-ID-image012.jpg",
+        "sha256": "2e33ca68330b6c42a67b658e4d965e0240164530842056e1a1974e5b8e822a0f",
+        "bytes": 6811,
+        "description": "Example 6 notation; changed grouping and interruptions observed.",
+        "url": "https://alanbelkinmusic.com/wp-content/uploads/2024/09/M-ID-image012.jpg",
+        "coverage": "downloaded and visually inspected with view_image; no audio audition",
+        "snapshot_status": "Examined in the local research session; source snapshot not persisted in the repository."
+      },
+      {
+        "source": "P6",
+        "file": "bk-C-egs-3a.jpg",
+        "sha256": "ac9138755d5e446bd10a39b3ba01f9ed912bf31c3e49825b9503061ad89e1910",
+        "bytes": 19231,
+        "description": "First counterpoint notation; unequal voice durations and inner activity observed.",
+        "url": "https://alanbelkinmusic.com/wp-content/uploads/2024/09/bk-C-egs-3a.jpg",
+        "coverage": "downloaded and visually inspected with view_image; no audio audition",
+        "snapshot_status": "Examined in the local research session; source snapshot not persisted in the repository."
+      }
+    ],
+    "context_page": {
+      "url": "https://alanbelkinmusic.com/counterpoint/",
+      "coverage": "presentation text read for scope and attribution; not complete book; does not add separate K"
+    },
+    "classification": "Primary professional/pedagogical arguments and examples. Not controlled empirical evidence. No audio audition, no complete Albers/Belkin books, no training efficacy conclusion.",
+    "source_independence": "Belkin counterpoint overlap is retained in S025-K03 only, not counted again in C003; C003 formulations concern material feedback, artistic choice and sensitive discrimination.",
+    "access_blockers": []
+  },
+  "search_log": [
+    {
+      "batch": "art_gen_search_01",
+      "engine": "system2_search_query",
+      "purpose": "Descubrir skills artísticas generadoras fuera de las unidades anteriores.",
+      "queries": [
+        "github \"SKILL.md\" \"art direction\" \"metaphor\"",
+        "github \"SKILL.md\" \"composition\" \"music\" creative",
+        "github \"SKILL.md\" cinematography visual storytelling",
+        "github \"SKILL.md\" \"defamiliarization\""
+      ],
+      "results": [
+        {
+          "title": "music-composition/SKILL.md at main · SJY051/music-composition · GitHub",
+          "url": "https://github.com/SJY051/music-composition/blob/main/SKILL.md",
+          "reference": "turn323708818search0",
+          "status": "selected D049/S025; pinned primary unit partially studied"
+        },
+        {
+          "title": "skills/music/SKILL.md at main · elevenlabs/skills · GitHub",
+          "url": "https://github.com/elevenlabs/skills/blob/main/music/SKILL.md",
+          "reference": "turn323708818search1",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "skills/skills/cinematography/SKILL.md at main · fal-ai-community/skills · GitHub",
+          "url": "https://github.com/fal-ai-community/skills/blob/main/skills/cinematography/SKILL.md",
+          "reference": "turn323708818search2",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "suwa/SKILL.md at master · Tenuka22/suwa · GitHub",
+          "url": "https://github.com/Tenuka22/suwa/blob/master/SKILL.md",
+          "reference": "turn323708818search3",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "music-composer-skill/SKILL.md at main · bluenekozkm/music-composer-skill · GitHub",
+          "url": "https://github.com/bluenekozkm/music-composer-skill/blob/main/SKILL.md",
+          "reference": "turn323708818search4",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "nolanx.ai/.nolanx/skills/director-visual-language/SKILL.md at main · nolanx-ai/nolanx.ai · GitHub",
+          "url": "https://github.com/nolanx-ai/nolanx.ai/blob/main/.nolanx/skills/director-visual-language/SKILL.md",
+          "reference": "turn323708818search5",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "agentic-video-skills/plugins/cinematic-director/skills/cinematic-director/SKILL.md at master · cajias/agentic-video-skills · GitHub",
+          "url": "https://github.com/cajias/agentic-video-skills/blob/master/plugins/cinematic-director/skills/cinematic-director/SKILL.md",
+          "reference": "turn323708818search6",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "music-composition/README.md at main · SJY051/music-composition · GitHub",
+          "url": "https://github.com/SJY051/music-composition/blob/main/README.md",
+          "reference": "turn323708818search7",
+          "status": "selected D049/S025; pinned primary unit partially studied"
+        },
+        {
+          "title": "cinematic-skill/skills/cinematic-film/SKILL.md at main · Moh4696/cinematic-skill · GitHub",
+          "url": "https://github.com/Moh4696/cinematic-skill/blob/main/skills/cinematic-film/SKILL.md",
+          "reference": "turn323708818search8",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "DirectorSKILL/SKILL.md at main · wuwangzhang1216/DirectorSKILL · GitHub",
+          "url": "https://github.com/wuwangzhang1216/DirectorSKILL/blob/main/SKILL.md",
+          "reference": "turn323708818search9",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "gathered-scenes-zine-skill/skills/scene-distillation-zine-v1-3/SKILL.md at main · Zeejay0/gathered-scenes-zine-skill · GitHub",
+          "url": "https://github.com/Zeejay0/gathered-scenes-zine-skill/blob/main/skills/scene-distillation-zine-v1-3/SKILL.md",
+          "reference": "turn323708818search10",
+          "status": "selected D047/S023; pinned primary unit studied"
+        },
+        {
+          "title": "cinefoundry/.agents/skills/cinematography-and-art-direction/SKILL.md at main · hojiahao/cinefoundry · GitHub",
+          "url": "https://github.com/hojiahao/cinefoundry/blob/main/.agents/skills/cinematography-and-art-direction/SKILL.md",
+          "reference": "turn323708818search11",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "skill-movie/cinematic-audiovisual-language/SKILL.md at main · snowfrost/skill-movie · GitHub",
+          "url": "https://github.com/snowfrost/skill-movie/blob/main/cinematic-audiovisual-language/SKILL.md",
+          "reference": "turn323708818search12",
+          "status": "qualified D055; pinned entry fully read, dependencies pending"
+        },
+        {
+          "title": "marketplace/skills/cam10001110101/music-generation/SKILL.md at main · aiskillstore/marketplace · GitHub",
+          "url": "https://github.com/aiskillstore/marketplace/blob/main/skills/cam10001110101/music-generation/SKILL.md",
+          "reference": "turn323708818search13",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "grok-designer/SKILL.md at main · oil-oil/grok-designer · GitHub",
+          "url": "https://github.com/oil-oil/grok-designer/blob/main/SKILL.md",
+          "reference": "turn323708818search14",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "GitHub - iuliacodau/video-editing-skills · GitHub",
+          "url": "https://github.com/iuliacodau/video-editing-skills",
+          "reference": "turn323708818search15",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "GitHub - smixs/visual-story: Visual storytelling skill for AI agents: scene films with a camera, interactive system maps, pitch decks with transitions and a PDF — checked frame by frame, shipped to a link · GitHub",
+          "url": "https://github.com/smixs/visual-story",
+          "reference": "turn323708818search16",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "personal-corp-os/skills/art-director/SKILL.md at main · serejaris/personal-corp-os · GitHub",
+          "url": "https://github.com/serejaris/personal-corp-os/blob/main/skills/art-director/SKILL.md",
+          "reference": "turn323708818search17",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "0908-cinematic-ui-skill/SKILL.md at master · maurenhung/0908-cinematic-ui-skill · GitHub",
+          "url": "https://github.com/maurenhung/0908-cinematic-ui-skill/blob/master/SKILL.md",
+          "reference": "turn323708818search18",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "GitHub - Benitoow/cinema-skills: Five agent skills for filmmakers, editors and video creators. · GitHub",
+          "url": "https://github.com/Benitoow/cinema-skills",
+          "reference": "turn323708818search19",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "YuE2/skills/yue2-music/SKILL.md at main · movane/YuE2 · GitHub",
+          "url": "https://github.com/movane/YuE2/blob/main/skills/yue2-music/SKILL.md",
+          "reference": "turn323708818search20",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "cinematic-video-skill/SKILL.md at main · mylxsw/cinematic-video-skill · GitHub",
+          "url": "https://github.com/mylxsw/cinematic-video-skill/blob/main/SKILL.md",
+          "reference": "turn323708818search21",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "skills/awwwards/SKILL.md at main · juliobsz/skills · GitHub",
+          "url": "https://github.com/juliobsz/skills/blob/main/awwwards/SKILL.md",
+          "reference": "turn323708818search22",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "GitHub - sirruf/music-gen-skill: Generate music in Claude Code with plain system tools — algorithmic MIDI composition + SoundFont rendering, fully local. · GitHub",
+          "url": "https://github.com/sirruf/music-gen-skill",
+          "reference": "turn323708818search23",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "kimusic/SKILL.md at main · ulinwang/kimusic · GitHub",
+          "url": "https://github.com/ulinwang/kimusic/blob/main/SKILL.md",
+          "reference": "turn323708818search24",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "music-composition · Skills · MCP Field",
+          "url": "https://mcpfield.com/en/skills/music-composition",
+          "reference": "turn323708818search25",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "html-explainer/SKILL.md at main · ds-vibe/html-explainer · GitHub",
+          "url": "https://github.com/ds-vibe/html-explainer/blob/main/SKILL.md",
+          "reference": "turn323708818search26",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "ai-skills/creative-director/SKILL.md at master · kelvin888/ai-skills · GitHub",
+          "url": "https://github.com/kelvin888/ai-skills/blob/master/creative-director/SKILL.md",
+          "reference": "turn323708818search27",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "music-gen-skill/SKILL.md at main · sirruf/music-gen-skill · GitHub",
+          "url": "https://github.com/sirruf/music-gen-skill/blob/main/SKILL.md",
+          "reference": "turn323708818search28",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "GitHub - jtydhr88/music-composition-skills: Professional agent skills for composing and arranging popular music · GitHub",
+          "url": "https://github.com/jtydhr88/music-composition-skills",
+          "reference": "turn323708818search29",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "GitHub - sb-dev/music-production-skills: Agent Skills for complete AI music production, from composition and arrangement to production, mixing, mastering and evaluation. · GitHub",
+          "url": "https://github.com/sb-dev/music-production-skills",
+          "reference": "turn323708818search30",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "claude-codex-settings/plugins/frontend-design-skills/skills/openai-frontend-design/SKILL.md at main · fcakyon/claude-codex-settings · GitHub",
+          "url": "https://github.com/fcakyon/claude-codex-settings/blob/main/plugins/frontend-design-skills/skills/openai-frontend-design/SKILL.md",
+          "reference": "turn323708818search31",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "world-class-design/SKILL.md at main · AgentBuff/world-class-design · GitHub",
+          "url": "https://github.com/AgentBuff/world-class-design/blob/main/SKILL.md",
+          "reference": "turn323708818search32",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "art-director: Claude Code and agent skill by serejaris/ris-claude-code | Verified Skill",
+          "url": "https://verified-skill.com/skills/serejaris/ris-claude-code/art-director",
+          "reference": "turn323708818search33",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "nexus-skills/skills/design-visual-image-system-director/SKILL.md at main · scanady/nexus-skills · GitHub",
+          "url": "https://github.com/scanady/nexus-skills/blob/main/skills/design-visual-image-system-director/SKILL.md",
+          "reference": "turn323708818search34",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "art-director: a skill from serejaris/personal-corp-os — agentleFS",
+          "url": "https://agentlefs.com/context/serejaris/personal-corp-os/skills/art-director/SKILL.md",
+          "reference": "turn323708818search35",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "skills/skills/novel-storytelling/SKILL.md at main · nawawwow/skills · GitHub",
+          "url": "https://github.com/nawawwow/skills/blob/main/skills/novel-storytelling/SKILL.md",
+          "reference": "turn323708818search36",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Auto-Empirical-Research-Skills/skills/13-scunning1975-MixtapeTools/README-original.md at main · brycewang-stanford/Auto-Empirical-Research-Skills · GitHub",
+          "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/skills/13-scunning1975-MixtapeTools/README-original.md",
+          "reference": "turn323708818search37",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "zhangdw/skills-2m · Datasets at Hugging Face",
+          "url": "https://huggingface.co/datasets/zhangdw/skills-2m/viewer",
+          "reference": "turn323708818search38",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "fletcher | skills.homes",
+          "url": "https://skills.homes/es/skills/scunning1975-mixtapetools-claude-skills-fletcher-skill-md",
+          "reference": "turn323708818search39",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Fletcher by brycewang-stanford — Agent Skill · SkillMD",
+          "url": "https://skillmd.com/skills/brycewang-stanford/fletcher",
+          "reference": "turn323708818search40",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "MixtapeTools/skills/README.md at main · scunning1975/MixtapeTools · GitHub",
+          "url": "https://github.com/scunning1975/MixtapeTools/blob/main/skills/README.md",
+          "reference": "turn323708818search41",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "GitHub - SpencerRaw/hermes-comedy-writing: A Hermes Agent skill for stand-up comedy writing. Guided 5-step framework: Attitude → Insight → Explanation → Defamiliarization → Scenarization. · GitHub",
+          "url": "https://github.com/SpencerRaw/hermes-comedy-writing",
+          "reference": "turn323708818search42",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "I open-sourced 32 music skills for Claude Code, then tested one on 6 AI music models",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1yawliq/i_opensourced_32_music_skills_for_claude_code/",
+          "reference": "turn323708818reddit48",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "fletcher | skills.homes",
+          "url": "https://skills.homes/en/skills/scunning1975-mixtapetools-claude-skills-fletcher-skill-md",
+          "reference": "turn323708818search43",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Fletcher: Own All the Numbers — Defamiliarization audit for empiric…",
+          "url": "https://www.minicod.com/skills/fletcher",
+          "reference": "turn323708818search44",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Fletcher — brycewang-stanford/Auto-Empirical-Research-Skills — Claude Skills",
+          "url": "https://www.claude-updates.com/skills/brycewang-stanford/Auto-Empirical-Research-Skills/fletcher",
+          "reference": "turn323708818search45",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "fletcher - Agent skill by franklee16 | RuleSkill",
+          "url": "https://ruleskill.com/skills/franklee16/fletcher",
+          "reference": "turn323708818search46",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "fletcher | skills.homes",
+          "url": "https://www.skills.homes/skills/scunning1975-mixtapetools-claude-skills-fletcher-skill-md",
+          "reference": "turn323708818search47",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "VOL-Agent: Programming Your Film via Video Orchestration Language Agentic System",
+          "url": "https://arxiv.cnoctave.top/pdf/2611.23950#page=3",
+          "reference": "turn323708818search49",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "# Technical requirements",
+          "url": "https://assets.skool.com/f/82468358f0ca4a5380a3b013fdd71b12/43ef3a1691b043998061678be453133d63fbd573e15940a5b753a91deb0b3abf#page=10",
+          "reference": "turn323708818search50",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills",
+          "url": "https://borowiecki.dev/pdf/2611.29822#page=6",
+          "reference": "turn323708818search51",
+          "status": "search-result-only unless exact primary page separately listed below"
+        }
+      ]
+    },
+    {
+      "batch": "art_gen_search_02",
+      "engine": "system1_search_query",
+      "purpose": "Ampliar cobertura a fuentes primarias de oficio y pedagogía; localizar arquitectura y literatura.",
+      "queries": [
+        "site.alanbelkinmusic.com counterpoint musical composition motif transformation artistic orchestration",
+        "site.albersfoundation.org teaching color exercises observation",
+        "github \"SKILL.md\" \"architecture\" \"phenomenology\"",
+        "github \"SKILL.md\" \"defamiliarization\" \"writing\""
+      ],
+      "results": [
+        {
+          "title": "Principles of Counterpoint – Alan Belkin Music",
+          "url": "https://alanbelkinmusic.com/counterpoint/",
+          "reference": "turn798879964search0",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Motives a",
+          "url": "https://www.alanbelkinmusic.com/PDF/BelkinCounterpoint.pdf#page=59",
+          "reference": "turn798879964search15",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Orchestration – Basic Notions, Pt. 1 – Alan Belkin Music",
+          "url": "https://alanbelkinmusic.com/orchestration-basic-notions-pt-1/",
+          "reference": "turn798879964search1",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Composition, my Personal Approach – Alan Belkin Music",
+          "url": "https://alanbelkinmusic.com/composition-my-personal-approach/",
+          "reference": "turn798879964search2",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "On the Art of Composition – Alan Belkin Music",
+          "url": "https://alanbelkinmusic.com/on-the-art-of-composition/",
+          "reference": "turn798879964search3",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Pedagogical Writing – Introduction – Alan Belkin Music",
+          "url": "https://alanbelkinmusic.com/introduction/",
+          "reference": "turn798879964search4",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "On Teaching Harmony, Counterpoint, Orchestration, and Composition – Alan Belkin Music",
+          "url": "https://alanbelkinmusic.com/on-teaching-harmony-counterpoint-orchestration-and-composition/",
+          "reference": "turn798879964search5",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Interaction of Color",
+          "url": "https://www.albersfoundation.org/alberses/teaching/interaction-of-color",
+          "reference": "turn798879964search6",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Teaching",
+          "url": "https://www.albersfoundation.org/alberses/teaching",
+          "reference": "turn798879964search7",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Workshops",
+          "url": "https://www.albersfoundation.org/learning/workshops",
+          "reference": "turn798879964search8",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Learning",
+          "url": "https://www.albersfoundation.org/learning",
+          "reference": "turn798879964search9",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Concerning Art Instruction",
+          "url": "https://www.albersfoundation.org/alberses/teaching/josef-albers/concerning-art-instruction",
+          "reference": "turn798879964search10",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Teaching Form Through Practice (Werklicher formunterricht)",
+          "url": "https://www.albersfoundation.org/alberses/teaching/josef-albers/teaching-form-through-practice-werklicher-formunterricht",
+          "reference": "turn798879964search11",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "latent-space-cartographer/SKILL.md at main · Wondermonger-daydreaming/latent-space-cartographer · GitHub",
+          "url": "https://github.com/Wondermonger-daydreaming/latent-space-cartographer/blob/main/SKILL.md",
+          "reference": "turn798879964search12",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Skills-Architects/skills/architect-foundations/SKILL.md at main · Abhinavbwj/Skills-Architects · GitHub",
+          "url": "https://github.com/Abhinavbwj/Skills-Architects/blob/main/skills/architect-foundations/SKILL.md",
+          "reference": "turn798879964search13",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "skills/skills/novel-storytelling/SKILL.md at main · nawawwow/skills · GitHub",
+          "url": "https://github.com/nawawwow/skills/blob/main/skills/novel-storytelling/SKILL.md",
+          "reference": "turn798879964search14",
+          "status": "search-result-only unless exact primary page separately listed below"
+        }
+      ]
+    },
+    {
+      "batch": "art_gen_search_03",
+      "engine": "system2_search_query",
+      "purpose": "Localizar el texto primario íntegro de Anni Albers sobre material e intención.",
+      "queries": [
+        "site.albersfoundation.org \"Material as Metaphor\" Anni transcript"
+      ],
+      "results": [
+        {
+          "title": "Material as Metaphor",
+          "url": "https://www.albersfoundation.org/alberses/teaching/anni-albers/material-as-metaphor",
+          "reference": "turn704686125search0",
+          "status": "C003 primary text fully read"
+        },
+        {
+          "title": "Learning",
+          "url": "https://www.albersfoundation.org/learning",
+          "reference": "turn704686125search1",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Lectures",
+          "url": "https://www.albersfoundation.org/resources/archives/josef-anni-albers-papers/anni-albers-papers/writings/lectures",
+          "reference": "turn704686125search2",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Writings",
+          "url": "https://www.albersfoundation.org/resources/archives/josef-anni-albers-papers/anni-albers-papers/writings",
+          "reference": "turn704686125search3",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Fig. 6 Anni Albers, La Luz I, 1947. Linen and metallic thread; 18½ x 32½ in. (47 x 82.5 cm). The Josef and Anni Albers Foundation,",
+          "url": "https://migration.fritzaschersociety.org/wp-content/uploads/2021/11/Albers_publishing.pdf#page=3",
+          "reference": "turn704686125search12",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://media.albersfoundation.org/documents/JAAA_Papers_FindingAid.pdf#page=144",
+          "reference": "turn704686125search13",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "TEJIENDO (EN) LA INCERTIDUMBRE",
+          "url": "https://portalcientifico.uvigo.gal/documentos/64553ffbafcfab4856b4aefa/f/6791539f3bcb1247ca89d092.pdf#page=111",
+          "reference": "turn704686125search14",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Teaching",
+          "url": "https://www.albersfoundation.org/alberses/teaching",
+          "reference": "turn704686125search4",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Anni Albers | MoMA",
+          "url": "https://production-gcp.moma.org/artists/96-anni-albers",
+          "reference": "turn704686125search5",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "other more “masculine” practices, such as metalwork and furniture, due to their more direct link to architecture. When Anni Albers first joined the workshop in 1922,<sup>37</sup> she was forced to choose her medium. Initially drawn to working with stained glass, she expressed a sense of disappointment.<sup>38</sup> As curator Fritz Horstman states in an interview, “She never spoke about the gendered aspect of that situation, but instead remembered that she thought thread was a “sissy” sort of art material.”<sup>39</sup> This statement shows how Albers herself associated the use of textiles as a medium to the notion of womanhood, a perception that persists to this day.",
+          "url": "https://su.diva-portal.org/smash/get/diva2%3A1958246/FULLTEXT01.pdf#page=23",
+          "reference": "turn704686125search15",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Article: Q&A with Liz Williamson - Australian Design Centre",
+          "url": "https://australiandesigncentre.com/object-digital/article-qa-with-liz-williamson/",
+          "reference": "turn704686125search6",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "“How d",
+          "url": "https://cdn.penguin.co.uk/dam-assets/books/9781529155204/9781529155204-sample.pdf#page=24",
+          "reference": "turn704686125search16",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Anni Albers’s Notebook, 1970–1980 - Harvard Design Magazine",
+          "url": "https://www.harvarddesignmagazine.org/articles/anni-alberss-notebook-pairs-06/",
+          "reference": "turn704686125search7",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "UC Berkeley",
+          "url": "https://escholarship.org/content/qt4pn5k5p0/qt4pn5k5p0.pdf?t=qpup53#page=7",
+          "reference": "turn704686125search17",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Anni Albers – Wesleyan University Press",
+          "url": "https://www.weslpress.org/9780819564474/anni-albers/",
+          "reference": "turn704686125search8",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Anni Albers on How to Be an Artist | Artsy",
+          "url": "https://www.artsy.net/article/artsy-editorial-anni-albers-artist",
+          "reference": "turn704686125search9",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "7 makers explain why textile artist Anni Albers matters today",
+          "url": "https://www.craftscouncil.org.uk/stories/7-makers-explain-why-textile-artist-anni-albers-matters-today",
+          "reference": "turn704686125search10",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Details for Anni Albers : selected writings on design / › College for Creative Studies catalog",
+          "url": "https://lib.ccsdetroit.edu/bib/53546",
+          "reference": "turn704686125search11",
+          "status": "search-result-only unless exact primary page separately listed below"
+        },
+        {
+          "title": "Anni Albers",
+          "url": "https://en.wikipedia.org/wiki/Anni_Albers",
+          "reference": "turn704686125search18",
+          "status": "search-result-only unless exact primary page separately listed below"
+        }
+      ]
+    }
+  ],
+  "parent_supplied_pointers": [
+    {
+      "url": "https://hypernatural.ai/skill/hn/llm-pick-a-visual-metaphor",
+      "state": "parent-reported search pointer only; not opened/read by this agent; not qualified D or S",
+      "note": "No claim about efficacy, contents beyond parent-reported lead or licensing."
+    },
+    {
+      "repository": "dedene/skills",
+      "path": "skills/idea-to-visual/SKILL.md",
+      "candidate": "D048",
+      "study": "S024",
+      "state": "owned by parent; not independently researched here"
+    },
+    {
+      "repository": "Stanestane/narrative-design-skills",
+      "study": "S022",
+      "state": "owned by interaction agent; full S022 dossier read to compare delta, not counted as our source study"
+    }
+  ],
+  "integration_findings": {
+    "generation_gain": [
+      "Observe a transformable relation before selecting an aesthetic label.",
+      "Compose a precise interpretive opening rather than indiscriminate obscurity.",
+      "Develop identity through transformations; recontextualize an unchanged element.",
+      "Compose independent lines and relationships across possible realizations.",
+      "Let material discoveries revise intention; compare legitimate directions by expressive possibilities and sacrifices.",
+      "Cultivate discrimination through related sensible differences without universal style scores."
+    ],
+    "overlap_controls": [
+      "S023 with R02/S002/S006/S011/S012/S015 explicitly compared.",
+      "S025 K01 with S005/S011/S015; K02 with R02/S023; K03 with S015; K04 with R02/S005/S022 and C001-K03.",
+      "C003 K01 with S010/S023; K02 with S009/S015; K03 with R01/R03. None claimed independent corroboration."
+    ],
+    "remaining_gaps": [
+      "Actual sonic/temporal works, process records, competing variants and reasons for abandoned directions.",
+      "More culturally situated artistic traditions; this small set cannot stand in for literature, architecture, cinema or global music.",
+      "Ambiguity beyond poetic unresolved relations; sensitivity beyond vocabulary and comparison; judgement tested with material across multiple legitimate directions.",
+      "No proof of Creative Engine improvement; all new transfer examples hypothetical.",
+      "S025 remains partial; D055 preliminary; Hypernatural and other search candidates remain pointers."
+    ],
+    "sufficiency": "Enough to retain a substantive, delimited increase in generative questions for E/F; insufficient to close P08 or declare artistic sensitivity/voice/judgement solved."
+  },
+  "persistence_note": "This register preserves identifiers, versions, reading states, original summaries and source links. It contains no complete third-party text or image. Temporary source snapshots are not committed; their hashes identify the copies examined during the session."
+}

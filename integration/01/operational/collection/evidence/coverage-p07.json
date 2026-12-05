@@ -1,0 +1,375 @@
+{
+  "specialization": "P07",
+  "read_sources": [
+    "collection/docs/00-owner-mandate.md",
+    "architecture/12-owner-architecture-approval.md",
+    "architecture/deliberation-02/02-architecture-recommendation.md",
+    "architecture/deliberation-02/03-generative-activation-and-collaboration.md",
+    "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+    "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+    "architecture/deliberation-02/06-context-authority-and-sufficiency.md",
+    "architecture/deliberation-02/08-source-correspondence-delta.md",
+    "architecture/deliberation-02/evidence/contracts-adaptation.json",
+    "research/29-creative-engine-master-transfer.md",
+    "research/piece-06/01-scope-and-contract.md",
+    "research/piece-06/02-research-deliberation-and-design.md",
+    "research/piece-06/05-p06-01-result.md",
+    "research/piece-06/06-p06-operational-closure.md",
+    "research/piece-07/01-scope-and-contract.md",
+    "research/piece-07/02-research-deliberation-and-design.md",
+    "research/piece-07/05-p07-01-result.md",
+    "research/piece-07/06-p07-operational-closure.md",
+    "research/piece-08/consolidated/creative/realidades-relaciones.md",
+    "research/piece-08/consolidated/creative/accion-continuidad.md",
+    "research/piece-08/consolidated/creative/tiempo-memoria.md",
+    "research/piece-08/consolidated/creative/representaciones-razonamiento.md",
+    "research/piece-08/consolidated/creative/observacion-transformacion.md",
+    "research/piece-08/consolidated/creative/juicio-referencias.md",
+    "research/piece-08/consolidated/creative/lenguaje-composicion.md",
+    "research/piece-08/consolidated/creative/expresion-significado.md",
+    "research/piece-08/consolidated/creative/atlas-materiales.md",
+    "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+    "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+    "research/piece-08/consolidated/creative/creacion-compartida.md",
+    "research/piece-08/consolidated/creative/juicio-evidencia.md",
+    "research/piece-08/35-intellectual-enrichments.md",
+    "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md",
+    "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+    "research/piece-08/complementary/C007-artistic-judgment-through-real-works.md",
+    "research/piece-08/analyses/S020-data-visualization.md",
+    "research/piece-08/analyses/S024-idea-to-visual.md",
+    "research/piece-08/analyses/S025-music-composition.md"
+  ],
+  "reading_scope": {
+    "research/29-creative-engine-master-transfer.md": "Decisiones generales y contratos literales P06/P07; no se declara lectura íntegra de sus anexos históricos ajenos al cometido.",
+    "research/piece-08/consolidated/creative/realidades-relaciones.md": "CE-F01–CE-F03 íntegros; resto del capítulo no se declara leído.",
+    "research/piece-08/consolidated/creative/accion-continuidad.md": "CE-F06 y CE-F08–CE-F11 íntegros; CE-F07 no se declara leído.",
+    "architecture/deliberation-02/evidence/contracts-adaptation.json": "Objetos P06 y P07 íntegros, con las ocho clause_mappings de cada uno.",
+    "material_sources": "Lectura completa de dossiers y atlas, sin nueva inspección de imágenes, escucha, reproducción de vídeo ni lectura de toda su bibliografía externa."
+  },
+  "units": [
+    {
+      "id": "CE-A01",
+      "source": "research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a01",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#origen-y-materia",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#origen-transformacion-materia",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#origen-material",
+      "contribution": "Abre tres orígenes diferentes: relaciones situadas, transferencia de propiedad dinámica y transformación de una relación observada.",
+      "preserved_limits": "No deriva estilo del sector; no exige metáfora, escena originaria o justificación utilitaria.",
+      "adaptation": "Permite que el descubrimiento sensible origine producto o permanezca intervención artística parcial."
+    },
+    {
+      "id": "CE-A02",
+      "source": "research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#origen-y-materia",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#origen-transformacion-materia",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#origen-material",
+      "contribution": "Deja que borde, superposición, escala, pausa y material cambien intención; diferencia estudio controlado y exploración conjunta.",
+      "preserved_limits": "Accidente no acredita valor ni imperfección humanidad; hipótesis escrita no es muestra observada; simulación no prueba materia física.",
+      "adaptation": "Estudio de trazos hipotético desarrolla un descubrimiento sin afirmar nueva materialización ni repetición de P08."
+    },
+    {
+      "id": "CE-A03",
+      "source": "research/piece-08/consolidated/creative/juicio-referencias.md#ce-a03",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#referencias-materiales",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#mirar-y-atribuir",
+      "contribution": "Distingue inspiración, evidencia material, modelo técnico y dirección con autoridad; atribuye observación, declaración e interpretación.",
+      "preserved_limits": "Sin original/V1 no fidelidad, evolución ni originalidad demostradas; calidad, procedencia y permiso distintos.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-A04",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a04",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#componer-caracter",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#gramatica-atencion",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#parentesco-atencion",
+      "contribution": "Concibe parentesco material, continuidad contextual y reconocimiento como preguntas diferentes; gramática híbrida con excepciones.",
+      "preserved_limits": "No exige mismos rasgos, número de constantes ni reconocimiento deducido de genealogía.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-A05",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a05",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#componer-caracter",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#gramatica-atencion",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#parentesco-atencion",
+      "contribution": "Separa autoridad expresiva, intensidad y organización de atención; contempla continuidad, alternancia, fusión y varios focos.",
+      "preserved_limits": "Sobriedad no garantiza atención ni exuberancia la impide; arte no tiene que codificar utilidad.",
+      "adaptation": "Retira subordinación temporal a interfaz; una composición puede proponer otra prioridad con alcance explícito."
+    },
+    {
+      "id": "CE-A06",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#tiempo-y-apertura",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#desarrollo-recontextualizacion-contrapunto",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#tiempo-y-lineas",
+      "contribution": "Desarrolla transformación de relación, recontextualización de elemento conservado y contrapunto de líneas con papeles cambiantes.",
+      "preserved_limits": "No clímax obligatorio ni emoción por armonía; capas simultáneas no bastan; analogía no prueba equivalencia perceptiva.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-A07",
+      "source": "research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#tiempo-y-apertura",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#campos-abiertos",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#autoria-abierta",
+      "contribution": "Concibe autoría de campos posibles, distinta de generar candidatos para seleccionar uno; examina ausencia, duración y encuentro.",
+      "preserved_limits": "Regla válida no garantiza carácter ni calidad; forma fija puede ser mejor; no obliga autonomía de cada capa ni transición suave.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-A08",
+      "source": "research/piece-08/consolidated/creative/expresion-significado.md#ce-a08",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#significado-y-medios",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#expresion-y-significado",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#significado-y-canal",
+      "contribution": "Permite apertura interpretativa precisa junto con consecuencia operativa clara; voz, tiempo y cambio de medio reciben juicios propios.",
+      "preserved_limits": "Desaparición no envía ni borra; no actividad o emoción fingidas; no pausa universal ni equivalencia sensible.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-A09",
+      "source": "research/piece-08/consolidated/creative/juicio-referencias.md#ce-a09",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#juicio-transferencia",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#juicio-y-transferencia",
+      "contribution": "Distingue defecto probado, intención no sostenida y elección entre alternativas logradas; juzga relación y pérdida situada.",
+      "preserved_limits": "No puntuación universal ni posterior=mejor; comparación atiende escala, contenido, duración y madurez.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-A10",
+      "source": "research/piece-08/consolidated/creative/juicio-referencias.md#ce-a10",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#juicio-transferencia",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#juicio-y-transferencia",
+      "contribution": "Investiga genericidad como intercambiabilidad en relación con el objeto y conserva crítica no numerada S013/S014.",
+      "preserved_limits": "Convención puede ser exacta; antítesis de cliché puede ser otro; detector no prueba origen, calidad ni originalidad.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-F11",
+      "source": "research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#significado-y-medios",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#expresion-y-significado",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#significado-y-canal",
+      "contribution": "Concibe alternativas de acceso a actividad y control que pueden tener cualidad sensible propia.",
+      "preserved_limits": "No se deduce acceso efectivo de propuesta ni se exige idéntica vivencia; no reduce inclusión a controles.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-F18",
+      "source": "research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#tiempo-y-apertura",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#desarrollo-recontextualizacion-contrapunto",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#tiempo-y-lineas",
+      "contribution": "Usa historia del encuentro para pensar cómo cambia el significado de un retorno a una relación persistente.",
+      "preserved_limits": "No impone recompensa, almacenamiento exhaustivo ni transformación en cada visita.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-F21",
+      "source": "research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#significado-y-medios",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#expresion-y-significado",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#significado-y-canal",
+      "contribution": "Relaciona canal y pregunta: una alternativa puede conservar acceso a consecuencias y organizar pensamiento de otra manera.",
+      "preserved_limits": "Transcripción no equivale a timbre ni valores completos a misma comparación; el nuevo medio pide juicio.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-F25",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#tiempo-y-apertura",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#campos-abiertos",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#autoria-abierta",
+      "contribution": "Distingue fijar material, parámetro o trayectoria al componer libertades de un campo o instrumento.",
+      "preserved_limits": "Más control no necesariamente fortalece obra; recorrido y extremos son distintos.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-F27",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#desarrollo-compartido",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#campos-abiertos",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#autoria-abierta",
+      "contribution": "Considera obra capaz de ampliar instrumento, con dependencias y pérdida posible al generalizarla.",
+      "preserved_limits": "No confunde copia con nueva operación ni reutilización con adopción colectiva; conserva singularidad.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-F28",
+      "source": "research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#desarrollo-compartido",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#campos-abiertos",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#aperturas-distintas",
+      "contribution": "Mantiene diferencia entre hueco autoral y expresión pendiente de calcular, dato ausente o incompatibilidad.",
+      "preserved_limits": "Apertura artística no exige cierre; cálculo parcial no autoriza efectos externos.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-J01",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#entrega-y-evidencia",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#colaboracion-y-evidencia",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#alcance-y-evidencia",
+      "contribution": "Relaciona incertidumbre y material necesario con decisión local o dirección más amplia.",
+      "preserved_limits": "Profundidad no requiere alcance total; una duda no activa programa universal de investigación.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-J02",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#entrega-y-evidencia",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#juicio-transferencia",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#juicio-y-transferencia",
+      "contribution": "Abre alternativas ante disyuntiva sustancial y permite direcciones diferentes sin cuota ni acumulación.",
+      "preserved_limits": "Convención y forma fija siguen disponibles; hipótesis múltiples no obligan a fusionarlas.",
+      "adaptation": "Conserva lo adoptado mientras deja evolucionar conjuntamente propuestas artísticas y de otras dimensiones."
+    },
+    {
+      "id": "CE-J03",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j03",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#entrega-y-evidencia",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#juicio-transferencia",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#juicio-y-transferencia",
+      "contribution": "Compara material a escala, contenido, duración y grado de desarrollo pertinentes; declara razones y pérdidas.",
+      "preserved_limits": "Imagen terminada frente a marcador no aísla dirección; preferencia no causalidad.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-J04",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#entrega-y-evidencia",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#colaboracion-y-evidencia",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#alcance-y-evidencia",
+      "contribution": "Diferencia intención, interpretación, muestra y efecto; lectura de dossier no nueva observación y revisión de mismo modelo no independencia.",
+      "preserved_limits": "No emoción, reconocimiento, accesibilidad ni eficacia comprobadas sin evidencia; aprobación no efecto empírico.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "CE-J05",
+      "source": "research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#juicio-transferencia",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#juicio-y-transferencia",
+      "contribution": "Critica causa y alcance preservando virtud; puede corregir localmente o replantear dirección según el problema.",
+      "preserved_limits": "No elogio por cuota ni reparación mínima universal; elección puede aceptar pérdida irreductible.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "EN01",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#tiempo-y-apertura",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#desarrollo-recontextualizacion-contrapunto",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#tiempo-y-lineas",
+      "contribution": "Relaciona identidad preservada, memoria de encuentro y transformación de significado al volver.",
+      "preserved_limits": "Mismo referente no misma experiencia; no fuerza variación o crecimiento continuo.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "EN03",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#desarrollo-compartido",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#campos-abiertos",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#aperturas-distintas",
+      "contribution": "Mantiene trabajos diferentes para apertura artística, hueco, dato incierto, incompatibilidad y compromiso pendiente.",
+      "preserved_limits": "No una sola categoría de incompleto ni cierre funcional de toda apertura.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "EN04",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#tiempo-y-apertura",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#campos-abiertos",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#autoria-abierta",
+      "contribution": "Articula dos juicios sobre encuentros: posibilidad funcional y carácter sensible, sin deducir uno del otro.",
+      "preserved_limits": "Regla cumplida no belleza, apertura no superioridad, forma fija y contemplación válidas.",
+      "adaptation": "Activa otros juicios si cambian la posibilidad; no exige función global cerrada antes de componer."
+    },
+    {
+      "id": "EN05",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#desarrollo-compartido",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#campos-abiertos",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#autoria-abierta",
+      "contribution": "Distingue creación, nueva operación e instrumento adoptado; conserva excepciones valiosas al generalizar.",
+      "preserved_limits": "No obliga reutilización, participación comunitaria, mantenimiento ni cesión de materiales.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "EN07",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#juicio-transferencia",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#juicio-y-transferencia",
+      "contribution": "Transfiere una relación valiosa de alternativa descartada sólo si se comprenden y preservan sus dependencias.",
+      "preserved_limits": "No mezcla obligatoria ni suma de mejores rasgos; acepta virtudes inseparables y pérdida real.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "EN08",
+      "source": "research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#significado-y-medios",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#expresion-y-significado",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#significado-y-canal",
+      "contribution": "Separa continuidades de acción, pensamiento y expresión para que otro medio tenga agencia y calidad propia.",
+      "preserved_limits": "No equivalencia de experiencia por transcripción ni inferioridad por menos movimiento; información esencial sigue exigible.",
+      "adaptation": "Reconstrucción intelectual con ejemplos propios; no modifica el canon ni lo convierte en regla estética universal."
+    },
+    {
+      "id": "ATLAS",
+      "source": "research/piece-08/consolidated/creative/atlas-materiales.md#atlas-de-materiales-estados-y-decisiones",
+      "skill_section": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+      "constitution_section": "collection/skills/valiris-direccion-artistica/references/constitution.md#referencias-materiales",
+      "question_section": "collection/skills/valiris-direccion-artistica/references/questions.md#mirar-y-atribuir",
+      "contribution": "Recupera casos S011/S015/S023/C003/C007 para juzgar parentesco, transformación, operación persistente, totalidad y regla/realización.",
+      "preserved_limits": "Conserva estratos, falta original/V1, dimensiones cambiadas, licencia personal no comercial, notación sin escucha, 16 fotogramas sin reproducción/audio, cinco estados monocromos y tres LeWitt distintos.",
+      "adaptation": "Síntesis relacional del atlas con enlaces y límites; sin reobservar ni redistribuir activos de terceros."
+    }
+  ],
+  "contracts": [
+    {
+      "id": "R2-P07-ENTRY",
+      "implementation": "collection/skills/valiris-direccion-artistica/SKILL.md#ambito",
+      "transformation": "Retira P01–P06 como requisito de entrada; una relación sensible puede originar y desarrollar producto, con concreción pertinente."
+    },
+    {
+      "id": "R2-P07-AUTHORITY",
+      "implementation": "collection/skills/valiris-direccion-artistica/SKILL.md#ambito",
+      "transformation": "Conserva decisiones reales e instrucciones con su alcance; permite transformar conjuntamente hipótesis sin sustituir lo aprobado."
+    },
+    {
+      "id": "R2-P07-ARTISTIC_VALUE",
+      "implementation": "collection/skills/valiris-direccion-artistica/SKILL.md#ambito",
+      "transformation": "Conserva valor propio de belleza, contemplación, presencia y riqueza, también como idea de producto; no exige KPI ni funcionalización."
+    },
+    {
+      "id": "R2-P07-CONCRETENESS",
+      "implementation": "collection/skills/valiris-direccion-artistica/SKILL.md#entrega-y-evidencia",
+      "transformation": "Permite recomendar dirección sin concepción global cerrada, con manifestaciones, relaciones y variación apropiadas al alcance; no basta adjetivo."
+    },
+    {
+      "id": "R2-P07-ALTERNATIVES",
+      "implementation": "collection/skills/valiris-direccion-artistica/SKILL.md#referencias-y-juicio",
+      "transformation": "Mantiene invariantes adoptados, no seis dimensiones hipotéticas congeladas. Compara relaciones y pérdidas; no mezcla virtudes inseparables."
+    },
+    {
+      "id": "R2-P07-MEANING",
+      "implementation": "collection/skills/valiris-direccion-artistica/SKILL.md#significado-y-medios",
+      "transformation": "Conserva significado operativo, agencia y acceso sin convertirlos en estética universal; apertura poética no finge consecuencias."
+    },
+    {
+      "id": "R2-P07-PRODUCTION",
+      "implementation": "collection/skills/valiris-direccion-artistica/SKILL.md#entrega-y-evidencia",
+      "transformation": "Conserva frontera con producción admitiendo material profundo de concepción cuando sea necesario para pensar y juzgar."
+    },
+    {
+      "id": "R2-P07-CONFIRMATION",
+      "implementation": "collection/skills/valiris-direccion-artistica/SKILL.md#entrega-y-evidencia",
+      "transformation": "La aceptación adopta sólo aspectos decididos de visión y conserva abiertos otros; no confirma funciones por arrastre ni prueba recepción, accesibilidad o efecto."
+    }
+  ],
+  "scope_note": "La cobertura corresponde a mecanismos desarrollados en esta especialización. Las rutas adicionales de consulta no se cuentan como incorporación constitutiva. Atlas y dossiers son lecturas documentales, sin nueva inspección material ni evaluación de eficacia."
+}

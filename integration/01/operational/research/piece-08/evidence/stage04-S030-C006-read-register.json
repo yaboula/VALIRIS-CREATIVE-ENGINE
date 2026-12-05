@@ -1,0 +1,1060 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-02",
+  "stage": "04",
+  "branch": "posibilidades computacionales",
+  "base_commit": "9c60790fcb12bcd0c567f8e449e9f5eba9b92491",
+  "mandate": "research/piece-08/25-stage04-research-mandate.md",
+  "scope": "Invención de posibilidades computacionales por operaciones, relaciones, contexto, abstracción y cálculo incompleto; distinción frente a realización, incertidumbre/modelos y agencia colectiva.",
+  "artifacts": [
+    {
+      "id": "S030",
+      "path": "research/piece-08/analyses/S030-live-programming-holes.md",
+      "candidate": "D059",
+      "new_k": [
+        "S030-K01"
+      ]
+    },
+    {
+      "id": "C006",
+      "path": "research/piece-08/complementary/C006-computational-possibilities.md",
+      "new_k": [
+        "C006-K01",
+        "C006-K02"
+      ],
+      "zero_k_sources": [
+        "Apparatus: especializa C001/S016/S019.",
+        "Hazelnut Live: sustenta S030 sin duplicación.",
+        "Grove y tipado incremental: contraste de afirmaciones."
+      ]
+    }
+  ],
+  "project_reading": [
+    {
+      "path": "research/piece-08/25-stage04-research-mandate.md",
+      "coverage": "Completa; adjunto íntegro al inicio y copia canónica íntegra al cerrar."
+    },
+    {
+      "path": "research/piece-08/23-study-checkpoint.md",
+      "coverage": "Completa."
+    },
+    {
+      "path": "research/piece-08/21-generative-knowledge-synthesis.md",
+      "coverage": "Lectura completa y revisión crítica en etapa previa; relectura selectiva en esta etapa. No nueva declaración de cobertura completa de cada versión intermedia."
+    },
+    {
+      "path": "research/piece-08/22-generative-coverage-and-sufficiency.md",
+      "coverage": "Lectura completa y revisión crítica en etapa previa; relectura selectiva del frente computacional/criterio de suficiencia."
+    },
+    {
+      "path": "research/piece-08/24-realization-generative-increment.md",
+      "coverage": "Completa en esta etapa; se resolvieron truncaciones por lecturas acotadas."
+    },
+    {
+      "path": "research/piece-08/analyses/S027-generative-thinking.md",
+      "coverage": "Completa; contraste K01/K02 y antecedentes R02/R04/Hermes conservados, sin nueva extracción de ellos."
+    },
+    {
+      "path": "research/piece-08/complementary/C001-instrumental-interaction.md",
+      "coverage": "Completa en esta etapa; relectura K01–K03 para diferenciar los deltas."
+    },
+    {
+      "path": "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md",
+      "coverage": "Completa en esta etapa."
+    },
+    {
+      "path": "research/piece-08/08-path-register.csv",
+      "coverage": "Búsqueda textual dirigida por rand/cc-polymath, Hazel, Sketch-n-Sketch y Apparatus; sin coincidencias relevantes. Las 790 rutas no se trataron como 790 skills."
+    },
+    {
+      "path": "research/piece-08/16-incremental-knowledge-synthesis.md",
+      "coverage": "Consulta parcial de referencias/títulos; no relectura íntegra afirmada."
+    },
+    {
+      "path": "research/piece-08/12-transfer-knowledge-annex.md",
+      "coverage": "Consulta parcial del índice/antecedentes; no relectura íntegra nueva afirmada."
+    },
+    {
+      "path": "research/piece-08/complementary/C005-shared-agency.md",
+      "coverage": "Revisión cruzada sólo §5/C005-K03. No se convierte en estudio independiente de sus fuentes."
+    }
+  ],
+  "skill_unit": {
+    "candidate_id": "D059",
+    "study_id": "S030",
+    "historical_row": null,
+    "repo": "rand/cc-polymath",
+    "commit": "baa2df114416570f5e0e2961143d20e3716a2fc8",
+    "commit_date": "2026-02-28T15:24:21Z",
+    "tree_sha": "f04fb61713bae8f66b53d98b9be8e146031e70b9",
+    "tree_entries": 3129,
+    "tree_truncated": false,
+    "entry": "skills/plt/live-programming-holes.md",
+    "entry_frontmatter_name": "plt-live-programming-holes",
+    "declared_updated": "2025-10-25",
+    "declared_format": "1.0 Atomic",
+    "status_proposed": "Estudio completo de unidad textual delimitada; un fundamento local leído y fuentes primarias con cobertura parcial explícita.",
+    "license": {
+      "id": "MIT",
+      "copyright": "2025 rand",
+      "file": "LICENSE",
+      "sha": "4105118154c16bec900153ddbc5e5e74a4ed271b",
+      "coverage": "read_complete"
+    },
+    "files": [
+      {
+        "path": "skills/plt/live-programming-holes.md",
+        "role": "entry",
+        "coverage": "complete",
+        "sha": "a86ea78d3ae80c5ad6d4516416f64bddefeb55e3",
+        "bytes": 17326,
+        "url": "https://github.com/rand/cc-polymath/blob/baa2df114416570f5e0e2961143d20e3716a2fc8/skills/plt/live-programming-holes.md"
+      },
+      {
+        "path": "skills/plt/typed-holes-foundations.md",
+        "role": "selected_local_foundation",
+        "coverage": "complete",
+        "sha": "5f43b5b386c0f5fdcda39c7f4d8d59ec38962707",
+        "bytes": 14331,
+        "url": "https://github.com/rand/cc-polymath/blob/baa2df114416570f5e0e2961143d20e3716a2fc8/skills/plt/typed-holes-foundations.md"
+      },
+      {
+        "path": "skills/plt/INDEX.md",
+        "role": "unit_context",
+        "coverage": "complete",
+        "sha": "4fd549ca468066060e63badfe9a39483c402c03b",
+        "bytes": 3662,
+        "url": "https://github.com/rand/cc-polymath/blob/baa2df114416570f5e0e2961143d20e3716a2fc8/skills/plt/INDEX.md"
+      },
+      {
+        "path": "README.md",
+        "role": "repository_context",
+        "coverage": "complete",
+        "sha": "a7967f547601bc798f882e850fc77ac930203674",
+        "bytes": 24393,
+        "url": "https://github.com/rand/cc-polymath/blob/baa2df114416570f5e0e2961143d20e3716a2fc8/README.md"
+      },
+      {
+        "path": "LICENSE",
+        "role": "license",
+        "coverage": "complete",
+        "sha": "4105118154c16bec900153ddbc5e5e74a4ed271b",
+        "bytes": 1061,
+        "url": "https://github.com/rand/cc-polymath/blob/baa2df114416570f5e0e2961143d20e3716a2fc8/LICENSE"
+      },
+      {
+        "path": "skills/plt/hazelnut-calculus.md",
+        "role": "optional_related",
+        "coverage": "retrieved_unread",
+        "sha": "1c32d58d855eea9baa5cc7095a63125633f73bce",
+        "bytes": 16081,
+        "url": "https://github.com/rand/cc-polymath/blob/baa2df114416570f5e0e2961143d20e3716a2fc8/skills/plt/hazelnut-calculus.md"
+      },
+      {
+        "path": "skills/plt/typed-holes-interaction.md",
+        "role": "optional_related",
+        "coverage": "retrieved_unread",
+        "sha": "643fd3f40958f03594014fa6e121e49969cb6e0f",
+        "bytes": 17886,
+        "url": "https://github.com/rand/cc-polymath/blob/baa2df114416570f5e0e2961143d20e3716a2fc8/skills/plt/typed-holes-interaction.md"
+      },
+      {
+        "path": "skills/plt/structure-editors.md",
+        "role": "optional_related",
+        "coverage": "linked_not_retrieved",
+        "sha": "3a0976b2a5464522d7da98d91c6de8666de07ce9",
+        "bytes": 15903,
+        "url": "https://github.com/rand/cc-polymath/blob/baa2df114416570f5e0e2961143d20e3716a2fc8/skills/plt/structure-editors.md"
+      },
+      {
+        "path": "skills/plt/operational-semantics.md",
+        "role": "optional_related",
+        "coverage": "linked_not_retrieved",
+        "sha": "525368c972dedf92ed9e7c0e6495f2b7f2f9c895",
+        "bytes": 13402,
+        "url": "https://github.com/rand/cc-polymath/blob/baa2df114416570f5e0e2961143d20e3716a2fc8/skills/plt/operational-semantics.md"
+      }
+    ],
+    "dependencies": "No recursos específicos ni inclusiones obligatorias de archivos externos hallados en la unidad. Las cinco related skills son referencias de lectura; una fue leída por la pregunta sustancial. Las restantes no se declaran cubiertas.",
+    "lineage": "Compendio secundario que atribuye conceptos a Hazel/Hazelnut/Grove/trabajo incremental. No equivalencia de archivos/fork con autores o repositorios verificada. La mención de una fuente no valida su síntesis.",
+    "claims_corrected": [
+      "Propagar el primer hueco borra suma/condicional y puede perder otro hueco; Hazelnut Live conserva términos indeterminados y clausuras por instancia.",
+      "Grove utiliza ediciones conmutativas/CmRDT y conflictos explícitos; el pseudocódigo OT/sin conflictos no representa el mecanismo de la primaria.",
+      "Tipado incremental depende de lugares potencialmente afectados, no sólo tamaño de edición; resultado de benchmark no es garantía de latencia."
+    ]
+  },
+  "complementary_sources": [
+    {
+      "id": "COMP-P01",
+      "title": "Sketch-n-Sketch: Output-Directed Programming for SVG",
+      "url": "https://jlubin.net/assets/uist19.pdf",
+      "date_accessed": "2026-12-02",
+      "version": "UIST 2019, pp.281–292; DOI 10.1145/3332165.3347925",
+      "role": "C006-K01,K02",
+      "coverage": {
+        "read": "Texto completo de doce páginas; inspección visual páginas 1,4,6.",
+        "cursor": "Suplemento, apéndice de tipos para herramientas, vídeos, código/solver y demás imágenes no inspeccionados."
+      },
+      "license": "Copyright autores/titulares; derechos de publicación licenciados a ACM. Condiciones de copia personal/aula; sin licencia abierta general.",
+      "tool": {
+        "name": "firecrawl_scrape",
+        "job_id": "01a23701-a39c-76ca-ba28-c6f07b4f6bf2",
+        "status_code": 200,
+        "returned_pdf_pages": 12,
+        "total_pdf_pages": 12
+      },
+      "retrieved_text_chars": 68869,
+      "fingerprint": {
+        "representation": "original PDF",
+        "sha256": "f5f62582caf10ab232c90e65e81b811650ae8e8d91051316418ad80e14544ba6",
+        "bytes": 4960972
+      }
+    },
+    {
+      "id": "COMP-P02",
+      "title": "Apparatus: A hybrid graphics editor and programming environment for creating interactive diagrams",
+      "url": "https://aprt.us/",
+      "date_accessed": "2026-12-02",
+      "version": "Página profesional sin versión fija; recuperada 2026-12-02",
+      "role": "Especialización C001; 0 K",
+      "coverage": {
+        "read": "Página completa, incluidos propósito/ejemplos/guía; sin interacción.",
+        "cursor": "Editor, tutoriales enlazados, vídeos y repositorio no estudiados."
+      },
+      "license": "La página declara MIT para código; el LICENSE del repositorio no se verificó.",
+      "tool": {
+        "name": "firecrawl_scrape",
+        "job_id": "01a23702-30e8-765e-97a5-82a79ef68a64",
+        "status_code": 200,
+        "returned_pdf_pages": null,
+        "total_pdf_pages": null
+      },
+      "retrieved_text_chars": 5006,
+      "fingerprint": {
+        "representation": "retrieved markdown plus final newline",
+        "sha256": "9e3625667cfca800094cb8923285f8305245e7eed07375fdec666252779a0a85",
+        "bytes": 5007
+      }
+    },
+    {
+      "id": "COMP-P03",
+      "title": "Apparatus prototypal inheritance - Dynamicland archive",
+      "url": "https://dynamicland.org/archive/2015/Apparatus_prototypal_inheritance",
+      "date_accessed": "2026-12-02",
+      "version": "Archivo profesional de mensajes de enero de 2015",
+      "role": "Especialización C001; 0 K",
+      "coverage": {
+        "read": "Página completa con índice y primer mensaje de Bret Victor incluido.",
+        "cursor": "No todos los mensajes del hilo."
+      },
+      "license": "No se verificó licencia del archivo de correos/imágenes.",
+      "tool": {
+        "name": "firecrawl_scrape",
+        "job_id": "01a23702-30e7-770f-968f-806fb3616ea8",
+        "status_code": 200,
+        "returned_pdf_pages": null,
+        "total_pdf_pages": null
+      },
+      "retrieved_text_chars": 5994,
+      "fingerprint": {
+        "representation": "retrieved markdown plus final newline",
+        "sha256": "fc63ec295707fb1726cec55a6ef49a98f065133d713ffadd841b3d1464ec3cc1",
+        "bytes": 6016
+      }
+    },
+    {
+      "id": "COMP-P04",
+      "title": "[Journal] New Apparatus abstraction model - Dynamicland email",
+      "url": "https://dynamicland.org/archived-emails/2015/01/email-DL2015-01-59d331.html",
+      "date_accessed": "2026-12-02",
+      "version": "Toby Schachman,2015-01-06",
+      "role": "Especialización C001; 0 K",
+      "coverage": {
+        "read": "Mensaje completo e imagen de estructura heredada.",
+        "cursor": "Interacción descrita no ejecutada; propuestas futuras no se tratan como funcionalidad verificada."
+      },
+      "license": "Licencia de mensaje/imagen no verificada.",
+      "tool": {
+        "name": "firecrawl_scrape",
+        "job_id": "01a23703-2319-716b-8d4c-51e63507d094",
+        "status_code": 200,
+        "returned_pdf_pages": null,
+        "total_pdf_pages": null
+      },
+      "retrieved_text_chars": 4938,
+      "fingerprint": {
+        "representation": "retrieved markdown plus final newline",
+        "sha256": "39a34fa6b287251c3833b2d720f426346c722ccc7647df4f0a7e5bf94e3a66fa",
+        "bytes": 4939
+      }
+    },
+    {
+      "id": "COMP-P05",
+      "title": "Apparatus foundations - Dynamicland email",
+      "url": "https://dynamicland.org/archived-emails/2015/01/email-DL2015-01-a8e50e.html",
+      "date_accessed": "2026-12-02",
+      "version": "Toby Schachman,2015-01-17",
+      "role": "Especialización C001; 0 K",
+      "coverage": {
+        "read": "Mensaje completo e imagen de propiedades propias/heredadas.",
+        "cursor": "Vídeo enlazado no visto; código no auditado."
+      },
+      "license": "Licencia de mensaje/imagen no verificada.",
+      "tool": {
+        "name": "firecrawl_scrape",
+        "job_id": "01a23703-2288-707f-bc73-a66340e71c92",
+        "status_code": 200,
+        "returned_pdf_pages": null,
+        "total_pdf_pages": null
+      },
+      "retrieved_text_chars": 2413,
+      "fingerprint": {
+        "representation": "retrieved markdown plus final newline",
+        "sha256": "5d3f4999d1b28e97118f59cc9f01b708ae6f31379145dbe1e291669f2e8744d8",
+        "bytes": 2414
+      }
+    },
+    {
+      "id": "COMP-P06",
+      "title": "Re: Apparatus foundations - Dynamicland email",
+      "url": "https://dynamicland.org/archived-emails/2015/01/email-DL2015-01-e16c7d.html",
+      "date_accessed": "2026-12-02",
+      "version": "Bret Victor, hilo de enero de 2015",
+      "role": "Especialización C001; 0 K",
+      "coverage": {
+        "read": "Mensaje completo e imagen de alternativa horizontal; texto citado identificado como repetición.",
+        "cursor": "Vídeo y demás mensajes no leídos."
+      },
+      "license": "Licencia de mensaje/imagen no verificada.",
+      "tool": {
+        "name": "firecrawl_scrape",
+        "job_id": "01a23703-232c-7656-beca-67679448b6e3",
+        "status_code": 200,
+        "returned_pdf_pages": null,
+        "total_pdf_pages": null
+      },
+      "retrieved_text_chars": 3394,
+      "fingerprint": {
+        "representation": "retrieved markdown plus final newline",
+        "sha256": "ef52885807b404dea8ff9d982ae9cae2521e60c4ee411435a43148bbdac1600e",
+        "bytes": 3398
+      }
+    },
+    {
+      "id": "COMP-P07",
+      "title": "Live Functional Programming with Typed Holes",
+      "url": "https://arxiv.org/html/1805.00155v4",
+      "date_accessed": "2026-12-02",
+      "version": "arXiv 1805.00155v4,2018-11-20; PACMPL3POPL2019; DOI10.1145/3290327",
+      "role": "Corrección primaria y fundamento S030-K01; 0 K duplicadas en C006",
+      "coverage": {
+        "read": "Abstract,§1,§2 completo,§§3.3–3.5,§4,§5,§6 y agradecimientos. Cinco imágenes originales seleccionadas.",
+        "cursor": "§§3.1–3.2, bibliografía y apéndices no estudiados; no mecanización ni sistema ejecutado. Figuras de §2 parcialmente inspeccionadas; teoremas leídos como afirmaciones del artículo, no verificados independientemente."
+      },
+      "license": "arXiv perpetual non-exclusive license.",
+      "tool": {
+        "name": "firecrawl_scrape",
+        "job_id": "01a23703-152d-71d9-80c3-569ebfaa823c",
+        "status_code": 200,
+        "returned_pdf_pages": null,
+        "total_pdf_pages": null
+      },
+      "retrieved_text_chars": 237799,
+      "fingerprint": {
+        "representation": "retrieved markdown plus final newline",
+        "sha256": "9a8a0b68a19f75b18d70df96a872be2fa42b5d198cdda58d95e3a8e28989a25d",
+        "bytes": 247782
+      }
+    },
+    {
+      "id": "COMP-P08",
+      "title": "Hazel, a live functional programming environment featuring typed holes.",
+      "url": "https://hazel.org/",
+      "date_accessed": "2026-12-02",
+      "version": "Página recuperada 2026-12-02",
+      "role": "Verificación de procedencia/citas de S030; 0 K",
+      "coverage": {
+        "read": "Texto completo recuperado; identificación de publicaciones/URLs oficiales.",
+        "cursor": "Publicaciones restantes, vídeos, editor y repositorio enlazados sin leer/ejecutar."
+      },
+      "license": "Página sin licencia específica verificada.",
+      "tool": {
+        "name": "firecrawl_scrape",
+        "job_id": "01a23705-d44c-752b-a346-539b79168b9d",
+        "status_code": 200,
+        "returned_pdf_pages": null,
+        "total_pdf_pages": null
+      },
+      "retrieved_text_chars": 12370
+    },
+    {
+      "id": "COMP-P09",
+      "title": "Grove: A Bidirectionally Typed Collaborative Structure Editor Calculus",
+      "url": "https://hazel.org/papers/grove-popl25.pdf",
+      "date_accessed": "2026-12-02",
+      "version": "PACMPL9POPL2025,artículo73,29pp; DOI10.1145/3704909",
+      "role": "Contraste correctivo S030, no K colaborativa",
+      "coverage": {
+        "read": "Primeras5páginas: abstract, introducción/contribuciones y comienzo§2/§2.1; texto extraído, sin inspección visual.",
+        "cursor": "Páginas6–29, artefactos, pruebas e imágenes; lectura limitada a corregir afirmación OT/sin conflictos de S030."
+      },
+      "license": "No se estableció licencia de redistribución del PDF en perímetro leído.",
+      "tool": {
+        "name": "firecrawl_scrape",
+        "job_id": "01a2370a-8345-75eb-86ba-f4d1a35e6a6f",
+        "status_code": 200,
+        "returned_pdf_pages": 5,
+        "total_pdf_pages": 29
+      },
+      "retrieved_text_chars": 20121
+    },
+    {
+      "id": "COMP-P10",
+      "title": "Incremental Bidirectional Typing via Order Maintenance",
+      "authors": [
+        "Thomas J. Porter",
+        "Marisa Kirisame",
+        "Ivan Wei",
+        "Pavel Panchekha",
+        "Cyrus Omar"
+      ],
+      "url": "https://arxiv.org/pdf/2504.08946",
+      "canonical_record_url": "https://arxiv.org/abs/2504.08946",
+      "date_accessed": "2026-12-02",
+      "version": "arXiv2504.08946v1,2025-04-11; historial de ficha consultado",
+      "coverage": {
+        "read": "Primeras tres páginas del PDF: abstract,§1,§2,comienzo§3.1; metadatos de ficha y licencia.",
+        "cursor": "Resto del artículo, benchmark en detalle, artefactos y pruebas no estudiados. Sólo corrige el alcance del coste incremental atribuido por S030."
+      },
+      "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "fingerprint": {
+        "representation": "original PDF",
+        "sha256": "e687c63a6a6e771e246337e01f74abac175ed960269a5893aeb98648f1010837",
+        "bytes": 540897
+      },
+      "record_fingerprint": {
+        "representation": "HTML de ficha",
+        "sha256": "18dcc5a032ff2cd4e5d799e667eaa2007cc89266a63b0d122230b9b96c6cdb6f",
+        "bytes": 41164
+      },
+      "method": "Descarga pública directa de PDF/HTML; extracción local nativa del PDF; sin ejecución de artefactos.",
+      "role": "Contraste correctivo S030; 0 K"
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "COMP-V01",
+      "source": "COMP-P04",
+      "url": "https://dynamicland.org/archived-media/2015/01/attachment-DL2015-01-0b619f.png",
+      "sha256": "56fcebbe18129bed7b6b669eb95f99087ebb7c828f5947e691ef39f45b4342ec",
+      "bytes": 98654,
+      "read_status": "visually_inspected",
+      "date": "2026-12-02",
+      "observation": "Estructuras heredadas y añadidos propios; diagrama observado, no propagación ejecutada."
+    },
+    {
+      "id": "COMP-V02",
+      "source": "COMP-P05",
+      "url": "https://dynamicland.org/archived-media/2015/01/attachment-DL2015-01-07ffe8.png",
+      "sha256": "b8b1a7c72fa2633e4c53f049602382f22cf79e2e75326efffc401982bcafbbc8",
+      "bytes": 45845,
+      "read_status": "visually_inspected",
+      "date": "2026-12-02",
+      "observation": "Misma expresión X*2 en contextos X100/X400 muestra valores200/800; se observó captura, no ejecución."
+    },
+    {
+      "id": "COMP-V03",
+      "source": "COMP-P06",
+      "url": "https://dynamicland.org/archived-media/2015/01/attachment-DL2015-01-ed2dc0.png",
+      "sha256": "0e84726e76920c7c2013bd278cbe9c0817a01b59873856754ff0e6cf8f16b6f2",
+      "bytes": 14419,
+      "read_status": "visually_inspected",
+      "date": "2026-12-02",
+      "observation": "Alternativa de propiedades en filas y selección del hijo; tensión compactación/visibilidad."
+    },
+    {
+      "id": "COMP-V04",
+      "source": "COMP-P07",
+      "url": "https://arxiv.org/html/1805.00155v4/images/grades-cell-mockup.png",
+      "sha256": "19968070ee2b15dbf1ab0d471e6a6bba1312d939ca530264e6fddf9b4470cbde",
+      "bytes": 153110,
+      "read_status": "visually_inspected",
+      "date": "2026-12-02",
+      "observation": "Sumas parcialmente calculadas y tres instancias del hueco; captura posprocesada según autores."
+    },
+    {
+      "id": "COMP-V05",
+      "source": "COMP-P07",
+      "url": "https://arxiv.org/html/1805.00155v4/images/grades-sidebar-1.png",
+      "sha256": "47d11c5686fc1c859e546b1a7dac3058481ff6b07fde68437672ed4813e6d5d0",
+      "bytes": 34880,
+      "read_status": "visually_inspected",
+      "date": "2026-12-02",
+      "observation": "Valores de Alice en primera clausura."
+    },
+    {
+      "id": "COMP-V06",
+      "source": "COMP-P07",
+      "url": "https://arxiv.org/html/1805.00155v4/images/grades-sidebar-2.png",
+      "sha256": "be19f36e7a6e07122275758cdde1850a98b2861fd00aea52d1d30d59d42af7de",
+      "bytes": 35604,
+      "read_status": "visually_inspected",
+      "date": "2026-12-02",
+      "observation": "Valores de Bob en segunda clausura del mismo hueco."
+    },
+    {
+      "id": "COMP-V07",
+      "source": "COMP-P07",
+      "url": "https://arxiv.org/html/1805.00155v4/images/qsort-code.png",
+      "sha256": "93f911895a7596395dd885576ff8b47bd19927837ed6273d7bcacb31fe354735",
+      "bytes": 108948,
+      "read_status": "visually_inspected",
+      "date": "2026-12-02",
+      "observation": "Quicksort incompleto con retorno pendiente."
+    },
+    {
+      "id": "COMP-V08",
+      "source": "COMP-P07",
+      "url": "https://arxiv.org/html/1805.00155v4/images/qsort-new-sidebar-1.png",
+      "sha256": "75f6fe36277adecb882cc3522126bdb2c33ce3fb07c1efd859874c57fc9b785f",
+      "bytes": 117314,
+      "read_status": "visually_inspected",
+      "date": "2026-12-02",
+      "observation": "Contexto con listas particionadas y clausuras de llamadas recursivas."
+    },
+    {
+      "id": "COMP-V-SNS-P1",
+      "source": "COMP-P01",
+      "page": 1,
+      "method": "Render local del PDF original mediante pdftoppm a1600px; inspección con view_image.",
+      "render_sha256": "95005a40a74d7cd333b72435e5b88a6abfd359eb1326d017f3673b1f98e792b7",
+      "read_status": "visually_inspected",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "COMP-V-SNS-P4",
+      "source": "COMP-P01",
+      "page": 4,
+      "method": "Render local del PDF original mediante pdftoppm a1600px; inspección con view_image.",
+      "render_sha256": "af0f89a0cfb2e9dba4c2246a312478ee31d559153884795302a9e7d9c1ebace2",
+      "read_status": "visually_inspected",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "COMP-V-SNS-P6",
+      "source": "COMP-P01",
+      "page": 6,
+      "method": "Render local del PDF original mediante pdftoppm a1600px; inspección con view_image.",
+      "render_sha256": "83c5cac8549b5295374ff91cd1f0ab7c4ac41cfd2595a19144e8ae12b6f42717",
+      "read_status": "visually_inspected",
+      "date": "2026-12-02"
+    }
+  ],
+  "discovery": {
+    "method": "Registro histórico → búsquedas genéricas por mecanismos → pasajes → selección por contenido → unidad/primarias → crítica/delta.",
+    "alexandria": {
+      "date": "2026-12-02",
+      "command": "grep -ril \"programming by demonstration\" /library | head -15",
+      "catalogue_version": "804ae7babbbf34c4a2814aa34f433c61f275c1bdbb5b659e4cb132dab34a2739",
+      "result": "Sin resultados en esa consulta de descubrimiento; no significa ausencia de proveedores o fuentes.",
+      "feedback": "No se conserva confirmación de feedback aceptado para esta consulta."
+    },
+    "queries": [
+      {
+        "id": "S04-COMP-Q1",
+        "date": "2026-12-02",
+        "tool": "firecrawl_developer_search",
+        "query": "agent skill programming by demonstration output directed bidirectional evaluation edit results",
+        "parameters": {
+          "skills": "only",
+          "k": 6
+        },
+        "scope": "pasajes de descubrimiento; lectura íntegra sólo para la unidad después seleccionada",
+        "results": [
+          {
+            "position": 1,
+            "title": "Waza",
+            "url": "https://github.com/microsoft/waza/blob/013dd920801dbaff5be517c0eeb2ea3f73b38572/skills/waza/SKILL.md",
+            "source_id": "doc:https://github.com/microsoft/waza/blob/013dd920801dbaff5be517c0eeb2ea3f73b38572/skills/waza/SKILL.md",
+            "qualification": "Guía y herramientas de evaluación; pasaje leído, unidad no abierta."
+          },
+          {
+            "position": 2,
+            "title": "Evaluating Agent Skills",
+            "url": "https://autorubric.org/docs/cookbook/agent-skill-evaluation/",
+            "source_id": "doc:https://autorubric.org/docs/cookbook/agent-skill-evaluation/",
+            "qualification": "Evaluación de skills, no mecanismo de concepción; pasaje leído."
+          },
+          {
+            "position": 3,
+            "title": "♾️ Self-Improving Agent Skills",
+            "url": "https://github.com/shubhamsaboo/awesome-llm-apps/blob/416f8569c805fcde6125a2531760637be690f678/agent_skills/self-improving-agent-skills/README.md",
+            "source_id": "doc:https://github.com/shubhamsaboo/awesome-llm-apps/blob/416f8569c805fcde6125a2531760637be690f678/agent_skills/self-improving-agent-skills/README.md",
+            "qualification": "Flujo de mejora mediante evaluaciones; pasaje leído, no estudiar como generador."
+          },
+          {
+            "position": 4,
+            "title": "Live Programming with Typed Holes",
+            "url": "https://github.com/rand/cc-polymath/blob/baa2df114416570f5e0e2961143d20e3716a2fc8/skills/plt/live-programming-holes.md",
+            "source_id": "doc:https://github.com/rand/cc-polymath/blob/baa2df114416570f5e0e2961143d20e3716a2fc8/skills/plt/live-programming-holes.md",
+            "qualification": "Cualificada por resultados indeterminados y contexto; unidad abierta, D059/S030."
+          },
+          {
+            "position": 5,
+            "title": "agent-evaluation",
+            "url": "https://www.skills.sh/sickn33/agentic-awesome-skills/agent-evaluation",
+            "source_id": "doc:https://www.skills.sh/sickn33/agentic-awesome-skills/agent-evaluation",
+            "qualification": "Evaluación de agentes; resultado de directorio, sin lectura primaria."
+          },
+          {
+            "position": 6,
+            "title": "Evaluation (Grade A) - Claude Skill | Skills Directory",
+            "url": "https://www.skillsdirectory.com/skills/muratcankoylan-evaluation",
+            "source_id": "doc:https://www.skillsdirectory.com/skills/muratcankoylan-evaluation",
+            "qualification": "Directorio de evaluación; sin lectura primaria."
+          }
+        ],
+        "limits": "Un resultado de directorio, README o pasaje no acredita estudio de una skill. No demuestra ausencia de otros mecanismos."
+      },
+      {
+        "id": "S04-COMP-Q2",
+        "date": "2026-12-02",
+        "tool": "firecrawl_developer_search",
+        "query": "agent skill dynamic media Apparatus Sketch-n-Sketch",
+        "parameters": {
+          "skills": "only",
+          "k": 6
+        },
+        "scope": "pasajes de descubrimiento; lectura íntegra sólo para la unidad después seleccionada",
+        "results": [
+          {
+            "position": 1,
+            "title": "Sketch",
+            "url": "https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-sketch",
+            "source_id": "doc:https://hermes-agent.nousresearch.com/docs/user-guide/skills/optional/creative/creative-sketch",
+            "qualification": "Pasaje sobre vistas HTML de variantes; no se verificó un mecanismo computacional diferente del patrimonio de variantes."
+          },
+          {
+            "position": 2,
+            "title": "Turn a product sketch into a campaign",
+            "url": "https://flora.ai/mcp/skills/sketch-to-campaign",
+            "source_id": "doc:https://flora.ai/mcp/skills/sketch-to-campaign",
+            "qualification": "Flujo de render y campaña; pasaje leído, no estudio primario."
+          },
+          {
+            "position": 3,
+            "title": "sketch-hq/agents",
+            "url": "https://www.skills.sh/sketch-hq/agents",
+            "source_id": "doc:https://www.skills.sh/sketch-hq/agents",
+            "qualification": "Directorio de herramientas Sketch para implementación; pasaje leído, no colección estudiada."
+          },
+          {
+            "position": 4,
+            "title": "gsd-sketch",
+            "url": "https://www.skills.sh/open-gsd/gsd-core/gsd-sketch",
+            "source_id": "doc:https://www.skills.sh/open-gsd/gsd-core/gsd-sketch",
+            "qualification": "Vista previa de variantes; pasaje leído, no se calificó delta generador."
+          },
+          {
+            "position": 5,
+            "title": "sketch-hq",
+            "url": "https://www.skills.sh/sketch-hq",
+            "source_id": "doc:https://www.skills.sh/sketch-hq",
+            "qualification": "Directorio de autor/colección; no unidad independiente cualificada."
+          },
+          {
+            "position": 6,
+            "title": "agntswrm/agent-media",
+            "url": "https://www.skills.sh/agntswrm/agent-media",
+            "source_id": "doc:https://www.skills.sh/agntswrm/agent-media",
+            "qualification": "Herramientas de edición de medios; pasaje leído, unidad no abierta."
+          }
+        ],
+        "limits": "Un resultado de directorio, README o pasaje no acredita estudio de una skill. No demuestra ausencia de otros mecanismos."
+      },
+      {
+        "id": "S04-COMP-Q3",
+        "date": "2026-12-02",
+        "tool": "firecrawl_developer_search",
+        "query": "agent skill inverse design parametric modeling constraints generative tools",
+        "parameters": {
+          "skills": "only",
+          "k": 6
+        },
+        "scope": "pasajes de descubrimiento; lectura íntegra sólo para la unidad después seleccionada",
+        "results": [
+          {
+            "position": 1,
+            "title": "Cad",
+            "url": "https://claudemarketplaces.com/skills/earthtojake/text-to-cad/cad",
+            "source_id": "doc:https://claudemarketplaces.com/skills/earthtojake/text-to-cad/cad",
+            "qualification": "Directorio de uso de CAD paramétrico; sin lectura primaria."
+          },
+          {
+            "position": 2,
+            "title": "3D CAD Modeling Skill",
+            "url": "https://github.com/a5c-ai/babysitter/blob/feb68abe397acc14f32b34984975c48fedba2b33/library/specializations/domains/science/mechanical-engineering/skills/cad-modeling/SKILL.md",
+            "source_id": "doc:https://github.com/a5c-ai/babysitter/blob/feb68abe397acc14f32b34984975c48fedba2b33/library/specializations/domains/science/mechanical-engineering/skills/cad-modeling/SKILL.md",
+            "qualification": "Guía de comandos/modelado CAD según pasaje; posible enriquecimiento de realización, no estudio profundo."
+          },
+          {
+            "position": 3,
+            "title": "Tool Design for Agents",
+            "url": "https://github.com/muratcankoylan/agent-skills-for-context-engineering/blob/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1/skills/tool-design/SKILL.md",
+            "source_id": "doc:https://github.com/muratcankoylan/agent-skills-for-context-engineering/blob/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1/skills/tool-design/SKILL.md",
+            "qualification": "Diseño de interfaces de herramientas para agentes; fuera del mecanismo de producto buscado."
+          },
+          {
+            "position": 4,
+            "title": "Skill Design Best Practices for AI Coding Agents | Agent Layer",
+            "url": "https://agent-layer.dev/skill-design/",
+            "source_id": "doc:https://agent-layer.dev/skill-design/",
+            "qualification": "Diseño de skills, fuera del encargo de construir patrimonio especializado."
+          },
+          {
+            "position": 5,
+            "title": "Top 8 Claude Skills for 3D Modeling, Game Dev, and Shader Programming | Snyk",
+            "url": "https://snyk.io/articles/top-claude-skills-3d-modeling-game-dev-shader-programming/",
+            "source_id": "doc:https://snyk.io/articles/top-claude-skills-3d-modeling-game-dev-shader-programming/",
+            "qualification": "Listado secundario de herramientas; no se usa como evidencia técnica."
+          },
+          {
+            "position": 6,
+            "title": "Tool Design for Agents",
+            "url": "https://github.com/muratcankoylan/book-training/blob/3ec12c30c5c0b03bd60980c3f846d3d2632b6967/skills/tool-design/README.md",
+            "source_id": "doc:https://github.com/muratcankoylan/book-training/blob/3ec12c30c5c0b03bd60980c3f846d3d2632b6967/skills/tool-design/README.md",
+            "qualification": "Diseño de herramientas para agentes; parentesco con otro resultado sólo aparente, no equivalencia de archivos verificada."
+          }
+        ],
+        "limits": "Un resultado de directorio, README o pasaje no acredita estudio de una skill. No demuestra ausencia de otros mecanismos."
+      },
+      {
+        "id": "S04-COMP-Q4",
+        "date": "2026-12-02",
+        "tool": "firecrawl_search",
+        "query": "Sketch-n-Sketch output directed programming bidirectional evaluation paper Apparatus Toby Schachman",
+        "search_id": "01a23701-0216-7453-acab-c2b0b75df039",
+        "results": [
+          {
+            "position": 1,
+            "title": "Sketch-n-Sketch: Output-Directed Programming for SVG",
+            "url": "https://dl.acm.org/doi/10.1145/3332165.3347925",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 2,
+            "title": "Sketch-n-Sketch: Output-Directed Programming for SVG",
+            "url": "https://jlubin.net/assets/uist19.pdf",
+            "coverage": "abierta; alcance en registro de fuentes"
+          },
+          {
+            "position": 3,
+            "title": "Output-Directed SVG Programming",
+            "url": "https://arxiv.org/pdf/1907.10699",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 4,
+            "title": "Sketch-n-Sketch: Output-Directed Programming for SVG - Brian Hempel",
+            "url": "https://brianhempel.com/Sketch-n-Sketch_Output_Directed_Programming_for_SVG_Slides.pdf",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 5,
+            "title": "Programmatic and direct manipulation, together at last | Proceedings of the 37th ACM SIGPLAN Conference on Programming Language Design and Implementation",
+            "url": "https://dl.acm.org/doi/10.1145/2908080.2908103",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 6,
+            "title": "Tangible Values with Text: Explorations of Bimodal Programming",
+            "url": "https://search.proquest.com/openview/196c4660c2b679fbd2d8492f85f3a765/1?pq-origsite=gscholar&cbl=18750&diss=y",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          }
+        ],
+        "feedback": {
+          "success": true,
+          "feedbackId": "01a23701-9fed-773e-bae3-f4d3764561a6"
+        },
+        "limits": "Las fuentes recuperadas sólo por título/pasaje no cuentan como leídas; una referencia anterior de la misma familia no prueba equivalencia de contenido."
+      },
+      {
+        "id": "S04-COMP-Q5",
+        "date": "2026-12-02",
+        "tool": "firecrawl_search",
+        "query": "Apparatus Toby Schachman dynamic diagrams abstraction direct manipulation",
+        "search_id": "01a23701-a1de-7726-84a7-a6caf9476ef9",
+        "results": [
+          {
+            "position": 1,
+            "title": "Semi-Automated SVG Programming via Direct Manipulation",
+            "url": "https://arxiv.org/html/1608.02829v1",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 2,
+            "title": "Apparatus: A Hybrid Graphics Editor / Programming Environment ...",
+            "url": "https://www.thestrangeloop.com/2015/apparatus-a-hybrid-graphics-editor-slash-programming-environment-for-creating-interactive-diagrams.html",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 3,
+            "title": "Apparatus: A hybrid graphics editor and programming environment for ...",
+            "url": "https://aprt.us/",
+            "coverage": "abierta; alcance en registro de fuentes"
+          },
+          {
+            "position": 4,
+            "title": "Semi-Automated SVG Programming via Direct Manipulation",
+            "url": "https://dl.acm.org/doi/10.1145/2984511.2984575",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 5,
+            "title": "Apparatus prototypal inheritance",
+            "url": "https://dynamicland.org/archive/2015/Apparatus_prototypal_inheritance",
+            "coverage": "abierta; alcance en registro de fuentes"
+          }
+        ],
+        "feedback": {
+          "success": true,
+          "feedbackId": "01a23705-41a5-7286-8e5e-8700d6de6c2c"
+        },
+        "limits": "Las fuentes recuperadas sólo por título/pasaje no cuentan como leídas; una referencia anterior de la misma familia no prueba equivalencia de contenido."
+      },
+      {
+        "id": "S04-COMP-Q6",
+        "date": "2026-12-02",
+        "tool": "firecrawl_search",
+        "query": "Hazelnut Live typed holes evaluation incomplete programs POPL 2019 Hazel paper",
+        "search_id": "01a23702-30eb-756c-a352-2d92eb5c9bce",
+        "results": [
+          {
+            "position": 1,
+            "title": "[1805.00155] Live Functional Programming with Typed Holes",
+            "url": "https://arxiv.org/abs/1805.00155",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 2,
+            "title": "Live functional programming with typed holes | Proceedings of the ACM on Programming Languages",
+            "url": "https://dl.acm.org/doi/abs/10.1145/3290327",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 3,
+            "title": "Live Functional Programming with Typed Holes (POPL 2019 - Research Papers)",
+            "url": "https://popl19.sigplan.org/details/POPL-2019-Research-Papers/13/Live-Functional-Programming-with-Typed-Holes",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 4,
+            "title": "Live Functional Programming with Typed Holes",
+            "url": "https://arxiv.org/html/1805.00155v4",
+            "coverage": "abierta; alcance en registro de fuentes"
+          },
+          {
+            "position": 5,
+            "title": "Polymorphism with Typed Holes",
+            "url": "https://hazel.org/papers/polymorphism-tfp24.pdf",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          }
+        ],
+        "feedback": {
+          "success": true,
+          "feedbackId": "01a23705-4e52-779b-9248-80b1dc3f05d9"
+        },
+        "limits": "Las fuentes recuperadas sólo por título/pasaje no cuentan como leídas; una referencia anterior de la misma familia no prueba equivalencia de contenido."
+      },
+      {
+        "id": "S04-COMP-Q7",
+        "date": "2026-12-02",
+        "tool": "firecrawl_search",
+        "query": "\"Grove\" \"collaborative\" \"editor\" \"Incremental Bidirectional Typing\"",
+        "search_id": "01a23704-5454-760f-854f-b977b6f459c9",
+        "results": [
+          {
+            "position": 1,
+            "title": "Talks - Electrical Engineering and Computer Science",
+            "url": "https://web.eecs.umich.edu/~comar/talks/",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 2,
+            "title": "Thomas J. Porter",
+            "url": "https://scholar.google.com/citations?user=_vFymI8AAAAJ&hl=da",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 3,
+            "title": "Thomas J Porter - Home",
+            "url": "https://dl.acm.org/do/10.1145/contrib-99661479562/abs/",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          },
+          {
+            "position": 4,
+            "title": "Hazel, a live functional programming environment featuring typed holes.",
+            "url": "https://hazel.org/",
+            "coverage": "abierta; alcance en registro de fuentes"
+          },
+          {
+            "position": 5,
+            "title": "Cyrus Omar",
+            "url": "https://popl25.sigplan.org/profile/cyrusomar",
+            "coverage": "pasaje de búsqueda; página no abierta"
+          }
+        ],
+        "feedback": {
+          "success": true,
+          "feedbackId": "01a23705-5ad9-725f-9980-518bd5c606c3"
+        },
+        "limits": "Las fuentes recuperadas sólo por título/pasaje no cuentan como leídas; una referencia anterior de la misma familia no prueba equivalencia de contenido."
+      }
+    ],
+    "limits": [
+      "Tres consultas de skills recuperaron varias fuentes de evaluación, configuración o implementación; sólo una unidad fue cualificada y abierta íntegramente.",
+      "Los directorios aparecen como rutas de descubrimiento; no se auditaron sus colecciones.",
+      "No se añadieron candidatos D a partir de enlaces no cualificados.",
+      "No se realizó búsqueda multilingüe ni exploración de forks en esta rama; no se infiere ausencia ni saturación por ello.",
+      "Las fuentes científicas/profesionales se separan de los estudios S y de sus contadores."
+    ]
+  },
+  "feedback": [
+    {
+      "source": "COMP-P01",
+      "result": {
+        "success": false,
+        "status": 409,
+        "feedbackErrorCode": "FEEDBACK_WINDOW_EXPIRED",
+        "retryable": false
+      },
+      "note": "Intento de feedback sobre legibilidad del PDF rechazado por ventana de 120 segundos; texto nativo y render resolvieron la necesidad documental."
+    },
+    {
+      "source": "COMP-P02",
+      "result": {
+        "success": false,
+        "error": "Feedback must be submitted within 120 seconds of the job.",
+        "status": 409,
+        "feedbackErrorCode": "FEEDBACK_WINDOW_EXPIRED",
+        "retryable": false
+      }
+    },
+    {
+      "source": "COMP-P03",
+      "result": {
+        "success": false,
+        "error": "Feedback must be submitted within 120 seconds of the job.",
+        "status": 409,
+        "feedbackErrorCode": "FEEDBACK_WINDOW_EXPIRED",
+        "retryable": false
+      }
+    },
+    {
+      "source": "COMP-P04",
+      "result": {
+        "success": true,
+        "feedbackId": "01a23704-f05c-704f-a861-2d448e71b5d6"
+      }
+    },
+    {
+      "source": "COMP-P05",
+      "result": {
+        "success": false,
+        "error": "Feedback must be submitted within 120 seconds of the job.",
+        "status": 409,
+        "feedbackErrorCode": "FEEDBACK_WINDOW_EXPIRED",
+        "retryable": false
+      }
+    },
+    {
+      "source": "COMP-P06",
+      "result": {
+        "success": false,
+        "error": "Feedback must be submitted within 120 seconds of the job.",
+        "status": 409,
+        "feedbackErrorCode": "FEEDBACK_WINDOW_EXPIRED",
+        "retryable": false
+      }
+    },
+    {
+      "source": "COMP-P07",
+      "result": {
+        "success": false,
+        "error": "Feedback must be submitted within 120 seconds of the job.",
+        "status": 409,
+        "feedbackErrorCode": "FEEDBACK_WINDOW_EXPIRED",
+        "retryable": false
+      }
+    },
+    {
+      "source": "COMP-P09",
+      "result": {
+        "success": true,
+        "feedbackId": "01a2370a-c72b-765f-9445-4f48028ea225"
+      }
+    },
+    {
+      "source": "COMP-P08",
+      "result": {
+        "success": true,
+        "feedbackId": "01a23705-e9b0-7491-ad9c-a3cd2ad6b918"
+      },
+      "note": "Respuesta aceptada observada en salida de herramienta; resultado completo no persistido en store."
+    }
+  ],
+  "blocked_or_limited": [
+    {
+      "url": "https://hazel.org/papers/grove-popl25.pdf",
+      "method": "urllib public download",
+      "status": 403,
+      "resolution": "Firecrawl recuperó sólo primeras 5 de 29 páginas, suficientes para contraste de afirmación."
+    },
+    {
+      "source": "COMP-P01",
+      "issue": "Extracción inicial de PDF degrada código/orden en algunas figuras.",
+      "resolution": "Se usó texto nativo y se inspeccionaron páginas 1,4,6; restantes imágenes no declaradas observadas."
+    },
+    {
+      "source": "COMP-P07",
+      "issue": "Extracción HTML contiene fórmulas redundantes; no se verificó mecanización.",
+      "resolution": "Se leyó el mecanismo y teoremas relevantes; no auditoría formal. Imágenes originales seleccionadas verificadas."
+    },
+    {
+      "type": "tool_output_truncation",
+      "resolution": "Truncaciones pertinentes del paper SnS y §2 de Hazel resueltas mediante lecturas pequeñas. En índices internos no se declara relectura completa."
+    },
+    {
+      "type": "feedback_expiry",
+      "resolution": "Varios intentos rechazados a 120 segundos; se registran como fallos, sin repetir scrape para obtener feedback."
+    }
+  ],
+  "conclusion": {
+    "new_skill_k": 1,
+    "new_complementary_k": 2,
+    "essential_unanswered_creative_decision": "No se identificó una dentro del perímetro delimitado; no se reclama exhaustividad universal.",
+    "recommendation": "Frente apto para consolidación en etapa 05 junto con juicio separado de incertidumbre/modelos, agencia colectiva y arte.",
+    "substantial_boundaries": [
+      "No suple conocimiento de modelos inciertos o discrepantes; rama coordinada con C008.",
+      "No convierte edición compartida en acuerdo; delta contrastado con C005-K03."
+    ],
+    "enrichment": [
+      "Vídeos/suplemento/código de Sketch-n-Sketch",
+      "Hilo completo de Apparatus",
+      "Guías PLT vecinas"
+    ],
+    "realization": [
+      "Corrección/eficiencia de evaluación y reanudación",
+      "Efectos externos/no conmutativos",
+      "Procedencia y transformaciones admisibles",
+      "Representación accesible y escala de un producto concreto"
+    ],
+    "non_actions": [
+      "Sin instalar/ejecutar skills ni artefactos externos",
+      "Sin arquitectura/contratos/Creative Behavior",
+      "Sin pilotos ni pruebas de eficacia creativa",
+      "Sin declarar cierre P08 ni etapa 06"
+    ]
+  },
+  "record_policy": "Sólo análisis y metadatos de trazabilidad. Sin textos íntegros de terceros ni rutas temporales. Los originales descargados no se incorporan al repositorio."
+}

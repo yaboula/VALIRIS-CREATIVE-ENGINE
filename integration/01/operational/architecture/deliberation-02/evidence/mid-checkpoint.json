@@ -1,0 +1,160 @@
+{
+  "stage": "punto_sustantivo_intermedio_v2",
+  "date": "2026-12-03",
+  "commit": "72be45d56710e0ebcfddad4d38669c5a940e0848",
+  "tree": "1bb7b7ae528f329b4411cc5d4f6a53ac2511004d",
+  "readback": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/00-owner-mandate.md",
+        "equal": true,
+        "sha": "c31a8e6881fe7dedb998604c83d75518e9b2a6d7",
+        "expected_sha": "c31a8e6881fe7dedb998604c83d75518e9b2a6d7"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/01-strategic-decision-and-critical-evaluation.md",
+        "equal": true,
+        "sha": "ab345f35333aea2b53e6b32f68a02f6cd7d52931",
+        "expected_sha": "ab345f35333aea2b53e6b32f68a02f6cd7d52931"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/02-architecture-recommendation.md",
+        "equal": true,
+        "sha": "a6d3785383d90ac19fc64189b7a5ae2783736523",
+        "expected_sha": "a6d3785383d90ac19fc64189b7a5ae2783736523"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/03-generative-activation-and-collaboration.md",
+        "equal": true,
+        "sha": "83eb4aeec4c101cbfaf74b501ed6eb46cadbb5c1",
+        "expected_sha": "83eb4aeec4c101cbfaf74b501ed6eb46cadbb5c1"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/04-contractual-conceptual-adaptation.md",
+        "equal": true,
+        "sha": "1252f9a2d9b34968d7f2c8ab47d5fa5f8e929fc6",
+        "expected_sha": "1252f9a2d9b34968d7f2c8ab47d5fa5f8e929fc6"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md",
+        "equal": true,
+        "sha": "55f3f59d97db4a013ee09e3bc519b37c84642a16",
+        "expected_sha": "55f3f59d97db4a013ee09e3bc519b37c84642a16"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/06-context-authority-and-sufficiency.md",
+        "equal": true,
+        "sha": "7fb3045b9d18917a0908db2e6c8d9cd18f5f5182",
+        "expected_sha": "7fb3045b9d18917a0908db2e6c8d9cd18f5f5182"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/07-conceptual-exercises.md",
+        "equal": true,
+        "sha": "ed8a9219e9d3f24489d2831bf423c9654eb9fb01",
+        "expected_sha": "ed8a9219e9d3f24489d2831bf423c9654eb9fb01"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/08-source-correspondence-delta.md",
+        "equal": true,
+        "sha": "6a442f7d68be6e6b40bc80325579c03c98d0e990",
+        "expected_sha": "6a442f7d68be6e6b40bc80325579c03c98d0e990"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/10-technical-feasibility-and-critical-challenge.md",
+        "equal": true,
+        "sha": "101605d6199811dfafc7a44f2e431cadb5f5b26c",
+        "expected_sha": "101605d6199811dfafc7a44f2e431cadb5f5b26c"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/12-continuity-and-verification.md",
+        "equal": true,
+        "sha": "71210f7ee5c8669b9bab9890e00463573df4362b",
+        "expected_sha": "71210f7ee5c8669b9bab9890e00463573df4362b"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/README.md",
+        "equal": true,
+        "sha": "01f6d0809581482492cca3d0eed7bef6fc5d29fe",
+        "expected_sha": "01f6d0809581482492cca3d0eed7bef6fc5d29fe"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/evidence/baseline-identity.json",
+        "equal": true,
+        "sha": "f059a0994f8b62e692c7a303c47a8666c9ea3917",
+        "expected_sha": "f059a0994f8b62e692c7a303c47a8666c9ea3917"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/evidence/contracts-adaptation.json",
+        "equal": true,
+        "sha": "b8f9342b1299fc0d8b1c9ac09f38dedc1c6278b6",
+        "expected_sha": "b8f9342b1299fc0d8b1c9ac09f38dedc1c6278b6"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/evidence/initial-checkpoint.json",
+        "equal": true,
+        "sha": "3b4a874586b3578f34a5fdfb455544bd48eed8bd",
+        "expected_sha": "3b4a874586b3578f34a5fdfb455544bd48eed8bd"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "architecture/deliberation-02/evidence/source-correspondence-delta.json",
+        "equal": true,
+        "sha": "83679673aa6ba5f25ad240ed6b71619f0305ce5a",
+        "expected_sha": "83679673aa6ba5f25ad240ed6b71619f0305ce5a"
+      }
+    }
+  ],
+  "baseline_preservation": {
+    "commit": "72be45d56710e0ebcfddad4d38669c5a940e0848",
+    "baseline": "b8f17d5f0e37b09c7f094faf6b64a15e0883c0f1",
+    "files": 371,
+    "changes": [],
+    "truncated": false
+  },
+  "scope": "Dieciséis archivos: mandato, evaluación, recomendación, activación, contratos, constitución, contexto, ejercicios, correspondencia, viabilidad y evidencias. Registro09, informe11, mapa y cierre editorial todavía no incluidos en este punto."
+}

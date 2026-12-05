@@ -1,0 +1,82 @@
+# Observar, transformar y descubrir posibilidades sensibles
+
+Etapa 05, consolidación intelectual; 2026-12-02. Procedencia documental fijada en la base `2508e34f1c57832353228f1057a9908710d1698e`. Los identificadores CE-A localizan desarrollos consolidados: no cuentan capacidades independientes, no son skills y no alteran P01–P07. Los ejemplos propios siguen siendo hipotéticos.
+
+Una dirección puede nacer de relaciones observadas, de una propiedad transferida o de una posibilidad que aparece al trabajar con el material. Este capítulo conserva esas vías sin imponer metáfora, estilo, novedad ni un orden de trabajo. La belleza y el descubrimiento estético pueden tener valor propio; una relación pertinente no tiene que convertirse en función de producto.
+
+La [base documental y sus expedientes](../../33-consolidation-basis-and-scope.md), las referencias y los registros de evidencia conservan versiones, licencias y alcance. La lectura completa de un expediente no amplía la cobertura de su fuente. Véanse también el [contexto histórico](../historical-context.md) y el [atlas de materiales](atlas-materiales.md).
+
+<a id="ce-a01"></a>
+
+## CE-A01 — Observar relaciones y generar posibilidades expresivas
+
+**Origen principal:** S001-K02, S002-K01, S007-K04, S011-K04, S023-K01. Conexiones: R02, S024, C003-K01. Las tres primeras vías no constituyen una receta ni una obligación de encontrar metáfora.
+
+El origen de una dirección puede hallarse en lo que ocurre entre cosas: cómo una marca persiste, una superficie deja pasar otra, una persona espera o un grupo distribuye su atención. Esto es más específico que asociar un sector a un estilo. Un archivo sonoro no exige ondas, un jardín no exige verde y una institución médica no debe parecer fiable por señales de prestigio que excedan su realidad. Material, vocabulario, práctica, acción y entorno pueden ofrecer relaciones fecundas, pero la forma también puede surgir de una intuición o una investigación estética que después se juzga pertinente.
+
+Hay tres desarrollos que conservar. El **origen situado** de S001/S007/S011 busca en ese mundo una pluralidad de posibilidades: no sólo objetos emblemáticos, también maneras de reunirse, reparar, producir o conservar. La **transferencia dinámica** de S002 y R02 identifica una propiedad de otro ámbito —persistencia, resistencia, transparencia, alternancia— y examina qué relación puede trasladarse. La **transformación de lo observado** de S023 parte de una escena efectiva y trabaja con una relación visible: prolongarla, separarla, alterar su materia aparente, omitir un vínculo o cambiar su contexto. Esta última exige poder decir qué se ha conservado y qué se transforma; un rótulo poético agregado a una escena intacta no basta para atribuir esa transformación a la imagen.
+
+En un archivo de gestos de cuidado, una fotografía hipotética muestra manos que sostienen un objeto roto desde lados distintos. Una primera dirección podría hacer que las superficies se mantuvieran incompletas hasta encontrar un apoyo ajeno. Otra podría preservar las grietas como intervalos entre capas. La primera convierte una relación de apoyo en principio de comportamiento; la segunda explora una cualidad sensible y puede tener valor contemplativo sin convertirse en mecanismo funcional. Si el producto ya permite trabajo individual, convertir toda acción en cooperación obligatoria cambiaría su concepto: requiere deliberación explícita, no se presenta como simple enriquecimiento artístico.
+
+El contraejemplo es elegir una estética de cerámica japonesa para cualquier producto de cuidado, añadir una textura dorada y afirmar que expresa reparación. Puede ser una decisión válida por otras razones, pero la etiqueta no acredita haber observado relaciones propias ni comprendido una tradición. Tampoco la vinculación al producto obliga a ilustrar literalmente su modelo comercial. S011 muestra actividades visibles sin demostrar por ellas financiación, pertenencia o gobernanza.
+
+**Contribución consolidada:** una misma explicación general del origen situado, con variantes recuperables; transferencia dinámica y transformación observada se mantienen como operaciones particulares. **Creative:** concebir posibilidades y valorar su pertinencia, sin exigir función instrumental a toda expresión. **Realization:** producir material suficiente para examinar las relaciones elegidas; comprobar que no se ha materializado sólo el motivo superficial. No hay prueba de que estas vías generen obras mejores ni de que el público reciba el significado pretendido.
+
+### Variantes de origen: distintas relaciones abren distintas decisiones
+
+**Restauración de instrumentos — S001-K02.** En un inventario de restauración, la relación entre material original, intervención y estado actual puede generar estratos de información o un lenguaje de anotaciones. La textura de madera o el icono de violín no realizan necesariamente esa relación. Tampoco se obliga a convertirla en metáfora visual: puede afectar a qué se compara, qué se superpone o cómo se reconoce una intervención. El contraste con una aplicación de pagos evita el automatismo de tomar la apariencia de billetes como dirección pertinente sólo porque pertenecen al dominio. Un mismo ámbito permite varias estéticas y no define una audiencia homogénea.
+
+**Relato fotográfico provisional — S002-K01.** Una propuesta de orden puede explorarse sin perder la disposición confirmada, como hojas transparentes sobre una mesa de trabajo. Lo transferido es la posibilidad de apartar y volver a una propuesta mientras permanece una referencia estable. Puede materializarse sin transparencia literal, profundidad fingida ni rebotes. Si cambia la disponibilidad de información o la relación entre confirmar y descartar, la decisión afecta a interacción y debe formularse explícitamente. Aplicar elasticidad a una confirmación bancaria porque se desea «suavidad» no preserva esa propiedad y puede añadir incertidumbre o demora.
+
+**Varias procedencias dentro del archivo sonoro — S007-K04.** Escucha y retorno, relaciones entre lugar y fecha, ritmo temporal y documentación de campo pueden alimentar direcciones diferentes. Una puede concentrarse en el regreso a una escucha; otra, en la presencia del lugar; otra, en la coexistencia de observaciones. No son variaciones cromáticas de un reproductor ni un mandato de mostrar una onda decorativa sin señal real. La diversidad de fuentes no impone un número de opciones. Si la imaginación propone reorganizar funciones o recorridos, esa modificación no queda autorizada por llamarla artística.
+
+**Memoria familiar situada — S011-K04.** Escuchar, señalar procedencia y dejar abierta una duda permiten escenas o composiciones abstractas distintas. Gestos, posiciones de objetos y huellas pueden dar presencia a esas relaciones; un grupo sonriente sólo aporta por sí mismo una generalidad. Inventar cooperación armoniosa para ocultar conflictos reales o atribuir un ritual inexistente introduce una afirmación falsa. Una expresión sin figuras puede ser más pertinente. Cuando la dirección depende de una práctica real, conocerla forma parte de sostener la concepción; una escena imaginada se identifica como tal.
+
+**Cuenco remendado — S023-K01.** La observación hipotética precisa una unión irregular entre bordes que no encajan del todo, zonas por donde pasa luz y marcas de uso que atraviesan la reparación. Prolongar la unión hasta volverla recorrido hace aparecer continuidad creada; conservarla como intervalo que no se cierra sostiene una pérdida; permitir que las mitades intercambien textura plantea transformación mutua. Son sentidos distintos, no tres tratamientos de una palabra como «resiliencia». Una doble página puede mantener la separación aunque acerque zonas de contacto; una secuencia sonora podría explorar un intervalo entre timbres, pero ese traslado exige examen propio y no supone una equivalencia perceptiva demostrada. Borrar las marcas y después afirmar persistencia del uso dejaría la intención sin indicios. En cambio, si interesa el brillo del material por sí mismo, no tiene obligación de inventarse una narrativa de reparación.
+
+Estas variantes conservan una diferencia generadora: unas decisiones nacen de relaciones ya significativas en un dominio, otras de trasladar una propiedad y otras de transformar una observación hasta descubrir una lectura que todavía no estaba formulada. No toda obra necesita escena previa, metáfora o una relación completamente verbalizable.
+
+**Fuentes desarrolladas y conexiones documentales:** [S001](../../analyses/S001-anthropic-frontend-design.md), [S002](../../analyses/S002-interfaces-that-feel.md), [S007](../../analyses/S007-avoid-ai-design.md), [S011](../../analyses/S011-reference-inspired-brand-worlds.md), [S023](../../analyses/S023-scene-distillation-zine.md).
+
+<a id="ce-a02"></a>
+
+## CE-A02 — Materia, intención y sensibilidad
+
+**Origen principal:** C003-K01 y C003-K03. Especialización material decisiva sin K nueva: C007, en diálogo con S023 y S025. Se conservan por separado textos pedagógicos, testimonios de autores, imágenes observadas y juicios propios.
+
+Una intención orienta el trabajo, pero no agota lo que el material puede hacer. La comparación de bordes, densidades, transparencias, pausas, apoyos y repeticiones puede revelar una posibilidad que no se había formulado. Reconocerla supone atender a diferencias efectivas, explorar qué permiten y decidir si merecen desarrollo. La capacidad no se reduce a nombrar estilos; tampoco se prueba por conocer vocabulario de forma o teoría musical.
+
+C003 distingue dos movimientos. El descubrimiento material puede **revisar la intención**: una superposición concebida como desaparición puede adquirir interés como persistencia compartida. La atención a diferencias relacionadas puede **afinar un juicio local**: comparar el mismo tipo de borde o intervalo en condiciones conocidas permite reconocer qué cambia, sin prometer aprendizaje permanente del agente ni una sensibilidad universal. Una comparación controlada ayuda cuando se quiere atribuir una diferencia a una operación; una exploración libre puede ser más fértil cuando todavía se busca la pregunta. No hay obligación de variar un único parámetro en todo trabajo artístico.
+
+Los estados de Matisse estudiados en C007 precisan que revisar no significa acercarse monotónicamente a la simplificación. Rasgos del rostro desaparecen y reaparecen dentro de una relación corporal y espacial diferente. El relato de Kentridge sobre *Mine* ofrece otra posibilidad: una transformación encontrada durante la producción puede hacer cambiar el rumbo de la obra. El testimonio no permite reconstruir toda la secuencia de decisiones ni afirmar que cualquier accidente conduzca a valor. Las reproducciones tampoco dejan experimentar materia, escala, sonido o duración cuando esos aspectos no se examinaron.
+
+Ejemplo propio: en una colección digital de memorias se imagina que una frase se desvanece para dejar espacio a otra. Al producir un estudio real, sus trazas superpuestas podrían formar un tejido de voces cuya presencia resulte más interesante que la desaparición prevista. Se pueden comparar desaparición, huella y coexistencia, atendiendo a legibilidad, duración y cualidad sensible. Si la superposición revela contenido que debía permanecer privado, hay un límite de concepción que no desaparece por su interés visual. Reconsiderar el tratamiento requiere conservar o volver a decidir explícitamente las condiciones previas.
+
+Contraejemplo: un generador produce un defecto no examinado y se redacta después una intención que lo justifica. La narración retrospectiva puede ocultar falta de juicio. Otro contraejemplo es elegir siempre la versión más rugosa porque muestra «humanidad»: convertiría una posibilidad material en nuevo automatismo.
+
+**Creative:** discernir posibilidades, formular alternativas suficientemente tangibles y reconocer cuándo el propio concepto necesita reconsideración. **Realization:** proporcionar estudios adecuados, registrar condiciones que cambian el juicio y sostener materialmente lo elegido. El oficio no queda reducido a ejecutar instrucciones; la autonomía material tampoco autoriza alterar decisiones confirmadas sin hacerlo explícito.
+
+### Diferencias sensibles que conviene poder volver a examinar
+
+**De desaparición a persistencia colectiva — C003-K01.** En el ejemplo de ecos de un lugar, la intención inicial imagina trazos que se debilitan. Una exploración futura podría mostrar que varias huellas frágiles, al cruzarse, producen una presencia intensa. La opción de corregir opacidad hasta recuperar desaparición y la de cultivar ese encuentro son dos direcciones diferentes. Una podría conservar huellas individuales débiles y cruces densos; otra mantenerlas separadas para que nunca formen una figura estable. Ninguna fue producida en el estudio. Lo que se conserva es la posibilidad de que el material haga cambiar la pregunta, y el límite: describir verbalmente ese hallazgo no equivale a haberlo encontrado.
+
+El encuentro puede interesar por sus bordes y ritmo sin necesidad de la expresión «persistencia colectiva». La explicación no se apropia retrospectivamente de la forma como si todo hubiese sido previsto. Si una simulación se comporta de modo distinto de la materia física, esa diferencia puede abrir otra obra o invalidar la transferencia; no se presume equivalencia por compartir el nombre del material.
+
+**Translucidez, borde y superposición — C003-K03.** Elegir entre etiquetas como papel, vidrio y niebla informa menos que observar qué ocurre entre superficie y fondo. Una variante permite distinguir cada capa; otra forma un tercer campo en el cruce; otra pierde la figura cuando sus valores se aproximan al fondo. La pregunta por el punto en que permanece presencia sin contorno explícito es diferente de elegir una paleta. También interesa cuándo el cruce se percibe como contacto o se vuelve mancha. No se afirma que esos umbrales sean universales ni que se hayan medido aquí.
+
+En una obra sobre protección puede interesar un límite perceptible que deja pasar información del entorno; en otra sobre contagio, un cruce que transforma ambas superficies. La misma observación alimenta visiones distintas. Trasladar la pregunta a una pausa entre frases abre una investigación en otro medio: no permite convertir una distancia visual en milisegundos. La sensibilidad incluye además memoria, imaginación, asociación y experiencia vivida; discriminación local no las sustituye.
+
+**Comparar sin domesticar la exploración.** Una serie que mantiene condiciones permite atribuciones más precisas sobre una diferencia. Una exploración libre puede cambiar tamaño, contexto, materia y color simultáneamente y descubrir algo fértil. Lo incorrecto sería atribuir entonces la preferencia a una sola variable sin evidencia. No hay un mandato de laboratorio para toda invención. Pantalla, escala, impresión, iluminación, duración y cultura condicionan el examen; los límites se registran cuando importan a la afirmación.
+
+Los casos del atlas muestran cómo esta reciprocidad y atención se precisan: Matisse recupera un elemento dentro de un conjunto transformado; Kentridge relata una continuidad hallada y luego seleccionada. No demuestran que un agente adquiera sensibilidad permanente por leerlos ni que se haya estudiado todo el proceso de sus autores.
+
+**Fuentes desarrolladas y conexiones documentales:** [C003](../../complementary/C003-artistic-perception-and-composition.md), [C007](../../complementary/C007-artistic-judgment-through-real-works.md), [S023](../../analyses/S023-scene-distillation-zine.md), [S025](../../analyses/S025-music-composition.md).
+
+## Relaciones de consulta
+
+- [Observación, transformación y materia](observacion-transformacion.md): CE-A01/A02.
+- [Lenguaje, composición y desarrollo](lenguaje-composicion.md): CE-A04–A07.
+- [Referencias y juicio artístico](juicio-referencias.md): CE-A03/A09/A10.
+- [Apertura, voz y significado entre medios](expresion-significado.md): CE-A08.
+- [Atlas de materiales, estados y decisiones](atlas-materiales.md): casos compuestos y límites de observación.
+- [Realización de forma e identidad](../realization/01-material-form-and-identity.md) y [evidencia material y juicio de oficio](../realization/06-material-evidence-and-craft-judgment.md): condiciones de materialización, sin trasladarles toda necesidad de evidencia de concepción.

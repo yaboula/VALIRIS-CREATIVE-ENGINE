@@ -1,0 +1,134 @@
+{
+  "audit_commit": "2e79471417775433cb6a2e09d4653fe6c0dfa5e7",
+  "generated_at_utc": "2026-12-02T17:18:23+00:00",
+  "report_reference_date": "2026-12-02 Europe/Madrid",
+  "dictamen": "FAVORABLE CONDICIONADO",
+  "originals": [
+    {
+      "name": "VALIRIS_P08_Auditoria_Independiente_Etapa06.pdf",
+      "bytes": 335411,
+      "sha256": "9707fb3e1af3655062af9a052e5709c049b34e29070959f92fa84340ef31ea2b"
+    },
+    {
+      "name": "VALIRIS_P08_Evidencias_Auditoria.json",
+      "bytes": 5671072,
+      "sha256": "8af22ea8276b2d32fa727ff2621ca6f44e273159876f3e94373eb50042a66c7a"
+    },
+    {
+      "name": "VALIRIS_P08_Registro_Completo.html",
+      "bytes": 4335671,
+      "sha256": "02e38f6539f83a5d85cb450c610c685e4d2d5e660bd016649dd70ab2c9fd029e"
+    }
+  ],
+  "html_embedded_json_deep_equal": true,
+  "record_counts": {
+    "origins": 129,
+    "non_k": 509,
+    "units": 95,
+    "enrichments": 8,
+    "decisions": 30
+  },
+  "finding_count": 25,
+  "artifact_catalog_count": 42,
+  "corpus_artifact_hash_checks": [
+    {
+      "path": "research/piece-08/evidence/37-origin-traceability.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/evidence/37-non-k-coverage.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/evidence/37-unit-manifest.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/35-intellectual-enrichments.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/36-consolidation-decisions.md",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/evidence/33-source-snapshot.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/evidence/33-origin-register.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/evidence/37-reading-register.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/evidence/39-documentary-check.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/evidence/39-publication-verification.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/evidence/34-intellectual-map-specification.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/evidence/39-lucid-browser-verification.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/evidence/39-lucid-partial-read.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    },
+    {
+      "path": "research/piece-08/evidence/39-lucid-update.json",
+      "sha256_matches": true,
+      "bytes_match": true
+    }
+  ],
+  "record_uniqueness_checks": {
+    "origins": {
+      "count": 129,
+      "unique_count": 129,
+      "exactly_one_primary_audit_review_per_record": true
+    },
+    "non_k": {
+      "count": 509,
+      "unique_count": 509,
+      "exactly_one_primary_audit_review_per_record": true
+    },
+    "units": {
+      "count": 95,
+      "unique_count": 95,
+      "exactly_one_primary_audit_review_per_record": true
+    },
+    "enrichments": {
+      "count": 8,
+      "unique_count": 8,
+      "exactly_one_primary_audit_review_per_record": true
+    },
+    "decisions": {
+      "count": 30,
+      "unique_count": 30,
+      "exactly_one_primary_audit_review_per_record": true
+    }
+  },
+  "scope": "Comprobación de estructura e identidad de archivos adjuntos y lectura de los 34 folios del informe. Los juicios originales de auditoría se conservan; no se presenta esta comprobación como una nueva auditoría semántica de todo el patrimonio.",
+  "errors": []
+}

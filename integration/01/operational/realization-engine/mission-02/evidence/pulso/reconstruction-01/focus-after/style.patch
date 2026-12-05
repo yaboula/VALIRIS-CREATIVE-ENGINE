@@ -1,0 +1,10 @@
+--- focus-before/style.css
++++ cases/pulso/style.css
+@@ -121,6 +121,7 @@
+ #time-display{margin-left:auto;font-size:21px;font-weight:700;letter-spacing:-.8px;white-space:nowrap;font-variant-numeric:tabular-nums}
+ .timeline-label{display:flex;justify-content:space-between;gap:16px;font-size:10px;font-weight:700;margin-bottom:8px}
+ #timeline{display:block;width:100%;height:28px;margin:8px 0;accent-color:var(--ink);cursor:pointer;background:transparent}
++#timeline:focus-visible{outline-color:var(--ink)}
+ #timeline::-webkit-slider-runnable-track{height:7px;background:var(--paper);border-radius:8px}
+ #timeline::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:15px;height:15px;margin-top:-4px;border-radius:50%;background:var(--ink)}
+ #timeline{-webkit-appearance:none;appearance:none}

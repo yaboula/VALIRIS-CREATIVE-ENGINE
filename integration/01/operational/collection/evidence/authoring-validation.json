@@ -1,0 +1,59 @@
+{
+  "kind": "official-skill-authoring-quick-validation",
+  "script": "skill-creator/scripts/quick_validate.py",
+  "script_sha256": "59f2571277f200adbd482329bfa35179f30f073b76d68699dfae22596ee80ca0",
+  "python": "3.12.16",
+  "results": [
+    {
+      "specialization": "P01",
+      "main_sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624",
+      "exit_code": 0,
+      "output": "Skill is valid!",
+      "stderr": ""
+    },
+    {
+      "specialization": "P02",
+      "main_sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661",
+      "exit_code": 0,
+      "output": "Skill is valid!",
+      "stderr": ""
+    },
+    {
+      "specialization": "P03",
+      "main_sha256": "81b5575d2de4b6efac5bfe1de5f81b77050db69b60d78ac610fff513c57974ed",
+      "exit_code": 0,
+      "output": "Skill is valid!",
+      "stderr": ""
+    },
+    {
+      "specialization": "P04",
+      "main_sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd",
+      "exit_code": 0,
+      "output": "Skill is valid!",
+      "stderr": ""
+    },
+    {
+      "specialization": "P05",
+      "main_sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+      "exit_code": 0,
+      "output": "Skill is valid!",
+      "stderr": ""
+    },
+    {
+      "specialization": "P06",
+      "main_sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+      "exit_code": 0,
+      "output": "Skill is valid!",
+      "stderr": ""
+    },
+    {
+      "specialization": "P07",
+      "main_sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+      "exit_code": 0,
+      "output": "Skill is valid!",
+      "stderr": ""
+    }
+  ],
+  "passed": true,
+  "scope": "Final skill authoring frontmatter gate; not native discovery or efficacy"
+}

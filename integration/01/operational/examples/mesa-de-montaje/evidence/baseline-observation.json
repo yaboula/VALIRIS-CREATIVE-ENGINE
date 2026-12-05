@@ -1,0 +1,103 @@
+{
+  "scope": "First executed material prototype; not final verification",
+  "viewport": {
+    "width": 320,
+    "height": 900
+  },
+  "browser": "158.0.8127.0",
+  "initial": "28 min + ?",
+  "after": "36 min + ?",
+  "errors": [],
+  "geometry": {
+    "document": {
+      "client": 320,
+      "scroll": 320
+    },
+    "segments": [
+      {
+        "ribbon": "reference-ribbon",
+        "id": "umbral",
+        "width": 26.078125,
+        "client": 24,
+        "scroll": 24,
+        "text": "01"
+      },
+      {
+        "ribbon": "reference-ribbon",
+        "id": "manos",
+        "width": 50.140625,
+        "client": 48,
+        "scroll": 48,
+        "text": "02"
+      },
+      {
+        "ribbon": "reference-ribbon",
+        "id": "inventario",
+        "width": 74.21875,
+        "client": 72,
+        "scroll": 72,
+        "text": "04"
+      },
+      {
+        "ribbon": "reference-ribbon",
+        "id": "silencio",
+        "width": 8.015625,
+        "client": 6,
+        "scroll": 11,
+        "text": "05"
+      },
+      {
+        "ribbon": "reference-ribbon",
+        "id": "salida",
+        "width": 20.046875,
+        "client": 18,
+        "scroll": 18,
+        "text": "06"
+      },
+      {
+        "ribbon": "draft-ribbon",
+        "id": "umbral",
+        "width": 20.71875,
+        "client": 19,
+        "scroll": 19,
+        "text": "01"
+      },
+      {
+        "ribbon": "draft-ribbon",
+        "id": "manos",
+        "width": 39.4375,
+        "client": 37,
+        "scroll": 37,
+        "text": "02"
+      },
+      {
+        "ribbon": "draft-ribbon",
+        "id": "inventario",
+        "width": 58.171875,
+        "client": 56,
+        "scroll": 56,
+        "text": "04"
+      },
+      {
+        "ribbon": "draft-ribbon",
+        "id": "silencio",
+        "width": 44.125,
+        "client": 42,
+        "scroll": 42,
+        "text": "05"
+      },
+      {
+        "ribbon": "draft-ribbon",
+        "id": "salida",
+        "width": 16.046875,
+        "client": 14,
+        "scroll": 14,
+        "text": "06"
+      }
+    ],
+    "titles": [
+      "Referencia de ejemplo\n\n28 min + ?\nPor decidir: Atravesar el patio",
+      "Tu ensayo\n\n36 min + ?\nPor decidir: Atravesar el patio"
+    ]
+  }
+}

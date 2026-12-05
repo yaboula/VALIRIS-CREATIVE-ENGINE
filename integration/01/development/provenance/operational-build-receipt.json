@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "output": "/workspace/scratch/ccb1dfc35657/final-build/VALIRIS-Integration-01",
+  "source_commit": "0a43948ac034767d3e4413d2a325419acc2b09ba",
+  "files": 846,
+  "bytes": 90242898,
+  "coverage": {
+    "specializations": 12,
+    "creative": 7,
+    "realization": 5,
+    "creative_historical_units": 53,
+    "creative_enrichments": 8,
+    "realization_historical_units": 42,
+    "realization_applied_chapters": 6
+  },
+  "verification": {
+    "schema_version": 1,
+    "status": "PASS",
+    "passed": true,
+    "root": "/workspace/scratch/ccb1dfc35657/final-build/VALIRIS-Integration-01",
+    "counts": {
+      "manifest_files": 845,
+      "hashed_files": 845,
+      "bytes": 89789904,
+      "canonical_package_files": 50,
+      "catalog_skills": 12,
+      "markdown_files": 358,
+      "local_links": 3628,
+      "external_links": 2077,
+      "quoted_local_links": 0,
+      "checked_anchors": 823,
+      "excluded_fenced_blocks": 85,
+      "excluded_indented_code_lines": 0,
+      "excluded_inline_code_spans": 1967
+    },
+    "errors": [],
+    "warnings": [],
+    "historical_quoted_reference_issues": [],
+    "canonical_revisions": {
+      "creative": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "realization": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38"
+    },
+    "scope": "Exact inventory, sizes, SHA-256, Git executable modes, declared original Git blobs, pinned full twelve skill packages, catalog and all distributed Markdown dependencies.",
+    "markdown_scope": "Inline, image, reference and HTML href/src links outside fenced/indented/literal code and comments; quoted historical references reported separately. Markdown headings and explicit HTML anchors checked. External URLs are not fetched.",
+    "limits": [
+      "Self-contained verification is not a cryptographic signature of the publisher.",
+      "Administrative projections are checked against preserved original bytes; their editorial justification still requires human or agent review.",
+      "No native-host discovery, activation, application runtime, arbitrary code dependency, creative efficacy or human accessibility claim.",
+      "The bounded standard-library Markdown parser is not a complete CommonMark renderer. Unsupported non-Markdown fragments are reported, not silently certified."
+    ]
+  },
+  "archive": {
+    "path": "/workspace/scratch/ccb1dfc35657/final-delivery/VALIRIS_Integration_01_operational.zip",
+    "bytes": 61995666,
+    "sha256": "230dd6fe922a8575fc4d56afbe8dee95041ac1904a80f4b21c664574e84548b0"
+  }
+}

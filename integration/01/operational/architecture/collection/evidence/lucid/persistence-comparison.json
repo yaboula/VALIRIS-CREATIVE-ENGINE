@@ -1,0 +1,64 @@
+{
+  "documentId": "1938d0af-3d3b-4fec-a331-9a5df4ecfdea",
+  "observedRevision": 112,
+  "checkedAt": "2026-12-02",
+  "scope": "Complete saved page readbacks compared for ids, plain text, shape geometry, edge endpoints and URL destinations. No click navigation or typography certification.",
+  "pages": [
+    {
+      "pageId": "vision",
+      "title": "01 / Una visión, siete especializaciones",
+      "expectedShapes": 16,
+      "actualShapes": 16,
+      "expectedLines": 7,
+      "actualLines": 7,
+      "linksVerified": 3,
+      "totalChunks": 1,
+      "chunksRead": 1,
+      "snapshotFingerprint": "8950b9640b6fab95b6f036974302fcee60b938295734737783bc7534fc199299",
+      "mismatches": []
+    },
+    {
+      "pageId": "conocimiento",
+      "title": "02 / Conocimiento que abre posibilidades",
+      "expectedShapes": 14,
+      "actualShapes": 14,
+      "expectedLines": 5,
+      "actualLines": 5,
+      "linksVerified": 3,
+      "totalChunks": 1,
+      "chunksRead": 1,
+      "snapshotFingerprint": "3887b3880dd71daca99972f10e0d924d16a7edb844d9301ec2b1f129416d94cd",
+      "mismatches": []
+    },
+    {
+      "pageId": "decisiones",
+      "title": "03 / Descubrimiento, propuesta y decisión",
+      "expectedShapes": 11,
+      "actualShapes": 11,
+      "expectedLines": 6,
+      "actualLines": 6,
+      "linksVerified": 3,
+      "totalChunks": 1,
+      "chunksRead": 1,
+      "snapshotFingerprint": "62909fc7b3317d46ee22ea8c1ae38318192e098d2fd65825d0cc4e7e28f80df3",
+      "mismatches": []
+    },
+    {
+      "pageId": "alternativas",
+      "title": "04 / Alternativas que merecen comparación",
+      "expectedShapes": 12,
+      "actualShapes": 12,
+      "expectedLines": 0,
+      "actualLines": 0,
+      "linksVerified": 3,
+      "totalChunks": 1,
+      "chunksRead": 1,
+      "snapshotFingerprint": "13a946003ad1ce657bb55cb110c366b3e43fb42044bc449c250b08c05e0960d0",
+      "mismatches": []
+    }
+  ],
+  "totalShapes": 53,
+  "totalLines": 18,
+  "totalLinks": 12,
+  "mismatchCount": 0
+}

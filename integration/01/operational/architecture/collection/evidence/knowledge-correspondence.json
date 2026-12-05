@@ -1,0 +1,499 @@
+{
+  "status": "architecture proposal, not owner approval",
+  "source_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "count_CE": 53,
+  "count_EN": 8,
+  "units": [
+    {
+      "id": "CE-F01",
+      "title": "Identidad que persiste entre nombres, apariencias y revisiones",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01",
+      "direct": "P02/P03: concebir continuidad del referente y sus ámbitos.",
+      "transversal_transformation": "P06 hace reconocible la misma realidad mediante proyecciones; P01 puede concebir valor basado en una continuidad antes perdida; P07 usa EN01 para transformar la lectura sin falsear la fuente.",
+      "contextual_depth": "Nombre, semejanza e identidad no equivalen; separar entidades innecesarias fabrica complejidad."
+    },
+    {
+      "id": "CE-F02",
+      "title": "Relaciones con vida propia y fronteras de una entidad",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f02",
+      "direct": "P02: hacer de una cesión, revisión o vínculo una realidad que conserve historia y facultades.",
+      "transversal_transformation": "P03 organiza acceso a esa relación; P05 permite actuar sobre ella; P06 distingue entidad y pertenencia; F24/36 abren relaciones activas o negociadas.",
+      "contextual_depth": "Independencia tiene ganancias y costes; metadata puede ser central; cardinalidad no prescribe pantallas."
+    },
+    {
+      "id": "CE-F03",
+      "title": "Promesas explicables y abstracciones que conservan las decisiones decisivas",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03",
+      "direct": "P01/P02: enlazar aporte, transformación y resultado sin inventar capacidad.",
+      "transversal_transformation": "P03 comprueba que la organización permite activar el mecanismo; P05/P06 hacen inteligibles cambios de alcance; J01 localiza la premisa que merece investigación.",
+      "contextual_depth": "Un bloque «IA», una flecha o un mapa completo no demuestra mecanismo, viabilidad o valor."
+    },
+    {
+      "id": "CE-F04",
+      "title": "Entradas convergentes sobre una realidad compartida",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f04",
+      "direct": "P02/P03: articular cambios de distintos actores o recorridos sobre una realidad.",
+      "transversal_transformation": "P04 distingue necesidad extinguida y compromiso humano vigente; P05/P06 conserva causas y tiempos; F30 permite revisar consecuencias informativas.",
+      "contextual_depth": "Convergencia técnica no es acuerdo; observación tardía no es automáticamente estado actual."
+    },
+    {
+      "id": "CE-F05",
+      "title": "Intervenir sobre la causa sin convertir acumulación o reducción en un ideal",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f05",
+      "direct": "P02/P04: buscar una intervención que conserve valor, incluida una solución simple.",
+      "transversal_transformation": "P05/P06 revisan relaciones ocultas antes de añadir controles; P07 protege riqueza y contemplación frente a reducción automática; J02 compara lo que se pierde.",
+      "contextual_depth": "Defaults no sustituyen consentimiento; densidad, demora o textura pueden tener valor; mínima intervención no es ley."
+    },
+    {
+      "id": "CE-F06",
+      "title": "Elegir, recorrer, seleccionar y comprometer una acción situada",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06",
+      "direct": "P05: definir intención, referente y momento de efecto.",
+      "transversal_transformation": "P02 distingue facultades según participante/ciclo de vida; P04 protege agencia; P06 representa foco y selección sin igualarlos.",
+      "contextual_depth": "Integración de cardinalidad de elección, foco/selección/compromiso y acción situada; un instrumento inmediato no requiere previsualizar y confirmar."
+    },
+    {
+      "id": "CE-F07",
+      "title": "Contexto de acción, navegación y transformación de información",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f07",
+      "direct": "P03/P05: diferenciar ámbitos y alcance de lo que cambia.",
+      "transversal_transformation": "P06 distingue resaltar, filtrar, recortar, zoom y cambio de vista; P02 puede descubrir una función analítica nueva.",
+      "contextual_depth": "Un lugar no equivale a URL; una actualización no equivale a navegación; la modalidad puede sostener trabajo complejo."
+    },
+    {
+      "id": "CE-F08",
+      "title": "Portadores de continuidad, transferencias y vínculos",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08",
+      "direct": "P03/P05: decidir qué se conserva y qué facultades cambian al transferir.",
+      "transversal_transformation": "P02 distingue copia, referencia y colaboración; P04 vuelve sobre el mismo trabajo; P06 conserva representaciones pertinentes; EN01 relaciona continuidad y reinterpretación.",
+      "contextual_depth": "Mover/copiar/referenciar no equivalen; enlace permanente no garantiza misma versión, datos, autonomía o derecho."
+    },
+    {
+      "id": "CE-F09",
+      "title": "Reversibilidad real, unidad de recuperación y lugar del efecto",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09",
+      "direct": "P04/P05: concebir recuperación por intención y consecuencias.",
+      "transversal_transformation": "P02 separa restauración de datos y efectos humanos; P06 localiza lo revertido; P07 puede orientar sin ocultar el alcance.",
+      "contextual_depth": "Undo no retira una lectura ni restaura todo compromiso; no obliga a confirmar cada cambio."
+    },
+    {
+      "id": "CE-F10",
+      "title": "Estados verdaderos, causas distintas y confirmación de lo ocurrido",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10",
+      "direct": "P02/P05: definir causas, alcanzabilidad y certeza de estados.",
+      "transversal_transformation": "P04 ofrece continuidad adecuada; P06 distingue ausencia, filtro, permiso, carga y fallo; P07 compone voz y tiempo sin fingir éxito.",
+      "contextual_depth": "Apariencia, estado y transición son tres problemas; respuesta a entrada no prueba resultado; no inventar offline/borrador por plantilla."
+    },
+    {
+      "id": "CE-F11",
+      "title": "Continuidad del valor entre modalidades y plataformas",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11",
+      "direct": "P04/P05/P06: conservar actividad y posibilidades de creación al cambiar medio.",
+      "transversal_transformation": "P03 articula acceso y retorno; P07/EN08 concibe otra expresión sin presumir equivalencia sensible.",
+      "contextual_depth": "Acceso a controles no es acceso al valor; tamaño de pantalla no determina modalidad; trayectorias y extremos son posibilidades distintas."
+    },
+    {
+      "id": "CE-F12",
+      "title": "Cambiar el acoplamiento que produce una pérdida",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f12",
+      "direct": "P01/P02: cambiar la dependencia causal que sostiene el compromiso.",
+      "transversal_transformation": "P03/P04 pueden separar exploración y declaración cuando la interrupción nace de confundirlas; P05 hace operable esa diferencia.",
+      "contextual_depth": "Desplazar coste no elimina la pérdida; algunas tensiones son irreducibles o sociales; ajuste simple puede ser mejor."
+    },
+    {
+      "id": "CE-F13",
+      "title": "Repartir propiedades y reconstruir la prestación conjunta",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f13",
+      "direct": "P02: hacer coexistir propiedades en ámbitos, momentos o condiciones distintos.",
+      "transversal_transformation": "P03 organiza el tránsito; P05 permite explorar y fijar; EN02 distingue recomposición computable y aceptación de un paquete.",
+      "contextual_depth": "La recomposición debe conservar prestación, sin ocultar concesiones; no impone una fase de confirmación entre gesto y sonido."
+    },
+    {
+      "id": "CE-F14",
+      "title": "Dar otra función a una propiedad disponible",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f14",
+      "direct": "P01/P02: descubrir capacidad en una relación o traza que ya existe.",
+      "transversal_transformation": "P04 evita trabajo redundante; P03/06 relaciona información sin atribuirle otra autoridad; A01 puede inspirar transferencia de una propiedad sensible.",
+      "contextual_depth": "Custodia no prueba estado, presencia no consentimiento y reserva vencida no disponibilidad; reutilizar no es coste cero."
+    },
+    {
+      "id": "CE-F15",
+      "title": "Explorar una familia hasta su cambio de régimen",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f15",
+      "direct": "P01/P02: descubrir otra concepción al localizar dónde cambia un supuesto.",
+      "transversal_transformation": "P05/P06 pueden reconsiderar referencias, control o representación; F33 explora otro objeto: familias de explicaciones.",
+      "contextual_depth": "Extremo no es ideal; público, propósito y autoridad no son parámetros intercambiables; familia no equivale a categoría vaga."
+    },
+    {
+      "id": "CE-F16",
+      "title": "Cambiar la entidad que soporta una restricción",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f16",
+      "direct": "P01/P02: sustituir realizaciones por decisiones reconstruibles cuando conservan la prestación.",
+      "transversal_transformation": "P03/05 abre variantes editables; P06 permite discutir diferencias de construcción; P07 reconoce lo irrepetible y el valor del acontecimiento.",
+      "contextual_depth": "Reconstrucción exige fuentes/condiciones; receta no es preset, operación general ni acontecimiento; coste no desaparece."
+    },
+    {
+      "id": "CE-F17",
+      "title": "Oportunidades que transforman lo posible y sus consecuencias posteriores",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f17",
+      "direct": "P02/P03: organizar situaciones y efectos que abren o cierran posibilidades.",
+      "transversal_transformation": "P04 concibe agencia ante lo disponible; P07/EN04 compone encuentros y ausencias; P01 puede proponer un producto de relaciones emergentes.",
+      "contextual_depth": "Posible, ofrecido y elegido son distintos; efectos posteriores incluyen cargas; una secuencia fija o terminar pueden ser correctos."
+    },
+    {
+      "id": "CE-F18",
+      "title": "Retornos que cambian de significado mediante memoria pertinente",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18",
+      "direct": "P03/P04: concebir por qué volver ofrece otra capacidad o lectura.",
+      "transversal_transformation": "P02 define antecedente útil; P06 conserva referente; P07/EN01 recontextualiza algo reconocible.",
+      "contextual_depth": "Memoria no demuestra aprendizaje/emoción; olvidar o cerrar puede tener valor; retorno difiere de adquisición parcial en una sesión."
+    },
+    {
+      "id": "CE-F19",
+      "title": "Operación intelectual y distribución del trabajo entre persona y medio",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19",
+      "direct": "P06: exteriorizar relaciones que permitan comparar, buscar, inferir o imaginar.",
+      "transversal_transformation": "P02 descubre una capacidad al transformar el trabajo que asumía la persona; P04 juzga esfuerzo y control; P05 vuelve manipulable la relación cuando conviene.",
+      "contextual_depth": "Mismos datos no implican mismo razonamiento; mantener visible no equivale a memoria gratuita; una representación estática puede bastar."
+    },
+    {
+      "id": "CE-F20",
+      "title": "Topologías que hacen visibles relaciones diferentes",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20",
+      "direct": "P06: elegir estructuras por inferencias y pérdidas.",
+      "transversal_transformation": "P03 relaciona perspectivas sin árbol único; P02 descubre relaciones compartidas; F35/EN06 preserva prácticas con topologías distintas.",
+      "contextual_depth": "Proximidad no prueba similitud, dirección no causa y cluster no comunidad; no exige tres vistas."
+    },
+    {
+      "id": "CE-F21",
+      "title": "Perspectiva, granularidad y canal sin perder la pregunta ni el referente",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21",
+      "direct": "P06: conservar identidad, fenómeno, pregunta y semántica al transformar representación.",
+      "transversal_transformation": "P03 conserva contexto; P04/P05 sostienen tarea/acción; P07/EN08 separa continuidad expresiva de equivalencia operativa.",
+      "contextual_depth": "Conservar sus cuatro desarrollos: proyección, granularidad, canal y datos; acceso a detalle no cura un panorama engañoso."
+    },
+    {
+      "id": "CE-F22",
+      "title": "Metáforas y canales que expresan relaciones concretas",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22",
+      "direct": "P06/P07: traducir una relación mediante comportamiento representable y relación entre medios.",
+      "transversal_transformation": "P01 puede reconsiderar la idea al descubrir implicaciones de la metáfora; P02 comprueba dependencia, acumulación y elección; A08 permite tensión poética.",
+      "contextual_depth": "Cambiar objeto no necesariamente cambia tesis; metáfora propone un mundo; S024 añadió cero K sin perder contenido generador."
+    },
+    {
+      "id": "CE-F23",
+      "title": "Operaciones persistentes y decisiones locales",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23",
+      "direct": "P02/P05: convertir el comando en material ajustable con alcance y excepciones.",
+      "transversal_transformation": "P03 conserva el lugar de trabajo; P06 permite comparar criterio y aplicación; P07 puede hacer de una excepción una decisión expresiva.",
+      "contextual_depth": "Persistencia no es undo ni inocuidad; añadir miembros no autoriza procesarlos; tarea breve puede preferir comando simple."
+    },
+    {
+      "id": "CE-F24",
+      "title": "Relaciones activas, pertenencia y desviaciones intencionales",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24",
+      "direct": "P02/P05: concebir relaciones que actúan durante la manipulación.",
+      "transversal_transformation": "P06 distingue pertenencia, regla, herencia y excepción; P03 sostiene ámbitos; F36/EN02 contrasta cálculo y compromisos.",
+      "contextual_depth": "Heredar expresión difiere de copiar valor; resolver geometría no obtiene acuerdo; desviación puede ser intención."
+    },
+    {
+      "id": "CE-F25",
+      "title": "Fijaciones y libertades que abren un espacio de acción",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25",
+      "direct": "P05: permitir explorar trayectorias o combinaciones con algunas dimensiones fijas.",
+      "transversal_transformation": "P02 inventa instrumentos situados; P06 hace reconocibles libertades; P04 conserva acceso por otras modalidades; P07/EN04 distingue control y carácter.",
+      "contextual_depth": "Más grados de libertad no garantizan valor; trayectoria no equivale a extremos; respuesta visual inmediata no demuestra cálculo."
+    },
+    {
+      "id": "CE-F26",
+      "title": "Del resultado deseado a sus causas editables",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26",
+      "direct": "P02/P05: expresar intención sobre consecuencia y explorar cambios admisibles de construcción.",
+      "transversal_transformation": "P06 muestra procedencia, ámbito y efectos; P01 puede fundar un producto en esa relación; EN02 convierte un deseo conjunto en propuestas comparables.",
+      "contextual_depth": "Inversa no única; imagen final no contiene su procedimiento verdadero; modificar regla y caso tienen consecuencias distintas."
+    },
+    {
+      "id": "CE-F27",
+      "title": "De una construcción situada a una nueva operación",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27",
+      "direct": "P02/P05: abstraer dependencias y entradas para crear un instrumento nuevo.",
+      "transversal_transformation": "P01 plantea medios ampliables; P06 hace visible qué se generaliza; P07/EN05 protege singularidad y excepción; F38 añade adopción social.",
+      "contextual_depth": "Preset, receta y herramienta nueva difieren; reproducir un caso no demuestra transferencia; crear no otorga autoridad comunitaria."
+    },
+    {
+      "id": "CE-F28",
+      "title": "Cálculo significativo alrededor de decisiones todavía ausentes",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28",
+      "direct": "P02/P05: conservar trabajo calculable y dependencias sin inventar completitud.",
+      "transversal_transformation": "P06 representa expresiones residuales e instancias; P04 permite seguir creando; EN03 diferencia hueco, variabilidad y apertura artística.",
+      "contextual_depth": "Contexto estático y valores dinámicos distintos; cálculo puro no autoriza efectos externos; regla ausente no distribución probabilística."
+    },
+    {
+      "id": "CE-F29",
+      "title": "Evidencia, afirmación, interpretación y posición pueden divergir",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f29",
+      "direct": "P02/P06: crear acciones y representaciones que conserven desacuerdo y procedencia.",
+      "transversal_transformation": "P03 organiza acceso; P04 permite participar sin adhesión supuesta; P01 puede concebir valor en investigar divergencias; A08 contrasta apertura artística.",
+      "contextual_depth": "Compartir evidencia no es apoyar conclusión; mayoría no verdad; leer no comprender; una nota puede ser suficiente."
+    },
+    {
+      "id": "CE-F30",
+      "title": "Adquisición parcial y recomposición de consecuencias informativas",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f30",
+      "direct": "P02/P03: conservar dependencias de conclusiones y entradas distintas.",
+      "transversal_transformation": "P04 permite continuidad sin repetir todo; P05/P06 muestran alcance de revisión; EN01 distingue fuente, interpretación y permiso.",
+      "contextual_depth": "Una evidencia nueva no revoca automáticamente compromisos; opcional no universal; distinto de memoria temporal."
+    },
+    {
+      "id": "CE-F31",
+      "title": "Argumentos cuyos supuestos pueden cuestionarse",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f31",
+      "direct": "P02/P06: hacer editable el fundamento de una explicación.",
+      "transversal_transformation": "P05 concibe actuación sobre supuestos; P04 permite impugnar la premisa; P01 reconsidera valor; EN06 relaciona resultado, explicación y autoridad.",
+      "contextual_depth": "Un deslizador puede simular apertura; modelo no hecho; variar parámetros no cuestiona siempre estructura."
+    },
+    {
+      "id": "CE-F32",
+      "title": "Situaciones conjuntas y preguntas condicionadas",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f32",
+      "direct": "P02/P06: conservar dependencias conjuntas para explorar compatibilidades.",
+      "transversal_transformation": "P03 organiza escenarios; P05 permite fijar condición; P04 distingue estimación y acción; P01 busca menor dependencia de un recurso.",
+      "contextual_depth": "Marginales no determinan relación conjunta; condicionar no intervenir; ejemplos cualitativos no probabilidades."
+    },
+    {
+      "id": "CE-F33",
+      "title": "Decisiones frente a familias de explicaciones",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33",
+      "direct": "P01/P02/P06: localizar robustez, fragilidad o información que cambia una decisión.",
+      "transversal_transformation": "P04 permite disenso sobre valores; P05 explora modelos; EN06 hace discutible la función organizadora de la representación.",
+      "contextual_depth": "Más modelos no más evidencia; robustez limitada a casos; causalidad decisiva puede requerir investigación en concepción."
+    },
+    {
+      "id": "CE-F34",
+      "title": "Construir y reparar una referencia común",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34",
+      "direct": "P04/P05: responder con interpretación o demostración situada sobre el material.",
+      "transversal_transformation": "P02 inventa colaboración más allá de comentarios; P06 conserva referente/versiones; P03 organiza asincronía.",
+      "contextual_depth": "Comprensión suficiente no acuerdo ni compromiso; no exige confirmación infinita; interpretar no autoriza sobrescribir."
+    },
+    {
+      "id": "CE-F35",
+      "title": "Mediaciones entre prácticas y su autoridad organizadora",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35",
+      "direct": "P02/P03: relacionar perspectivas y definir para qué sirve la mediación.",
+      "transversal_transformation": "P06 conserva topologías legítimas; P04 protege facultad de participar o disentir; EN06 hace discutible pasar de comprender a asignar.",
+      "contextual_depth": "Sincronizar información no concede autoridad; traducción puede ser parcial; conocimiento situado necesario."
+    },
+    {
+      "id": "CE-F36",
+      "title": "Propuestas cuyo valor depende de un conjunto de contribuciones",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36",
+      "direct": "P02/P04: concebir el paquete interdependiente y respuesta con alcance.",
+      "transversal_transformation": "P03 conserva alternativas y versiones; P05 permite contraproponer; P06 representa relaciones; EN02 enlaza edición y comprensión.",
+      "contextual_depth": "Aceptar parte no conjunto, aceptar versión no recombinación; silencio/disponibilidad no consentimiento."
+    },
+    {
+      "id": "CE-F37",
+      "title": "Consecuencias acordadas sin una previsión única",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f37",
+      "direct": "P02/P04: permitir compromisos condicionados conservando expectativas diferentes.",
+      "transversal_transformation": "P03 organiza vigencia; P05/P06 exploran ramas; F33 distingue decisión robusta de aceptada.",
+      "contextual_depth": "Condición observable no predicción; debe haber autoridad y capacidad; activar rama no elimina otros compromisos."
+    },
+    {
+      "id": "CE-F38",
+      "title": "Una comunidad que transforma y sostiene sus formas de crear",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38",
+      "direct": "P01/P02/P03: permitir invención local, ensayo y adopción sostenida.",
+      "transversal_transformation": "P04 concibe participación sin codiseño obligatorio; P05/06 permite ampliar prácticas; P07/EN05 protege obra y diferencia sensible.",
+      "contextual_depth": "Extensibilidad técnica no justicia; crear herramienta no imponer práctica; mantenimiento y derecho a no participar importan."
+    },
+    {
+      "id": "CE-A01",
+      "title": "Observar relaciones y generar posibilidades expresivas",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a01",
+      "direct": "P07: descubrir direcciones desde prácticas, propiedades o transformación de escenas.",
+      "transversal_transformation": "P01 puede descubrir concepto; P02/F14 otra función de una propiedad; P05 otra relación dinámica; P06 otra correspondencia perceptible.",
+      "contextual_depth": "Tres vías distintas; una metáfora puede cambiar producto y exige deliberación; no todo arte necesita relación verbalizable o utilidad."
+    },
+    {
+      "id": "CE-A02",
+      "title": "Materia, intención y sensibilidad",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02",
+      "direct": "P07: dejar que el material revele posibilidades y afine juicio.",
+      "transversal_transformation": "P01/P04 reconsidera concepto o experiencia; P05 descubre comportamiento; P06 reconoce otra relación perceptible; J05 conserva virtudes al revisar.",
+      "contextual_depth": "Reciprocidad y discriminación local distintas; descripción de hallazgo hipotético no es observación; accidente no valor automático."
+    },
+    {
+      "id": "CE-A03",
+      "title": "Referencias, autoridad y transformación atribuida",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-referencias.md#ce-a03",
+      "direct": "P07: aprender relaciones sin confundir apariencia, confirmación y prueba.",
+      "transversal_transformation": "P01/R02 transferencia estructural; P06 aprende de alternativa sin mezclar identidad; todas preservan papel de una referencia.",
+      "contextual_depth": "Fuente bilateral necesaria para ciertas comparaciones; porcentaje de fidelidad no prueba transformación; derechos, originalidad y calidad son distintos."
+    },
+    {
+      "id": "CE-A04",
+      "title": "Gramática, parentesco e identidad contextual",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a04",
+      "direct": "P07: concebir familia y variación con relaciones propias.",
+      "transversal_transformation": "P03/P04 cultiva distinta intensidad entre llegada, rutina y salida; P06 protege identidad perceptible sin clonación; EN08 desarrolla traducción.",
+      "contextual_depth": "Parentesco, continuidad situacional y reconocimiento de personas no equivalen; no obliga a mascotas, paleta fija o pantalla ideal."
+    },
+    {
+      "id": "CE-A05",
+      "title": "Composición, protagonismo y autoridad expresiva",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a05",
+      "direct": "P07: organizar relaciones sensibles y determinar su autoridad en cada situación.",
+      "transversal_transformation": "P06 compone jerarquía sin falsa semántica; P04 protege contemplación/acción; P03 puede descubrir otra articulación del conjunto.",
+      "contextual_depth": "Autoridad, intensidad y atención son distintas; múltiples centros pueden valer; composición no es decoración ni una CTA dominante universal."
+    },
+    {
+      "id": "CE-A06",
+      "title": "Desarrollo temporal, recontextualización y contrapunto",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06",
+      "direct": "P07: desarrollar y relacionar líneas y retornos.",
+      "transversal_transformation": "P03/P04/EN01 concibe encuentros y memoria; P05 considera respuesta/pausa; P06 distribuye significado entre medios.",
+      "contextual_depth": "Desarrollo, recontextualización y contrapunto no son contar capas; música no escuchada no efecto verificado; quietud/fusión legítimas."
+    },
+    {
+      "id": "CE-A07",
+      "title": "Autoría de campos de realizaciones abiertas",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07",
+      "direct": "P07: decidir relaciones y libertades entre manifestaciones.",
+      "transversal_transformation": "P01 concibe obras abiertas; P02/P03/F17 organiza posibilidades; P05/F25 atribuye control; EN04 mantiene dos juicios.",
+      "contextual_depth": "Generar candidatos para elegir uno difiere de apertura constitutiva; obedecer regla no acredita calidad; fijo puede ser superior."
+    },
+    {
+      "id": "CE-A08",
+      "title": "Apertura interpretativa, voz y significado entre medios",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/expresion-significado.md#ce-a08",
+      "direct": "P07: sostener pluralidad, voz y relaciones entre medios.",
+      "transversal_transformation": "P04 protege agencia y sentidos situados; P05/06 conserva estados y significado; EN03/08 diferencia apertura e incertidumbre o acceso.",
+      "contextual_depth": "Ambigüedad artística no envío incierto; tiempo operativo no ritmo libre; transcripción no equivalencia sensible."
+    },
+    {
+      "id": "CE-A09",
+      "title": "Juicio situado entre alternativas y conservación de virtudes",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-referencias.md#ce-a09",
+      "direct": "P07: elegir con razones y pérdidas entre direcciones legítimas.",
+      "transversal_transformation": "P01–P06 conserva valor al revisar; EN07 permite aprender de otra opción sin sumarlas; J03 cuida condiciones comparables.",
+      "contextual_depth": "Defecto, fallo de intención y preferencia autoral distintos; reconocimiento/percepción no inferido de CSS; última versión no superior por fecha."
+    },
+    {
+      "id": "CE-A10",
+      "title": "Pertinencia y crítica de la genericidad",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-referencias.md#ce-a10",
+      "direct": "P07: cuestionar intercambiabilidad y convenciones de segundo orden.",
+      "transversal_transformation": "P01/02 diferencia mecanismo de nombre; P06 preserva convenciones que sirven; J04 examina detector y evidencia.",
+      "contextual_depth": "Cero alertas no originalidad; antipatrón también cliché; S013/S014 con cero K conservan crítica sustancial."
+    },
+    {
+      "id": "CE-J01",
+      "title": "Qué decisión se juzga y qué incertidumbre importa",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01",
+      "direct": "Todas: delimitar objeto, premisa y estado del encargo; especialmente P01/P02.",
+      "transversal_transformation": "Relaciona carencia factual, disyuntiva, premisa de valor y propósito; permite pedir evidencia donde cambia elección.",
+      "contextual_depth": "No cuestionario repetido; investigación no decide por sí sola qué experiencia merece existir; conservar decisiones no congela hallazgos."
+    },
+    {
+      "id": "CE-J02",
+      "title": "Diferencias sustanciales, invariantes y alternativas reales",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02",
+      "direct": "Todas: reconocer lo que cambia y lo que se preserva al comparar.",
+      "transversal_transformation": "P01/P02 incluye no hacer aplicación; P06/07 reconoce diferencia sensible sustancial; protege emergencia del conjunto.",
+      "contextual_depth": "Sin cuotas, eje obligatorio ni variación cosmética; una separación puede perder valor que depende de las relaciones."
+    },
+    {
+      "id": "CE-J03",
+      "title": "Comparación situada y razones de preferencia",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j03",
+      "direct": "Todas: elegir sobre materiales y condiciones pertinentes; P07 mantiene juicio artístico específico.",
+      "transversal_transformation": "Coordina revisión sin tribunal universal; hace explícitas renuncias; orienta futuras pruebas comparables.",
+      "contextual_depth": "Dos revisores del mismo modelo no independencia; fidelidad desigual puede favorecer una alternativa; útil no equivale a causal."
+    },
+    {
+      "id": "CE-J04",
+      "title": "Correspondencia entre afirmación y evidencia",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04",
+      "direct": "Todas: distinguir propuesta, propiedad, observación y efecto demostrado.",
+      "transversal_transformation": "Hace circular conocimiento sin aumentar su autoridad en cada transferencia; permite usar hipótesis fértiles honestamente.",
+      "contextual_depth": "Auditoría, popularidad, benchmark ajeno o regla cumplida no prueban creatividad; no abandonar arte por no ser check formal."
+    },
+    {
+      "id": "CE-J05",
+      "title": "Crítica que conserva lo valioso, puede replantear la dirección y reconoce sus límites",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05",
+      "direct": "Todas: revisar causa y radio de cambio sin perder virtudes.",
+      "transversal_transformation": "Permite reabrir una decisión por hallazgo material; preserva límites de cierre y evidencia; no crea nuevo auditor ni Creative Behavior.",
+      "contextual_depth": "Arreglo mínimo no ley; debate adversarial no prueba; bloqueo documental no fracaso intelectual."
+    }
+  ],
+  "enrichments": [
+    {
+      "id": "EN01",
+      "title": "Conservar una realidad y transformar lo que significa encontrarla",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md",
+      "relations_and_responsibilities": "F01/F08/F18/F21/F29 + A06; P03/P04/P06/P07, con consecuencias P01/P02.",
+      "intellectual_transformation": "Usar continuidad de fuente como condición de una nueva lectura, oportunidad o encuentro, en vez de actualizar un feed.",
+      "preserved_boundary": "Identidad documental, parentesco expresivo y permiso son continuidades distintas; un encuentro no debe acumular relaciones sin valor."
+    },
+    {
+      "id": "EN02",
+      "title": "Una propuesta compartida puede convertirse en material de trabajo",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md",
+      "relations_and_responsibilities": "F23/F24/F25/F26 + F34/F35/F36/F37; P02/P04/P05/P06 y organización P03.",
+      "intellectual_transformation": "Permitir explorar, demostrar y contraproponer la construcción de un acuerdo conservando el objeto de cada respuesta.",
+      "preserved_boundary": "Transformar propuesta no transforma compromiso; cálculo compatible no obtiene aceptación ni autoridad."
+    },
+    {
+      "id": "EN03",
+      "title": "Lo incompleto, lo incierto y lo abierto pueden producir trabajo diferente",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md",
+      "relations_and_responsibilities": "F28/F29/F30/F32/F33/F36/F37 + A07/A08; P02/P04/P05/P06/P07.",
+      "intellectual_transformation": "Descubrir qué actividad es posible con cada apertura: calcular parcialmente, comparar hipótesis, negociar o contemplar.",
+      "preserved_boundary": "Hueco, variabilidad, desacuerdo, permiso pendiente y apertura artística no son el mismo estado ni requieren cierre universal."
+    },
+    {
+      "id": "EN04",
+      "title": "Componer encuentros posibles requiere dos juicios distintos",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md",
+      "relations_and_responsibilities": "F17/F18/F25 + A04/A06/A07; P03/P04/P05/P07 y P06.",
+      "intellectual_transformation": "Concebir conjuntamente qué encuentros puede haber y qué carácter sensible podrían producir, sin subordinar uno al otro.",
+      "preserved_boundary": "Elegibilidad funcional no calidad compositiva; calidad no autorización; obra fija puede ser elección más fuerte."
+    },
+    {
+      "id": "EN05",
+      "title": "Una creación puede ampliar el instrumento sin perder su condición de obra",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md",
+      "relations_and_responsibilities": "F23/F24/F27/F38 + A02/A07/A09; P01/P02/P05/P07, con P03/P04/P06.",
+      "intellectual_transformation": "Hacer que crear abra instrumentos y prácticas sin convertir singularidad y excepción en ruido.",
+      "preserved_boundary": "Obra editable, operación reusable y adopción comunitaria son cambios distintos con pérdidas y responsables distintos."
+    },
+    {
+      "id": "EN06",
+      "title": "Una representación puede permitir discutir la decisión que organiza",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md",
+      "relations_and_responsibilities": "F19/F20/F31/F32/F33/F35 + F12–F16/J01; P02/P03/P04/P05/P06.",
+      "intellectual_transformation": "Discutir resultado, explicación y papel del instrumento; puede revelar nueva solución funcional en vez de optimizar asignación existente.",
+      "preserved_boundary": "Parámetros no equivalen a valores; robustez no autoridad; condicionamiento no causalidad; no todo exige simulador."
+    },
+    {
+      "id": "EN07",
+      "title": "Una alternativa rechazada puede enriquecer otra sin mezclarse con ella",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md",
+      "relations_and_responsibilities": "A02/A03/A05/A06/A09 + J02/J03/J05; P07 especialmente, transferible a P01–P06.",
+      "intellectual_transformation": "Extraer una relación de la alternativa y examinar sus dependencias antes de traducirla; conservar la pérdida si no es separable.",
+      "preserved_boundary": "Acumular rasgos no conserva virtudes; reintroducir elemento cambia conjunto; reabrir lo confirmado exige deliberación."
+    },
+    {
+      "id": "EN08",
+      "title": "Cambiar de medio puede conservar una pregunta y transformar una experiencia",
+      "source_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md",
+      "relations_and_responsibilities": "F11/F19/F21 + A04/A05/A06/A08; P04/P05/P06/P07.",
+      "intellectual_transformation": "Diseñar alternativas por continuidad de acción, razonamiento y expresión, sin exigir clonación ni abandonar riqueza.",
+      "preserved_boundary": "Completar tarea no equivale a razonar igual; datos iguales no vivencia igual; acceso conceptual no certificación material."
+    }
+  ],
+  "scope_note": "Direct textual reading of all 13 Creative chapters, material atlas and EN01–EN08. No renewed material observation or execution. Each unit remains available in full as contextual resource; mappings do not impose exclusive assignments or mandatory steps."
+}

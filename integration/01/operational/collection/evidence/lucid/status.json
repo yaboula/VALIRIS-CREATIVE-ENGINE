@@ -1,0 +1,145 @@
+{
+  "title": "VALIRIS — Colección operativa candidata 0.1.0-rc.1",
+  "date": "2026-12-03",
+  "status": "local-representation-complete_remote-creation-blocked",
+  "lucid_document_created": false,
+  "lucid_document_id": null,
+  "lucid_url": null,
+  "remote_creation_attempts": 1,
+  "creation_receipt": "creation-receipt.json",
+  "attempted_specification": "attempted-lucid-standard-import.json",
+  "attempted_specification_sha256": "cfb444759903d2d6fdd115294da7e0ac4b0c0748bcf0a96c36cd01faab71fff2",
+  "current_specification": "collection-map-standard-import.json",
+  "current_specification_sha256": "5c3ae67445c511860ea394fd7136efaca8d532b8d901b15b95be8d867dedd5b3",
+  "preflight_current": "preflight-local-final.json",
+  "local_readback": "local-readback.json",
+  "visual_review": "visual-review.json",
+  "remote_readback_performed": false,
+  "lucid_png_export_performed": false,
+  "permission_changes": false,
+  "previous_lucid_documents_modified": false,
+  "rejection_summary": "Automatic approval review rejected creation of a persistent Lucid document because it could not establish trusted user-authored authorization for that external publication. No alternative creator or indirect publication was attempted.",
+  "safer_alternative": "Three local SVG and PNG pages, with editable Standard Import specification, preserved in the authorized project repository.",
+  "native_runtime_status": "Native startup fails; the existing proxy returns Operation not permitted. No permissions changed. Explicit resource-reading/conception exercises are preserved separately and are not native Codex execution.",
+  "states_not_established": [
+    "Native skill discovery validated",
+    "Native Codex model execution",
+    "Independent audit of this collection",
+    "Experimental creative superiority",
+    "Final owner acceptance",
+    "Resolution of P08 H05"
+  ],
+  "source_artifacts": [
+    {
+      "path": "collection/manifest.json",
+      "sha256": "6cd1504a46d9c0992528382376d4c8abb8701985942078df43dd970f4d42a48a"
+    },
+    {
+      "path": "collection/shared/orientation.md",
+      "sha256": "bca69323c5aa61cd964e93e6f9fbce93dc4fd681cfc58c3819e6bc970f3b9c92"
+    },
+    {
+      "path": "collection/shared/context.md",
+      "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f"
+    },
+    {
+      "path": "collection/shared/knowledge-index.md",
+      "sha256": "c706cfd40e7a7a74d1fdf4a5b4f0520e490a68aacff697fd98c2a4268705a961"
+    },
+    {
+      "path": "collection/docs/02-integration-decisions.md",
+      "sha256": "83a58d4821890dbc2d9b37f19baa7196b3835c4f91b2a62096b28c61ab63c3f7"
+    },
+    {
+      "path": "collection/evidence/native-discovery.json",
+      "sha256": "174abb37f1559159cf6835eebb6eed10ce73598700dc5b7d93886684a00e128b"
+    },
+    {
+      "path": "architecture/12-owner-architecture-approval.md",
+      "sha256": "9950dbdc25a11982d2340ffacda5350a8aa1d794cdeaa17977dfa00c4ad5b65b"
+    },
+    {
+      "path": "collection/docs/06-transversal-review.md",
+      "sha256": "dfe5b0597aa4d20ebfb3b84308c1eea983dd056f125b197ea058f68e12d0ed87"
+    },
+    {
+      "path": "collection/evidence/exercises/first-seven-run-manifest.json",
+      "sha256": "4ce54be3b24f125d9943707c58f91c06361469431f43682d924928bcec581e90"
+    },
+    {
+      "path": "collection/evidence/internal-critical-review.md",
+      "sha256": "037b8d74d1714d60e81ecd7f160fc76cd680869405b7bdb8dfcbc99bce050fc3"
+    },
+    {
+      "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624"
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661"
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "sha256": "81b5575d2de4b6efac5bfe1de5f81b77050db69b60d78ac610fff513c57974ed"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b"
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4"
+    },
+    {
+      "path": "collection/docs/05-verification-report.md",
+      "sha256": "7ea8a8fed4aec3af6a21999acde35877b496a7d05c05c74ef29573ef23467fd1"
+    },
+    {
+      "path": "collection/evidence/exercises/README.md",
+      "sha256": "6a11161bdab304b47bc8727ccae92b1e07ea08e43687c933c6da68daaf791f49"
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "sha256": "d0919fce9b37722737fa90e905d5945ff80f1b69ac00f8de9b3986dfd44c7a48"
+    }
+  ],
+  "execution_status": "Explicit-resource reading and conception exercises preserved; no exercise count fixed in the map.",
+  "qualitative_status": "Internal review documented, with scope and limits in the verification report; not an independent audit.",
+  "closure_update": {
+    "changed_page": 3,
+    "previous_pages_preserved_by_hash": true,
+    "remote_attempt_artifacts_unchanged": true,
+    "protected_sha256": {
+      "attempted-lucid-standard-import.json": "cfb444759903d2d6fdd115294da7e0ac4b0c0748bcf0a96c36cd01faab71fff2",
+      "creation-receipt.json": "8f304e391cca0af1d5e0edebcacddc6c970cf1729136298f2570fefc3bf200d2",
+      "preflight-final.json": "a82da29cfff42f210f87af5d767a0144f69e9c0c8be23fb2de18b913367f173a"
+    },
+    "new_remote_creation_attempts": 0,
+    "source_snapshot_finalized": true,
+    "verification_report": "collection/docs/05-verification-report.md",
+    "exercise_record": "collection/evidence/exercises/README.md",
+    "link_validation": {
+      "readme_local_links": 27,
+      "svg_canonical_repo_targets": 28,
+      "missing_targets": [],
+      "scope": "Existence in local source repository and local SVG navigation; does not certify external browser navigation or H05."
+    }
+  },
+  "pending_source_paths": [],
+  "editorial_precisions_since_first_exercises": [
+    "collection/skills/valiris-concepto-creativo/SKILL.md",
+    "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+    "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+    "collection/skills/valiris-soluciones-funcionales/SKILL.md"
+  ],
+  "collection_manifest_status": "integral-candidate-for-independent-audit",
+  "collection_version": "0.1.0-rc.1"
+}

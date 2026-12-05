@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 1,
+  "kind": "portable-distribution-bootstrap",
+  "startedAt": "2026-12-05T14:20:21.041Z",
+  "status": "PASS",
+  "extractedRoot": "/workspace/scratch/ccb1dfc35657/final-recovery/drive-operational",
+  "output": "/workspace/scratch/ccb1dfc35657/final-delivery/drive-portable-runtime.json",
+  "toolSha256": "d410080be43b00890ee8afba1ac65c32d35c7ca1e311f7d62cf739f9d9782031",
+  "scope": "Only extraction-root serving, index navigation, initial application bootstrap, JavaScript errors and requested assets. No functional journey or quality/reception reassessment.",
+  "rootConfinement": "All product requests resolve to real paths within the supplied extracted root; no ancestor-directory fallback or repository helper is used.",
+  "runtime": {
+    "node": "v24.22.3",
+    "playwrightModule": "/workspace/scratch/ebcc00607451/verification-ti/realization-engine/mission-02/node_modules/playwright/index.js",
+    "playwright": "1.62.1",
+    "browserExecutable": "/tmp/chromium",
+    "browser": "158.0.8127.0"
+  },
+  "index": {
+    "path": "/examples/",
+    "title": "Realizaciones · VALIRIS",
+    "heading": "Realizaciones para\npensar con lo construido.",
+    "links": [
+      {
+        "index": 0,
+        "text": "Abrir la mesa →",
+        "href": "mesa-de-montaje/",
+        "pathname": "/examples/mesa-de-montaje/"
+      },
+      {
+        "index": 1,
+        "text": "Abrir Claros →",
+        "href": "claros-continuidad/",
+        "pathname": "/examples/claros-continuidad/"
+      },
+      {
+        "index": 2,
+        "text": "Claros original",
+        "href": "../realization-engine/mission-02/cases/claros/",
+        "pathname": "/realization-engine/mission-02/cases/claros/"
+      },
+      {
+        "index": 3,
+        "text": "PULSO original",
+        "href": "../realization-engine/mission-02/cases/pulso/",
+        "pathname": "/realization-engine/mission-02/cases/pulso/"
+      },
+      {
+        "index": 4,
+        "text": "Leer la entrada de VALIRIS →",
+        "href": "../START.md",
+        "pathname": "/START.md"
+      }
+    ],
+    "observation": {
+      "javascriptErrors": [],
+      "consoleErrors": [],
+      "responses": [
+        {
+          "url": "http://127.0.0.1:35429/examples/",
+          "status": 200,
+          "resourceType": "document"
+        }
+      ],
+      "requestFailures": [],
+      "externalRequests": [],
+      "assetFailures": [],
+      "ancillaryBrowserRequests": [],
+      "applicationConsoleErrors": []
+    },
+    "status": "PASS"
+  },
+  "applications": [
+    {
+      "id": "mesa-de-montaje",
+      "path": "/examples/mesa-de-montaje/",
+      "status": "PASS",
+      "observation": {
+        "javascriptErrors": [],
+        "consoleErrors": [],
+        "responses": [
+          {
+            "url": "http://127.0.0.1:35429/examples/",
+            "status": 200,
+            "resourceType": "document"
+          },
+          {
+            "url": "http://127.0.0.1:35429/examples/mesa-de-montaje/",
+            "status": 200,
+            "resourceType": "document"
+          },
+          {
+            "url": "http://127.0.0.1:35429/examples/mesa-de-montaje/styles.css",
+            "status": 200,
+            "resourceType": "stylesheet"
+          },
+          {
+            "url": "http://127.0.0.1:35429/examples/mesa-de-montaje/app.js",
+            "status": 200,
+            "resourceType": "script"
+          }
+        ],
+        "requestFailures": [],
+        "externalRequests": [],
+        "assetFailures": [],
+        "ancillaryBrowserRequests": [],
+        "applicationConsoleErrors": []
+      },
+      "navigation": {
+        "from": "/examples/",
+        "link": "mesa-de-montaje/",
+        "resolved": "http://127.0.0.1:35429/examples/mesa-de-montaje/"
+      },
+      "title": "Mesa de montaje · VALIRIS",
+      "heading": "Mesa de\nmontaje.",
+      "initialContent": {
+        "reference": "28 min + ?",
+        "draft": "28 min + ?",
+        "fragments": 6,
+        "saveStatus": "Ejemplo listo · aún sin cambios"
+      },
+      "stylesheets": [
+        {
+          "href": "http://127.0.0.1:35429/examples/mesa-de-montaje/styles.css",
+          "loaded": true
+        }
+      ],
+      "requiredAssets": [
+        {
+          "path": "/examples/mesa-de-montaje/",
+          "status": 200
+        },
+        {
+          "path": "/examples/mesa-de-montaje/styles.css",
+          "status": 200
+        },
+        {
+          "path": "/examples/mesa-de-montaje/app.js",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "claros-continuidad",
+      "path": "/examples/claros-continuidad/",
+      "status": "PASS",
+      "observation": {
+        "javascriptErrors": [],
+        "consoleErrors": [],
+        "responses": [
+          {
+            "url": "http://127.0.0.1:35429/examples/",
+            "status": 200,
+            "resourceType": "document"
+          },
+          {
+            "url": "http://127.0.0.1:35429/examples/claros-continuidad/",
+            "status": 200,
+            "resourceType": "document"
+          },
+          {
+            "url": "http://127.0.0.1:35429/examples/claros-continuidad/style.css",
+            "status": 200,
+            "resourceType": "stylesheet"
+          },
+          {
+            "url": "http://127.0.0.1:35429/examples/claros-continuidad/persistence.css",
+            "status": 200,
+            "resourceType": "stylesheet"
+          },
+          {
+            "url": "http://127.0.0.1:35429/examples/claros-continuidad/portable-writing.css",
+            "status": 200,
+            "resourceType": "stylesheet"
+          },
+          {
+            "url": "http://127.0.0.1:35429/examples/claros-continuidad/persistence.js",
+            "status": 200,
+            "resourceType": "script"
+          },
+          {
+            "url": "http://127.0.0.1:35429/examples/claros-continuidad/portable-writing.js",
+            "status": 200,
+            "resourceType": "script"
+          },
+          {
+            "url": "http://127.0.0.1:35429/examples/claros-continuidad/app.js",
+            "status": 200,
+            "resourceType": "script"
+          }
+        ],
+        "requestFailures": [],
+        "externalRequests": [],
+        "assetFailures": [],
+        "ancillaryBrowserRequests": [],
+        "applicationConsoleErrors": []
+      },
+      "navigation": {
+        "from": "/examples/",
+        "link": "claros-continuidad/",
+        "resolved": "http://127.0.0.1:35429/examples/claros-continuidad/"
+      },
+      "title": "Claros · trabajos que vuelven a servir",
+      "heading": "Las cosas que hicimos.\nLo que aún podemos hacer.",
+      "initialContent": {
+        "storageReady": "true",
+        "stories": 3,
+        "saveStatus": "Guardado en este navegador · revisión 0",
+        "references": "0",
+        "writingEnabled": true
+      },
+      "stylesheets": [
+        {
+          "href": "http://127.0.0.1:35429/examples/claros-continuidad/style.css",
+          "loaded": true
+        },
+        {
+          "href": "http://127.0.0.1:35429/examples/claros-continuidad/persistence.css",
+          "loaded": true
+        },
+        {
+          "href": "http://127.0.0.1:35429/examples/claros-continuidad/portable-writing.css",
+          "loaded": true
+        }
+      ],
+      "requiredAssets": [
+        {
+          "path": "/examples/claros-continuidad/",
+          "status": 200
+        },
+        {
+          "path": "/examples/claros-continuidad/style.css",
+          "status": 200
+        },
+        {
+          "path": "/examples/claros-continuidad/persistence.css",
+          "status": 200
+        },
+        {
+          "path": "/examples/claros-continuidad/portable-writing.css",
+          "status": 200
+        },
+        {
+          "path": "/examples/claros-continuidad/persistence.js",
+          "status": 200
+        },
+        {
+          "path": "/examples/claros-continuidad/app.js",
+          "status": 200
+        },
+        {
+          "path": "/examples/claros-continuidad/portable-writing.js",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "claros-canonical",
+      "path": "/realization-engine/mission-02/cases/claros/",
+      "status": "PASS",
+      "observation": {
+        "javascriptErrors": [],
+        "consoleErrors": [],
+        "responses": [
+          {
+            "url": "http://127.0.0.1:35429/examples/",
+            "status": 200,
+            "resourceType": "document"
+          },
+          {
+            "url": "http://127.0.0.1:35429/realization-engine/mission-02/cases/claros/",
+            "status": 200,
+            "resourceType": "document"
+          },
+          {
+            "url": "http://127.0.0.1:35429/realization-engine/mission-02/cases/claros/style.css",
+            "status": 200,
+            "resourceType": "stylesheet"
+          },
+          {
+            "url": "http://127.0.0.1:35429/realization-engine/mission-02/cases/claros/persistence.css",
+            "status": 200,
+            "resourceType": "stylesheet"
+          },
+          {
+            "url": "http://127.0.0.1:35429/realization-engine/mission-02/cases/claros/persistence.js",
+            "status": 200,
+            "resourceType": "script"
+          },
+          {
+            "url": "http://127.0.0.1:35429/realization-engine/mission-02/cases/claros/app.js",
+            "status": 200,
+            "resourceType": "script"
+          }
+        ],
+        "requestFailures": [],
+        "externalRequests": [],
+        "assetFailures": [],
+        "ancillaryBrowserRequests": [],
+        "applicationConsoleErrors": []
+      },
+      "navigation": {
+        "from": "/examples/",
+        "link": "../realization-engine/mission-02/cases/claros/",
+        "resolved": "http://127.0.0.1:35429/realization-engine/mission-02/cases/claros/"
+      },
+      "title": "Claros · trabajos que vuelven a servir",
+      "heading": "Las cosas que hicimos.\nLo que aún podemos hacer.",
+      "initialContent": {
+        "storageReady": "true",
+        "stories": 3,
+        "saveStatus": "Guardado en este navegador · revisión 0",
+        "references": "0",
+        "writingEnabled": true
+      },
+      "stylesheets": [
+        {
+          "href": "http://127.0.0.1:35429/realization-engine/mission-02/cases/claros/style.css",
+          "loaded": true
+        },
+        {
+          "href": "http://127.0.0.1:35429/realization-engine/mission-02/cases/claros/persistence.css",
+          "loaded": true
+        }
+      ],
+      "requiredAssets": [
+        {
+          "path": "/realization-engine/mission-02/cases/claros/",
+          "status": 200
+        },
+        {
+          "path": "/realization-engine/mission-02/cases/claros/style.css",
+          "status": 200
+        },
+        {
+          "path": "/realization-engine/mission-02/cases/claros/persistence.css",
+          "status": 200
+        },
+        {
+          "path": "/realization-engine/mission-02/cases/claros/persistence.js",
+          "status": 200
+        },
+        {
+          "path": "/realization-engine/mission-02/cases/claros/app.js",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "pulso-canonical",
+      "path": "/realization-engine/mission-02/cases/pulso/",
+      "status": "PASS",
+      "observation": {
+        "javascriptErrors": [],
+        "consoleErrors": [],
+        "responses": [
+          {
+            "url": "http://127.0.0.1:35429/examples/",
+            "status": 200,
+            "resourceType": "document"
+          },
+          {
+            "url": "http://127.0.0.1:35429/realization-engine/mission-02/cases/pulso/",
+            "status": 200,
+            "resourceType": "document"
+          },
+          {
+            "url": "http://127.0.0.1:35429/realization-engine/mission-02/cases/pulso/style.css",
+            "status": 200,
+            "resourceType": "stylesheet"
+          },
+          {
+            "url": "http://127.0.0.1:35429/realization-engine/mission-02/cases/pulso/initial-state.js",
+            "status": 200,
+            "resourceType": "script"
+          },
+          {
+            "url": "http://127.0.0.1:35429/realization-engine/mission-02/cases/pulso/app.js",
+            "status": 200,
+            "resourceType": "script"
+          }
+        ],
+        "requestFailures": [],
+        "externalRequests": [],
+        "assetFailures": [],
+        "ancillaryBrowserRequests": [],
+        "applicationConsoleErrors": []
+      },
+      "navigation": {
+        "from": "/examples/",
+        "link": "../realization-engine/mission-02/cases/pulso/",
+        "resolved": "http://127.0.0.1:35429/realization-engine/mission-02/cases/pulso/"
+      },
+      "title": "PULSO · Taller de relaciones y movimiento",
+      "heading": "PULSO.",
+      "initialContent": {
+        "revision": "reconstruction-01",
+        "busy": "false",
+        "equation": "3 × 280 + 2 × 60 = 960 u",
+        "operation": "Relación adoptada · T 960 u",
+        "storage": "Aún no hay una copia local. Al adoptar, se guardará en este navegador."
+      },
+      "stylesheets": [
+        {
+          "href": "http://127.0.0.1:35429/realization-engine/mission-02/cases/pulso/style.css",
+          "loaded": true
+        }
+      ],
+      "requiredAssets": [
+        {
+          "path": "/realization-engine/mission-02/cases/pulso/",
+          "status": 200
+        },
+        {
+          "path": "/realization-engine/mission-02/cases/pulso/style.css",
+          "status": 200
+        },
+        {
+          "path": "/realization-engine/mission-02/cases/pulso/initial-state.js",
+          "status": 200
+        },
+        {
+          "path": "/realization-engine/mission-02/cases/pulso/app.js",
+          "status": 200
+        }
+      ]
+    }
+  ],
+  "servedFiles": [
+    {
+      "path": "examples/claros-continuidad/app.js",
+      "bytes": 36086,
+      "sha256": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+      "requests": 1
+    },
+    {
+      "path": "examples/claros-continuidad/index.html",
+      "bytes": 13376,
+      "sha256": "1cbc717aeb97206410ca20615f5ae75a8b172983a16cbf65862c30c3784c3e43",
+      "requests": 1
+    },
+    {
+      "path": "examples/claros-continuidad/persistence.css",
+      "bytes": 1002,
+      "sha256": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+      "requests": 1
+    },
+    {
+      "path": "examples/claros-continuidad/persistence.js",
+      "bytes": 18453,
+      "sha256": "fc7b95e2a3ba5c0e082e0c4a2bf70bc1c265ccc631151f54d3562ab20bb3eab1",
+      "requests": 1
+    },
+    {
+      "path": "examples/claros-continuidad/portable-writing.css",
+      "bytes": 849,
+      "sha256": "81694dad74ddd840dcd481963dd24b37beb5cc0100e892c615a8f3740811977e",
+      "requests": 1
+    },
+    {
+      "path": "examples/claros-continuidad/portable-writing.js",
+      "bytes": 5905,
+      "sha256": "0327d5d1fa16032a4e98b498c6b176326ee76e5cbc72d1acc366d3f94dff55e6",
+      "requests": 1
+    },
+    {
+      "path": "examples/claros-continuidad/style.css",
+      "bytes": 19689,
+      "sha256": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+      "requests": 1
+    },
+    {
+      "path": "examples/index.html",
+      "bytes": 3025,
+      "sha256": "76b76281b3ec4b0e2cb1e79ca579d8908d020364092e6d77442bf9bcd95d9144",
+      "requests": 5
+    },
+    {
+      "path": "examples/mesa-de-montaje/app.js",
+      "bytes": 30820,
+      "sha256": "62093b0e69a3e3c02c45e5232a6eb9a4c27a5032e29d6cb5869f4011a1bf75da",
+      "requests": 1
+    },
+    {
+      "path": "examples/mesa-de-montaje/index.html",
+      "bytes": 8924,
+      "sha256": "a30e7905c598bb8647e30a631e8f9eb141c96db67af4993d3a6ec12c5aab44dc",
+      "requests": 1
+    },
+    {
+      "path": "examples/mesa-de-montaje/styles.css",
+      "bytes": 13322,
+      "sha256": "5dc56b46c2d6c15382cc0af930ebed493574ba654bfbfad4bd5fe7b0d82e1f63",
+      "requests": 1
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/app.js",
+      "bytes": 36086,
+      "sha256": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+      "requests": 1
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/index.html",
+      "bytes": 12114,
+      "sha256": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+      "requests": 1
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/persistence.css",
+      "bytes": 1002,
+      "sha256": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+      "requests": 1
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/persistence.js",
+      "bytes": 18307,
+      "sha256": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+      "requests": 1
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/style.css",
+      "bytes": 19689,
+      "sha256": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+      "requests": 1
+    },
+    {
+      "path": "realization-engine/mission-02/cases/pulso/app.js",
+      "bytes": 14416,
+      "sha256": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+      "requests": 1
+    },
+    {
+      "path": "realization-engine/mission-02/cases/pulso/index.html",
+      "bytes": 11562,
+      "sha256": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+      "requests": 1
+    },
+    {
+      "path": "realization-engine/mission-02/cases/pulso/initial-state.js",
+      "bytes": 14656,
+      "sha256": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+      "requests": 1
+    },
+    {
+      "path": "realization-engine/mission-02/cases/pulso/style.css",
+      "bytes": 17334,
+      "sha256": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+      "requests": 1
+    }
+  ],
+  "serverFailures": [],
+  "cleanup": {
+    "browser": "closed",
+    "server": "closed",
+    "errors": [],
+    "serverListening": false
+  },
+  "limits": [
+    "The caller extracts the archive; this instrument does not replace archive integrity verification.",
+    "Node, Playwright and the browser are observation-runtime dependencies, not embedded application dependencies.",
+    "Chromium headless bootstrap only; no new accessibility, human reception, native activation or cross-engine claim."
+  ],
+  "distributionManifestSha256": "3ca7fa0d742f8a24c6a41a9271ed7a314275474dba019c471e55f67c637d1274",
+  "baseURL": "http://127.0.0.1:35429",
+  "finishedAt": "2026-12-05T14:20:22.443Z"
+}

@@ -1,0 +1,310 @@
+{
+  "status": "Publicación de contenido completada y comprobada",
+  "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+  "branch": "main",
+  "checked_at_utc": "2026-12-02 20:20:21 UTC",
+  "user_timezone": "Europe/Madrid",
+  "source_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+  "publication_commit": "2456aeaf9ad510a1191705b81be34895a52e7a79",
+  "publication_url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/commit/2456aeaf9ad510a1191705b81be34895a52e7a79",
+  "publication_tree": "1021e12dcf3d046c07e1487262524d366c83303c",
+  "scope": "Este recibo describe el commit de contenido anterior y se añade mediante un commit posterior; no pretende incluir la identidad de su propio commit.",
+  "delivery": {
+    "total_files": 42,
+    "text_files_read_back": 38,
+    "binary_files": 4,
+    "all_text_content_equal": true,
+    "all_delivery_blob_sha_equal": true
+  },
+  "text_readback": [
+    {
+      "path": "architecture/collection/00-owner-mandate.md",
+      "content_equal": true,
+      "sha": "aecc1ed47e19551fa4373ab7bef83055c59af2c6",
+      "expected_sha": "aecc1ed47e19551fa4373ab7bef83055c59af2c6"
+    },
+    {
+      "path": "architecture/collection/01-source-study.md",
+      "content_equal": true,
+      "sha": "48351bbdb6e7600548f7dcdd79036d737189e294",
+      "expected_sha": "48351bbdb6e7600548f7dcdd79036d737189e294"
+    },
+    {
+      "path": "architecture/collection/02-alternatives.md",
+      "content_equal": true,
+      "sha": "f3a9f1c83b3ab775af7897975e31ca8ac43df827",
+      "expected_sha": "f3a9f1c83b3ab775af7897975e31ca8ac43df827"
+    },
+    {
+      "path": "architecture/collection/03-recommendation-and-specializations.md",
+      "content_equal": true,
+      "sha": "9adbc4aa703e8798d88a6a68d0e2c3c42cde1ac9",
+      "expected_sha": "9adbc4aa703e8798d88a6a68d0e2c3c42cde1ac9"
+    },
+    {
+      "path": "architecture/collection/04-knowledge-architecture.md",
+      "content_equal": true,
+      "sha": "98262f2778d4bfad148474941ec82885c4391a2b",
+      "expected_sha": "98262f2778d4bfad148474941ec82885c4391a2b"
+    },
+    {
+      "path": "architecture/collection/05-coordination-context-and-realization.md",
+      "content_equal": true,
+      "sha": "5a0e344e6d58372c1c44fca1935a62c8ea18073e",
+      "expected_sha": "5a0e344e6d58372c1c44fca1935a62c8ea18073e"
+    },
+    {
+      "path": "architecture/collection/06-conceptual-simulations.md",
+      "content_equal": true,
+      "sha": "b211b980a82d1b31c75a1b11ae8cf8864e790fda",
+      "expected_sha": "b211b980a82d1b31c75a1b11ae8cf8864e790fda"
+    },
+    {
+      "path": "architecture/collection/07-integral-correspondence.md",
+      "content_equal": true,
+      "sha": "07b4e08090ed18eb823e4f50830ec42a5bfc00dd",
+      "expected_sha": "07b4e08090ed18eb823e4f50830ec42a5bfc00dd"
+    },
+    {
+      "path": "architecture/collection/08-decisions-risks-and-open-questions.md",
+      "content_equal": true,
+      "sha": "6afab513e3e7c2651500ea6c959902828fa4c39e",
+      "expected_sha": "6afab513e3e7c2651500ea6c959902828fa4c39e"
+    },
+    {
+      "path": "architecture/collection/09-technical-feasibility-and-validation.md",
+      "content_equal": true,
+      "sha": "3bb26e5b89c2c2dcfc2c16074ad0456de7b1761e",
+      "expected_sha": "3bb26e5b89c2c2dcfc2c16074ad0456de7b1761e"
+    },
+    {
+      "path": "architecture/collection/10-owner-report.md",
+      "content_equal": true,
+      "sha": "41f83d64bdc45da631356b1d76acb7d61dff35a4",
+      "expected_sha": "41f83d64bdc45da631356b1d76acb7d61dff35a4"
+    },
+    {
+      "path": "architecture/collection/11-continuity-and-verification.md",
+      "content_equal": true,
+      "sha": "902f3c0e43e01be5b80e3d362497ec5b2d13bfd0",
+      "expected_sha": "902f3c0e43e01be5b80e3d362497ec5b2d13bfd0"
+    },
+    {
+      "path": "architecture/collection/README.md",
+      "content_equal": true,
+      "sha": "a049fb9ba21f1bad887b6ae0c1d1485d5d8b1bc2",
+      "expected_sha": "a049fb9ba21f1bad887b6ae0c1d1485d5d8b1bc2"
+    },
+    {
+      "path": "architecture/collection/evidence/checkpoint-publications.json",
+      "content_equal": true,
+      "sha": "7cdae19aa6684f62a8b95c7c97f1c52622511521",
+      "expected_sha": "7cdae19aa6684f62a8b95c7c97f1c52622511521"
+    },
+    {
+      "path": "architecture/collection/evidence/consolidation-implications.md",
+      "content_equal": true,
+      "sha": "40b93d71cb6646d1bb27a17f1b84aaee2efbf750",
+      "expected_sha": "40b93d71cb6646d1bb27a17f1b84aaee2efbf750"
+    },
+    {
+      "path": "architecture/collection/evidence/consolidation-structural-evidence.json",
+      "content_equal": true,
+      "sha": "681e9b9b51a19ed626ad76d2663c487933115df0",
+      "expected_sha": "681e9b9b51a19ed626ad76d2663c487933115df0"
+    },
+    {
+      "path": "architecture/collection/evidence/documentary-verification.json",
+      "content_equal": true,
+      "sha": "77d3ab3e29a625b893fdab9268c87d7f1b0beea1",
+      "expected_sha": "77d3ab3e29a625b893fdab9268c87d7f1b0beea1"
+    },
+    {
+      "path": "architecture/collection/evidence/knowledge-correspondence.json",
+      "content_equal": true,
+      "sha": "db8006ab6924e36040e1e6872b6ccebfbe6ddc02",
+      "expected_sha": "db8006ab6924e36040e1e6872b6ccebfbe6ddc02"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/README.md",
+      "content_equal": true,
+      "sha": "c341767ee8467372cc5e1424ad6f7840fd375a9d",
+      "expected_sha": "c341767ee8467372cc5e1424ad6f7840fd375a9d"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/architecture-map-specification.json",
+      "content_equal": true,
+      "sha": "c6924a400c068ee1698723627c8d80b5c7e281b2",
+      "expected_sha": "c6924a400c068ee1698723627c8d80b5c7e281b2"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/canvas-validation-final.json",
+      "content_equal": true,
+      "sha": "134dc8945e4b02f13b85f9d4f8bb4a23c18e97e3",
+      "expected_sha": "134dc8945e4b02f13b85f9d4f8bb4a23c18e97e3"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/creation-retry-result.json",
+      "content_equal": true,
+      "sha": "5b319fd56bb99e902b5cec6bda3c4f0e6b1ba238",
+      "expected_sha": "5b319fd56bb99e902b5cec6bda3c4f0e6b1ba238"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/edits-layout-and-list.json",
+      "content_equal": true,
+      "sha": "b76de249ebbe1632cf2e5493ddea3e43b01cca75",
+      "expected_sha": "b76de249ebbe1632cf2e5493ddea3e43b01cca75"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/final-p06-and-validation.json",
+      "content_equal": true,
+      "sha": "493ba8c385aca24a02168edaeefbb62e9b528cb7",
+      "expected_sha": "493ba8c385aca24a02168edaeefbb62e9b528cb7"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/final-text-and-validation.json",
+      "content_equal": true,
+      "sha": "abaa2e8fc455ac45a0a677a5acb744880183f205",
+      "expected_sha": "abaa2e8fc455ac45a0a677a5acb744880183f205"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/metadata-final.json",
+      "content_equal": true,
+      "sha": "5c7c2d23f4eb2eb9831f136f1cc85e9805575e48",
+      "expected_sha": "5c7c2d23f4eb2eb9831f136f1cc85e9805575e48"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/original-atlas-metadata-final.json",
+      "content_equal": true,
+      "sha": "446b0796f4602c997d9aa66ceaadb2c080a2d135",
+      "expected_sha": "446b0796f4602c997d9aa66ceaadb2c080a2d135"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/original-general-metadata-final.json",
+      "content_equal": true,
+      "sha": "5a8834300b6bacacb13ed178c9be80b5ce6f5b46",
+      "expected_sha": "5a8834300b6bacacb13ed178c9be80b5ce6f5b46"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/persistence-comparison.json",
+      "content_equal": true,
+      "sha": "3ddfd98881076d7b347f514f06df81b6e54d640c",
+      "expected_sha": "3ddfd98881076d7b347f514f06df81b6e54d640c"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/png-manifest.json",
+      "content_equal": true,
+      "sha": "c60bcfb306ed91d6758b04f428ea975cfb20f662",
+      "expected_sha": "c60bcfb306ed91d6758b04f428ea975cfb20f662"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/preflight-final.json",
+      "content_equal": true,
+      "sha": "4973767db8ae3366dda6106153083e9e3e3453a5",
+      "expected_sha": "4973767db8ae3366dda6106153083e9e3e3453a5"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/readback-page-1-final.json",
+      "content_equal": true,
+      "sha": "08d0f020199935f84fddbf4937c819430a30bf15",
+      "expected_sha": "08d0f020199935f84fddbf4937c819430a30bf15"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/readback-page-2-final.json",
+      "content_equal": true,
+      "sha": "6800326563c974c024318530c6e54af9bfcd0d05",
+      "expected_sha": "6800326563c974c024318530c6e54af9bfcd0d05"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/readback-page-3-final.json",
+      "content_equal": true,
+      "sha": "b94a06e9014fe390545181d078dc3e9e0ebe5629",
+      "expected_sha": "b94a06e9014fe390545181d078dc3e9e0ebe5629"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/readback-page-4-final.json",
+      "content_equal": true,
+      "sha": "71d0e53f31d59098b9c96fa0ba7ab41166e35a22",
+      "expected_sha": "71d0e53f31d59098b9c96fa0ba7ab41166e35a22"
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/verify-readback.py",
+      "content_equal": true,
+      "sha": "fe9c8065894e5d1b30a3f41cce41f7e1711e6c6e",
+      "expected_sha": "fe9c8065894e5d1b30a3f41cce41f7e1711e6c6e"
+    },
+    {
+      "path": "architecture/collection/evidence/reading-register.json",
+      "content_equal": true,
+      "sha": "9b66c64973fca029a75a16d20761702c6994235b",
+      "expected_sha": "9b66c64973fca029a75a16d20761702c6994235b"
+    },
+    {
+      "path": "architecture/collection/evidence/source-acquisition.json",
+      "content_equal": true,
+      "sha": "a169a3d3dd3b6d324854dde8c7983aaad2583d43",
+      "expected_sha": "a169a3d3dd3b6d324854dde8c7983aaad2583d43"
+    }
+  ],
+  "binaries": [
+    {
+      "path": "architecture/collection/evidence/lucid/page-1.png",
+      "bytes": 114559,
+      "sha256": "e9dd909a2fcc79e28585b830fce892107a440b02c6849666ea2d71e8a11bf286",
+      "expected_git_blob_sha": "f18aec18deccaa057155584028c49cead3725317",
+      "persisted_git_blob_sha": "f18aec18deccaa057155584028c49cead3725317",
+      "matches": true
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/page-2.png",
+      "bytes": 103612,
+      "sha256": "0af86284f1693e177e45eb0d06d9ea38aa154602cbf364bd00c5947ecf7f6112",
+      "expected_git_blob_sha": "878c7e099007bb075bff7920f78111789576cbc2",
+      "persisted_git_blob_sha": "878c7e099007bb075bff7920f78111789576cbc2",
+      "matches": true
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/page-3.png",
+      "bytes": 98746,
+      "sha256": "d6e7c8b2de5fffead5ce4833f4605f3305b76cad2ddab05b6568f0439ad62317",
+      "expected_git_blob_sha": "636916603188c67fb8b25045bc5bcc45b81d60d4",
+      "persisted_git_blob_sha": "636916603188c67fb8b25045bc5bcc45b81d60d4",
+      "matches": true
+    },
+    {
+      "path": "architecture/collection/evidence/lucid/page-4.png",
+      "bytes": 108101,
+      "sha256": "4fbfb8ebc06ff9e32854c241abc03b5ebeb06d6519662a5e55760e95c846f522",
+      "expected_git_blob_sha": "226b7b4cfd7e53e04334eaa180f39ecc16ba27e8",
+      "persisted_git_blob_sha": "226b7b4cfd7e53e04334eaa180f39ecc16ba27e8",
+      "matches": true
+    }
+  ],
+  "preservation": {
+    "head": "2456aeaf9ad510a1191705b81be34895a52e7a79",
+    "head_matches": true,
+    "tree_truncated": false,
+    "original_files": 328,
+    "original_changes": [],
+    "delivery_files": 42,
+    "delivery_mismatches": [],
+    "new_paths_outside_authorized_area": []
+  },
+  "documentary_checks": "documentary-verification.json",
+  "earlier_checkpoints": "checkpoint-publications.json",
+  "lucid": {
+    "document_id": "1938d0af-3d3b-4fec-a331-9a5df4ecfdea",
+    "url": "https://lucid.app/lucidchart/1938d0af-3d3b-4fec-a331-9a5df4ecfdea/edit",
+    "revision": 112,
+    "pages": 4,
+    "content_mismatches": 0,
+    "persisted_url_actions": 12,
+    "click_navigation_tested": false,
+    "original_map_revisions": {
+      "general": 2356,
+      "atlas": 402
+    },
+    "evidence": "lucid/README.md"
+  },
+  "intellectual_status": "Concepción v1 para deliberación. Propuesta no aprobada, skills no construidas, validación experimental no ejecutada."
+}

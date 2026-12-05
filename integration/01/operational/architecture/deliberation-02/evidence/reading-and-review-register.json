@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Europe/Madrid",
+  "scope": "Registro de fuentes reutilizadas, lecturas focales y revisión intelectual de la segunda deliberación. No auditoría empírica de eficacia ni reconstrucción de razonamientos privados.",
+  "source_authority": {
+    "mandate": "00-owner-mandate.md",
+    "approved_direction": "Modelo4",
+    "particular_architecture_status": "propuesta_para_deliberacion",
+    "canonical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+    "prior_architecture_commit": "b8f17d5f0e37b09c7f094faf6b64a15e0883c0f1"
+  },
+  "reuse_and_reading": [
+    {
+      "source": "architecture/collection",
+      "scope": "Estudio anterior reutilizado íntegramente como antecedente. Identidad de sus 43 archivos cotejada; relectura focal de arquitectura, conocimiento, coordinación, ejercicios, decisiones e informe. No se repitió la investigación general."
+    },
+    {
+      "source": "Contratos de cierre P01–P07",
+      "scope": "Siete contratos completos releídos por el frente contractual; 54 correspondencias y 66 citas exactas. Reproducción documental independiente de citas, líneas y blobs."
+    },
+    {
+      "source": "P08 y matriz de correspondencia v1",
+      "scope": "Patrimonio heredado; pasajes y enriquecimientos revisitados para usos nuevos y límites. 53CE+8EN, títulos, anchors y JSON pointers cotejados. No segunda auditoría semántica general de P08."
+    },
+    {
+      "source": "Documentación técnica primaria",
+      "scope": "Formato skills, exposición de capacidades, acceso y responsabilidades del host. Fuentes y alcance en 10. No instalación ni ensayo de la colección."
+    },
+    {
+      "source": "Nuevo mapa Lucid",
+      "scope": "Mandato,01,02,03,10 y decisiones de síntesis. Creación, recuperación, comparación y observación de cuatro PNG por frente visual y síntesis."
+    }
+  ],
+  "reviews": [
+    {
+      "id": "RV2-01",
+      "focus": "Recomendación02 y ejercicios07",
+      "reviewer_role": "contratos_y_autoridad",
+      "result": "Sin contradicciones materiales sobre secuencia, contratos o evidencia. Detectada ambigüedad entre regla de producto y aceptación de participantes en E5.",
+      "resolution": "E5 distingue regla confirmada, autoridad sobre producto y alcance efectivo de aceptaciones. Verificado de nuevo sin incidencias."
+    },
+    {
+      "id": "RV2-02",
+      "focus": "EN03/EN08 en03",
+      "reviewer_role": "conocimiento",
+      "result": "Precisar ausencias/aperturas y acción/razonamiento/continuidad expresiva.",
+      "resolution": "Definiciones corregidas y conservados sus límites de transferencia."
+    },
+    {
+      "id": "RV2-03",
+      "focus": "Contexto06",
+      "reviewer_role": "conocimiento",
+      "result": "Añadir juicio situado y sus razones como fundamento; arquitectura de autoridad y suficiencia coherente.",
+      "resolution": "Integrado sin convertir distinciones en máquina de estados."
+    },
+    {
+      "id": "RV2-04",
+      "focus": "Ejercicios07",
+      "reviewer_role": "conocimiento",
+      "result": "Misma ambigüedad E5; coexistencia de construcción/resultado E8 parecía necesaria; referencia EN02 de E1 no específica.",
+      "resolution": "Autoridad precisada, coexistencia como posibilidad y referencia EN02 retirada."
+    },
+    {
+      "id": "RV2-05",
+      "focus": "Decisiones09 y E5 corregido",
+      "reviewer_role": "contratos_y_autoridad",
+      "result": "Dirección aprobada, fundamentos respaldados, propuestas e hipótesis separados; AR01–14 no aprobadas por arrastre; corrección E5 suficiente.",
+      "resolution": "Sin cambios adicionales requeridos."
+    },
+    {
+      "id": "RV2-06",
+      "focus": "Informe11",
+      "reviewer_role": "critica_y_viabilidad",
+      "result": "Lectura íntegra; sin problemas materiales de coherencia, capacidad técnica, sucesión, autoridad o evidencia.",
+      "resolution": "Sin cambios requeridos."
+    },
+    {
+      "id": "RV2-07",
+      "focus": "Nuevo mapa",
+      "reviewer_role": "visual_y_sintesis",
+      "result": "63figuras/12relaciones/16URL coincidentes; 4PNG observados, sin recortes/solapamientos visibles a escala examinada.",
+      "resolution": "Único ajuste epistemológico: busca reducir riesgos. Sin pruebas de clics/editor/cuentas y sin certificarH05."
+    }
+  ],
+  "reviewed_document_sha256": {
+    "01-strategic-decision-and-critical-evaluation.md": "9b194ef8738a141fc926cbeaf1d46412a9ee6215aff3e88c5d0c67ddeab45406",
+    "02-architecture-recommendation.md": "38ddec346905e2f1a433be766b00dcf844334b78b95951a944a51579275ca228",
+    "03-generative-activation-and-collaboration.md": "93349ca98fe983718b730a84a1f9507b4aff47f078bf6e89e08e9178650647cd",
+    "04-contractual-conceptual-adaptation.md": "8e9ef8ba45f33388e743b073bc23a138cc83513c242906d068d133bfb2071e60",
+    "05-intellectual-constitution-and-knowledge.md": "bce34e7b7b6fcd6ebdda0b71dc545762417bfe1231de4aeeeeb95559c34ebbad",
+    "06-context-authority-and-sufficiency.md": "e0690611b556ea9b13e6de03499ae70d73b6fab70f71631d8c9281e83a2f37b8",
+    "07-conceptual-exercises.md": "5698d02345ac77de607f7797c33f14fc4433098d4241ddcc96558ec5f1cb65ae",
+    "08-source-correspondence-delta.md": "b3f7713dcce358a1b78bdba6c4d6abd322b18a791adbcd6eae8d2ffcc48e26d3",
+    "09-decisions-changes-risks-and-validation.md": "cb5efa33851a9b53904b037a993149dcdcdfdf9afbb17b9c458899fb73f08e07",
+    "10-technical-feasibility-and-critical-challenge.md": "c2639d63eb0d7bbfeb39d0e7bd29d8636a30fc1055843a17f178004b3bc194ce",
+    "11-owner-report.md": "5b83cc6fd0a5d42c6f64fab97e27e26b6c808f433510ebcf91c0b557b8667b0b"
+  },
+  "verification_references": [
+    "matrix-verification.json",
+    "documentary-verification.json",
+    "lucid/persistence-comparison.json",
+    "lucid/source-and-mutation-ledger.json"
+  ],
+  "limits": [
+    "La revisión cruzada utiliza agentes del mismo trabajo; no se presenta como validación externa independiente.",
+    "Ejercicios conceptuales; no productos construidos, materiales nuevos observados ni reacciones de usuarios.",
+    "Completitud de referencias no demuestra utilización intelectual ni causalidad creativa.",
+    "No se construyeron las futuras skills, coordinación, memoria o recuperación de VALIRIS."
+  ]
+}

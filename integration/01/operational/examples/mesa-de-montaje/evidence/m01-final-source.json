@@ -1,0 +1,23 @@
+{
+  "kind": "M-01 correction identity",
+  "source_files": {
+    "app.js": "62093b0e69a3e3c02c45e5232a6eb9a4c27a5032e29d6cb5869f4011a1bf75da",
+    "index.html": "a30e7905c598bb8647e30a631e8f9eb141c96db67af4993d3a6ec12c5aab44dc",
+    "styles.css": "5dc56b46c2d6c15382cc0af930ebed493574ba654bfbfad4bd5fe7b0d82e1f63",
+    "verify.cjs": "6d79d9dfb4396861839a5d538067348ae7de14d3b6b55335d6a4bf68c41a6942",
+    "verify-size.cjs": "47eb494260115b910e7bc9f6c5804b70c8bd32fc336073a204981a52b3aefc00",
+    "README.md": "72fbf888d7f33aaeb08f0e9a1b7095828fd53507433adcfaf0f3905b2b099b1c",
+    "evidence/source-use.json": "be525269bcb0546257e25f170deb59c868a06eb0e42aa08d330053680e90fd5f",
+    "evidence/change-M01.diff": "deaabd305d6353ad254ddb15752b0cc337ace6fb1ed4f4815d72f1283a26cb2b"
+  },
+  "product_changed": [
+    "app.js"
+  ],
+  "pre_fix_source": "evidence/m01-before/source.zip",
+  "general_verification": "evidence/run-2026-12-05T14-09-24-811Z/verification.json",
+  "focused_verification": "evidence/m01-run-2026-12-05T14-10-27-960Z/result.json",
+  "history_target_bytes": 500000,
+  "maximum_core_bound_bytes": 2603264,
+  "archive_domain_bytes": 3103264,
+  "encoding": "UTF-8; JSON escape upper bound six bytes per UTF-16 unit; compact serialization with no separate export envelope"
+}

@@ -1,0 +1,504 @@
+{
+  "kind": "focused-M-01-regression",
+  "startedAt": "2026-12-05T14:10:27.961Z",
+  "sourceHashes": {
+    "app.js": "62093b0e69a3e3c02c45e5232a6eb9a4c27a5032e29d6cb5869f4011a1bf75da",
+    "index.html": "a30e7905c598bb8647e30a631e8f9eb141c96db67af4993d3a6ec12c5aab44dc",
+    "styles.css": "5dc56b46c2d6c15382cc0af930ebed493574ba654bfbfad4bd5fe7b0d82e1f63",
+    "verify-size.cjs": "47eb494260115b910e7bc9f6c5804b70c8bd32fc336073a204981a52b3aefc00"
+  },
+  "policy": {
+    "ordinaryTargetBytes": 500000,
+    "archiveLimitBytes": 3103264,
+    "measure": "UTF-8 bytes; storage and export use identical compact JSON"
+  },
+  "checks": [
+    {
+      "name": "ascii: 29 ordinary edits remain readable with all current notes, reference and previous recovery intact",
+      "passed": true,
+      "bytes": 493645,
+      "past": 25,
+      "historyPruned": 4
+    },
+    {
+      "name": "ascii: compact export equals stored bytes, reload preserves the complete pending form and retained horizon",
+      "passed": true,
+      "exportBytes": 487297,
+      "historyHelp": "1 ficha tiene cambios sin aplicar. Aplícalos o descártalos antes de usar el historial. Historial disponible: 24 para deshacer y 0 para rehacer; hasta 30 por dirección, limitado también por tamaño. Se han retirado 5 puntos de historial; la referencia, el ensayo y las fichas pendientes se conservan completos."
+    },
+    {
+      "name": "ascii: exported file imports exactly and previous-workspace recovery retains current writing plus pending form",
+      "passed": true
+    },
+    {
+      "name": "unicode: 29 ordinary edits remain readable with all current notes, reference and previous recovery intact",
+      "passed": true,
+      "bytes": 477254,
+      "past": 10,
+      "historyPruned": 19
+    },
+    {
+      "name": "unicode: compact export equals stored bytes, reload preserves the complete pending form and retained horizon",
+      "passed": true,
+      "exportBytes": 484282,
+      "historyHelp": "1 ficha tiene cambios sin aplicar. Aplícalos o descártalos antes de usar el historial. Historial disponible: 10 para deshacer y 0 para rehacer; hasta 30 por dirección, limitado también por tamaño. Se han retirado 19 puntos de historial; la referencia, el ensayo y las fichas pendientes se conservan completos."
+    },
+    {
+      "name": "unicode: exported file imports exactly and previous-workspace recovery retains current writing plus pending form",
+      "passed": true
+    },
+    {
+      "name": "The exact M-01 oversized export opens with explicit history adjustment and no loss of current/reference/form data",
+      "passed": true
+    },
+    {
+      "name": "Replaying the legacy oversized storage value resumes actual work without overwriting its original bytes on read",
+      "passed": true,
+      "preparation": "Exact old export placed in localStorage to exercise the old persisted representation"
+    },
+    {
+      "name": "A structurally valid large core retains all 32 references, drafts and pending forms; only its history is retired",
+      "passed": true,
+      "preparation": "Synthetic schema-boundary input",
+      "essentialBytes": 1160966,
+      "archiveLimit": 3103264
+    },
+    {
+      "name": "An input beyond the derived byte domain leaves the existing valid document byte-identical",
+      "passed": true
+    }
+  ],
+  "steps": {
+    "ascii": [
+      {
+        "edit": 1,
+        "utf8Bytes": 7719,
+        "utf16Units": 7672,
+        "past": 1,
+        "historyPruned": 0
+      },
+      {
+        "edit": 2,
+        "utf8Bytes": 15205,
+        "utf16Units": 15141,
+        "past": 2,
+        "historyPruned": 0
+      },
+      {
+        "edit": 3,
+        "utf8Bytes": 25630,
+        "utf16Units": 25550,
+        "past": 3,
+        "historyPruned": 0
+      },
+      {
+        "edit": 4,
+        "utf8Bytes": 39019,
+        "utf16Units": 38922,
+        "past": 4,
+        "historyPruned": 0
+      },
+      {
+        "edit": 5,
+        "utf8Bytes": 55343,
+        "utf16Units": 55231,
+        "past": 5,
+        "historyPruned": 0
+      },
+      {
+        "edit": 6,
+        "utf8Bytes": 74599,
+        "utf16Units": 74473,
+        "past": 6,
+        "historyPruned": 0
+      },
+      {
+        "edit": 7,
+        "utf8Bytes": 93862,
+        "utf16Units": 93723,
+        "past": 7,
+        "historyPruned": 0
+      },
+      {
+        "edit": 8,
+        "utf8Bytes": 113123,
+        "utf16Units": 112971,
+        "past": 8,
+        "historyPruned": 0
+      },
+      {
+        "edit": 9,
+        "utf8Bytes": 132381,
+        "utf16Units": 132216,
+        "past": 9,
+        "historyPruned": 0
+      },
+      {
+        "edit": 10,
+        "utf8Bytes": 151664,
+        "utf16Units": 151485,
+        "past": 10,
+        "historyPruned": 0
+      },
+      {
+        "edit": 11,
+        "utf8Bytes": 170931,
+        "utf16Units": 170739,
+        "past": 11,
+        "historyPruned": 0
+      },
+      {
+        "edit": 12,
+        "utf8Bytes": 190187,
+        "utf16Units": 189981,
+        "past": 12,
+        "historyPruned": 0
+      },
+      {
+        "edit": 13,
+        "utf8Bytes": 209450,
+        "utf16Units": 209231,
+        "past": 13,
+        "historyPruned": 0
+      },
+      {
+        "edit": 14,
+        "utf8Bytes": 228711,
+        "utf16Units": 228479,
+        "past": 14,
+        "historyPruned": 0
+      },
+      {
+        "edit": 15,
+        "utf8Bytes": 247969,
+        "utf16Units": 247724,
+        "past": 15,
+        "historyPruned": 0
+      },
+      {
+        "edit": 16,
+        "utf8Bytes": 267251,
+        "utf16Units": 266992,
+        "past": 16,
+        "historyPruned": 0
+      },
+      {
+        "edit": 17,
+        "utf8Bytes": 286518,
+        "utf16Units": 286246,
+        "past": 17,
+        "historyPruned": 0
+      },
+      {
+        "edit": 18,
+        "utf8Bytes": 305774,
+        "utf16Units": 305488,
+        "past": 18,
+        "historyPruned": 0
+      },
+      {
+        "edit": 19,
+        "utf8Bytes": 325037,
+        "utf16Units": 324738,
+        "past": 19,
+        "historyPruned": 0
+      },
+      {
+        "edit": 20,
+        "utf8Bytes": 344298,
+        "utf16Units": 343986,
+        "past": 20,
+        "historyPruned": 0
+      },
+      {
+        "edit": 21,
+        "utf8Bytes": 363556,
+        "utf16Units": 363231,
+        "past": 21,
+        "historyPruned": 0
+      },
+      {
+        "edit": 22,
+        "utf8Bytes": 382838,
+        "utf16Units": 382499,
+        "past": 22,
+        "historyPruned": 0
+      },
+      {
+        "edit": 23,
+        "utf8Bytes": 402105,
+        "utf16Units": 401753,
+        "past": 23,
+        "historyPruned": 0
+      },
+      {
+        "edit": 24,
+        "utf8Bytes": 421361,
+        "utf16Units": 420995,
+        "past": 24,
+        "historyPruned": 0
+      },
+      {
+        "edit": 25,
+        "utf8Bytes": 440624,
+        "utf16Units": 440245,
+        "past": 25,
+        "historyPruned": 0
+      },
+      {
+        "edit": 26,
+        "utf8Bytes": 459885,
+        "utf16Units": 459493,
+        "past": 26,
+        "historyPruned": 0
+      },
+      {
+        "edit": 27,
+        "utf8Bytes": 479143,
+        "utf16Units": 478738,
+        "past": 27,
+        "historyPruned": 0
+      },
+      {
+        "edit": 28,
+        "utf8Bytes": 498425,
+        "utf16Units": 498006,
+        "past": 28,
+        "historyPruned": 0
+      },
+      {
+        "edit": 29,
+        "utf8Bytes": 493645,
+        "utf16Units": 493281,
+        "past": 25,
+        "historyPruned": 4
+      }
+    ],
+    "unicode": [
+      {
+        "edit": 1,
+        "utf8Bytes": 11715,
+        "utf16Units": 7672,
+        "past": 1,
+        "historyPruned": 0
+      },
+      {
+        "edit": 2,
+        "utf8Bytes": 27193,
+        "utf16Units": 15141,
+        "past": 2,
+        "historyPruned": 0
+      },
+      {
+        "edit": 3,
+        "utf8Bytes": 49606,
+        "utf16Units": 25550,
+        "past": 3,
+        "historyPruned": 0
+      },
+      {
+        "edit": 4,
+        "utf8Bytes": 78979,
+        "utf16Units": 38922,
+        "past": 4,
+        "historyPruned": 0
+      },
+      {
+        "edit": 5,
+        "utf8Bytes": 115283,
+        "utf16Units": 55231,
+        "past": 5,
+        "historyPruned": 0
+      },
+      {
+        "edit": 6,
+        "utf8Bytes": 158515,
+        "utf16Units": 74473,
+        "past": 6,
+        "historyPruned": 0
+      },
+      {
+        "edit": 7,
+        "utf8Bytes": 201754,
+        "utf16Units": 93723,
+        "past": 7,
+        "historyPruned": 0
+      },
+      {
+        "edit": 8,
+        "utf8Bytes": 244991,
+        "utf16Units": 112971,
+        "past": 8,
+        "historyPruned": 0
+      },
+      {
+        "edit": 9,
+        "utf8Bytes": 288225,
+        "utf16Units": 132216,
+        "past": 9,
+        "historyPruned": 0
+      },
+      {
+        "edit": 10,
+        "utf8Bytes": 331484,
+        "utf16Units": 151485,
+        "past": 10,
+        "historyPruned": 0
+      },
+      {
+        "edit": 11,
+        "utf8Bytes": 374727,
+        "utf16Units": 170739,
+        "past": 11,
+        "historyPruned": 0
+      },
+      {
+        "edit": 12,
+        "utf8Bytes": 417959,
+        "utf16Units": 189981,
+        "past": 12,
+        "historyPruned": 0
+      },
+      {
+        "edit": 13,
+        "utf8Bytes": 461198,
+        "utf16Units": 209231,
+        "past": 13,
+        "historyPruned": 0
+      },
+      {
+        "edit": 14,
+        "utf8Bytes": 494319,
+        "utf16Units": 222393,
+        "past": 12,
+        "historyPruned": 2
+      },
+      {
+        "edit": 15,
+        "utf8Bytes": 499646,
+        "utf16Units": 223745,
+        "past": 11,
+        "historyPruned": 4
+      },
+      {
+        "edit": 16,
+        "utf8Bytes": 477249,
+        "utf16Units": 213354,
+        "past": 10,
+        "historyPruned": 6
+      },
+      {
+        "edit": 17,
+        "utf8Bytes": 477253,
+        "utf16Units": 213358,
+        "past": 10,
+        "historyPruned": 7
+      },
+      {
+        "edit": 18,
+        "utf8Bytes": 477247,
+        "utf16Units": 213351,
+        "past": 10,
+        "historyPruned": 8
+      },
+      {
+        "edit": 19,
+        "utf8Bytes": 477252,
+        "utf16Units": 213356,
+        "past": 10,
+        "historyPruned": 9
+      },
+      {
+        "edit": 20,
+        "utf8Bytes": 477237,
+        "utf16Units": 213342,
+        "past": 10,
+        "historyPruned": 10
+      },
+      {
+        "edit": 21,
+        "utf8Bytes": 477226,
+        "utf16Units": 213331,
+        "past": 10,
+        "historyPruned": 11
+      },
+      {
+        "edit": 22,
+        "utf8Bytes": 477250,
+        "utf16Units": 213355,
+        "past": 10,
+        "historyPruned": 12
+      },
+      {
+        "edit": 23,
+        "utf8Bytes": 477254,
+        "utf16Units": 213359,
+        "past": 10,
+        "historyPruned": 13
+      },
+      {
+        "edit": 24,
+        "utf8Bytes": 477248,
+        "utf16Units": 213352,
+        "past": 10,
+        "historyPruned": 14
+      },
+      {
+        "edit": 25,
+        "utf8Bytes": 477253,
+        "utf16Units": 213357,
+        "past": 10,
+        "historyPruned": 15
+      },
+      {
+        "edit": 26,
+        "utf8Bytes": 477237,
+        "utf16Units": 213342,
+        "past": 10,
+        "historyPruned": 16
+      },
+      {
+        "edit": 27,
+        "utf8Bytes": 477226,
+        "utf16Units": 213331,
+        "past": 10,
+        "historyPruned": 17
+      },
+      {
+        "edit": 28,
+        "utf8Bytes": 477250,
+        "utf16Units": 213355,
+        "past": 10,
+        "historyPruned": 18
+      },
+      {
+        "edit": 29,
+        "utf8Bytes": 477254,
+        "utf16Units": 213359,
+        "past": 10,
+        "historyPruned": 19
+      }
+    ]
+  },
+  "errors": [],
+  "cleanup": {
+    "browser": "closed",
+    "server": "closed"
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "browser": "158.0.8127.0"
+  },
+  "legacyInput": {
+    "path": "evidence/m01-before/ordinary-export.json",
+    "sha256": "5f7732462560f1cdc7a04dd2a9583393a5a65393d10e78be58b6bd5ad96de742",
+    "bytes": 535273
+  },
+  "passed": true,
+  "finishedAt": "2026-12-05T14:10:38.640Z",
+  "limits": [
+    "Chromium headless; no human or physical-device observation",
+    "Only the stated regression and schema boundary cases",
+    "No claim of atomic multiwriter storage"
+  ]
+}

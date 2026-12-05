@@ -1,0 +1,3 @@
+# Encargo
+
+Un grupo vecinal comparte herramientas. Quiero explorar una representación parecida a un pequeño paisaje: cada herramienta deja huellas de uso y puede verse cerca de los trabajos en los que ayudó. Todavía no sé si eso será un archivo contemplativo, una forma de pedir préstamos o algo distinto. No quiero que aparecer cerca de otra persona implique que le pertenece ni que una huella equivalga a una reserva. Desarrolla una posibilidad concreta desde esa intuición visual, incluyendo qué podría llegar a hacerse, cómo se entendería y qué conflictos reales aparecerían. Puedes transformar la intuición si descubres una mejor. No tengo datos de usuarios ni autorización para reservar nada.

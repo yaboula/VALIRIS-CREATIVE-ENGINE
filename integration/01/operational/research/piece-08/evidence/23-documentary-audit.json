@@ -1,0 +1,292 @@
+{
+  "schema": "valiris.p08.documentary-audit.v1",
+  "date": "2026-12-02",
+  "stage": "prepublication_content_verification",
+  "baseline_commit": "a4613cb991a23520abfe78f459a36561a982f134",
+  "baseline_tree": "b20f3ec428d5bf2039286d2d5bdda2a547225d11",
+  "scope": "Own research documents, source metadata, historical inventory identity and navigation; no implementation or efficacy testing. Publication preserves every untouched remote blob through the baseline tree.",
+  "checks": {
+    "mandate_byte_identical_to_user_attachment": true,
+    "historical_rows": 790,
+    "historical_identity_fields_unchanged": true,
+    "only_historical_changed_fields": [
+      {
+        "registro": "0031",
+        "field": "estado"
+      },
+      {
+        "registro": "0328",
+        "field": "estado"
+      }
+    ],
+    "existing_modified_paths": [
+      "README.md",
+      "research/piece-08/04-candidate-register.md",
+      "research/piece-08/08-path-register.csv",
+      "research/piece-08/17-study-checkpoint.md"
+    ],
+    "historical04_17_bodies_preserved_with_added_navigation": true,
+    "relative_links_checked": 224,
+    "missing_relative_links": [],
+    "skills_dossiers": 28,
+    "skill_K": 111,
+    "skill_K_increment": 15,
+    "complementary_dossiers": 4,
+    "complementary_K": 8,
+    "new_K_all_indexed_in21": true,
+    "no_external_assets_or_scripts_in_publication": true,
+    "lucid_existing_nodes_updated": 6,
+    "lucid_nodes_added": 6,
+    "lucid_validation_issues": []
+  },
+  "per_study_K": {
+    "S001": 7,
+    "S002": 5,
+    "S003": 8,
+    "S004": 6,
+    "S005": 5,
+    "S006": 6,
+    "S007": 8,
+    "S008": 5,
+    "S009": 4,
+    "S010": 10,
+    "S011": 5,
+    "S012": 2,
+    "S013": 0,
+    "S014": 0,
+    "S015": 4,
+    "S016": 5,
+    "S017": 2,
+    "S018": 5,
+    "S019": 5,
+    "S020": 4,
+    "S021": 1,
+    "S022": 2,
+    "S023": 2,
+    "S024": 0,
+    "S025": 4,
+    "S026": 2,
+    "S027": 2,
+    "S028": 2
+  },
+  "complementary_K": {
+    "C003": 3,
+    "C002": 2,
+    "C001": 3,
+    "C004": 0
+  },
+  "historical_states": {
+    "analisis_documental_completo": 14,
+    "ruta_verificada_pendiente_pertinencia_linaje": 766,
+    "lectura_parcial": 2,
+    "lectura_parcial_entrada_dependencias_pendientes": 2,
+    "analisis_documental_nucleo_completo_ejemplos_parciales": 1,
+    "dependencia_textual_leida_sin_estudio_independiente": 1,
+    "lectura_contextual_integra_sin_estudio_independiente": 1,
+    "inspeccion_preliminar_contenido_dependencias_pendientes": 2,
+    "analisis_documental_parcial": 1
+  },
+  "publication_files_except_this_audit": [
+    {
+      "path": "README.md",
+      "bytes": 22590,
+      "git_blob_sha": "c9f952d2c27572bec3585775f889d815e39878a7",
+      "sha256": "17472201d0de822beb158303bf0ec3d4f20f3b6e5ceffc23cc21f3a5fada0508",
+      "status": "modified"
+    },
+    {
+      "path": "research/piece-08/04-candidate-register.md",
+      "bytes": 12346,
+      "git_blob_sha": "4390ceb199f04c68205461d117ad1fe390436f5c",
+      "sha256": "ef80c30804e2f669e8622062c4c8f1eb5db8fcd4a1c28e69f4e3274c355b39d6",
+      "status": "modified"
+    },
+    {
+      "path": "research/piece-08/08-path-register.csv",
+      "bytes": 134306,
+      "git_blob_sha": "b29048874316047079f33a563f0615f30a949574",
+      "sha256": "bac80113488d0f9a65ee10e952b3bd8722fc3e1f6f3f3c3e82954cdb143a886e",
+      "status": "modified"
+    },
+    {
+      "path": "research/piece-08/17-study-checkpoint.md",
+      "bytes": 13890,
+      "git_blob_sha": "47481c8d7f4f116a15e91f7866cd5a119a0d719a",
+      "sha256": "f2d7d43c34624a2b36caff59abfe9eb1fb602f592eb896201216d224c450d230",
+      "status": "modified"
+    },
+    {
+      "path": "research/piece-08/19-generative-research-mandate.md",
+      "bytes": 15425,
+      "git_blob_sha": "a4b0e9f91cda683bfd15c38d2ac65297ae00399a",
+      "sha256": "6745a052f246fb3fe381648e682ffcaf883a23b11f3e2641c6cc8bd751b92b37",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/20-generative-discovery-register.md",
+      "bytes": 18785,
+      "git_blob_sha": "3a8412c942cbbcdb2e2d482f976b47e97a9108f8",
+      "sha256": "09b986c7fa09b7eb06487be06cf5728f1688e056c6e7b61e8460f39a95cf5343",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/21-generative-knowledge-synthesis.md",
+      "bytes": 26191,
+      "git_blob_sha": "efc17694169a688efc3bf3532a3122ac6f404682",
+      "sha256": "f66681c6e4b43bbe7b06197bafe91c6d46e1fd77b5cfb6833472cbb6ea719764",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/22-generative-coverage-and-sufficiency.md",
+      "bytes": 20524,
+      "git_blob_sha": "744b91b2319c22550fe42406e0c9994fe4dbf8d0",
+      "sha256": "08e086749f9d05cbff9cd40a68a53329a4947460f1dfc202606727e7d7c1342f",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/23-study-checkpoint.md",
+      "bytes": 13125,
+      "git_blob_sha": "b8211a4f57ea0b3d642d94a3db1bc6e9755625d0",
+      "sha256": "0caabb73be9286ff749db629a125cca8988618a660994ba3222351981103602e",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/24-realization-generative-increment.md",
+      "bytes": 16307,
+      "git_blob_sha": "ab7bc1098155067e2269810f73aa241e1f8b10b4",
+      "sha256": "f245b7003be8bf9a04119bf8aba24e671665382cc4ff818bd20afb08341d0d56",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/analyses/S021-oma-brainstorm-triz-lite.md",
+      "bytes": 15501,
+      "git_blob_sha": "48299ba322f054cbf841a3478086e8f0dc97424c",
+      "sha256": "2069ac035ebcb5c5f97d46fe0d1a16e714856a7a2ae97ef1279eac92d2ebf602",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/analyses/S022-storylet-system.md",
+      "bytes": 20318,
+      "git_blob_sha": "5e4944f64e17664feac740c6a6e47306f63a31b9",
+      "sha256": "ce3ff8b6859222eb390b07627a9bcd9c1f08c7e62c077df7026f9a89cdb4d0ac",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/analyses/S023-scene-distillation-zine.md",
+      "bytes": 24618,
+      "git_blob_sha": "7e14dfcbb79e35cd04aaac0d4f21ae3ee69b7489",
+      "sha256": "208b540e55e7f0f9e8b24d4c5bb7375ad087fdc7c98186ba2d2fa1efe8448b1f",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/analyses/S024-idea-to-visual.md",
+      "bytes": 13881,
+      "git_blob_sha": "5d940a704915391f16c252cffca9b32f9da622c7",
+      "sha256": "9b24804275b54d4182bca0b7ac7d6431117071fb6df914d1a809a718100d3068",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/analyses/S025-music-composition.md",
+      "bytes": 38301,
+      "git_blob_sha": "87c8d703024edff3a47fc0f28c4311eef31fdade",
+      "sha256": "e43e41f3fea4d8e15933a51ccac37278b3f20b6b39ab27b0defeb78a4b428bd5",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/analyses/S026-thinking-triz.md",
+      "bytes": 15916,
+      "git_blob_sha": "7cce7687cd175ac9240242ac7694a3ef961baef3",
+      "sha256": "f17f79fb3da7de4933ed262ae2c387c86b06cb32eeab9edba6a9d94977d1114c",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/analyses/S027-generative-thinking.md",
+      "bytes": 17516,
+      "git_blob_sha": "eda0e56fd78078b4760f1d3f25250e4d26d3e0f2",
+      "sha256": "ab96c00ea19deb28f184945c7d3f0e3847341a5f96ff3659fb56dacb29a0f0b8",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/analyses/S028-information-state.md",
+      "bytes": 17736,
+      "git_blob_sha": "af01913d75e9277efb0ee8b9f04bde408b9d1503",
+      "sha256": "9dd7b99d205d2208cc79dcc140c21f74a667648737950a983ea322cb7560a4f7",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/complementary/C001-instrumental-interaction.md",
+      "bytes": 26255,
+      "git_blob_sha": "eb86adbab3565e64a2bd5323c4a14f5a10c08c53",
+      "sha256": "6421ead6373d55bcab857c95846a916c61a082400bd630e2a4653fa94c4d97d7",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/complementary/C002-cognition-and-dynamic-representations.md",
+      "bytes": 16661,
+      "git_blob_sha": "c3219cb75470675f3f2660609bf03ca4e4b3e449",
+      "sha256": "468efaf3ec0082124a6d2b7dec50ee321fb9d3aae081972cfada8300277fa66b",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+      "bytes": 22019,
+      "git_blob_sha": "2e01670bded6d74700088f7fde19a8bf25e69f06",
+      "sha256": "743bd7a6482e1935d3ed1c3bc319516a097d2bf69512a0c7ca2020b3ce386189",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/complementary/C004-generative-thinking-evidence.md",
+      "bytes": 12988,
+      "git_blob_sha": "ddab5b69ebc8a0f7e6885ca838329b090c8736e5",
+      "sha256": "ffa4608e1f771364c27eec59590af2610d36c8a8b2bd89b6cbefa2f9493668da",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/evidence/23-lucid-update.json",
+      "bytes": 8929,
+      "git_blob_sha": "f9bbf9f458f0beec158ec51be957e291850b6fa3",
+      "sha256": "1eee8b30f5eb835ce350a5cc5093e77972be08952103af5bd4ba1bbd6c2b6a6e",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/evidence/C001-S022-read-register.json",
+      "bytes": 13989,
+      "git_blob_sha": "f71cdd73e370bf5d179a6859d9152f39b1f068ab",
+      "sha256": "29de8665976350c2b317ed7aff94ed3a36aaee0153477ed2f1132d1c6262c740",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/evidence/C002-S024-S028-read-register.json",
+      "bytes": 19575,
+      "git_blob_sha": "0df666c91f147f6879736c6c0683056d34e423df",
+      "sha256": "4561212ff069fa2f2cc4b290625172473947ff9ba1c7cc800818b2fbfc37c241",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/evidence/C002-S024-S028-search-log.json",
+      "bytes": 19715,
+      "git_blob_sha": "cd14b04bbfb51f99fcfc2aede68ead650501557f",
+      "sha256": "0165299ccf8699622159df4cb50d6eb39c2d1a7b268c2db58a717f5625d7ea4d",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/evidence/C003-S023-S025-read-register.json",
+      "bytes": 110377,
+      "git_blob_sha": "e7e764563b76b4e0e389cbdbe520b5b4678ee1ed",
+      "sha256": "2c8bc56ecfbd6efc8d9336b0b259136d7e409d73b73c0135620125eaaa826889",
+      "status": "new"
+    },
+    {
+      "path": "research/piece-08/evidence/C004-S021-S026-S027-read-register.json",
+      "bytes": 58679,
+      "git_blob_sha": "c4ca8c48ed6c3ed48a41b196f795b963b9107536",
+      "sha256": "10854bc5fae321c6bd9d26e1dbb7837194ff1204e123e7393136325bb8f674c1",
+      "status": "new"
+    }
+  ],
+  "limitations": [
+    "This is a documentary consistency check, not an experiment or independent validation of creative efficacy.",
+    "Publication commit/ref and untouched remote blobs must be verified after writing; final commit IDs are not fabricated in this prepublication record.",
+    "Unchanged remote files absent from the partial scratch snapshot are inherited from the verified remote base tree."
+  ]
+}
