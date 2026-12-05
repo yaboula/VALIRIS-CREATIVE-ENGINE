@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "candidate": "0.1.0-rc.2",
+  "audited_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "responsibility": "constructor",
+  "independent_closure_pending": true,
+  "audit_record": {
+    "archive_member": "VALIRIS_M3/deliverables/VALIRIS_M3_registro.json",
+    "sha256": "524981571d80581c735d16632e32f968c208430ea4f4c5e6e7f9e4c4fe19796a",
+    "archive_manifest": "audit-original/manifest.json"
+  },
+  "records": [
+    {
+      "id": "MAT-01",
+      "auditor": {
+        "title": "Claros sobrescribe escritura guardada desde una pestaña obsoleta",
+        "nature": "deficiencia comprobada",
+        "severity": "alta",
+        "object": "Claros candidata; heredada por ejercicio B",
+        "blocking": true,
+        "locations": [
+          {
+            "path": "realization-engine/mission-02/cases/claros/app.js",
+            "start_line": 104,
+            "end_line": 126,
+            "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+          },
+          {
+            "path": "realization-engine/mission-02/cases/claros/app.js",
+            "start_line": 198,
+            "end_line": 200,
+            "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+          }
+        ],
+        "evidence": [
+          "evidence/candidate-observation-01/results.json",
+          "evidence/focused-followup-02/results.json",
+          "evidence/claros-refinement-independent-01/results.json"
+        ],
+        "scope": "Claros candidata; heredada por ejercicio B"
+      },
+      "constructor_status": "resolved-verified-ready-for-independent-closure",
+      "cause": "Una operación ajena a la escritura serializaba todo el snapshot obsoleto de la pestaña en la única clave localStorage, sustituyendo texto ya confirmado por otra página.",
+      "decision": "Autoridad IndexedDB transaccional, operaciones con alcance, identidad y tokens por campo/referencia, historial sin poda silenciosa y ramas recuperables; journal exclusivo por operación para el intervalo previo al commit; confirmación al completar la transacción.",
+      "changes": [
+        {
+          "path": "cases/claros/app.js",
+          "sha256": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e"
+        },
+        {
+          "path": "cases/claros/index.html",
+          "sha256": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273"
+        },
+        {
+          "path": "cases/claros/persistence.js",
+          "sha256": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06"
+        },
+        {
+          "path": "cases/claros/persistence.css",
+          "sha256": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06"
+        }
+      ],
+      "documentation": "persistence/RESOLUTION.md",
+      "knowledge_analysis": "knowledge/MAT-01-knowledge-use.md",
+      "knowledge_diagnosis": "Utilización y cobertura deficientes de conocimiento ya existente; no se añadieron instrucciones redundantes.",
+      "before": "persistence/rc1-2026-12-05T08-33-24.257Z/results.json",
+      "after": "persistence/rc2-2026-12-05T08-36-41.250Z/results.json",
+      "regression": "persistence-regression/run-2026-12-05T08-36-37-208Z/verification.json",
+      "recovery_ui": "persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/verification.json",
+      "exact_auditor_episodes": 2,
+      "final_focal_scenarios": 18,
+      "regression_groups": 32,
+      "recovery_ui_countercases": 5,
+      "historical_capacity_preserved": [
+        "Referencias históricas",
+        "Comparación y consulta explícita",
+        "Retirada sin resurrección de extractos por undo/exportación",
+        "Deshacer con alcance",
+        "Exportación de escritura y referencias",
+        "Migración y descarga de bytes desconocidos"
+      ],
+      "limits": [
+        "Mismo perfil y origen; sin sincronización remota ni garantía al borrar datos del sitio.",
+        "Con ambos mecanismos fallidos se ofrece descarga y guardado sin confirmar; no se promete recarga.",
+        "Fallos inyectados no representan corte físico de energía/disco.",
+        "No sincronización hacia atrás con páginas RC1 abiertas."
+      ]
+    },
+    {
+      "id": "MAT-02",
+      "auditor": {
+        "title": "La cabecera de Claros desborda al ampliar espaciado a 320 px",
+        "nature": "deficiencia comprobada",
+        "severity": "media",
+        "object": "Claros candidata",
+        "blocking": true,
+        "locations": [
+          {
+            "path": "realization-engine/mission-02/cases/claros/style.css",
+            "start_line": 1,
+            "end_line": 5,
+            "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+          }
+        ],
+        "evidence": [
+          "evidence/candidate-observation-01/results.json",
+          "evidence/focused-followup-02/results.json"
+        ],
+        "scope": "Claros candidata"
+      },
+      "constructor_status": "resolved-verified-ready-for-independent-closure",
+      "documentation": "header/RESOLUTION.md",
+      "individual_record": "header/resolution.json",
+      "cause": "Una fila flex sin wrap reúne marca nowrap, contenido intrínseco, gap y enlace con contador; el espaciado ampliado supera el espacio disponible.",
+      "decision": "Retícula de tres pistas en ancho; marca en primera fila y nota más acceso en segunda hasta 42 rem. Nota visible, enlace de 44 px mínimo, contador centrado. Sin ocultación, recorte ni reducción del texto.",
+      "changes": [
+        {
+          "path": "cases/claros/style.css",
+          "sha256": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484"
+        }
+      ],
+      "before": "header/run-before-2026-12-05T08-30-25.724Z/results.json",
+      "after": "header/run-after-2026-12-05T08-36-30.305Z/results.json",
+      "visual_review": "header/visual-review.json",
+      "final_assertions": 53,
+      "header_conditions": 14,
+      "baseline_causal_widths": [
+        340,
+        320,
+        340
+      ],
+      "final_width_under_exact_spacing": 320,
+      "preserved": [
+        "Identidad",
+        "Nota original también en estrecho",
+        "Mi ensayo",
+        "Contador",
+        "Lectura completa",
+        "Foco y navegación"
+      ],
+      "limits": [
+        "Chromium headless y teclado automatizado",
+        "Sin teléfono físico, lector de pantalla ni otros motores",
+        "Sin conformidad WCAG integral ni eficacia comparativa",
+        "Las corridas anteriores se atribuyen exclusivamente a sus fuentes y condiciones"
+      ]
+    },
+    {
+      "id": "TI-01",
+      "auditor": {
+        "title": "Los runners PULSO ignoran la configuración documentada del navegador",
+        "nature": "deficiencia comprobada",
+        "severity": "media",
+        "object": "siete runners/probes de PULSO",
+        "blocking": false,
+        "locations": [
+          {
+            "path": "realization-engine/mission-02/README.md",
+            "lines": [
+              74,
+              74
+            ]
+          },
+          {
+            "path": "realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs",
+            "lines": [
+              30,
+              32
+            ]
+          },
+          {
+            "path": "realization-engine/mission-02/cases/pulso/capture-reconstruction.cjs",
+            "lines": [
+              30,
+              31
+            ]
+          },
+          {
+            "path": "realization-engine/mission-02/cases/pulso/verify-focus-reconstruction.cjs",
+            "lines": [
+              25,
+              25
+            ]
+          },
+          {
+            "path": "realization-engine/mission-02/cases/pulso/probe-gesture-cancel.cjs",
+            "lines": [
+              18,
+              18
+            ]
+          },
+          {
+            "path": "realization-engine/mission-02/cases/pulso/probe-motion-preference.cjs",
+            "lines": [
+              12,
+              12
+            ]
+          },
+          {
+            "path": "realization-engine/mission-02/cases/pulso/probe-text-spacing.cjs",
+            "lines": [
+              23,
+              23
+            ]
+          },
+          {
+            "path": "realization-engine/mission-02/cases/pulso/probe-spacing-paint.cjs",
+            "lines": [
+              10,
+              10
+            ]
+          }
+        ],
+        "evidence": [
+          "technical/runner-launch-failure.json",
+          "technical/probe_launch_failure.py"
+        ],
+        "scope": "siete runners/probes de PULSO"
+      },
+      "constructor_status": "resolved-verified-ready-for-independent-closure",
+      "documentation": "instruments/TI-01.md",
+      "individual_record": "instruments/resolutions.json",
+      "cause": "Infraestructura duplicada en los runners; la resolución configurable del helper existente no se utilizaba.",
+      "decision": "Resolvedor común con precedencia BROWSER_EXECUTABLE > VALIRIS_BROWSER_PATH > ruta gestionada Playwright; sin fallback después de un fallo explícito; ruta y versión registradas.",
+      "changes": [
+        {
+          "path": "cases/pulso/capture-reconstruction.cjs",
+          "sha256": "699d5809122b3dce2009556d7b01f1293101970f63f365d6d371f19cc1e7a969"
+        },
+        {
+          "path": "cases/pulso/verify-reconstruction.cjs",
+          "sha256": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba"
+        },
+        {
+          "path": "cases/pulso/probe-gesture-cancel.cjs",
+          "sha256": "8df0a2657d835df47e1d2fccdeb3f1f39b4e0c4347318926c75633127a9bc8b3"
+        },
+        {
+          "path": "cases/pulso/probe-motion-preference.cjs",
+          "sha256": "2da7052b0bde98fb51d646078aac518f09f7d5cf6ecad77c82648350a5eb4ade"
+        },
+        {
+          "path": "cases/pulso/probe-spacing-paint.cjs",
+          "sha256": "41a1a1119cdf7e934a1439a7002e005446f20abb2025e98787604c94d712015e"
+        },
+        {
+          "path": "cases/pulso/probe-text-spacing.cjs",
+          "sha256": "1ce7796eba41d517a2e814205fe187852ae15a7cf0e2d978eefeadc9a37061dc"
+        },
+        {
+          "path": "cases/pulso/verify-focus-reconstruction.cjs",
+          "sha256": "5989e2e28c84ef09b9d3d173693a02822ca4dc3ad373c925ab7b9b05fae3cf6b"
+        },
+        {
+          "path": "scripts/browser.cjs",
+          "sha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5"
+        },
+        {
+          "path": "scripts/prepare-browser.cjs",
+          "sha256": "87f22d1438ccef249c36c9c48c7d31b71de874eb2451d4ece59ff224c8d77eb0"
+        },
+        {
+          "path": "adapters/examples/motion-position.test.cjs",
+          "sha256": "0b13e546b39e16751e61224fca083a3b295f007f338dca59204c2903f93ccb02"
+        }
+      ],
+      "matrix": "instruments/verification-2026-12-05T08-28-49-767Z/summary.json",
+      "exact_auditor_replay": "instruments/auditor-replay-01/comparison.json",
+      "matrix_scenarios": 23,
+      "auditor_replay_assertions": 10,
+      "application_sources_unchanged": true,
+      "limits": [
+        "Pruebas Linux con Chromium 158.0.8127.0; no todas las plataformas.",
+        "Caché gestionada y ruta alternativa son enlaces al mismo ejecutable; no acreditan otro navegador ni descarga."
+      ]
+    },
+    {
+      "id": "TI-02",
+      "auditor": {
+        "title": "Un fallo de lanzamiento deja servidor abierto y carece de recibo estructurado",
+        "nature": "deficiencia comprobada",
+        "severity": "baja-media",
+        "object": "runner principal PULSO",
+        "blocking": false,
+        "locations": [
+          {
+            "path": "realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs",
+            "lines": [
+              30,
+              38
+            ]
+          },
+          {
+            "path": "realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs",
+            "lines": [
+              173,
+              183
+            ]
+          }
+        ],
+        "evidence": [
+          "technical/runner-launch-failure.json",
+          "technical/probe_launch_failure.py"
+        ],
+        "scope": "runner principal PULSO"
+      },
+      "constructor_status": "resolved-verified-ready-for-independent-closure",
+      "documentation": "instruments/TI-02.md",
+      "individual_record": "instruments/resolutions.json",
+      "cause": "Adquisición de servidor y navegador anterior al try/finally de los runners.",
+      "decision": "observe protege adquisición/observación; limpieza del servidor independiente del cierre del navegador; resultado estructurado incluso antes de la primera página.",
+      "changes": [
+        {
+          "path": "cases/pulso/capture-reconstruction.cjs",
+          "sha256": "699d5809122b3dce2009556d7b01f1293101970f63f365d6d371f19cc1e7a969"
+        },
+        {
+          "path": "cases/pulso/verify-reconstruction.cjs",
+          "sha256": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba"
+        },
+        {
+          "path": "cases/pulso/probe-gesture-cancel.cjs",
+          "sha256": "8df0a2657d835df47e1d2fccdeb3f1f39b4e0c4347318926c75633127a9bc8b3"
+        },
+        {
+          "path": "cases/pulso/probe-motion-preference.cjs",
+          "sha256": "2da7052b0bde98fb51d646078aac518f09f7d5cf6ecad77c82648350a5eb4ade"
+        },
+        {
+          "path": "cases/pulso/probe-spacing-paint.cjs",
+          "sha256": "41a1a1119cdf7e934a1439a7002e005446f20abb2025e98787604c94d712015e"
+        },
+        {
+          "path": "cases/pulso/probe-text-spacing.cjs",
+          "sha256": "1ce7796eba41d517a2e814205fe187852ae15a7cf0e2d978eefeadc9a37061dc"
+        },
+        {
+          "path": "cases/pulso/verify-focus-reconstruction.cjs",
+          "sha256": "5989e2e28c84ef09b9d3d173693a02822ca4dc3ad373c925ab7b9b05fae3cf6b"
+        },
+        {
+          "path": "scripts/browser.cjs",
+          "sha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5"
+        },
+        {
+          "path": "scripts/prepare-browser.cjs",
+          "sha256": "87f22d1438ccef249c36c9c48c7d31b71de874eb2451d4ece59ff224c8d77eb0"
+        },
+        {
+          "path": "adapters/examples/motion-position.test.cjs",
+          "sha256": "0b13e546b39e16751e61224fca083a3b295f007f338dca59204c2903f93ccb02"
+        }
+      ],
+      "matrix": "instruments/verification-2026-12-05T08-28-49-767Z/summary.json",
+      "exact_auditor_replay": "instruments/auditor-replay-01/comparison.json",
+      "matrix_scenarios": 23,
+      "auditor_replay_assertions": 10,
+      "application_sources_unchanged": true,
+      "limits": [
+        "El rechazo del auditor es sintético; no se afirma un crash real.",
+        "El rechazo de browser.close se induce después del cierre real, para comprobar que no se omita el cierre del servidor.",
+        "El estado completed del helper no significa que las aserciones del runner hayan pasado."
+      ]
+    },
+    {
+      "id": "IH-02",
+      "auditor": {
+        "title": "Dos rutas de recuperación no señalan el desarrollo aplicado más pertinente",
+        "nature": "deficiencia comprobada",
+        "severity": "baja",
+        "object": "Constitución intelectual / arquitectura",
+        "blocking": false,
+        "locations": [
+          {
+            "path": "realization-engine/mission-02/shared/heritage-index.md",
+            "start_line": 27,
+            "end_line": 27,
+            "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+          },
+          {
+            "path": "realization-engine/mission-02/shared/heritage-index.md",
+            "start_line": 41,
+            "end_line": 41,
+            "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+          },
+          {
+            "path": "realization-engine/mission-02/evidence/heritage-correspondence.json",
+            "start_line": 74,
+            "end_line": 85,
+            "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+          },
+          {
+            "path": "realization-engine/mission-02/evidence/heritage-correspondence.json",
+            "start_line": 272,
+            "end_line": 283,
+            "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+          },
+          {
+            "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+            "start_line": 155,
+            "end_line": 163,
+            "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+          },
+          {
+            "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+            "start_line": 72,
+            "end_line": 76,
+            "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+          },
+          {
+            "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md",
+            "start_line": 100,
+            "end_line": 118,
+            "commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+          }
+        ],
+        "evidence": [
+          "reports/intellectual-heritage.json"
+        ],
+        "scope": "Constitución intelectual / arquitectura"
+      },
+      "constructor_status": "resolved-verified-ready-for-independent-closure",
+      "documentation": "knowledge/IH-02.md",
+      "semantic_review": "knowledge/semantic-review.json",
+      "verification": "knowledge/verification.json",
+      "cause": "RE-O07 encaminaba a un desarrollo próximo incorrecto y RE-M06 no acercaba suficientemente el microcopy aplicado.",
+      "decision": "Corregir generador, índice y registro: oportunidad/memoria/recomposición para O07; microcopy y escritura operativa además de composición/tipo para M06.",
+      "changes": [
+        {
+          "path": "scripts/heritage.py",
+          "sha256": "f4987d5ac39a792471280977627686ba74a1dfa4df858e01773efa495442a923"
+        },
+        {
+          "path": "shared/heritage-index.md",
+          "sha256": "ecb4d6c2db10599f2151011a26edc133b578496e503bc9780fb14952dfd45813"
+        },
+        {
+          "path": "evidence/heritage-correspondence.json",
+          "sha256": "55f7094426a08bb4c7184ad2c942103f8dbc3432c0843a6ecc77c6bb23087c6b"
+        }
+      ],
+      "checks": 166,
+      "checks_unit": "Identidad, preservación, rutas y anclas que respaldan lectura semántica explícita",
+      "canonical_formulations_preserved": 42,
+      "other_correspondences_unchanged": 40,
+      "knowledge_resources_rewritten": false,
+      "limits": [
+        "La resolución de enlaces no sustituye el juicio semántico documentado.",
+        "No nueva investigación general ni nueva afirmación de eficacia."
+      ]
+    }
+  ],
+  "preserved_statuses": [
+    {
+      "id": "MAT-03",
+      "title": "Relaciones auxiliares con peso menor que los titulares",
+      "nature": "oportunidad de perfeccionamiento",
+      "severity": "no aplica",
+      "blocking": false
+    },
+    {
+      "id": "EX-01",
+      "title": "La leyenda de LINTERNA colisiona con el medio y duración de una obra",
+      "nature": "deficiencia comprobada",
+      "severity": "media",
+      "blocking": false
+    },
+    {
+      "id": "EX-02",
+      "title": "B eleva calidad positiva y conserva un defecto transversal de continuidad",
+      "nature": "resultado de ejercicio y límite",
+      "severity": "informativa",
+      "blocking": false
+    },
+    {
+      "id": "OBS-01",
+      "title": "Discrepancia en entrega/observación de movimiento reducido",
+      "nature": "observación con causalidad pendiente",
+      "severity": "reserva de evidencia",
+      "blocking": false
+    },
+    {
+      "id": "NAT-01",
+      "title": "Codex CLI se bloquea antes de inicialización",
+      "nature": "limitación del entorno",
+      "severity": "no aplica",
+      "blocking": false
+    },
+    {
+      "id": "EXP-01",
+      "title": "La primera salida E2E de B no se conserva como JSON bruto separado",
+      "nature": "limitación documental declarada",
+      "severity": "baja",
+      "blocking": false
+    },
+    {
+      "id": "IH-01",
+      "title": "Oficio constitutivo real y responsabilidades distintas",
+      "nature": "fortaleza",
+      "severity": "informativa",
+      "blocking": false
+    },
+    {
+      "id": "IH-03",
+      "title": "Perfeccionamiento artístico positivo constituido con menor demostración que reparación",
+      "nature": "reserva de evidencia",
+      "severity": "media",
+      "blocking": false
+    },
+    {
+      "id": "IH-04",
+      "title": "Patrimonio íntegro y materialización avanzada desigual",
+      "nature": "reserva de alcance",
+      "severity": "media",
+      "blocking": false
+    },
+    {
+      "id": "IH-05",
+      "title": "Claros realiza un puente focal, no la totalidad de E02",
+      "nature": "delimitación de alcance",
+      "severity": "informativa",
+      "blocking": false
+    },
+    {
+      "id": "IH-06",
+      "title": "Cinco oficios integrados con lectura proporcional",
+      "nature": "fortaleza",
+      "severity": "informativa",
+      "blocking": false
+    },
+    {
+      "id": "TI-03",
+      "title": "Acreditación tecnológica desigual",
+      "nature": "ausencia de evidencia",
+      "severity": "sustancial para pretensión de maestría general",
+      "blocking": false
+    },
+    {
+      "id": "TI-04",
+      "title": "Omisión de texto en una captura con causa no aislada",
+      "nature": "observación comprobada con causalidad pendiente",
+      "severity": "reserva acotada",
+      "blocking": false
+    },
+    {
+      "id": "TI-05",
+      "title": "Separar distribución operativa y expediente íntegro",
+      "nature": "oportunidad de enriquecimiento",
+      "severity": "no defecto",
+      "blocking": false
+    }
+  ],
+  "classification_note": "Los otros hallazgos mantienen el estatuto del auditor. EX-01 pertenece a LINTERNA independiente; no es defecto directo de RC1. Ninguna reserva se convierte en defecto probado o cierre por inferencia."
+}

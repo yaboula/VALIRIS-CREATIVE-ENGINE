@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+  "authenticated_owner": "yaboula",
+  "repository_permissions": {
+    "push": true,
+    "admin": true
+  },
+  "target_branch": "realization/rc2-audit-resolution",
+  "audited_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "refs_before": [
+    {
+      "ref": "refs/heads/audit/independent-rc1-2026-12-03",
+      "sha": "0b480053e4c03fd69d428c2c364fccea16ea0686"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "ref": "refs/heads/realization/mission-01",
+      "sha": "ee9bc340178ae9a852a169ce0c82e066372ec939"
+    },
+    {
+      "ref": "refs/heads/realization/mission-02",
+      "sha": "0d09e2304643aa68a915efd847db874b6105bddd"
+    }
+  ],
+  "branch_absent_at_preflight": true,
+  "authorization": "Owner commission requests an independent resolution branch from exact RC1 and forbids main changes. The connected environment grants push to this named repository. No merge or change of existing refs is authorized or planned.",
+  "transport": "Ordinary HTTPS Git has no credential in this shell (dry-run only). Publication uses the connected GitHub integration; no credential probing or access-control changes.",
+  "final_authorization_assessment": "Initial inferred destination authorization was not accepted by automatic approval review. No further remote mutations; see publication-status.json."
+}

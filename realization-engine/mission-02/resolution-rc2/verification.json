@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "candidate": "0.1.0-rc.2",
+  "audited_commit": "0d09e2304643aa68a915efd847db874b6105bddd",
+  "status": "PASS",
+  "generated_at_utc": "2026-12-05T08:46:16.131904+00:00",
+  "kind": "constructor-targeted-closure-evidence-binding",
+  "final_claros_sources": {
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "index.html": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+    "persistence.js": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+    "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06"
+  },
+  "observations": [
+    {
+      "label": "MAT-01 focal",
+      "path": "persistence/rc2-2026-12-05T08-36-41.250Z/results.json",
+      "sha256": "d0a3fb970c9046c4c7314aee9ad6d543978ec7fe1649b9d92506c36b19a66a30",
+      "status": "PASS",
+      "count": 18,
+      "unit": "scenarios",
+      "hash_coverage": {
+        "realization-engine/mission-02/cases/claros/app.js": {
+          "observed": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+          "current": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/index.html": {
+          "observed": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+          "current": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/style.css": {
+          "observed": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+          "current": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/persistence.js": {
+          "observed": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+          "current": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/persistence.css": {
+          "observed": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+          "current": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+          "match": true
+        }
+      },
+      "source_identity_matches": true
+    },
+    {
+      "label": "Claros regression",
+      "path": "persistence-regression/run-2026-12-05T08-36-37-208Z/verification.json",
+      "sha256": "5a6e49ee347bf311e363a03724cb5faff29883dc844cb0077199e66ea5fdc908",
+      "status": "PASS",
+      "count": 32,
+      "unit": "groups",
+      "hash_coverage": {
+        "realization-engine/mission-02/cases/claros/app.js": {
+          "observed": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+          "current": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/persistence.js": {
+          "observed": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+          "current": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/index.html": {
+          "observed": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+          "current": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/style.css": {
+          "observed": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+          "current": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+          "match": true
+        }
+      },
+      "source_identity_matches": true
+    },
+    {
+      "label": "Recovery UI",
+      "path": "persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/verification.json",
+      "sha256": "8643de789dd5ad566900b2b3bc9ec0fe8d01d29802514e970f92803b5f01da43",
+      "status": "PASS",
+      "count": 5,
+      "unit": "countercases",
+      "hash_coverage": {
+        "realization-engine/mission-02/cases/claros/app.js": {
+          "observed": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+          "current": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/persistence.js": {
+          "observed": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+          "current": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/index.html": {
+          "observed": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+          "current": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/style.css": {
+          "observed": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+          "current": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+          "match": true
+        }
+      },
+      "source_identity_matches": true
+    },
+    {
+      "label": "MAT-02 rendered header",
+      "path": "header/run-after-2026-12-05T08-36-30.305Z/results.json",
+      "sha256": "92d198cd8e6bd0c19aa3187cdc0d588eb684011d59fb2e771c5e798cfd87371b",
+      "status": "PASS",
+      "count": 53,
+      "unit": "assertions",
+      "hash_coverage": {
+        "realization-engine/mission-02/cases/claros/app.js": {
+          "observed": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+          "current": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/index.html": {
+          "observed": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+          "current": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/persistence.css": {
+          "observed": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+          "current": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/persistence.js": {
+          "observed": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+          "current": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/claros/style.css": {
+          "observed": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+          "current": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+          "match": true
+        }
+      },
+      "source_identity_matches": true
+    },
+    {
+      "label": "TI-01/TI-02 instruments",
+      "path": "instruments/verification-2026-12-05T08-28-49-767Z/summary.json",
+      "sha256": "f8854639db0da4dd5cc5c26a0ad6b9d892d7f572bcd71255020a7c8853e98ab4",
+      "status": "PASS",
+      "count": 23,
+      "unit": "scenarios",
+      "hash_coverage": {
+        "realization-engine/mission-02/cases/pulso/capture-reconstruction.cjs": {
+          "observed": "699d5809122b3dce2009556d7b01f1293101970f63f365d6d371f19cc1e7a969",
+          "current": "699d5809122b3dce2009556d7b01f1293101970f63f365d6d371f19cc1e7a969",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/pulso/verify-reconstruction.cjs": {
+          "observed": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+          "current": "c611d316b7589f14af2949c441eb36645a18be285fa0eff146cc3a47268641ba",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/pulso/probe-gesture-cancel.cjs": {
+          "observed": "8df0a2657d835df47e1d2fccdeb3f1f39b4e0c4347318926c75633127a9bc8b3",
+          "current": "8df0a2657d835df47e1d2fccdeb3f1f39b4e0c4347318926c75633127a9bc8b3",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/pulso/probe-motion-preference.cjs": {
+          "observed": "2da7052b0bde98fb51d646078aac518f09f7d5cf6ecad77c82648350a5eb4ade",
+          "current": "2da7052b0bde98fb51d646078aac518f09f7d5cf6ecad77c82648350a5eb4ade",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/pulso/probe-spacing-paint.cjs": {
+          "observed": "41a1a1119cdf7e934a1439a7002e005446f20abb2025e98787604c94d712015e",
+          "current": "41a1a1119cdf7e934a1439a7002e005446f20abb2025e98787604c94d712015e",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/pulso/probe-text-spacing.cjs": {
+          "observed": "1ce7796eba41d517a2e814205fe187852ae15a7cf0e2d978eefeadc9a37061dc",
+          "current": "1ce7796eba41d517a2e814205fe187852ae15a7cf0e2d978eefeadc9a37061dc",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/pulso/verify-focus-reconstruction.cjs": {
+          "observed": "5989e2e28c84ef09b9d3d173693a02822ca4dc3ad373c925ab7b9b05fae3cf6b",
+          "current": "5989e2e28c84ef09b9d3d173693a02822ca4dc3ad373c925ab7b9b05fae3cf6b",
+          "match": true
+        },
+        "realization-engine/mission-02/scripts/browser.cjs": {
+          "observed": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+          "current": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+          "match": true
+        },
+        "realization-engine/mission-02/scripts/prepare-browser.cjs": {
+          "observed": "87f22d1438ccef249c36c9c48c7d31b71de874eb2451d4ece59ff224c8d77eb0",
+          "current": "87f22d1438ccef249c36c9c48c7d31b71de874eb2451d4ece59ff224c8d77eb0",
+          "match": true
+        },
+        "realization-engine/mission-02/adapters/examples/motion-position.test.cjs": {
+          "observed": "0b13e546b39e16751e61224fca083a3b295f007f338dca59204c2903f93ccb02",
+          "current": "0b13e546b39e16751e61224fca083a3b295f007f338dca59204c2903f93ccb02",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/pulso/index.html": {
+          "observed": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+          "current": "713cedc0e8a58d844c065b81aaeac84419bfb1ff6971020104262f423fb7f50e",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/pulso/app.js": {
+          "observed": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+          "current": "098468370e152b1013da6106899e75107f2b764a6c397e4e274421785e1230bd",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/pulso/style.css": {
+          "observed": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+          "current": "e08681d409b8d1d7f2775a3f72df5844de1c267dd1d951f58a0b3ed9d354d1bd",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/pulso/domain.mjs": {
+          "observed": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+          "current": "128c02bb8b25aa1055618a57224bff786ceeb9f42c30a32b4791e5a547d1453f",
+          "match": true
+        },
+        "realization-engine/mission-02/cases/pulso/initial-state.js": {
+          "observed": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+          "current": "5a73c206230aeb256c4677ed1ebefb8aea7dc9cbacf2d807089cccb0c2532019",
+          "match": true
+        }
+      },
+      "source_identity_matches": true
+    },
+    {
+      "label": "IH-02 recovery routes",
+      "path": "knowledge/verification.json",
+      "sha256": "7c20681256c22dc86239af44f1f371fe6a9c1be68c37c3133379728b83eafbaf",
+      "status": "PASS",
+      "count": 166,
+      "unit": "structural/preservation assertions",
+      "hash_coverage": {
+        "realization-engine/mission-02/scripts/heritage.py": {
+          "observed": "f4987d5ac39a792471280977627686ba74a1dfa4df858e01773efa495442a923",
+          "current": "f4987d5ac39a792471280977627686ba74a1dfa4df858e01773efa495442a923",
+          "match": true
+        },
+        "realization-engine/mission-02/shared/heritage-index.md": {
+          "observed": "ecb4d6c2db10599f2151011a26edc133b578496e503bc9780fb14952dfd45813",
+          "current": "ecb4d6c2db10599f2151011a26edc133b578496e503bc9780fb14952dfd45813",
+          "match": true
+        },
+        "realization-engine/mission-02/evidence/heritage-correspondence.json": {
+          "observed": "55f7094426a08bb4c7184ad2c942103f8dbc3432c0843a6ecc77c6bb23087c6b",
+          "current": "55f7094426a08bb4c7184ad2c942103f8dbc3432c0843a6ecc77c6bb23087c6b",
+          "match": true
+        }
+      },
+      "source_identity_matches": true
+    },
+    {
+      "label": "Exact auditor launch episode and RC2 counterpart",
+      "path": "instruments/auditor-replay-01/comparison.json",
+      "sha256": "f6b362632449ee22db965b9ed4c2d64ae81eb71e68817ecd4397c93d399bdbb1",
+      "status": "passed",
+      "count": 10,
+      "unit": "comparison assertions",
+      "scope": "Dependency-injected launch rejection; not an observed browser crash.",
+      "source_identity_matches": true
+    }
+  ],
+  "mat01_baseline": {
+    "path": "persistence/rc1-2026-12-05T08-33-24.257Z/results.json",
+    "sha256": "76764b9c4c69cf47ca86470358320c871719a85108c3cabea76cfe26c7b3ed33",
+    "episodes": 2,
+    "expected_result": "loss reproduced on exact RC1, not a passing application result",
+    "status": true
+  },
+  "hash_attribution_limit": "General regression and recovery UI register four application hashes. The focal persistence and rendered header runs register all five, including persistence.css. No fifth hash is attributed retroactively to a four-hash run.",
+  "additional_gates": [
+    {
+      "path": "gates/structure.json",
+      "sha256": "265016bc28c0818588810167287395403c497aefd4a0b88431d72a06bde893ff",
+      "result": {
+        "status": "PASS",
+        "counts": {
+          "skills": 5,
+          "local_links": 588,
+          "protected_files": 582,
+          "heritage_units": 42
+        },
+        "errors": [],
+        "scope": "Authored metadata, resource paths, anchors, correspondence destinations and byte/mode preservation. Does not assess artistic excellence, runtime behaviour or human accessibility."
+      }
+    },
+    {
+      "path": "gates/continuity.json",
+      "sha256": "9de5fa5154be308308ee5698660287933eb01215283bb81a8d5f446dd14ed5cf",
+      "result": {
+        "status": "PASS",
+        "command": [
+          "node",
+          "--test",
+          "--test-reporter=tap",
+          "adapters/examples/continuity.test.mjs"
+        ],
+        "exit_code": 0,
+        "node": "v24.22.3",
+        "observed_at_utc": "2026-12-05T08:43:33.650350+00:00",
+        "source_sha256": "8cc361ddedeaaa60816fca2fd273ba74777b2cafbd3d71d7157e70dd37c4e419",
+        "stdout": "continuity.tap",
+        "stdout_sha256": "88175dd2d52361e67d88d8fa2a5b77478308bf6b20608d0ed5eb369a8d8dbb15",
+        "summary": [
+          "# Subtest: guardar localmente permite recuperar identidad y selección",
+          "# Subtest: formato desconocido e inválido se conservan y no se vuelven ausencia",
+          "# Subtest: rechazar identidades duplicadas y selecciones huérfanas",
+          "# Subtest: fallo de almacenamiento conserva borrador sin declarar guardado",
+          "# Subtest: consulta antigua no reaparece aunque ignore cancelación",
+          "# Subtest: un resultado resuelto deja de ser vigente antes de una aplicación diferida",
+          "# Subtest: cancelación y error vigente no se confunden con resultado",
+          "# Subtest: un error conserva su generación y no desplaza una consulta posterior con igual entrada",
+          "# Subtest: cancelar invalida también un error ya resuelto antes de presentarlo",
+          "# Subtest: deshacer A conserva una modificación posterior de B",
+          "# Subtest: deshacer detecta cambio posterior del mismo objeto y recibo de otro documento",
+          "# Subtest: residual conserva término conocido y operación pendiente",
+          "# Subtest: una regla resuelta conserva contexto diferente de cada instancia",
+          "# Subtest: cálculo no convierte ausencia, negativos ni lenguaje no admitido en duración",
+          "# Subtest: regla nueva conserva excepción y detecta origen cambiado",
+          "# tests 15",
+          "# suites 0",
+          "# pass 15",
+          "# fail 0",
+          "# cancelled 0",
+          "# skipped 0",
+          "# todo 0",
+          "# duration_ms 154.416463"
+        ]
+      }
+    }
+  ],
+  "preservation": {
+    "path": "preservation.json",
+    "sha256": "e144636b1e9cd88d04cd031efc12066db478d305a294482dda92ccc2efc5e68f",
+    "counts": {
+      "rc1_files": 971,
+      "unchanged_rc1_files": 950,
+      "authorized_modified_rc1_files": 21,
+      "deleted_rc1_files": 0,
+      "added_files_indexed": 528
+    }
+  },
+  "result_accounting": "Units remain separate. Assertions, browser scenarios, regression groups and preservation checks are not added into a global quality score.",
+  "distribution_verification": "External delivery receipts bind later ZIPs and extracted trees to the immutable source commit; not self-referential package hashes.",
+  "pending": [
+    "Independent closure judgement",
+    "Native host activation",
+    "Comparative effectiveness",
+    "OBS-01 causal attribution",
+    "TI-04 capture anomaly cause",
+    "Unobserved audiovisual perception",
+    "Human reception, real screen readers/devices and other browser engines",
+    "Documentary-only technology coverage"
+  ],
+  "errors": []
+}

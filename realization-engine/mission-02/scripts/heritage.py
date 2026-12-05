@@ -14,7 +14,7 @@ MAP={
 'RE-M03':([V+'SKILL.md',ref(V,'color-image-and-matter')],'Resolver jerarquía y legibilidad sobre capas compuestas; intervenir localmente en fondo, recorte o luminancia conservando materialidad.'),
 'RE-M04':([ref(V,'color-image-and-matter')],'Construir familias por relaciones de forma, trazo y papel; mantener la condición documental o ficticia de cada activo.'),
 'RE-M05':([V+'SKILL.md',ref(V,'responsive-craft')],'Recomponer por anclajes y relaciones de identidad; permitir otra densidad y protagonismo sin copiar coordenadas.'),
-'RE-M06':([I+'SKILL.md',ref(V,'composition-and-type')],'Escribir etiquetas y mensajes desde efecto y autoridad reales, manteniendo voz y condición de conocimiento.'),
+'RE-M06':([I+'SKILL.md',ref(V,'composition-and-type'),ref(I,'access-and-input'),'../knowledge/02-experience-and-accessibility.md'],'Escribir etiquetas y mensajes desde efecto y autoridad reales, manteniendo voz y condición de conocimiento.'),
 'RE-M07':([V+'SKILL.md',ref(D,'material-judgment')],'Desarrollar una relación material emergente, comparar su contribución y ejercer sólo la autoridad concedida para adoptarla.'),
 'RE-T01':([T+'SKILL.md',ref(T,'temporal-mechanics')],'Separar tiempo operativo y presentación; interpolar desde estado mostrado y atender interrupción sin fingir confirmación.'),
 'RE-T02':([T+'SKILL.md',ref(T,'composition-and-media')],'Componer material sonoro, envolvente, espacio, motivos y silencio con reloj y observación sonora pertinentes; no inferir escucha.'),
@@ -28,7 +28,7 @@ MAP={
 'RE-O04':([ref(I,'operations-and-continuity'),ref(S,'state-and-recovery')],'Distinguir referencia viva, copia y derivación; conservar versión, procedencia y autoridad de actualización al transferir.'),
 'RE-O05':([ref(S,'computational-representations'),ref(I,'operations-and-continuity')],'Representar operación, conjunto y decisiones locales con identidad; revalidar anclajes y no autorizar nuevos miembros por pertenencia.'),
 'RE-O06':([I+'SKILL.md',S+'SKILL.md',ref(S,'computational-representations')],'Mostrar fijaciones y grados de libertad del control; detectar incompatibilidades y ofrecer acciones que comparten el mismo modelo.'),
-'RE-O07':([I+'SKILL.md',ref(S,'state-and-recovery')],'Derivar oportunidades de hechos y alcance de memoria; distinguir ausencia, desconocido y actividad real sin fabricar continuidad.'),
+'RE-O07':([I+'SKILL.md',ref(I,'operations-and-continuity')],'Derivar oportunidades de hechos y alcance de memoria; distinguir ausencia, desconocido y actividad real sin fabricar continuidad.'),
 'RE-O08':([ref(I,'operations-and-continuity'),ref(S,'rendering-and-performance')],'Separar edición, consulta y reproducción cuando lo pida la actividad; comprobar la recomposición del significado al reusar recursos.'),
 'RE-C01':([S+'SKILL.md',ref(S,'computational-representations')],'Elegir representación por trabajo que permite realizar y repartir entre persona y medio; conservar unidades y significado espacial.'),
 'RE-C02':([S+'SKILL.md',ref(V,'responsive-craft'),ref(I,'access-and-input')],'Cambiar granularidad, detalle o medio sin perder pregunta, referentes y operación; verificar accesibilidad de la comparación.'),
@@ -53,6 +53,20 @@ MAP={
 'RE-E07':([D+'SKILL.md','shared/continuity.md'],'Cerrar con alcance resuelto, límites concretos, revisión y continuación recuperable; no transformar ausencia de prueba en fallo o éxito.')
 }
 
+# These entries need distinct semantic destinations in the compact index.
+# Keep the canonical formulations intact and show the applicable writing
+# knowledge alongside typography, rather than letting list order hide either.
+PROXIMAL_LINKS = {
+    'RE-M06': [
+        ('Microcopy aplicado', '../knowledge/02-experience-and-accessibility.md#5-escritura-operativa-y-microcopy'),
+        ('Escritura operativa', ref(I, 'access-and-input')+'#formularios-y-escritura-operativa'),
+        ('Composición y tipografía', ref(V, 'composition-and-type')),
+    ],
+    'RE-O07': [
+        ('Oportunidades, memoria y recomposición', ref(I, 'operations-and-continuity')+'#oportunidades-memoria-y-recomposición'),
+    ],
+}
+
 def generate():
     source=read_json(ROOT/'realization-engine/evidence/heritage-map.json')
     units=[]
@@ -69,8 +83,9 @@ def generate():
     lines+=['','## Unidades históricas y traducción de oficio','','Los 42 identificadores conservan el canon `71834e4b155cb9f1bed11a95738e2a6b25c3ee2c`, presente sin cambios en la base de Misión 1. Abrir la unidad completa para sus ejemplos, contraejemplos y procedencia. La correspondencia no afirma que todas las capacidades hayan sido ejecutadas.', '', '| Unidad y fundamento | Decisión de realización | Recurso próximo |','|---|---|---|']
     for u in units:
         sourcepath='../../../'+u['source_path']+'#'+u['id'].lower()
-        dest='../'+u['constitutive_resources'][-1]
-        lines.append(f'| [{u["id"]} · {u["title"]}]({sourcepath}) | {u["material_decision"]} | [Oficio aplicado]({dest}) |')
+        destinations=PROXIMAL_LINKS.get(u['id'], [('Oficio aplicado', u['constitutive_resources'][-1])])
+        destination_links='; '.join(f'[{label}](../{destination})' for label,destination in destinations)
+        lines.append(f'| [{u["id"]} · {u["title"]}]({sourcepath}) | {u["material_decision"]} | {destination_links} |')
     lines+=['','## Encontrar una necesidad avanzada','','Si al arrastrar un resultado cambian varias cosas, recuperar RE-O06/C09. Si una regla general debe conservar excepciones, RE-O05. Si parte del resultado está pendiente pero existe cálculo conocido, RE-C08. Si los rangos individuales no describen situaciones posibles, RE-C05/C06. Si una aceptación pertenece a una combinación que cambió, RE-A01/A02. Si una corrección borra una cualidad valiosa, RE-E03 y RE-M07.', '',
       '## Procedencia y límites heredados','','Los capítulos conducen a los expedientes de origen. Sus fuentes externas, licencias, lecturas parciales y límites de medios conservan su propio alcance. La distribución incluye copias generadas de los recursos locales necesarios; no importa los corpus externos ni declara completos los pendientes históricos. Creative Behavior sigue suspendido y esta colección no modifica Creative ni sus auditorías.', '',
       'La [correspondencia completa](../evidence/heritage-correspondence.json) conserva hashes canónicos, destinos y límites por unidad. Los registros de autoría distinguen lectura completa y lectura focal. Las realizaciones y su evidencia se juzgan por separado.']

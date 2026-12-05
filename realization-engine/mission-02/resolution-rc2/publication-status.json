@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "status": "blocked-by-automatic-approval-review",
+  "candidate_published": false,
+  "target": {
+    "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+    "visibility": "public",
+    "new_branch": "realization/rc2-audit-resolution",
+    "base_commit": "0d09e2304643aa68a915efd847db874b6105bddd"
+  },
+  "rejected_action": {
+    "tool": "github_create_blob",
+    "git_blob": "ba2e469bd89e3717002e2550388c59dd9da6b690",
+    "sha256": "b6c900c61419a4000a99559e54492298e953d31b3d5aedbfca1b8524cf77355e",
+    "bytes": 40604,
+    "paths": [
+      "realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-30-31.365Z/320-spacing.png"
+    ],
+    "reason_summary": "La revisión automática exige autorización expresa del propietario para publicar este expediente y sus evidencias en este destino público concreto; los permisos del conector no sustituyen esa autorización."
+  },
+  "action_taken": "Stopped all remote mutations immediately. Completed unaffected local construction, verification and deliverables. No alternate upload path or retry.",
+  "remote_effects_before_stop": {
+    "accepted_blobs": [
+      {
+        "sha": "08c77f1a3b6f4eb0c504f4baabaad46ef39e3ee4",
+        "sha256": "614f41f0598ed0b702b4b3c092ee07a3481fe0c229157e1c66624792056cb747",
+        "bytes": 13660,
+        "paths": [
+          "realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/history-read-failure.png"
+        ]
+      },
+      {
+        "sha": "13b06ef6d97a0a3804ee70faeb47348f7d020706",
+        "sha256": "5873d66f5b9ee450be3557707260a0619d2d67f41f8e14d22d2e96f8ff176f0b",
+        "bytes": 34327,
+        "paths": [
+          "realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/legacy-and-retry-trace.zip"
+        ]
+      },
+      {
+        "sha": "ab2b2d1312c9888f957de0b1c0eb962f04f16e96",
+        "sha256": "a285ad7b33dd603ae7e5ae2a6779893d4d0173aa5cadae10520c85b3b6936664",
+        "bytes": 39551,
+        "paths": [
+          "realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/320-spacing-recovery-choice-1.png"
+        ]
+      },
+      {
+        "sha": "c828419f2012affac97ba48c94a06623f5d30114",
+        "sha256": "d1cad864bd6c3bc0e35e893bba4ca442da28d22abc867249a26a0cb93f0aadbd",
+        "bytes": 39797,
+        "paths": [
+          "realization-engine/mission-02/resolution-rc2/persistence-regression/recovery-ui-2026-12-05T08-36-37-297Z/retry-and-history-trace.zip"
+        ]
+      },
+      {
+        "sha": "ad74b50d1c0654ccb2a43d820bd459a2b7694657",
+        "sha256": "99b2191c2773740ac5cca7c245442d6a3de1fd1005a1292490e3f4d226e252af",
+        "bytes": 40264,
+        "paths": [
+          "realization-engine/mission-02/resolution-rc2/header/run-before-2026-12-05T08-30-25.724Z/320-spacing-temporary-wrap.png"
+        ]
+      },
+      {
+        "sha": "d48c85a117ab849d33c0e7cc46336c6fd584ce9f",
+        "sha256": "260dc7d2b14f17b7f919a3429638a27e5188e83b97906cdb0051af2fc7ac8383",
+        "bytes": 40281,
+        "paths": [
+          "realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-33-52-483Z/after-narrow-comparison.png",
+          "realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-35-27-620Z/after-narrow-comparison.png",
+          "realization-engine/mission-02/resolution-rc2/persistence-regression/run-2026-12-05T08-36-37-208Z/after-narrow-comparison.png"
+        ]
+      },
+      {
+        "sha": "235c5b36ea65b2dd73b2c66fced54cb99240a7f7",
+        "sha256": "7f36b09c1199e25a13a7aa9658d84b1ce88eb91f671c54168e48acb3c9447c26",
+        "bytes": 40479,
+        "paths": [
+          "realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-02.124Z/320-spacing-count.png",
+          "realization-engine/mission-02/resolution-rc2/header/run-after-2026-12-05T08-36-30.305Z/320-spacing-count.png"
+        ]
+      }
+    ],
+    "accepted_blob_count": 7,
+    "trees_created": 0,
+    "commits_created": 0,
+    "refs_created_or_changed": 0,
+    "original_m3_archive_uploaded": false
+  },
+  "pending_owner_confirmation": "Authorize publication of this concrete RC2 delivery, including candidate sources, RC2 evidence and the complete original M3 audit, to the new realization/rc2-audit-resolution branch in the public yaboula/VALIRIS-CREATIVE-ENGINE repository, without changing main or historical branches.",
+  "preflight": "publication-preflight.json",
+  "local_delivery_continues": true
+}
