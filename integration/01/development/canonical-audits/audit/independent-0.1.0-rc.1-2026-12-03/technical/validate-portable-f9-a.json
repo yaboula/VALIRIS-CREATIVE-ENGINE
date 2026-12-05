@@ -1,0 +1,15 @@
+{
+  "id": "validate-portable-f9-a",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/portable-f9-a/collection/scripts/validate.py",
+    "--root",
+    "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/portable-f9-a",
+    "--report",
+    "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/validation-portable-f9-a.json"
+  ],
+  "cwd": "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical",
+  "exit_code": 0,
+  "stdout": "{'scope': 'structural, documentary access and source identity; not creative efficacy', 'passed': True, 'errors': [], 'historical_files_preserved': 417, 'historical_files_expected': 417, 'operative_markdown_files_checked': 25, 'creative_units': 53, 'enrichments': 8, 'realization_units_preserved': 42, 'source_dossiers': 31, 'complementary_dossiers': 8, 'historical_formulations': 129, 'historical_additional_controls': 509, 'historical_traceability_relations': 1485, 'contract_rows': 54, 'exact_contract_quotes': 66, 'mapped_knowledge_items': 62, 'mapped_contract_rows': 54, 'coverage_is_not_quality_proof': True, 'exposure_checked': True, 'coverage_checked': True, 'documentation_markdown_files_checked': 39, 'documentation_links_checked': 343, 'distribution_files_checked': 576, 'distributed_markdown_files_checked': 25}\n{'inherited_reference_issues': 0}\n",
+  "stderr": ""
+}

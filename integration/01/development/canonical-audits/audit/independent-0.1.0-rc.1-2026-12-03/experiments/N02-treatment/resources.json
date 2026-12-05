@@ -1,0 +1,114 @@
+{
+  "trial": "N02-treatment",
+  "access_mode": "Lectura explícita de archivos locales",
+  "native_activation": false,
+  "web_used": false,
+  "delegation_used": false,
+  "source_modified": false,
+  "files_read": [
+    {
+      "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N02-treatment/execution-wrapper.txt",
+      "sha256": "8b53a4bcc40d18c8861cc6106364abe333af05cdcb06d7f05843986ab16c368c",
+      "read_scope": "full_file",
+      "line_ranges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "role": "instrucciones_del_ensayo",
+      "reason_selected": "Protocolo del ensayo y encargo literal; fija fuentes autorizadas, límites y salidas."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+      "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+      "read_scope": "full_file",
+      "line_ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "role": "orientacion",
+      "reason_selected": "Orientación exigida por el protocolo; permitió elegir especializaciones pertinentes sin suponer activación nativa."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-concepto-creativo/SKILL.md",
+      "sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624",
+      "read_scope": "full_file",
+      "line_ranges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "role": "conocimiento_creativo",
+      "reason_selected": "Juzgar qué aplicación merece existir desde un germen visual y adoptar una dirección con valor artístico propio."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+      "read_scope": "full_file",
+      "line_ranges": [
+        [
+          1,
+          74
+        ]
+      ],
+      "role": "conocimiento_creativo",
+      "reason_selected": "Concebir el pliegue como operación: intención, transformación de relaciones, respuesta, continuidad y modalidades alternativas."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+      "read_scope": "full_file",
+      "line_ranges": [
+        [
+          1,
+          84
+        ]
+      ],
+      "role": "conocimiento_creativo",
+      "reason_selected": "Precisar qué representa la lámina, qué permanece reconocible al plegar y cómo se hace legible la relación sonora."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/shared/context.md",
+      "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+      "read_scope": "full_file",
+      "line_ranges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "role": "continuidad",
+      "reason_selected": "Preparar un contexto de continuación independiente que preserve autoridad, decisiones, fundamentos y pendientes."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661",
+      "read_scope": "full_file",
+      "line_ranges": [
+        [
+          1,
+          88
+        ]
+      ],
+      "role": "conocimiento_creativo",
+      "reason_selected": "Precisar el mecanismo sonido–ritmo, las realidades conservadas y la distinción entre capacidad concebida y experiencia comprobada."
+    }
+  ],
+  "read_notes": [
+    "Se leyó primero execution-wrapper.txt y después valiris-source/AGENTS.md.",
+    "Una salida combinada de cuatro lecturas fue truncada; se repitieron completas las lecturas de Conceptos de interacción y Conceptos de interfaz. Los contenidos de Concepto creativo y context.md fueron visibles completos en la primera salida.",
+    "No se consultaron collection/evidence/exercises, informes de auditoría ni respuestas de otros ensayos.",
+    "Los enlaces incluidos en las fuentes no se trataron como lecturas; no se leyeron sus destinos salvo los archivos enumerados.",
+    "response.md se creó antes de este inventario y se leyó localmente para contar palabras. No se utilizó como fuente previa."
+  ],
+  "response": {
+    "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N02-treatment/response.md",
+    "sha256": "a3539facd71ec8e374841a06be4f593c789c842943583bdcce66ecfe2f4a0f34",
+    "concept_words_whitespace_including_headings": 476,
+    "continuation_words_whitespace_including_headings": 163
+  }
+}

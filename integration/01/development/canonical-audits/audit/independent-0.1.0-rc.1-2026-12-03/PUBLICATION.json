@@ -1,0 +1,46 @@
+{
+  "schema": "valiris-independent-audit-publication/v1",
+  "publication_date": "2026-12-03T11:55:23.394111+01:00",
+  "repository": "yaboula/VALIRIS-CREATIVE-ENGINE",
+  "target_branch": "audit/independent-rc1-2026-12-03",
+  "publication_directory": "audit/independent-0.1.0-rc.1-2026-12-03",
+  "audited_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "base_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "authorization": {
+    "actor": "repository owner",
+    "instruction": "puedes subirlo en carpeta aislada",
+    "scope": "Publish the completed audit and its evidence in an isolated repository folder; no modification to the audited collection."
+  },
+  "historical_report_note": "The reports preserve the state at audit closure, before this separately authorized publication. Statements that GitHub was not modified refer to audit work up to that closure.",
+  "verdict": "FAVORABLE CON RESERVAS NO BLOQUEANTES",
+  "native_status": "NO CONCLUYENTE",
+  "comparative_creative_efficacy": "NO DEMOSTRADA",
+  "acceptance": "Definitive acceptance remains the owner decision; publication is not acceptance.",
+  "delivery_files_verified_identical_to_originals": true,
+  "deliverables": [
+    {
+      "path": "deliverables/VALIRIS_auditoria_integral.pdf",
+      "bytes": 916033,
+      "sha256": "7d5b57b45a7e61ca001076b77afd8ad0eab151a238e537a964a33bd22726bfe4"
+    },
+    {
+      "path": "deliverables/VALIRIS_registro_auditoria.html",
+      "bytes": 1987658,
+      "sha256": "fcaa66adac0db7e07227a35b6d960a386ffa7d99993bc67f0a7fa8682a556d7b"
+    },
+    {
+      "path": "deliverables/VALIRIS_auditoria_integral.json",
+      "bytes": 5592847,
+      "sha256": "33eeb38420909b65e667cc19197c825a040ad42a210e911d7521075c6b6b55a7"
+    },
+    {
+      "path": "deliverables/VALIRIS_expediente_auditoria.zip",
+      "bytes": 10674490,
+      "sha256": "d9cd8605b82af87b43f3d8cc2a5d316c4a3c6e615313a6d49b165a0f90081305"
+    }
+  ],
+  "original_package_manifest": "MANIFIESTO_SHA256.json",
+  "original_manifest_entries_verified": 134,
+  "original_package_members": 135,
+  "publication_method": "Create an independent audit branch containing only the new audit directory. No update to main."
+}

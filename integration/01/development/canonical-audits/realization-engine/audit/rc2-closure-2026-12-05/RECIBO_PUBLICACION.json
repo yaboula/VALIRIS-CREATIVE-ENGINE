@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "candidate": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38",
+  "verdict": "FAVORABLE CON RESERVAS NO BLOQUEANTES",
+  "audit_commit": "3585a1666675eb5e8d54a20715b83b2d0479606c",
+  "audit_tree": "1bfa24eaa601b11af44c0fdab82383d6ff3324ef",
+  "audit_branch": "audit/realization-rc2-closure",
+  "candidate_branch_head_unchanged": true,
+  "candidate_entries_unchanged": 1783,
+  "candidate_entry_mismatches": 0,
+  "added_audit_entries": 4,
+  "drive_audit_folder": "1thNBj2iFi55d3bK1EQgwN8dnplx6oENL",
+  "report": {
+    "file_id": "1vpcoWZCwRJubpbXu70n1HXlbQJ7BerPB",
+    "sha256": "10a146d288171421b7ecd1c3781807423c99f4d96980d857b706fe479ed90a85",
+    "git_blob": "4e6a05420d47720faac008c9ebe8f60d44ad3277",
+    "text_equal_drive_github": true
+  },
+  "evidence": {
+    "file_id": "1me_Op9XFs2ugMLCTiOJEvbaiEMNik0mh",
+    "sha256": "a75f231a0b09c9a62d1810247dc3bb346f59c1aaabc7dfcccc6fb421853f09c4",
+    "git_blob": "3f7b0d7fd1d28402ee80037607536d24b0f508a2",
+    "bytes": 433436,
+    "zip_entries": 144,
+    "manifest_entries_verified": 143,
+    "crc_verified": true,
+    "byte_equal_drive_github": true,
+    "download_equal_local": true
+  },
+  "scope": "Readback of report and evidence ZIP from both services; verified against local bytes. Receipt is separate to avoid self-reference. No candidate branch or permission mutation."
+}

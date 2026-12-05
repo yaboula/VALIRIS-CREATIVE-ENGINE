@@ -19,3 +19,11 @@ Lectura directa de los doce núcleos, recursos próximos, contratos e índices; 
 ## Persistencia
 
 GitHub: rama `valiris/integration-01` creada desde la base aprobada. Drive: subcarpeta autorizada `1JBS7tG6QWdvNtp06JNI5o1AuyXW8Hs00`. Los recibos de cada punto se emitirán tras descargar y comparar el respaldo, sin autoafirmación circular.
+
+## Punto 02 · integración y primer paquete
+
+Entrada común, catálogo de doce, uso, reservas y transición creados. Se reutilizan 545 fuentes Creative y el selector RC2 de 570 fuentes; la unión tiene 704 rutas originales. El primer paquete autónomo construido pasa integridad, 50 archivos canónicos fijados, doce entradas, 3.546 enlaces locales y 823 anclas. Las auditorías completas se recuperaron: 144 archivos y 36.866.807 bytes, incluidos ambos ZIP originales.
+
+Las realizaciones siguen en comprobación: Mesa conserva un primer render y una dificultad material observada de comparación; Claros conserva la concepción y añade recuperación explícita de escritura, seguida de una corrección local de visibilidad del foco. No es aún distribución final.
+
+El punto 01 se publicó y recuperó en ambos destinos. La confirmación textual del propietario resolvió los dos rechazos de revisión automática; no se alteraron permisos. El push Git directo no dispone de credenciales; se publica mediante el conector GitHub, con identidad de árbol y control del padre esperado.

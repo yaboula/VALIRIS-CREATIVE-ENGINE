@@ -1,0 +1,8 @@
+VALIRIS M3 - RC2 - checkpoint 02 - 2026-12-05
+Candidata: 558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38. Se conserva el checkpoint 01.
+Instalacion npm exacta: EAI_AGAIN (DNS). Driver Playwright Core local 1.57.0-beta-1764944708000 con Node v22.16.0 y Chromium 144.0.7559.96, en vez de las versiones del constructor. Navegacion HTTP y file bloqueada por administrador; no se altero la politica.
+MAT-01: 8/8 episodios de aplicacion en DOM real y almacenamiento modelado (2 controles RC1 que reproducen la perdida; 6 RC2: filtro, adopcion, edicion de campos distintos y conflicto con recuperacion, aborto y replay idempotente, doble fallo y reintento, retirada/contador). No son nuevas pruebas de IndexedDB nativo ni dos pestanas reales.
+MAT-02: 15/15 condiciones de geometria, visibilidad y foco: control RC1 340 -> 320 -> 340 y 14 condiciones RC2, incluidas 320 y nota larga. HTML/CSS exactos incrustados en about:blank. Contador dinamico tambien probado con el modelo.
+TI-01/TI-02: replay exacto del auditor 10/10; 15/15 episodios de lanzamiento y limpieza (7 rutas invalidas con alias valido, 7 rutas validas con espacios, 1 alias); no equivalen a 7 pruebas completas de PULSO. Puertos liberados; error ambiental o dependencia despues del lanzamiento, no fallo de resolucion.
+IH-02: verificador estructural original 166/166; lectura semantica focal de los textos y destinos realizada. Continuidad: 15/15.
+Pendiente: contrapruebas adicionales, cierre argumentado, archivo probatorio y lectura final de ambos destinos. No se modifica fuente ni permisos.

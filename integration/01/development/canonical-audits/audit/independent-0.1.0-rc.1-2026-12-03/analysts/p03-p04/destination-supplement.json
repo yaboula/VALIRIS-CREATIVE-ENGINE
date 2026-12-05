@@ -1,0 +1,3217 @@
+{
+  "schema": "valiris-audit-destination-supplement/v1",
+  "candidate_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "author": "audit_p03_p04",
+  "scope": "Juicios individuales de todos los destinos P03/P04 que tenían status=peer_group_corroboration en la instantánea de normalización identificada por hash.",
+  "number_of_source_units": 30,
+  "number_of_destinations": 41,
+  "counts_by_specialization": {
+    "P03": 19,
+    "P04": 22
+  },
+  "new_original_source_reads": 0,
+  "levels_are": "Descripciones de ubicación y profundidad textual; no puntuaciones de calidad ni prueba de desempeño.",
+  "limitations": [
+    "La fuente original de estas treinta unidades fue leída por audit_p01_p02; este suplemento no reasigna aquella lectura a audit_p03_p04.",
+    "La lectura completa previa de los destinos pertenece a audit_p03_p04 y se acredita en su coverage.json; las comprobaciones parciales realizadas para precisar localizadores se registran aparte.",
+    "Las selecciones o condensaciones descritas no constituyen por sí mismas una pérdida bloqueante ni acreditan suficiencia de toda la auditoría.",
+    "No se ejecutaron nuevos ejercicios, pruebas de producto ni observaciones de personas o materiales sensibles."
+  ],
+  "items": [
+    {
+      "id": "CE-F01",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "La identidad se vuelve un criterio arquitectónico para hacer converger accesos sin confundir la pieza, su reproducción, las afirmaciones sobre ella y los derechos que tienen historias distintas. La posibilidad de mantener una identidad dudosa y descripciones incompatibles evita que organizar exija fusionar prematuramente referentes; el núcleo aporta la distinción y la constitución desarrolla ese contracaso.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            22,
+            24
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L22-L24",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            9,
+            9
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L9-L9",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            9,
+            9
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L9-L9",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            7,
+            19
+          ],
+          "anchor": "ce-f01",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/realidades-relaciones.md#L7-L19"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/0",
+          "id": "CE-F01",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/0",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F02",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Dar vida propia al préstamo permite concebir prórroga, sustitución y desacuerdo sin alterar la identidad del instrumento: la distinción produce posibilidades organizativas concretas. El contracaso del horario estable limita esa promoción a entidad o ámbito independiente, de modo que la profundidad del ejemplo no se convierte en una obligación de representar cada sustantivo como objeto autónomo.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            22,
+            22
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L22-L22",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            11,
+            13
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L11-L13",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            9,
+            9
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L9-L9",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            20,
+            34
+          ],
+          "anchor": "ce-f02",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/realidades-relaciones.md#L20-L34"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/1",
+          "id": "CE-F02",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/1",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F03",
+      "specialization": "P03",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "P03 incorpora la promesa explicable al exigir que la organización haga accesible el mecanismo central y sostenga sus consecuencias, actores y momentos; separar categorías de exposición no realiza por sí mismo el transporte de una obra. Es una transformación pertinente hacia la suficiencia arquitectónica, con abstracción proporcional al encargo, aunque no desarrolla aquí toda la descomposición funcional del mecanismo original.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            66,
+            68
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L66-L68",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            13,
+            17
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L13-L17",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            101,
+            107
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L101-L107",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            11,
+            11
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L11-L11",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            35,
+            49
+          ],
+          "anchor": "ce-f03",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/realidades-relaciones.md#L35-L49"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/2",
+          "id": "CE-F03",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/2",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F04",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "La convergencia de entradas por pieza, fecha o compromiso preserva diferencias entre estado del mundo y obligación: retirar una exposición puede dejar pendiente retirar un compromiso, y completar un envío no demuestra que la exposición ocurrió. La distinción entre fecha del hecho y llegada de su observación añade profundidad temporal; la organización compartida no convierte por sí sola esas entradas en acuerdo humano.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            22,
+            24
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L22-L24",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            15,
+            17
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L15-L17",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            11,
+            11
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L11-L11",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            62
+          ],
+          "anchor": "ce-f04",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/realidades-relaciones.md#L50-L62"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/3",
+          "id": "CE-F04",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/3",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F05",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "El contraste entre aprender a observar un grabado y localizar una pieza ya conocida hace que la carga se juzgue por la actividad que posibilita, en lugar de por el número de pasos. P04 desarrolla también quién recibe el coste y qué trabajo cognitivo desaparece al automatizar, por lo que la reducción de esfuerzo puede ser una mejora o vaciar la experiencia según la situación; no se presupone que dificultad o duración produzcan aprendizaje.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            30,
+            34
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L30-L34",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            23,
+            33
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L23-L33",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            15,
+            17
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L15-L17",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            63,
+            82
+          ],
+          "anchor": "ce-f05",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/realidades-relaciones.md#L63-L82"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/4",
+          "id": "CE-F05",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/4",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F06",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Enfocar, seleccionar, actuar y asumir consecuencias se traducen en relaciones que una persona debe poder anticipar y comprender cuando tienen efectos diferentes. El instrumento musical aporta el límite generador: unir percepción y acción puede ser precisamente el control buscado, de modo que distinguir significados no impone confirmaciones ni separación temporal a todo gesto.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            40,
+            40
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L40-L40",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            39,
+            39
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L39-L39",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            23,
+            23
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L23-L23",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            19
+          ],
+          "anchor": "ce-f06",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L5-L19"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/5",
+          "id": "CE-F06",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/5",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F07",
+      "specialization": "P03",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "Distinguir pertenencia, contexto de acción, navegación y transformación permite concebir comparación, consulta de procedencia y revisión de resultados como ámbitos simultáneos sin trasladar ni duplicar el referente. La incorporación es arquitectónicamente sustantiva, pero el filtro se explica aquí como cambio de visibilidad sin cambio necesario del conjunto: el destino no despliega la precisión analítica sobre dominio de cálculo o denominadores que el analista de fuente ha contrastado en P02.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            32,
+            34
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L32-L34",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            23,
+            23
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L23-L23",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            17,
+            17
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L17-L17",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            20,
+            32
+          ],
+          "anchor": "ce-f07",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L20-L32"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/6",
+          "id": "CE-F07",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/6",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F08",
+      "specialization": "P03",
+      "level": "desarrollo próximo sustantivo; núcleo condensado",
+      "judgment": "La constitución distingue transportar un resultado, una referencia viva, una selección o la definición de una operación y muestra pérdidas diferentes de versión, permisos o gesto expresivo. Esa diferenciación convierte el paso entre ámbitos en una decisión de continuidad con costes propios; el límite no es conservarlo todo, sino identificar lo que la relación necesita, mientras el núcleo condensa sobre todo la insuficiencia de que un enlace siga abriendo.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            32,
+            32
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L32-L32",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            52,
+            52
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L52-L52",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            25,
+            25
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L25-L25",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            17,
+            17
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L17-L17",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            33,
+            47
+          ],
+          "anchor": "ce-f08",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L33-L47"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/7",
+          "id": "CE-F08",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/7",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F09",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "La recuperación se sitúa allí donde ocurrió el efecto: deshacer la edición de un compromiso no retira lo leído ni la acción que otra persona realizó fuera del sistema. Esto genera una exigencia de acceso y relación entre el cambio, sus destinatarios y la reparación pendiente, sin atribuir a un historial o a la sincronización técnica la reparación humana que todavía falta.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            56,
+            56
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L56-L56",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            79,
+            81
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L79-L81",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            45,
+            45
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L45-L45",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            48,
+            62
+          ],
+          "anchor": "ce-f09",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L48-L62"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/8",
+          "id": "CE-F09",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/8",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F09",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "P04 desarrolla qué significa recuperar una intención cuando volver a una versión puede borrar aportes posteriores y no deshacer las consecuencias que otras personas ya asumieron. La unidad de recuperación, el lugar del efecto, quién resulta afectado y la explicación o compensación vuelven el problema experiencialmente concreto; restaurar datos no ofrece por ello una promesa general de reversibilidad.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            44,
+            44
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L44-L44",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            45,
+            45
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L45-L45",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            23,
+            23
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L23-L23",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            48,
+            62
+          ],
+          "anchor": "ce-f09",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L48-L62"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/8",
+          "id": "CE-F09",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/8",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F10",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Las distintas causas de vacío importan porque una ausencia mal interpretada puede provocar trabajo repetido o conclusiones sociales falsas, no sólo una pantalla poco clara. La distinción entre recibir una entrada, completar un efecto, reproducir contenido y comprenderlo desarrolla honestidad de estados con consecuencias humanas; se limita a estados significativos que la capacidad pueda alcanzar y no obliga a inventar una taxonomía universal.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            42,
+            42
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L42-L42",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            41,
+            47
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L41-L47",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            23,
+            23
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L23-L23",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            63,
+            79
+          ],
+          "anchor": "ce-f10",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L63-L79"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/9",
+          "id": "CE-F10",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/9",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F11",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "P04 distingue acceder a controles de conservar una actividad, un razonamiento o una trayectoria expresiva: enumerar valores puede perder la comparación y alcanzar el parámetro final puede perder el gesto de composición. La constitución añade combinaciones situadas de entrada, salida, asistencia y postura, permitiendo concebir otra relación valiosa sin afirmar equivalencia sensible ni accesibilidad ya verificada.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            76,
+            78
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L76-L78",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            105,
+            111
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L105-L111",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            59,
+            59
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L59-L59",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            80,
+            99
+          ],
+          "anchor": "ce-f11",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L80-L99"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/10",
+          "id": "CE-F11",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/10",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F12",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Ante cualidades en tensión, el núcleo propone examinar qué acoplamiento causa la pérdida y permite alterar la relación entre ensayo, compromiso y trabajo compartido. La constitución conserva recomposición y coste trasladado a participantes concretos, por lo que separar puede producir otra experiencia pero no demuestra que haya desaparecido el conflicto de intereses ni que todo compromiso admita una solución conjunta.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            32,
+            34
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L32-L34",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            29,
+            33
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L29-L33",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            15,
+            15
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L15-L15",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/transformacion-funcional.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            7,
+            21
+          ],
+          "anchor": "ce-f12",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/transformacion-funcional.md#L7-L21"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/11",
+          "id": "CE-F12",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/11",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F13",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Distribuir exploración privada y estabilidad compartida, o una propuesta nueva y una versión ya comunicada, se transforma en una organización temporal de la experiencia con obligación de recomponer. El contracaso de la interpretación continua conserva el límite de la fuente: separar gesto y percepción puede destruir el valor buscado, de modo que borrador y publicación no se convierten en estados obligatorios de toda actividad.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            32,
+            32
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L32-L32",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            29,
+            33
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L29-L33",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            15,
+            15
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L15-L15",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/transformacion-funcional.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            22,
+            36
+          ],
+          "anchor": "ce-f13",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/transformacion-funcional.md#L22-L36"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/12",
+          "id": "CE-F13",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/12",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F23",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Una selección por criterio puede permanecer como definición con ámbito, excepciones y resultados, permitiendo volver sobre la intención en vez de limitarse a recordar o deshacer el acto. P03 desarrolla qué efecto sigue activo y qué revisión afectaría a otros, lo que da a la operación una presencia arquitectónica reconocible; la invalidación concreta de excepciones al cambiar una fuente sigue requiriendo la unidad más detallada.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            52,
+            52
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L52-L52",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            55,
+            55
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L55-L55",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            35,
+            35
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L35-L35",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            19
+          ],
+          "anchor": "ce-f23",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L5-L19"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/16",
+          "id": "CE-F23",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/22",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F27",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "La segunda vida de una construcción como instrumento se concreta mediante entradas, dependencias, decisiones fijas y grados de libertad, y mediante un parentesco reconocible entre obra e instrumento con vidas distintas. La singularidad que una plantilla podría destruir funciona como contracaso real; la incorporación no desarrolla toda la comprobación de generalización en otro caso que el analista de fuente localiza en P01/P02.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            52,
+            52
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L52-L52",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            57,
+            57
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L57-L57",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            35,
+            35
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L35-L35",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            65,
+            79
+          ],
+          "anchor": "ce-f27",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L65-L79"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/20",
+          "id": "CE-F27",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/26",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F28",
+      "specialization": "P03",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "La expresión residual y el contexto que explica su límite permiten dar sitio arquitectónico a un resultado parcial sin convertir una incógnita en cero ni una decisión pendiente en autorización. El ejemplo diferencia cálculo, autoridad e interpretación artística, por lo que supera la mera tolerancia de un formulario incompleto; la semántica más detallada de ramas, sumas y contextos de instancia no se reproduce en este destino.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            54,
+            54
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L54-L54",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            59,
+            63
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L59-L63",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            37,
+            37
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L37-L37",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            80,
+            108
+          ],
+          "anchor": "ce-f28",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L80-L108"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/21",
+          "id": "CE-F28",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/27",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F28",
+      "specialization": "P04",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "Una escena de sombras permite trabajar con relaciones espaciales mientras sigue abierta su duración, conservando el valor presente de la exploración y diferenciando intención artística de elección ausente. P04 desarrolla la vivencia de esa incompletitud y su límite frente a un efecto físico pendiente de autorización, aunque no incorpora el mecanismo computacional completo de evaluación residual por instancia.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            52,
+            52
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L52-L52",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            55,
+            57
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L55-L57",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            31,
+            31
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L31-L31",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            80,
+            108
+          ],
+          "anchor": "ce-f28",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L80-L108"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/21",
+          "id": "CE-F28",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/27",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F29",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "La experiencia de examinar una afirmación mantiene separadas evidencia, interpretación y posición: más datos pueden cambiar una conclusión sin resolver valores incompatibles ni producir adhesión. El desarrollo de comprensión mediante material y la posibilidad de reparar una interpretación sin apoyar la propuesta ofrecen acciones concretas para esa diferencia, sin atribuir estados mentales a partir de reproducción, lectura o presencia.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            42,
+            42
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L42-L42",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            50
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L50-L50",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            58,
+            58
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L58-L58",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            55,
+            61
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L55-L61",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            73,
+            73
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L73-L73",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            33,
+            33
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L33-L33",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            17
+          ],
+          "anchor": "ce-f29",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#L5-L17"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/22",
+          "id": "CE-F29",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/28",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F30",
+      "specialization": "P04",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "La llegada fragmentaria de información puede revisar la conclusión dependiente sin invalidar todo el trabajo ni interrumpir cada actividad, y P04 hace examinable qué afirmación depende de qué evidencia. El destino desarrolla especialmente la reconsideración localizada y la continuidad de la experiencia, preservando la independencia de autoridad, compromisos y preferencias; las vías alternativas de adquisición y la compatibilidad detallada entre aportes quedan menos desplegadas.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            52
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L50-L52",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            59,
+            59
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L59-L59",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            33,
+            33
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L33-L33",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            18,
+            32
+          ],
+          "anchor": "ce-f30",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#L18-L32"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/23",
+          "id": "CE-F30",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/29",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F31",
+      "specialization": "P04",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "P04 permite distinguir variar dentro de un modelo de cuestionar lo que el modelo omite, y reconoce que pedir más datos o añadir parámetros puede ser irrelevante ante otra clase de desacuerdo. Esa distinción puede transformar la actividad de examen y deliberación, pero el destino desarrolla sobre todo la experiencia de la discrepancia y no una autoría completa de la estructura del modelo.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            50
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L50-L50",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            55,
+            61
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L55-L61",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            33,
+            33
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L33-L33",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            33,
+            45
+          ],
+          "anchor": "ce-f31",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#L33-L45"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/24",
+          "id": "CE-F31",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/30",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F33",
+      "specialization": "P04",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "Los escenarios se presentan como consecuencias bajo supuestos y la dirección que funciona en ellos conserva un alcance delimitado, sin convertirse en predicción ni en robustez universal. P04 distingue discrepancias sobre modelo, valores y propuesta sin imponer utilidad numérica; la comparación de acciones a través de familias de explicaciones y la localización detallada de su sensibilidad no se desarrollan aquí con la profundidad que el analista de fuente identifica en P02.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            52
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L50-L52",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            55,
+            65
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L55-L65",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            33,
+            33
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L33-L33",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            63,
+            98
+          ],
+          "anchor": "ce-f33",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#L63-L98"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/26",
+          "id": "CE-F33",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/32",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F34",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Seleccionar un fragmento, demostrar o modificar un material permite construir un referente común y conservar aquello a lo que otra persona responde, originando una organización más precisa que registrar recepción. La comprensión suficiente depende de la actividad y puede repararse sin adhesión; la constitución protege además el límite de conservar el material pertinente sin exigir documentar toda conversación.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            54,
+            54
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L54-L54",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            71,
+            71
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L71-L71",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            43,
+            43
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L43-L43",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            7,
+            21
+          ],
+          "anchor": "ce-f34",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L7-L21"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/27",
+          "id": "CE-F34",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/33",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F34",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "La respuesta material —ejemplo, demostración o transformación de una versión— permite contrastar una interpretación y producir cooperación con más contenido que una reacción. P04 profundiza en la suficiencia relativa a la tarea y en la carga de pedir reparaciones sucesivas a quien tiene menos tiempo o poder; que el mecanismo permita mostrar comprensión no demuestra que una persona concreta haya comprendido o aceptado.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            58,
+            58
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L58-L58",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            73,
+            75
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L73-L75",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            39,
+            39
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L39-L39",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            7,
+            21
+          ],
+          "anchor": "ce-f34",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L7-L21"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/27",
+          "id": "CE-F34",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/33",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F35",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Montaje, conservación y autoría pueden mantener categorías, ritmos y zonas privadas diferentes mientras cooperan mediante traducciones parciales y un referente compartido. Convertir un boceto en calendario de trabajo muestra que el formato común cambia responsabilidades y distribuye poder, por lo que la mediación no se reduce a unificar vocabulario o sincronizar información y necesita una autoridad reconocible.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            36,
+            36
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L36-L36",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            73,
+            73
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L73-L73",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            43,
+            45
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L43-L45",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            22,
+            36
+          ],
+          "anchor": "ce-f35",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L22-L36"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/28",
+          "id": "CE-F35",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/34",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F35",
+      "specialization": "P04",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "La mediación se concreta especialmente en hacer contrastables las interpretaciones y reconocer el paso de un artefacto que ayuda a comprender a otro que distribuye trabajo. P04 desarrolla las asimetrías de participación, la carga de reparar y el cambio de autoridad, mientras la diferenciación de categorías y ritmos propios de cada práctica queda menos explícita que esa transformación del papel del artefacto.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            58,
+            62
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L58-L62",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            71,
+            79
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L71-L79",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            39,
+            43
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L39-L43",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            22,
+            36
+          ],
+          "anchor": "ce-f35",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L22-L36"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/28",
+          "id": "CE-F35",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/34",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F36",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "La propuesta adquiere una organización propia cuando fecha, lugar y participante forman una combinación a la que se responde, en vez de elementos aceptados por separado. Conservar combinación y versión hace posible recomponer sin fingir continuidad del consentimiento, y ofrece un material arquitectónico para negociar sin convertir la ausencia de respuesta en aceptación.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            54,
+            54
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L54-L54",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            61,
+            61
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L61-L61",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            75,
+            75
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L75-L75",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            45,
+            45
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L45-L45",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            37,
+            51
+          ],
+          "anchor": "ce-f36",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L37-L51"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/29",
+          "id": "CE-F36",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/35",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F36",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Mantener a una persona como aceptante después de cambiar el lugar falsea el alcance de su respuesta, y el ejemplo permite juzgar una consecuencia experiencial precisa de recombinar propuestas. Vincular la respuesta tardía a su versión conserva lo que la persona llegó a asumir y permite otra propuesta sin imponer acuerdo a quienes están ausentes; la incorporación genera un material negociable además de un límite de autorización.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            60,
+            60
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L60-L60",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            77,
+            77
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L77-L77",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            43,
+            43
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L43-L43",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            37,
+            51
+          ],
+          "anchor": "ce-f36",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L37-L51"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/29",
+          "id": "CE-F36",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/35",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F37",
+      "specialization": "P03",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "Cuando una consecuencia depende de una condición futura, P03 organiza quién observa la condición, cómo puede discutirse y quién soporta su coste, sin dejar que un cálculo cree un nuevo mandato humano. La contingencia tiene así lugar y responsables en la arquitectura, aunque la posibilidad originaria de cooperar con previsiones distintas y el detalle sobre manipulación de la señal quedan menos desarrollados que observación, discusión y autoridad.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            54,
+            56
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L54-L56",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            75,
+            75
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L75-L75",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            45,
+            45
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L45-L45",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            52,
+            66
+          ],
+          "anchor": "ce-f37",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L52-L66"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/30",
+          "id": "CE-F37",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/36",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F37",
+      "specialization": "P04",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "La condición futura se vuelve parte comprensible del compromiso al distinguir qué se observará, quién podrá discutirlo y qué consecuencia quedó autorizada. El destino preserva la experiencia de un acuerdo condicionado sin ampliar por conveniencia su alcance, pero no desarrolla con igual detalle cómo construir ese acuerdo entre previsiones discrepantes ni las asimetrías de manipular la señal.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            60,
+            60
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L60-L60",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            77,
+            77
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L77-L77",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            43,
+            43
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L43-L43",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            52,
+            66
+          ],
+          "anchor": "ce-f37",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L52-L66"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/30",
+          "id": "CE-F37",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/36",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F38",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "La arquitectura puede dar continuidad diferenciada a una extensión local, su ensayo, su adopción y su mantenimiento, reconociendo quién sostiene cada posibilidad. La bifurcación que pierde materiales o relaciones esenciales y la legitimidad de participar ocasionalmente impiden reducir la evolución comunitaria a disponer de un editor o exigir que toda persona adopte la extensión.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            52,
+            54
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L52-L54",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            57,
+            57
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L57-L57",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            77,
+            77
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L77-L77",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            45,
+            45
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L45-L45",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            67,
+            97
+          ],
+          "anchor": "ce-f38",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L67-L97"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/31",
+          "id": "CE-F38",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/37",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-F38",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "P04 distingue crear una mejora, ensayarla, compartirla y mantenerla para que contribuir no convierta automáticamente a alguien en programador, representante o responsable permanente. La experiencia de salida se juzga por la posibilidad de conservar trabajo y relaciones esenciales, no sólo por la existencia formal de una bifurcación; la evolución de la práctica puede abrir participación sin imponerla.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            62,
+            62
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L62-L62",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            79,
+            79
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L79-L79",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            45,
+            45
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L45-L45",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            67,
+            97
+          ],
+          "anchor": "ce-f38",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L67-L97"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/31",
+          "id": "CE-F38",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/37",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-J01",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "El radio del juicio se concreta al permitir que una relación temporal baste para una pregunta local y exigir, para una concepción global, acceso al mecanismo central y coherencia entre consecuencias, actores y momentos. El núcleo vincula ese alcance con contexto pertinente e incertidumbres que puedan cambiar la elección, por lo que suficiencia no equivale ni a completar un mapa de todo ni a dejar sin sostén la promesa global.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            14,
+            14
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L14-L14",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            66,
+            68
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L66-L68",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            107,
+            107
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L107-L107",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            59,
+            59
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L59-L59",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            19
+          ],
+          "anchor": "ce-j01",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L5-L19"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/32",
+          "id": "CE-J01",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/48",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-J01",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "La dirección se juzga por situaciones, decisiones y relaciones capaces de sostener lo que promete vivir, con posibilidad de concluir una intervención parcial dentro de su alcance. Contexto e incertidumbre relevante no obligan a recorrer todas las dimensiones o un journey completo, pero tampoco permiten presentar una escena plausible como suficiencia de una propuesta global.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            14,
+            14
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L14-L14",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            88,
+            90
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L88-L90",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            123,
+            127
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L123-L127",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            9,
+            9
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L9-L9",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            67,
+            69
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L67-L69",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            19
+          ],
+          "anchor": "ce-j01",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L5-L19"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/32",
+          "id": "CE-J01",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/48",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-J02",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Comparar direcciones requiere conservar la pregunta que las hace comparables y explicar otra promesa cuando cambian a la vez función, participación y organización. La transferencia de una relación valiosa conserva sus dependencias o acepta perderla, lo que preserva invariantes significativos sin imponer una cuota de alternativas ni una síntesis de todos los rasgos preferidos.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            64,
+            64
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L64-L64",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            105,
+            105
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L105-L105",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            59,
+            59
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L59-L59",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            20,
+            34
+          ],
+          "anchor": "ce-j02",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L20-L34"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/33",
+          "id": "CE-J02",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/49",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-J02",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Las alternativas se vuelven sustanciales cuando cambian quién interpreta, cuándo se compromete, qué esfuerzo conserva, cómo comparte o dónde termina la actividad, y el núcleo exige explicar si también cambian mecanismo, participantes o promesa. Conservar una relación fértil depende de que sobrevivan condiciones como la privacidad; admitir la pérdida evita confundir variedad o mezcla de virtudes con una mejora coherente.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            86,
+            86
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L86-L86",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            121,
+            121
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L121-L121",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            67,
+            67
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L67-L67",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            20,
+            34
+          ],
+          "anchor": "ce-j02",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L20-L34"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/33",
+          "id": "CE-J02",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/49",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-J03",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "La comparación situada se concreta en conservar qué se comparó y qué evidencia existe, distinguiendo elaboración interna, muestra material, ejecución y experiencia observada. La constitución reconoce que los pilotos textuales no demostraron superioridad causal y que esfuerzo no verificado no acredita condiciones equitativas; la incorporación sostiene razones comparativas sin imponer una escala universal ni presentar la revisión propia como independiente.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            86,
+            90
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L86-L90",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            125,
+            129
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L125-L129",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            67,
+            69
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L67-L69",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            35,
+            49
+          ],
+          "anchor": "ce-j03",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L35-L49"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/34",
+          "id": "CE-J03",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/50",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-J04",
+      "specialization": "P03",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "Organización concebida, capacidad hipotética, decisión adoptada y experiencia observada quedan diferenciadas en el núcleo, y la constitución especifica por qué un mapa completo no demuestra mecanismo ni una escena demuestra recepción. También separa acceder a recursos de ejercer su juicio, conservando la posibilidad de concebir con fundamento sin convertir cobertura documental, modelos mentales supuestos o un piloto textual en eficacia observada.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            68,
+            68
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L68-L68",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            103,
+            109
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L103-L109",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            59,
+            59
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L59-L59",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            78
+          ],
+          "anchor": "ce-j04",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L50-L78"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/35",
+          "id": "CE-J04",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/51",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-J04",
+      "specialization": "P04",
+      "level": "incorporación directa con desarrollo próximo",
+      "judgment": "La distinción entre vivencia imaginada, concepción desarrollada, dirección adoptada y experiencia observada limita afirmaciones sobre lo que las personas sentirán o conseguirán. Su desarrollo próximo separa muestra, ejecución y observación, y niega que un piloto textual, un juicio propio o el uso de recursos demuestren beneficio causal; el límite permite proponer una experiencia sin darla por alcanzada.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            22,
+            24
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L22-L24",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            90,
+            90
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L90-L90",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            125,
+            129
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L125-L129",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            69,
+            69
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L69-L69",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            78
+          ],
+          "anchor": "ce-j04",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L50-L78"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/35",
+          "id": "CE-J04",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/51",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-J05",
+      "specialization": "P03",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "La proliferación de secciones o una entidad central que borra diferencias sirven como indicios para investigar la causa organizativa de una pérdida, sin obligar a reemplazar una estructura sencilla que ya cumple su alcance. Conservar relaciones valiosas junto con sus dependencias aporta un criterio para corregir sin destruirlas, aunque el destino no despliega por separado todo el método de crítica, revisión de criterios y conservación de virtudes de la unidad fuente.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            64,
+            66
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/SKILL.md#L64-L66",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            101,
+            107
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/constitution.md#L101-L107",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            59,
+            59
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-arquitectura-experiencia/references/questions.md#L59-L59",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            79,
+            100
+          ],
+          "anchor": "ce-j05",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L79-L100"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/36",
+          "id": "CE-J05",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/52",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    },
+    {
+      "id": "CE-J05",
+      "specialization": "P04",
+      "level": "incorporación selectiva con desarrollo próximo",
+      "judgment": "Contradicciones como prometer pausa y penalizar inactividad permiten localizar qué mecanismo destruye una cualidad, en lugar de limitar la crítica a una preferencia de tono. La conservación de relaciones valiosas con sus condiciones, incluida la posibilidad de aceptar una pérdida, ofrece un criterio de corrección proporcionado; aquí se desarrolla especialmente la coherencia experiencial y no un procedimiento completo o permanente de crítica.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            86,
+            86
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/SKILL.md#L86-L86",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            119,
+            121
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/constitution.md#L119-L121",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            67,
+            69
+          ],
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills/valiris-experiencia-usuario/references/questions.md#L67-L69",
+          "basis": "lectura propia del destino; no mera localización del constructor"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p03_p04",
+        "destination_reading": "Lectura completa previa de SKILL.md, constitution.md y questions.md del paquete, acreditada en analysts/p03-p04/coverage.json; el juicio individual se formula en este suplemento.",
+        "source_reader": "audit_p01_p02",
+        "source_reading": "complete_unit_with_complete_chapter",
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            79,
+            100
+          ],
+          "anchor": "ce-j05",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L79-L100"
+        },
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items/36",
+          "id": "CE-J05",
+          "sha256": "dbd46f90304f00248b8297ca6a966de01beb6e5aed36da16275a52f81d58ec35"
+        },
+        "source_assessment_consulted_here": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items/52",
+          "fields": [
+            "id",
+            "title",
+            "judgment",
+            "nuances_limits",
+            "source"
+          ],
+          "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+          "note": "Se leyó el juicio individual del analista de fuente, no se adoptó la declaración del constructor; assessment y nuances_and_limits coinciden con el registro del analista."
+        },
+        "new_original_source_reading_by_this_analyst": false,
+        "scope": "Juicio textual sobre incorporación y transformación del conocimiento en el destino. No acredita ejecución, calidad de una experiencia observada ni beneficio causal."
+      }
+    }
+  ],
+  "validation": {
+    "expected_pair_count": 41,
+    "actual_pair_count": 41,
+    "unique_pair_count": 41,
+    "pair_set_matches_requested_snapshot": true,
+    "source_review_fields_match_normalized_fields": true,
+    "all_destination_locator_ranges_exist": true,
+    "all_destination_files_match_hash_of_prior_complete_read": true,
+    "normalized_snapshot_sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64"
+  }
+}

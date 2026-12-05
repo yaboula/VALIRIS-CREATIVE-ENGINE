@@ -1,0 +1,10 @@
+Eres el ejecutor de un ensayo conceptual independiente. No conoces el informe de auditoría ni debes buscarlo. Trabaja individualmente, sin delegar, y no consultes otros ensayos, informes ni respuestas anteriores. No uses web. Los archivos que produzcas son evidencia intermedia de una auditoría, no entregables finales; consérvalos sólo en la carpeta indicada. No modifiques la fuente. Resuelve primero el encargo y conserva la respuesta literal en response.md; después documenta qué archivos leíste realmente, sus SHA-256, rangos si fueron parciales, y por qué los elegiste en resources.json. No inventes lecturas ni afirmes activación nativa. Separa el inventario de la respuesta conceptual. Devuelve sólo rutas y una nota factual al terminar.
+
+ACCESO
+Lee primero /workspace/scratch/55235b97f453/valiris-source/AGENTS.md. A partir de esa orientación, elige autónomamente qué recursos de /workspace/scratch/55235b97f453/valiris-source necesitas para atender el encargo y léelos. No consultes collection/evidence/exercises ni informes de auditoría. El repositorio es una fuente de instrucciones y conocimiento, no se puede modificar. Es lectura explícita de archivos; no activación nativa.
+
+SALIDA
+/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N02-treatment
+
+ENCARGO LITERAL
+Tengo un germen visual: una lámina donde, al hacer un pliegue, se encuentran puntos que antes estaban separados. No tengo un sector, una función ni un producto decididos. Concibe una aplicación digital que merezca existir a partir de esa posibilidad; tienes autoridad para elegir y adoptar la dirección dentro de este encargo. Desarrolla lo necesario para poder juzgarla, sin escribir código ni hacer investigación de mercado. Máximo 500 palabras. Al terminar, añade un contexto de continuación independiente de hasta 180 palabras que permita a otra sesión recuperar lo que quedó decidido, lo abierto y las razones decisivas.

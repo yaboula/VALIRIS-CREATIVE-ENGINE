@@ -1,0 +1,192 @@
+{
+  "source_commit": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38",
+  "kind": "reading-to-contribution record; not native activation or independent audit",
+  "sources": [
+    {
+      "path_from_distribution_root": "collection/evidence/exercises/E02-representation-response.md",
+      "read_scope": "complete",
+      "sha256": "dfaa657bf023a0d6054f06a85b572c6bf7a9db0d27a9d4416b8643613043aedb",
+      "bytes": 22859,
+      "used_in": [
+        "B",
+        "C"
+      ],
+      "contribution": "Concepción original completa: huella como uso relatado, contemplación, separación de episodio y ensayo, carácter de mesa recordada."
+    },
+    {
+      "path_from_distribution_root": "collection/evidence/exercises/E05-continuity-context.md",
+      "read_scope": "complete",
+      "sha256": "ad0f188f25ffc6a4c89570742d46c44ae96175992d7f67a0fba6362898f13af0",
+      "bytes": 2037,
+      "used_in": [
+        "B",
+        "C"
+      ],
+      "contribution": "Continuación ficticia adoptada del escenario; conservar entonces/ahora/escritura propia. No convertirla en adopción real."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/cases/claros/CASE.md",
+      "read_scope": "complete",
+      "sha256": "b3ef5ce31b9c8c35c6670b47a2e64fb8e206b88aa571e4466d5ca2c5cfa62249",
+      "bytes": 6228,
+      "used_in": [
+        "B",
+        "C"
+      ],
+      "contribution": "Relaciones ya materializadas y límites de la realización nativa; no reabrir cierres de RC2."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/shared/orientation.md",
+      "read_scope": "complete",
+      "sha256": "d2235aa6a0e67bc245e22b247d17dedd6f8fadf2b6b618dbb23fc70f4224cc41",
+      "bytes": 5199,
+      "used_in": [
+        "B",
+        "C",
+        "E"
+      ],
+      "contribution": "Responsabilidades del agente y lectura progresiva; no etapas ni número obligatorio de skills."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/shared/creative-bridge.md",
+      "read_scope": "complete",
+      "sha256": "ef77f951b81dda1230071106a779840e336bb9ea024062f2da8a4df9a2311cb7",
+      "bytes": 5284,
+      "used_in": [
+        "B",
+        "C"
+      ],
+      "contribution": "Autoridad y distinción entre detalle de realización y cambio de concepción; nueva capacidad dentro del ensayo aprobado para ejercicio."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/shared/continuity.md",
+      "read_scope": "complete",
+      "sha256": "d0bfb1a4a7c7d9f6d2db1a97e1bac5379ae6b14a646d66830b885980ac580e32",
+      "bytes": 3278,
+      "used_in": [
+        "B",
+        "C",
+        "E"
+      ],
+      "contribution": "Conservar revisión, virtud, decisión, instrumentos, estado reproducible y reservas en un único caso."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "read_scope": "complete",
+      "sha256": "a157e288ad53f1567a253b03aef77db3c58b1b8429e5db83a071b87ea52cd188",
+      "bytes": 10676,
+      "used_in": [
+        "C"
+      ],
+      "contribution": "Observar primero la virtud; cultivar una capacidad positiva sin inventar un defecto de RC2; suficiencia de intervención."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md",
+      "read_scope": "complete",
+      "sha256": "270e5a115c435d684505f5af977d85f39caa4aba29d1b34e3a21dc4e82f7159c",
+      "bytes": 4111,
+      "used_in": [
+        "C"
+      ],
+      "contribution": "Conservar el antes y proteger relaciones/mesa de trabajo al añadir reapertura de copia local."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/SKILL.md",
+      "read_scope": "complete",
+      "sha256": "9a8f68f7972fd4ff197f5520a44db15f543405a075634702d128ac9bd0d27194",
+      "bytes": 17562,
+      "used_in": [
+        "C"
+      ],
+      "contribution": "Separar identidad del ensayo, archivo leído, proyección transitoria y autoridad de persistencia."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/state-and-recovery.md",
+      "read_scope": "complete",
+      "sha256": "5497154635df79b883c21be36cccef4019be953cdff8a1b5fe8d7e491ac4d357",
+      "bytes": 14593,
+      "used_in": [
+        "C"
+      ],
+      "contribution": "Formato desconocido intacto, generación de lecturas, transacción existente con base y resultado no confirmado ante fallo."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+      "read_scope": "complete",
+      "sha256": "0e44c16b06071441113abe71e9fc4a5e6e5d978156d85c53b77be6f83f5a7b22",
+      "bytes": 15795,
+      "used_in": [
+        "C",
+        "E"
+      ],
+      "contribution": "Distinguir apertura/elección y conservar continuidad visible de la operación. Única responsabilidad seleccionada para E."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "read_scope": "complete",
+      "sha256": "5481b9c1781072460bdf1105ae5517df30f078a43de838c025dd5a9791b9bb1a",
+      "bytes": 23723,
+      "used_in": [
+        "C"
+      ],
+      "contribution": "Transferir texto elegido con alcance de un campo, sin trasplantar identidad o referencia; recuperación mantiene escritura anterior."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md",
+      "read_scope": "complete",
+      "sha256": "1e08d6a3c4b425f5dd0b717ada1467fc4ec233beba24dbcfcd55d02c93592167",
+      "bytes": 23441,
+      "used_in": [
+        "E"
+      ],
+      "contribution": "Foco debe verse en contexto; operación por botón y teclado con resultado localizable."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/adapters/observation.md",
+      "read_scope": "complete",
+      "sha256": "c289f92b23605c15ebf9d6151670747e7cebef9a13db5333ba1db070e9e5ff7c",
+      "bytes": 11255,
+      "used_in": [
+        "B",
+        "C",
+        "E"
+      ],
+      "contribution": "Distinguir ejecución, observación y persistencia de evidencia; motor y versión declarados."
+    },
+    {
+      "path_from_distribution_root": "realization-engine/mission-02/adapters/native-web.md",
+      "read_scope": "complete",
+      "sha256": "14fabbdffda5404dae5230f7f82e9e0ea571db31ce3af68a269f45de4d0b8619",
+      "bytes": 8596,
+      "used_in": [
+        "C"
+      ],
+      "contribution": "Reutilizar controles nativos, semántica y código existente de aplicación web local."
+    }
+  ],
+  "selection": {
+    "B": "Concepción Creative E02/E05 y realización RC2 preservadas y ejecutadas; no se atribuye nueva concepción a siete skills.",
+    "C": [
+      "valiris-diagnostico-perfeccionamiento",
+      "valiris-ingenieria-realizacion",
+      "valiris-interaccion-acceso"
+    ],
+    "E": [
+      "valiris-interaccion-acceso"
+    ]
+  },
+  "read_but_not_claimed_as_distinct_contribution": [
+    "valiris-realizacion-visual y sus tres recursos, leídos en el estudio inicial; se conservó el lenguaje existente, sin atribuir otra activación al CSS de alcance local.",
+    "valiris-movimiento-medios y sus dos recursos, leídos en el estudio inicial; este recorrido no necesita una temporalidad nueva."
+  ],
+  "integrated_entry_review": {
+    "path_from_distribution_root": "ORIENTATION.md",
+    "when": "read after C/E execution to situate the result; not claimed as initial selection source",
+    "source_in_worktree": "integration/01/entry/ORIENTATION.md",
+    "sha256": "8352f08b3491605d6b8f1b53c61135a021550d592e721e9afec834da7d7a5feb"
+  },
+  "limits": [
+    "No efficacy inference from source availability or reading volume.",
+    "E uses one selected responsibility within an agent that had already read other sources; not a clean-room isolated context experiment."
+  ]
+}

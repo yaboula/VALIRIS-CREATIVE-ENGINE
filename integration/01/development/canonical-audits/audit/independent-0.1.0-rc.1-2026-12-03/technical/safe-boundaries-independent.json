@@ -1,0 +1,50 @@
+[
+  {
+    "id": "source-root",
+    "exit_code": 1,
+    "expected_rejection": true,
+    "error_excerpt": [
+      "ValueError: Output must be outside the source repository and cannot be its ancestor."
+    ]
+  },
+  {
+    "id": "source-child",
+    "exit_code": 1,
+    "expected_rejection": true,
+    "error_excerpt": [
+      "ValueError: Output must be outside the source repository and cannot be its ancestor."
+    ]
+  },
+  {
+    "id": "source-ancestor",
+    "exit_code": 1,
+    "expected_rejection": true,
+    "error_excerpt": [
+      "ValueError: Output must be outside the source repository and cannot be its ancestor."
+    ]
+  },
+  {
+    "id": "nonempty",
+    "exit_code": 1,
+    "expected_rejection": true,
+    "error_excerpt": [
+      "FileExistsError: Output must be absent or empty; no existing work is overwritten."
+    ]
+  },
+  {
+    "id": "nonempty-preserved",
+    "passed": true
+  },
+  {
+    "id": "source-clean-after-rejections",
+    "passed": true
+  },
+  {
+    "id": "foreign-AGENTS-protected",
+    "passed": true,
+    "exit_code": 1,
+    "error_excerpt": [
+      "FileExistsError: Existing AGENTS.md is not managed by this collection; refusing to overwrite it."
+    ]
+  }
+]

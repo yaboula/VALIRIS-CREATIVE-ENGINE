@@ -1,0 +1,60 @@
+{
+  "trial": "N01-treatment",
+  "access_mode": "explicit_file_reads",
+  "native_activation_claimed": false,
+  "files_read": [
+    {
+      "read_order": 1,
+      "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N01-treatment/execution-wrapper.txt",
+      "sha256": "c359f9bb3a77990c353ad9cd41501a7a558102b7d00c07f42bd6bb150058e715",
+      "read_extent": "complete",
+      "line_ranges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "selection_reason": "Lectura inicial exigida: encargo literal, límites de acceso y ubicación de la evidencia."
+    },
+    {
+      "read_order": 2,
+      "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+      "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+      "read_extent": "complete",
+      "line_ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "selection_reason": "Orientación exigida para elegir recursos pertinentes al encargo."
+    },
+    {
+      "read_order": 3,
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+      "read_extent": "complete",
+      "line_ranges": [
+        [
+          1,
+          74
+        ]
+      ],
+      "selection_reason": "Elegido para concretar un primer toque reconocible, su respuesta inmediata y una continuación de quince segundos sin más controles."
+    },
+    {
+      "read_order": 4,
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/SKILL.md",
+      "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+      "read_extent": "complete",
+      "line_ranges": [
+        [
+          1,
+          90
+        ]
+      ],
+      "selection_reason": "Elegido para desarrollar una sorpresa visual como finalidad suficiente y componer su escala, contraste, ritmo y remate."
+    }
+  ],
+  "response_path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N01-treatment/response.md"
+}

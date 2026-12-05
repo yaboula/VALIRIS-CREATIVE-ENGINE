@@ -1,0 +1,13 @@
+{
+  "id": "build-portable-final",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/source-final/collection/scripts/build.py",
+    "--out",
+    "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/portable-final"
+  ],
+  "cwd": "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/source-final",
+  "exit_code": 0,
+  "stdout": "{'output': '/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/portable-final', 'files': 578, 'historical_files': 417, 'bytes': 33255194, 'skills': 7, 'orientation_bytes': 8312, 'materialized': True}\n",
+  "stderr": ""
+}

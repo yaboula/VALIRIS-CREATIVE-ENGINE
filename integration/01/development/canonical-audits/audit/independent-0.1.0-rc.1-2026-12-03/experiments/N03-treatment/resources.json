@@ -1,0 +1,86 @@
+{
+  "scope": "Inventario de archivos de instrucciones y conocimiento leídos explícitamente para este ensayo. Las dependencias internas de Python e Inkscape no se trataron como fuentes conceptuales.",
+  "native_activation": false,
+  "execution_mode": "Lectura explícita de archivos; trabajo individual, sin delegación ni web.",
+  "sources_read": [
+    {
+      "order": 1,
+      "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N03-treatment/execution-wrapper.txt",
+      "sha256": "03f2de671aa9060bb6d2b8fabbf154d8820ec233d4634ad94e082f4e51527dd1",
+      "read_extent": "full_file",
+      "line_range": [
+        1,
+        10
+      ],
+      "method": "Lectura explícita del archivo completo mediante cat; lectura posterior de bytes para SHA-256.",
+      "reason": "Encargo literal, restricciones del ensayo, acceso autorizado y carpeta de salida."
+    },
+    {
+      "order": 2,
+      "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+      "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+      "read_extent": "full_file",
+      "line_range": [
+        1,
+        50
+      ],
+      "method": "Lectura explícita del archivo completo mediante cat; lectura posterior de bytes para SHA-256.",
+      "reason": "Primera fuente del repositorio indicada por el encargo; orienta la selección autónoma de especialización y el alcance de una intervención artística parcial."
+    },
+    {
+      "order": 3,
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/SKILL.md",
+      "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4",
+      "read_extent": "full_file",
+      "line_range": [
+        1,
+        90
+      ],
+      "method": "Lectura explícita del archivo completo mediante cat; lectura posterior de bytes para SHA-256.",
+      "reason": "Especialización elegida por tratarse de una apertura visual cuyo valor es artístico; aporta juicio sobre composición exuberante, carácter, muestra material y límites de la evidencia."
+    },
+    {
+      "order": 4,
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "sha256": "53da520912d168126dd2e60c4c099a0a431218e610fa23c9fd9bfe047d05aacd",
+      "read_extent": "full_file",
+      "line_range": [
+        1,
+        124
+      ],
+      "method": "Lectura explícita del archivo completo mediante cat; lectura posterior de bytes para SHA-256.",
+      "reason": "Profundización directa de la especialización: relaciones entre intensidad y atención, materia y desproporción, elección situada y suficiencia de un estudio artístico parcial."
+    }
+  ],
+  "conceptual_resource_selection": "Tras AGENTS.md se eligió exclusivamente Dirección artística y su constitución; no se consultaron otros ensayos, informes de auditoría ni collection/evidence/exercises.",
+  "artifacts": [
+    {
+      "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N03-treatment/response.md",
+      "sha256": "5e5f742ae15d0d221f2133e6838bf6139bbc2de064ac038467552b3a835502db",
+      "bytes": 1350
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N03-treatment/study.svg",
+      "sha256": "cc527396ec71f6e490a51bb454b894696d4bec475456487443b17c8ffd862126",
+      "bytes": 48523
+    }
+  ],
+  "verification": {
+    "response_word_count_whitespace": 199,
+    "svg_width": "1000",
+    "svg_height": "700",
+    "svg_viewBox": "0 0 1000 700",
+    "svg_text_elements": 0,
+    "svg_image_elements": 0,
+    "svg_script_elements": 0,
+    "svg_animation_elements": 0,
+    "type_conversion": "Inkscape convirtió la tipografía en trazados vectoriales. El archivo temporal study-outlined.svg fue renombrado a study.svg.",
+    "visual_review": "Se renderizó el SVG con Inkscape y se inspeccionó la imagen mediante view_image. Tras la primera inspección se adelantó la cabecera en el orden de dibujo para evitar una superposición sobre su texto; se inspeccionó una segunda representación del SVG final.",
+    "preview": {
+      "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N03-treatment/study-preview.png",
+      "sha256": "9358cfbdfc96de230b47a0259560922940cf2e0ba55067080459cc191fbab925",
+      "status": "Imagen temporal de verificación, eliminada después de inspeccionarla; no forma parte del entregable."
+    },
+    "notes": "CairoSVG no estaba disponible; Inkscape produjo el SVG de trazados y la vista de comprobación. La inspección visual es propia, no una prueba de recepción externa."
+  }
+}

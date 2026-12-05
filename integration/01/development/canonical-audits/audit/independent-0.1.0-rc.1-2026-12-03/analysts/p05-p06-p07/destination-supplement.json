@@ -1,0 +1,3244 @@
+{
+  "schema": "valiris.audit.destination-supplement.v1",
+  "analyst": "audit_p05_p06_p07",
+  "candidate_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "scope": "Desglose individual de todos los pares P05/P06/P07 con status peer_group_corroboration en el archivo de entrada; no reevaluación global ni ejecución adicional.",
+  "input_snapshot": {
+    "path": "evidence/knowledge-normalized.json",
+    "sha256": "b25abc6aee400c8be6e1f53484916d372f0820f2b978bb75849c46e082bedd64",
+    "selection": "items[*].destinations[*] where status=peer_group_corroboration and specialization in P05,P06,P07"
+  },
+  "number_of_records": 57,
+  "counts_by_specialization": {
+    "P05": 21,
+    "P06": 27,
+    "P07": 9
+  },
+  "level_note": "Próxima designa mecanismo o juicio desarrollado en núcleo/constitución; selectiva reconoce transformación pertinente sin desplegar toda la unidad; acceso indica dependencia de profundización. Ningún nivel atribuye eficacia observada.",
+  "source_review_note": "La lectura fuente de P01/P02 y sus matices se conservan como fundamento identificado; los juicios de destino se redactan aquí desde lectura propia, no desde la contribución declarada del constructor.",
+  "new_original_source_readings": [],
+  "validation": {
+    "expected_pairs": 57,
+    "actual_pairs": 57,
+    "exact_set_match": true,
+    "duplicate_pairs": 0,
+    "all_judgments_two_or_three_sentences": true,
+    "new_exercises": 0,
+    "source_mutations": false
+  },
+  "records": [
+    {
+      "id": "CE-F01",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "La identidad se transforma en una decisión de representación: una grabación puede conservar su referente entre búsqueda, comparación y procedencia aunque cambien atributos o permisos. El contraste con dos archivos de aspecto idéntico impide inferir identidad por apariencia; la pluralidad de vocabularios legítimos y la identidad dudosa tienen menos desarrollo aquí que en la unidad fuente.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            36,
+            38
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            21,
+            27
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F01]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F01]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            7,
+            19
+          ],
+          "anchor": "ce-f01",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/realidades-relaciones.md#L7-L19"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F03",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "La cadena fuente, operación y resultado permite juzgar qué afirma una explicación perceptible, de modo que animación o etiqueta de IA no rellenan un mecanismo desconocido. La interfaz puede proponer una capacidad nueva y desarrollar sus condiciones; esta dependencia semántica no exige que toda función esté cerrada antes de explorar una forma.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            47,
+            49
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            40,
+            42
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F03]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F03]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/realidades-relaciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            35,
+            49
+          ],
+          "anchor": "ce-f03",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/realidades-relaciones.md#L35-L49"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F06",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "Escuchar una muestra sin insertarla permite separar exploración y modificación del material, mientras el mapa sonoro desarrolla la diferencia entre foco, selección y compromiso. El instrumento que suena al contacto funciona como contracaso concreto: convertir la distinción en una previa y aprobación obligatorias destruiría su valor.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            17,
+            21
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            17,
+            17
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F06]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F06]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            19
+          ],
+          "anchor": "ce-f06",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L5-L19"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F06",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "La distinción se vuelve una cuestión de significado perceptible: señalar una pieza, incorporarla a una comparación y aprobar recursos producen estados distintos que la interfaz debe hacer comprensibles. El dibujo directo mantiene la posibilidad de reunir gesto y efecto, sin introducir confirmación por el mero hecho de que existan categorías analíticas diferentes.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            47,
+            49
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            38,
+            38
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F06]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F06]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            19
+          ],
+          "anchor": "ce-f06",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L5-L19"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F07",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "El paso de panorama a detalle conserva o cambia referentes y facultades, y la selección analítica se distingue de filtrar el conjunto o recortar material. El ejemplo de un denominador que cambia convierte la continuidad en una cuestión de actividad y transformación, aunque los dominios de cálculo y la variedad de filtros quedan menos desplegados que en la fuente.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            19,
+            23
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            17,
+            19
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F07]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F07]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            20,
+            32
+          ],
+          "anchor": "ce-f07",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L20-L32"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F08",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "El mismo arrastre de una curva puede producir imagen, datos editables, referencia viva o colaboración sobre un objeto común; la constitución utiliza esa semejanza gestual para inventar y distinguir capacidades. También conserva la pérdida de precisión o editabilidad y el hecho de que revocar un enlace no retire una copia, sin convertir un soporte técnico en garantía de continuidad.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            21,
+            23
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            17,
+            19
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F08]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F08]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            33,
+            47
+          ],
+          "anchor": "ce-f08",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L33-L47"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F08",
+      "specialization": "P06",
+      "level": "sustantiva próxima según responsabilidad",
+      "judgment": "El enlace de comparación se descompone en objetos, consulta, versión, orden, escala y permisos, de modo que recuperar una ubicación o apariencia no equivale a recuperar la misma pregunta. La elaboración es específica de la representación compartida y sus denominadores; las otras formas de transferencia parcial permanecen principalmente en la fuente y en P05.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            38,
+            40
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            27,
+            29
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F08]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F08]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            33,
+            47
+          ],
+          "anchor": "ce-f08",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L33-L47"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F09",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "La recuperación se concibe por unidades de intención, como mover conjuntamente tres fragmentos, en vez de reproducir cada evento físico del puntero. Su efecto debe poder localizarse y respetar trabajo posterior de otras personas; restaurar datos no retira una invitación leída ni repara por sí mismo la expectativa creada.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            44,
+            44
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            52,
+            52
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F09]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F09]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            48,
+            62
+          ],
+          "anchor": "ce-f09",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L48-L62"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F10",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "La respuesta distingue reconocimiento local, operación en curso y resultado confirmado, y la constitución conecta causas de vacío con continuaciones distintas. Así, una ausencia por filtro o permiso no invita automáticamente a crear otro elemento, y una curva expresiva no cambia el tiempo real de un contador; no se acredita latencia ni éxito por describir una animación.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            42,
+            42
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            54,
+            54
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F10]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F10]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            63,
+            79
+          ],
+          "anchor": "ce-f10",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L63-L79"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F10",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "El estado visible se interpreta como una afirmación: vacío puede significar filtro, falta de acceso, datos aún no recibidos o trabajo completo. Esto permite concebir señales y continuaciones distintas sin una taxonomía universal, preservando que una reacción inmediata del medio no demuestra un efecto externo concluido.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            47,
+            49
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            40,
+            40
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F10]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F10]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            63,
+            79
+          ],
+          "anchor": "ce-f10",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L63-L79"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F11",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "El cambio de modalidad conserva el problema creador pertinente: llegar a dos extremos no sustituye componer una trayectoria ni tener controles etiquetados permite recuperar una pareja sonora perdida. Se admiten puntos, valores, teclado, contacto y puntero según la actividad, mientras continuidad operativa, acceso material y equivalencia sensible conservan comprobaciones distintas.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            56,
+            58
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            63,
+            67
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F11]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F11]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            80,
+            99
+          ],
+          "anchor": "ce-f11",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L80-L99"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F11",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "La representación alternativa debe sostener la comparación que importaba, por lo que un texto puede organizar diferencias y excepciones en lugar de recitar una lista de valores. La skill permite otra precisión y otro camino mediante teclado o cambio de canal, sin declarar idéntico razonamiento, percepción o experiencia por conservar todos los datos.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            36,
+            40
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            25,
+            29
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F11]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F11]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            80,
+            99
+          ],
+          "anchor": "ce-f11",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L80-L99"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F11",
+      "specialization": "P07",
+      "level": "incorporación selectiva próxima",
+      "judgment": "La continuidad modal se convierte en una decisión artística: una versión sin sonido o con menos movimiento puede conservar agencia y adquirir una cualidad sensible propia. La incorporación diferencia acción, pensamiento y expresión y preserva información esencial, pero no desarrolla aquí el diseño completo de gestos alternativos ni promete la misma experiencia del original.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            60,
+            60
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            72,
+            74
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F11]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F11]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/accion-continuidad.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            80,
+            99
+          ],
+          "anchor": "ce-f11",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/accion-continuidad.md#L80-L99"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F23",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "La limpieza de reproducciones de cartas hace de criterio, ámbito y excepciones una operación reconsiderable que persiste mientras se explora el material. La posible invalidación de una excepción cuando cambia el escaneo y el contracaso del comando puntual dan profundidad causal; mantener esa operación no vuelve provisional una copia ya enviada.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            26,
+            26
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            28,
+            28
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F23]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F23]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            19
+          ],
+          "anchor": "ce-f23",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L5-L19"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F23",
+      "specialization": "P06",
+      "level": "sustantiva próxima según responsabilidad",
+      "judgment": "La representación deja de mostrar sólo el resultado y permite pensar con una operación, reconocer su alcance y conservar una excepción frente a cambios generales. El mecanismo está cerca y no exige dibujar un grafo para renombrar un archivo; las políticas de pertenencia y la invalidación concreta de excepciones al cambiar fuente quedan más desarrolladas en el canon y en P05.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            63,
+            63
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            62,
+            62
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F23]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F23]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            19
+          ],
+          "anchor": "ce-f23",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L5-L19"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F24",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "Una distancia, proporción o dependencia puede ser el material de la acción, conservando regla, pertenencia, excepción y posibilidad de suspender el vínculo. El ejemplo de heredar una expresión evaluada en cada instancia frente a copiar un número evita reducir la relación a apariencia compartida, y se mantiene el límite entre compatibilidad geométrica y compromiso humano.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            28,
+            28
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            30,
+            30
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F24]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F24]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            20,
+            34
+          ],
+          "anchor": "ce-f24",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L20-L34"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F24",
+      "specialization": "P06",
+      "level": "sustantiva próxima con desarrollo selectivo",
+      "judgment": "La interfaz hace visibles diferencias entre transmitir valor, estructura o expresión, y entre pertenencia y regla, para abrir libertades como conservar una relación al cambiar la escala. La línea dibujada no crea por sí misma esa capacidad; la evaluación contextual de cada instancia está menos ejemplificada aquí que en P05 y en la fuente.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            63,
+            63
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            64,
+            64
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F24]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F24]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            20,
+            34
+          ],
+          "anchor": "ce-f24",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L20-L34"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F25",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "Fijar materiales y duración, fijar trayectoria o cambiar duración sobre lo conservado produce instrumentos y preguntas diferentes en el ejemplo sonoro. La trayectoria puede ser el resultado relevante y el control numérico puede superar al gesto vistoso; mayor libertad o ruido de la mano no se convierten automáticamente en dominio expresivo.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            30,
+            30
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            32,
+            34
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F25]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F25]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            35,
+            49
+          ],
+          "anchor": "ce-f25",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L35-L49"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F25",
+      "specialization": "P06",
+      "level": "sustantiva próxima según responsabilidad",
+      "judgment": "Las fijaciones se representan como libertades comprensibles: mantener un punto, una relación, materiales o un orden deja explorar dimensiones distintas de la construcción. La constitución convierte esa elección en oportunidad generadora sin equiparar parámetros ilimitados con riqueza, y reconoce teclado o entrada numérica como otro control del problema.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            63,
+            65
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            64,
+            64
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F25]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F25]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            35,
+            49
+          ],
+          "anchor": "ce-f25",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L35-L49"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F25",
+      "specialization": "P07",
+      "level": "incorporación selectiva próxima",
+      "judgment": "La elección de materiales, parámetros o trayectorias se traslada a autoría de un campo de realizaciones, donde más control puede empobrecer una obra. El texto juzga lo que ocurre al prolongarse una estancia, faltar una línea o variar el encuentro, sin exigir todas las combinaciones ni confundir una regla admisible con calidad sensible.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            49,
+            51
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            53,
+            59
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F25]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F25]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            35,
+            49
+          ],
+          "anchor": "ce-f25",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L35-L49"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F26",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "Pedir que una imagen llegue más tarde abre causas distintas, como cambiar inicio, intervalo anterior o regla, y la skill conserva sus consecuencias futuras en vez de presentar una inversa única. El contracaso de alargar la propia imagen y la necesidad de procedencia conocida impiden inferir intención verdadera o procedimiento original desde cualquier resultado.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            35,
+            35
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            39,
+            41
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F26]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F26]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            64
+          ],
+          "anchor": "ce-f26",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L50-L64"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F26",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "La representación puede ofrecer causas editables de una consecuencia cuando la construcción conserva operaciones y dependencias, como en la aparición de una voz. Se concibe una capacidad nueva a partir del resultado sin afirmar que una imagen final permite recuperar su proceso verdadero; semejanza y genealogía permanecen separadas.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            65,
+            65
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            66,
+            66
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F26]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F26]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            64
+          ],
+          "anchor": "ce-f26",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L50-L64"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F27",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "Una anotación comparativa se vuelve operación al decidir fragmentos de entrada, correspondencias, detalles ligados e intervalos, lo que va más allá de copiar coordenadas o guardar ajustes. La constitución reconoce constantes accidentales, excepciones y posible pérdida de carácter al abstraer; reproducir el primer caso no acredita generalización.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            37,
+            37
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            43,
+            43
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F27]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F27]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            65,
+            79
+          ],
+          "anchor": "ce-f27",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L65-L79"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F27",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "La interfaz convierte una construcción en material que permite decidir qué queda interno, qué pasa a entrada y qué referencia sigue vinculada. Generalizar puede perder una excepción decisiva y reutilización no equivale a adopción comunitaria, por lo que la operación nueva se concibe con sus libertades y obligaciones específicas.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            65,
+            67
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            68,
+            68
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F27]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F27]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            65,
+            79
+          ],
+          "anchor": "ce-f27",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L65-L79"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F27",
+      "specialization": "P07",
+      "level": "incorporación selectiva próxima",
+      "judgment": "La transformación de obra en instrumento se juzga por lo que se generaliza y por la singularidad que podría perderse, manteniendo la excepción irrepetible como resultado legítimo. La relación amplía la autoría sin convertir reutilización o adopción comunitaria en una escala obligatoria; la mecánica detallada de abstracción de construcciones permanece en otras especializaciones y en la fuente.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            78,
+            80
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            59,
+            59
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F27]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F27]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            65,
+            79
+          ],
+          "anchor": "ce-f27",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L65-L79"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F28",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "Las expresiones de doce minutos más una transición y veinte minutos más otra instancia conservan preguntas y contextos distintos mientras falta una regla. Esa elaboración supera el mero rótulo de pendiente y evita sustituir un hueco por cero, pero no traslada una semántica de cálculo puro a reservas o compromisos externos sin concebir su mecanismo adicional.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            37,
+            37
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            45,
+            47
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F28]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F28]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            80,
+            108
+          ],
+          "anchor": "ce-f28",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L80-L108"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F28",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "Una expresión residual puede mantener hueco, dependencias y contexto de instancia de forma perceptible y discutible, en lugar de colapsar cero, desconocido o contradicción en el mismo estado. El cruce con una apertura artística sirve para distinguir trabajos distintos y no autoriza ejecutar efectos reales pendientes de decisión.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            58,
+            58
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            70,
+            72
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F28]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F28]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            80,
+            108
+          ],
+          "anchor": "ce-f28",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L80-L108"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F28",
+      "specialization": "P07",
+      "level": "distinción selectiva y acceso al mecanismo profundo",
+      "judgment": "La aportación próxima consiste en impedir que una apertura autoral se trate como cálculo pendiente, dato ausente, incompatibilidad o compromiso sin asumir. Conserva además el límite de efectos externos, pero P07 no desarrolla expresiones residuales por instancia: esa capacidad computacional permanece en la fuente y en P05/P06, sin que la afinidad artística la sustituya.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            78,
+            78
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            57,
+            59
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F28]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F28]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/operaciones-construcciones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            80,
+            108
+          ],
+          "anchor": "ce-f28",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/operaciones-construcciones.md#L80-L108"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F29",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "La representación puede distinguir dato, afirmación, interpretación, apoyo y decisión, de modo que compartir un documento aporta contexto sin adherirse a su conclusión. Esto genera un objeto de discusión más preciso que una marca de visto o acuerdo, sin inferir comprensión o intención privada ni imponer una ontología exhaustiva a todas las notas.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            54,
+            54
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            49,
+            49
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F29]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F29]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            17
+          ],
+          "anchor": "ce-f29",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#L5-L17"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F30",
+      "specialization": "P06",
+      "level": "sustantiva próxima con alcance selectivo",
+      "judgment": "Corregir la fecha de una fotografía cambia su posición histórica sin alterar automáticamente permisos, y revisar una duración cambia viabilidad sin renegociar por sí solo compromisos. La dependencia localizada está desarrollada con consecuencias distintas; adquirir partes por recorridos alternativos queda menos próximo que recomponer lo afectado por nueva información.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            54,
+            54
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            51,
+            51
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F30]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F30]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            18,
+            32
+          ],
+          "anchor": "ce-f30",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#L18-L32"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F31",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "El reparto de tiempo de un taller puede abrir categorías de valor, premisas y autoridad organizadora, en vez de limitarse a mover horas dentro de un modelo fijo. La representación se transforma así en medio para discutir el argumento y puede cambiar la función, pero no sustituye la decisión de los participantes ni demuestra un modelo validado.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            56,
+            56
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            47,
+            47
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            55,
+            57
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F31]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F31]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            33,
+            45
+          ],
+          "anchor": "ce-f31",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#L33-L45"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F32",
+      "specialization": "P06",
+      "level": "cautela sustantiva próxima; capacidad generadora más distante",
+      "judgment": "El ejemplo de A y B demuestra que marginales iguales admiten parejas distintas y cambian la frecuencia de que B supere a A, por lo que la independencia inventada altera la pregunta. La distinción entre condición observada e intervención causal también está próxima. En cambio, explorar situaciones completas y fijar condiciones como operación creadora se anuncia por acceso, con menos desarrollo que la cautela matemática.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            56,
+            56
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            53,
+            53
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+          "lines": [
+            29,
+            31
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F32]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F32]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            46,
+            62
+          ],
+          "anchor": "ce-f32",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#L46-L62"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F33",
+      "specialization": "P06",
+      "level": "sustantiva próxima con desarrollo selectivo",
+      "judgment": "Examinar varias explicaciones permite distinguir información que realmente discrimina modelos de una observación compatible con todos, y juzgar una decisión dentro de los casos examinados. El texto mantiene valores y creencias separados y no convierte más modelos en más evidencia; la capacidad se sostiene conceptualmente sin especificar una interfaz completa de comparación ni prometer robustez universal.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            56,
+            56
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            55,
+            57
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+          "lines": [
+            31,
+            31
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F33]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F33]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/incertidumbre-decisiones.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            63,
+            98
+          ],
+          "anchor": "ce-f33",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/incertidumbre-decisiones.md#L63-L98"
+        },
+        "own_prior_canonical_reading": true,
+        "own_prior_canonical_reading_note": "Además, el capítulo canónico de esta unidad fue leído íntegro por este analista y está registrado en coverage.json.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F34",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "Una demostración de qué significa acabar antes puede reparar el referente compartido sin resolver qué alternativa desea cada persona. La interacción mantiene suficiente comprensión para la tarea, apoyo, compromiso y ejecución como relaciones diferentes, evitando que la reparación se convierta en confirmación rutinaria o consenso forzado.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            49,
+            51
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            56,
+            58
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+          "lines": [
+            31,
+            31
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F34]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F34]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            7,
+            21
+          ],
+          "anchor": "ce-f34",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L7-L21"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F34",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "El mismo documento no asegura referencia común si cambian selección, versión o práctica, y recorrer un caso o comparar consecuencias puede reparar esa diferencia. La interfaz hace disponible esa reparación material sin marcar adopción por comprensión ni exigir validar cada gesto; la relación genera una capacidad discutible, no sólo una salvaguarda abstracta.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            67,
+            67
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            77,
+            77
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F34]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F34]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            7,
+            21
+          ],
+          "anchor": "ce-f34",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L7-L21"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F35",
+      "specialization": "P05",
+      "level": "incorporación selectiva breve",
+      "judgment": "El núcleo reconoce que una representación ayuda a negociar pero no concede autoridad ni calcula un acuerdo justo, y las preguntas abren el paso de mostrar relaciones a organizar decisiones. La diferencia entre comprender, recomendar y gobernar tiene así una entrada próxima, aunque el pluralismo entre prácticas y sus topologías no se desarrolla con un caso propio como en P06.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            49,
+            51
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            56,
+            58
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+          "lines": [
+            31,
+            31
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F35]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F35]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            22,
+            36
+          ],
+          "anchor": "ce-f35",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L22-L36"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F35",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "Técnico, intérprete y coordinación organizan el mismo ensayo mediante dependencias, continuidad y compromisos, mostrando cómo un formulario único puede quitar autoridad a una práctica. La correspondencia parcial conserva diferencias productivas en vez de imponer un mapa total, de modo que el conocimiento transforma la representación y el papel mediador del producto.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            79,
+            83
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            67,
+            67
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F35]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F35]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            22,
+            36
+          ],
+          "anchor": "ce-f35",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L22-L36"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F36",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "Aceptar horario y recursos puede depender del paquete, por lo que cambiar una carga de trabajo crea otra relación y no hereda automáticamente el apoyo. La interacción conserva referente, alcance y versión con posibilidad de desacuerdo o salida, sin confundir compatibilidad calculada con aceptación del conjunto.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            49,
+            51
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            56,
+            58
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F36]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F36]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            37,
+            51
+          ],
+          "anchor": "ce-f36",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L37-L51"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F36",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "La propuesta conjunta se vuelve material editable con versiones, dependencias y consecuencias, como cuando la participación de alguien depende de quién más colabore. La aceptación no se traslada a una recombinación y un cálculo de compatibilidad no obtiene compromiso, pero la representación sí puede abrir una negociación que antes no tenía objeto claro.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            67,
+            67
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            81,
+            83
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F36]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F36]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            37,
+            51
+          ],
+          "anchor": "ce-f36",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L37-L51"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F37",
+      "specialization": "P05",
+      "level": "acceso cercano con distinción condensada",
+      "judgment": "Las preguntas nombran un compromiso condicionado por un hecho observable y remiten a diferencias de expectativas, mientras el núcleo protege alcance de aceptación y autoridad. Ese acceso es pertinente, pero núcleo y constitución no desarrollan la operación de actuar juntos sin compartir pronóstico ni quién observa la condición y cuándo, por lo que el mecanismo específico sigue dependiendo de profundización.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+          "lines": [
+            31,
+            31
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            49,
+            51
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            56,
+            58
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F37]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F37]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            52,
+            66
+          ],
+          "anchor": "ce-f37",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L52-L66"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F37",
+      "specialization": "P06",
+      "level": "incorporación selectiva próxima",
+      "judgment": "El núcleo y la constitución permiten acordar qué hacer ante una contingencia observable sin exigir una previsión compartida, convirtiendo el desacuerdo sobre futuro en otra clase de objeto negociable. El mecanismo central está próximo, mientras momento, atribución de observación, capacidad de respuesta y posibles asimetrías de la señal requieren la unidad fuente cuando determinen la concepción.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            67,
+            67
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            81,
+            85
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F37]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F37]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            52,
+            66
+          ],
+          "anchor": "ce-f37",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L52-L66"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-F38",
+      "specialization": "P06",
+      "level": "incorporación selectiva próxima",
+      "judgment": "La herramienta local se separa de su adopción por una comunidad y de derechos sobre obras, aprendizaje o mantenimiento, preservando que una invención no impone obligaciones colectivas. La representación puede hacer discutibles esas decisiones, pero la evolución prolongada de una práctica y sus mecanismos de aprendizaje comunitario permanecen más desarrollados en la fuente.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            67,
+            67
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            68,
+            68
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            83,
+            85
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-F38]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-F38]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/creacion-compartida.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            67,
+            97
+          ],
+          "anchor": "ce-f38",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/creacion-compartida.md#L67-L97"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J01",
+      "specialization": "P05",
+      "level": "incorporación próxima condensada",
+      "judgment": "La suficiencia se define por el objeto: una intervención parcial puede concluir, mientras una capacidad global debe sostener consecuencias y continuación fuera del caso ideal. El alcance del juicio y de lo todavía indeterminado está explícito, aunque la caracterización detallada de incertidumbres pertinentes y destinatarios se recupera mediante el acceso al canon.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            70,
+            74
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            72,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J01]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J01]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            19
+          ],
+          "anchor": "ce-j01",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L5-L19"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J01",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "La evidencia y la precisión se eligen según la afirmación: un boceto sirve para discutir relación espacial y otra evidencia hace falta para que una persona encuentre antes una anomalía. Se permite terminar una señal local o desarrollar una consecuencia conceptual, sin que incertidumbre de otro alcance obligue a convertir la concepción en investigación exhaustiva.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            72,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            90,
+            90
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            96,
+            98
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J01]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J01]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            19
+          ],
+          "anchor": "ce-j01",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L5-L19"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J01",
+      "specialization": "P07",
+      "level": "sustantiva próxima según responsabilidad",
+      "judgment": "El ajuste de imagen y título de una cubierta puede ser un trabajo profundo y completo sin reformular todo el producto, y la evidencia se escoge por la cualidad afirmada. Una secuencia escrita deja pendiente el ritmo sensible y una laguna relevante permanece delimitada, sin exigir que toda decisión artística abra un programa de pruebas.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            80,
+            89
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            117,
+            123
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J01]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J01]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            5,
+            19
+          ],
+          "anchor": "ce-j01",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L5-L19"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J02",
+      "specialization": "P05",
+      "level": "incorporación próxima condensada",
+      "judgment": "La alternativa pertinente cambia relación, acciones o consecuencias y debe hacer reconocible qué conserva y qué pierde, incluida una convención cuando ayude a decidir. El contracaso del instrumento inmediato muestra una diferencia sustancial sin obligar a comparar variantes en todo encargo ni a producir novedad gestual.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            17,
+            21
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            70,
+            72
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            47,
+            47
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J02]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J02]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            20,
+            34
+          ],
+          "anchor": "ce-j02",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L20-L34"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J02",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "Matriz estable y secuencia contextual conservan datos pero pueden ofrecer decisiones diferentes, de modo que sustancial no significa cambiarlo todo ni sólo cambiar apariencia. También son candidatos una convención, una herramienta fuera de pantalla o ninguna intervención, y la comparación no impone cuota, novedad ni una única variable cuando se está explorando una dirección.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            74,
+            74
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            92,
+            92
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J02]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J02]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            20,
+            34
+          ],
+          "anchor": "ce-j02",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L20-L34"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J02",
+      "specialization": "P07",
+      "level": "sustantiva próxima",
+      "judgment": "Las alternativas se juzgan por relaciones expresivas y pérdidas reales, no por una cuota de variantes o una diferencia superficial de estilo. La skill permite conservar una composición convencional y decidir entre obras logradas sin mezclarlas, manteniendo la escala y materialidad pertinentes al objeto artístico.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            69,
+            71
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            87,
+            87
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            100,
+            106
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J02]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J02]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            20,
+            34
+          ],
+          "anchor": "ce-j02",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L20-L34"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J03",
+      "specialization": "P05",
+      "level": "incorporación breve con dependencia de profundización",
+      "judgment": "El núcleo pide explicar qué cambia, qué se conserva y qué se pierde, y la constitución permite discutir una interacción por su relación con el valor del encargo. Esa comparación situada está próxima, pero control de condiciones, cambios simultáneos y límites de inferencia causal tienen menos elaboración propia que en P06/P07 y requieren el canon para un juicio más exigente.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            70,
+            72
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            72,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J03]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J03]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            35,
+            49
+          ],
+          "anchor": "ce-j03",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L35-L49"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J03",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "La constitución distingue aislar una variable para estudiar su efecto de cambiar varias relaciones para abrir una dirección, y admite que lo segundo impida atribuir una causa única. El juicio separa defecto, intención todavía no sostenida y preferencia entre alternativas logradas, sin convertir comparación material en superioridad universal.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            74,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            92,
+            94
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J03]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J03]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            35,
+            49
+          ],
+          "anchor": "ce-j03",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L35-L49"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J03",
+      "specialization": "P07",
+      "level": "sustantiva próxima",
+      "judgment": "Contenido, proporción, escala, duración, contexto y madurez determinan qué permite comparar una manifestación, por lo que una textura real frente a un marcador no aísla la dirección. Una versión posterior no gana por fecha y una preferencia no demuestra fallo de una intención distinta, sin que estas distinciones impidan elegir con razones sensibles.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            69,
+            69
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            87,
+            87
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            100,
+            102
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J03]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J03]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            35,
+            49
+          ],
+          "anchor": "ce-j03",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L35-L49"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J04",
+      "specialization": "P05",
+      "level": "sustantiva próxima",
+      "judgment": "El núcleo distingue viabilidad concebida, revisión documental, funcionamiento ejecutado y experiencia observada, impidiendo que una aprobación se convierta en prueba de usabilidad o acceso. El límite se aplica a la promesa específica de interacción, incluidos precisión, latencia y recuperación, y no obliga a dejar de concebir mientras falte comprobación material.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            42,
+            44
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            58,
+            58
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            72,
+            74
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            67,
+            67
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J04]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J04]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            78
+          ],
+          "anchor": "ce-j04",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L50-L78"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J04",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "Un boceto puede sostener una relación espacial o una muestra permitir discutir alineación sin demostrar comprensión, legibilidad efectiva o accesibilidad. La constitución identifica escala y tiempo pertinentes y conserva la diferencia entre aprobación y efectos humanos, además de no trasladar a la colección los resultados textuales históricos de P06.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            76,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            90,
+            90
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            98,
+            98
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J04]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J04]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            78
+          ],
+          "anchor": "ce-j04",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L50-L78"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J04",
+      "specialization": "P07",
+      "level": "sustantiva próxima",
+      "judgment": "Un estudio de color permite juzgar relaciones a su escala y una secuencia escrita permite discutir una idea temporal, sin demostrar emoción, recuerdo, acceso o ritmo efectivo. La constitución añade que revisar con el mismo modelo no equivale a evaluación independiente y citar un dossier no demuestra observación de sus materiales, preservando concepción sin fingir recepción.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            31,
+            31
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            87,
+            89
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            121,
+            123
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J04]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J04]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            50,
+            78
+          ],
+          "anchor": "ce-j04",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L50-L78"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J05",
+      "specialization": "P05",
+      "level": "incorporación selectiva condensada",
+      "judgment": "Una dificultad material puede revelar un problema conceptual y permitir reconsiderar la dirección como alternativa explícita, mientras la comparación conserva lo que cambia y lo valioso del encargo. La orientación crítica está presente sin obligar a reparación mínima o siete intervenciones, pero el análisis de causas y transferencia de virtudes tiene menos ejemplo propio que en P06/P07.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            70,
+            72
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            72,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J05]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J05]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            79,
+            100
+          ],
+          "anchor": "ce-j05",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L79-L100"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J05",
+      "specialization": "P06",
+      "level": "sustantiva próxima",
+      "judgment": "La crítica puede reparar una señal local o revelar que la representación equivocó la pregunta, y el alcance del hallazgo decide si hace falta otro juicio sobre la misma posibilidad. La virtud de otra dirección sólo se transfiere con sus dependencias, como estabilidad de referencias frente a una textura inseparable de escala, sin sumar rasgos para evitar una elección.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "lines": [
+            74,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "lines": [
+            94,
+            96
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J05]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J05]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            79,
+            100
+          ],
+          "anchor": "ce-j05",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L79-L100"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    },
+    {
+      "id": "CE-J05",
+      "specialization": "P07",
+      "level": "sustantiva próxima",
+      "judgment": "El juicio articula qué relación tiene fuerza y qué cambio la conservaría o transformaría, pudiendo cuestionar el origen de la dirección sin cuota de elogios ni obligación de arreglo mínimo. El caso de trasladar un encuentro denso a una versión espaciada conserva la dependencia de saturación y acepta una pérdida real cuando la virtud no sobrevive al nuevo conjunto.",
+      "locators": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            69,
+            71
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            104,
+            106
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "basis": "lectura propia del destino; localizador individual pertinente"
+        }
+      ],
+      "foundation": {
+        "destination_reader": "audit_p05_p06_p07",
+        "destination_basis": "Lectura propia íntegra previa de SKILL.md, constitution.md y questions.md; este suplemento desglosa el juicio individual, sin nueva ejecución.",
+        "destination_reading_record": "analysts/p05-p06-p07/coverage.json",
+        "source_reader": "audit_p01_p02",
+        "source_basis": "Lectura fuente realizada por el analista P01/P02; su juicio individual y matices se han consultado en los campos judgment y nuances_limits de la normalización, sin adoptar la declaración del constructor.",
+        "source_review": {
+          "path": "analysts/p01-p02/knowledge-assessment.json",
+          "json_selector": "/items[id=CE-J05]"
+        },
+        "source_review_access": {
+          "path": "evidence/knowledge-normalized.json",
+          "json_selector": "/items[id=CE-J05]/judgment,nuances_limits,source"
+        },
+        "source_locator": {
+          "path": "research/piece-08/consolidated/creative/juicio-evidencia.md",
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+          "lines": [
+            79,
+            100
+          ],
+          "anchor": "ce-j05",
+          "url": "https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/research/piece-08/consolidated/creative/juicio-evidencia.md#L79-L100"
+        },
+        "own_prior_canonical_reading": false,
+        "own_prior_canonical_reading_note": "No se atribuye lectura propia completa de esta unidad canónica; la evaluación de fuente se atribuye al analista P01/P02.",
+        "new_original_source_reading": false
+      }
+    }
+  ]
+}

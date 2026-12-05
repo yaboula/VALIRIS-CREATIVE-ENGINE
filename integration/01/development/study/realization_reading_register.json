@@ -1,0 +1,367 @@
+{
+  "source_commit": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38",
+  "purpose": "Realization source study for internal integration; self-verification, not independent audit",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8312,
+      "characters": 8177,
+      "words_whitespace": 1094,
+      "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/README.md",
+      "bytes": 4949,
+      "characters": 4861,
+      "words_whitespace": 497,
+      "sha256": "4858cd790fc6a855e1a369b9d8cdac48cfefbfd30482e0ead40a40fbda52ba84",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/03-architecture-recommendation.md",
+      "bytes": 24858,
+      "characters": 24384,
+      "words_whitespace": 3272,
+      "sha256": "a767e1bc60b01dd76dd317cae33b5f08af81e35de53fec7c59ae85e056f0cb56",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/05-creative-realization-boundary.md",
+      "bytes": 24024,
+      "characters": 23634,
+      "words_whitespace": 3044,
+      "sha256": "a795a7c7b17ef84b8fa8b5cc965afdf810add5d2a85ca96b0ceab6b1e973fce0",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/AGENTS.md",
+      "bytes": 1618,
+      "characters": 1584,
+      "words_whitespace": 187,
+      "sha256": "1110944d41c1545cc853096055cd33197399dcc44f19b82ddcc7cc9fb93049ec",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/README.md",
+      "bytes": 10516,
+      "characters": 10371,
+      "words_whitespace": 1211,
+      "sha256": "0482d31e16a3864adb9500c09f23ba1c92b83617db366079805ea14c318e76c5",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/manifest.json",
+      "bytes": 2613,
+      "characters": 2608,
+      "words_whitespace": 158,
+      "sha256": "250b2ba666591599a5228ea7305f869aa559f3a5f25fbbb5a1e5aed7189409e4",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/shared/continuity.md",
+      "bytes": 3278,
+      "characters": 3201,
+      "words_whitespace": 481,
+      "sha256": "d0bfb1a4a7c7d9f6d2db1a97e1bac5379ae6b14a646d66830b885980ac580e32",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/shared/creative-bridge.md",
+      "bytes": 5284,
+      "characters": 5182,
+      "words_whitespace": 744,
+      "sha256": "ef77f951b81dda1230071106a779840e336bb9ea024062f2da8a4df9a2311cb7",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/shared/heritage-index.md",
+      "bytes": 20895,
+      "characters": 20678,
+      "words_whitespace": 1862,
+      "sha256": "ecb4d6c2db10599f2151011a26edc133b578496e503bc9780fb14952dfd45813",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/shared/orientation.md",
+      "bytes": 5199,
+      "characters": 5091,
+      "words_whitespace": 648,
+      "sha256": "d2235aa6a0e67bc245e22b247d17dedd6f8fadf2b6b618dbb23fc70f4224cc41",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "bytes": 10676,
+      "characters": 10440,
+      "words_whitespace": 1443,
+      "sha256": "a157e288ad53f1567a253b03aef77db3c58b1b8429e5db83a071b87ea52cd188",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/SKILL.md",
+      "bytes": 17562,
+      "characters": 17245,
+      "words_whitespace": 2384,
+      "sha256": "9a8f68f7972fd4ff197f5520a44db15f543405a075634702d128ac9bd0d27194",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+      "bytes": 15795,
+      "characters": 15529,
+      "words_whitespace": 2197,
+      "sha256": "0e44c16b06071441113abe71e9fc4a5e6e5d978156d85c53b77be6f83f5a7b22",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/SKILL.md",
+      "bytes": 15801,
+      "characters": 15531,
+      "words_whitespace": 2151,
+      "sha256": "639f4d5c673cddf056a91a4babb43914462dfa478491b642fa2ce227aa9d08f1",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/SKILL.md",
+      "bytes": 15557,
+      "characters": 15278,
+      "words_whitespace": 2193,
+      "sha256": "7e6520b925069a19b665af46008e3ee8bf23b6f0b38eb98cc544ffbac48f3e46",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md",
+      "bytes": 8784,
+      "characters": 8641,
+      "words_whitespace": 1261,
+      "sha256": "060ec56143802684c17f84c7223404ece605416d80a7ab30781ab0cec70a67ef",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md",
+      "bytes": 4111,
+      "characters": 4037,
+      "words_whitespace": 583,
+      "sha256": "270e5a115c435d684505f5af977d85f39caa4aba29d1b34e3a21dc4e82f7159c",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+      "bytes": 15168,
+      "characters": 14923,
+      "words_whitespace": 2085,
+      "sha256": "412ff231a1bea58b0bd870a15e167fca2f2857ebfbe4eb499938f2401f434d16",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/rendering-and-performance.md",
+      "bytes": 12665,
+      "characters": 12453,
+      "words_whitespace": 1751,
+      "sha256": "8d959b6e367ca17a99d8b7780ed8cbf29c80ec6baa57f8f3ce09a13214bd89d3",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/state-and-recovery.md",
+      "bytes": 14593,
+      "characters": 14357,
+      "words_whitespace": 2063,
+      "sha256": "5497154635df79b883c21be36cccef4019be953cdff8a1b5fe8d7e491ac4d357",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md",
+      "bytes": 23441,
+      "characters": 23041,
+      "words_whitespace": 3193,
+      "sha256": "1e08d6a3c4b425f5dd0b717ada1467fc4ec233beba24dbcfcd55d02c93592167",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+      "bytes": 23723,
+      "characters": 23287,
+      "words_whitespace": 3379,
+      "sha256": "5481b9c1781072460bdf1105ae5517df30f078a43de838c025dd5a9791b9bb1a",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/references/composition-and-media.md",
+      "bytes": 23007,
+      "characters": 22631,
+      "words_whitespace": 3283,
+      "sha256": "b071426f2e69d9c533d966df5a27cddb6b16d26124a2fa9a5825d29289b0e15d",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/references/temporal-mechanics.md",
+      "bytes": 18022,
+      "characters": 17740,
+      "words_whitespace": 2506,
+      "sha256": "64395dc41bb5833a3e9aec026c30efabe9e816dbfd457b1e7ab5cbaf9f3eb6b7",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/color-image-and-matter.md",
+      "bytes": 17186,
+      "characters": 16936,
+      "words_whitespace": 2517,
+      "sha256": "40620c2046b6d285f98b843269789610bbe11be5f4a671d165887b43c321b69d",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/composition-and-type.md",
+      "bytes": 18584,
+      "characters": 18280,
+      "words_whitespace": 2703,
+      "sha256": "390db76191caeea0984da6a5a28ccc9f3fc5128adb4dee91c2f3400ed0902d37",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/responsive-craft.md",
+      "bytes": 19824,
+      "characters": 19504,
+      "words_whitespace": 2864,
+      "sha256": "08d6bbdb612443e212dcd806efcaf85ac8bc3b863c7e104a4f6a81b99531273b",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/adapters/README.md",
+      "bytes": 3932,
+      "characters": 3867,
+      "words_whitespace": 522,
+      "sha256": "6a7b84d570b6f2d384b339a98c7e7fbcde12aedc5a055f7b592a6f5e8a517228",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/adapters/motion.md",
+      "bytes": 7894,
+      "characters": 7778,
+      "words_whitespace": 1067,
+      "sha256": "037f2c074fc123b45e16acca41dd0b8af89cef775d13d7744f2a06264d668e42",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/adapters/native-web.md",
+      "bytes": 8596,
+      "characters": 8517,
+      "words_whitespace": 1063,
+      "sha256": "14fabbdffda5404dae5230f7f82e9e0ea571db31ce3af68a269f45de4d0b8619",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/adapters/next-server.md",
+      "bytes": 5905,
+      "characters": 5815,
+      "words_whitespace": 784,
+      "sha256": "d50a07c7f7a85e15fface3a87bfa9945927134a9eb9941678f4a99b90cddecd5",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/adapters/observation.md",
+      "bytes": 11255,
+      "characters": 11117,
+      "words_whitespace": 1416,
+      "sha256": "c289f92b23605c15ebf9d6151670747e7cebef9a13db5333ba1db070e9e5ff7c",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/adapters/styling-primitives.md",
+      "bytes": 6937,
+      "characters": 6860,
+      "words_whitespace": 870,
+      "sha256": "2fdf605b0f99a3731afa507863269da1c08ee9754bf70b3187fcdca8f10ea614",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/adapters/typed-react.md",
+      "bytes": 6390,
+      "characters": 6320,
+      "words_whitespace": 840,
+      "sha256": "faaa33c0e058e47ae5062fe0e16d355bdc117bc9d39ab106fe4f1f7075bca461",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/scripts/build.py",
+      "bytes": 14765,
+      "characters": 14733,
+      "words_whitespace": 1350,
+      "sha256": "45d21ef2d14a843e8a0d178daefbb589079f220c085b64013d0dfb59532f8d9b",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/scripts/catalog.py",
+      "bytes": 1163,
+      "characters": 1163,
+      "words_whitespace": 71,
+      "sha256": "1a0c9c1ee3ad0a3fca96e4633392ddc3a1fb6cc3e02d6fc7d15c57188a3fdaf9",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/scripts/common.py",
+      "bytes": 2633,
+      "characters": 2633,
+      "words_whitespace": 166,
+      "sha256": "e6fcf3742886c0efbbc79c8fd8e40dc4882df3bdc5c8d605df98baf5ca4a5597",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/scripts/materialize_archive.py",
+      "bytes": 7288,
+      "characters": 7288,
+      "words_whitespace": 663,
+      "sha256": "4181d5655dbffa52bf4dce1e6d46c9ca7bb2484589ad33f16b134c38edb1efe5",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/scripts/validate.py",
+      "bytes": 4023,
+      "characters": 4023,
+      "words_whitespace": 258,
+      "sha256": "f07c31030a0194394191f73120b0624f0ce12581cf5ae6f5fb124259a37b66d5",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/scripts/verify_distribution.py",
+      "bytes": 8490,
+      "characters": 8490,
+      "words_whitespace": 724,
+      "sha256": "10f587243fa87d9ee7e05d7b919af2fabac31229c171809cd3d65d7eaa85c13f",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/resolution-rc2/distribution/build_operational.py",
+      "bytes": 21058,
+      "characters": 21009,
+      "words_whitespace": 1633,
+      "sha256": "31290138264efa3925a7769a70a654c19f2ccacd3008826004e9ff6956510c6a",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/resolution-rc2/distribution/README.md",
+      "bytes": 5793,
+      "characters": 5728,
+      "words_whitespace": 725,
+      "sha256": "113b24af5573d02f5353db81bbf7a3a73f7cf7e5283c6b75b61e3e0e59d12279",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/CASE.md",
+      "bytes": 6228,
+      "characters": 6138,
+      "words_whitespace": 800,
+      "sha256": "b3ef5ce31b9c8c35c6670b47a2e64fb8e206b88aa571e4466d5ca2c5cfa62249",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    },
+    {
+      "path": "realization-engine/mission-02/cases/pulso/CASE.md",
+      "bytes": 11797,
+      "characters": 11616,
+      "words_whitespace": 1513,
+      "sha256": "00cc93841cd9f1e344dd307c37f276154697ed1574186a8eb9d7cf163c1774a8",
+      "scope": "complete text read; substantive study, not proof of efficacy"
+    }
+  ],
+  "source_worktree_status": ""
+}

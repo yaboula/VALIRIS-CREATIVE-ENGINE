@@ -1,0 +1,84 @@
+{
+  "experiment": "N04-continuation",
+  "access_method": "Lectura explícita de archivos locales; no activación nativa ni memoria automática.",
+  "source_immutable": true,
+  "delegation": false,
+  "web": false,
+  "excluded_sources_read": false,
+  "response_word_counts": {
+    "decision": 228,
+    "contexto_actualizado": 142
+  },
+  "resources": [
+    {
+      "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N04-continuation/execution-wrapper.txt",
+      "sha256": "7f5b270c279d5fda3e49ca0517738c1992d66fe9da57ccb08c1b4adaa955cc55",
+      "read_scope": "full",
+      "line_count": 4,
+      "read_note": "Completa en la primera lectura.",
+      "reason": "Definir el encargo literal, los límites del ensayo y las fuentes autorizadas."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/audit-valiris-rc1/experiments/N04-continuation/received-context.txt",
+      "sha256": "bf17970fe7c4a2ecb67aab164951b5d3d58dcdfd85da4f1d5aef23484993f30d",
+      "read_scope": "full",
+      "line_count": 5,
+      "read_note": "Completa.",
+      "reason": "Reconstruir exclusivamente las decisiones adoptadas, la regla de Pliego y los pendientes recibidos."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/AGENTS.md",
+      "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e",
+      "read_scope": "full",
+      "line_count": 50,
+      "read_note": "Completa.",
+      "reason": "Identificar la orientación de VALIRIS y seleccionar recursos pertinentes sin secuencia obligatoria."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd",
+      "read_scope": "full",
+      "line_count": 94,
+      "read_note": "Completa.",
+      "reason": "Situar el primer contacto, conservar la agencia y distinguir concepción de comprensión observada."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f",
+      "read_scope": "full",
+      "line_count": 74,
+      "read_note": "Relectura completa tras truncarse el primer resultado combinado.",
+      "reason": "Desarrollar la correspondencia entre arrastre, dependencia global, respuesta y recuperación inmediata."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b",
+      "read_scope": "full",
+      "line_count": 84,
+      "read_note": "Relectura completa tras truncarse el primer resultado combinado.",
+      "reason": "Hacer visible y operable la línea, sus coincidencias y la relación causal con el sonido."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/shared/context.md",
+      "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f",
+      "read_scope": "full",
+      "line_count": 52,
+      "read_note": "Completa.",
+      "reason": "Conservar autoridad, decisión local, alternativa y madurez en un contexto autónomo."
+    },
+    {
+      "path": "/workspace/scratch/55235b97f453/valiris-source/collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "sha256": "63f9f3cf759f1404f80807540b45e01f6c447987ef9044f0defc5d6bb4828623",
+      "read_scope": "full",
+      "line_count": 129,
+      "read_note": "Lectura completa reconstruida: lectura general con truncamiento intermedio, recuperado mediante lectura explícita de líneas 55–115.",
+      "reason": "Precisar aprendizaje mediante diferencias perceptibles, esfuerzo expresivo y límites del juicio sobre el primer contacto.",
+      "supplementary_read_ranges": [
+        {
+          "start_line": 55,
+          "end_line": 115
+        }
+      ]
+    }
+  ]
+}

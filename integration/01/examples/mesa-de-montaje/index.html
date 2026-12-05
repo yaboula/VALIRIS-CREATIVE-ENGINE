@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Mesa de montaje · VALIRIS</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Ir a la mesa</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="#">VALIRIS <span>/ taller local</span></a>
+    <p class="edition">Estudio 01 <span>Concebir · realizar</span></p>
+  </header>
+  <main class="wrap">
+    <section class="opening" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Un instrumento para pensar con el tiempo</p>
+        <h1 id="page-title">Mesa de<br><em>montaje.</em></h1>
+        <p class="intro">Prueba el ritmo de una pequeña exposición. Compara cada ensayo con una referencia que permanece.</p>
+      </div>
+      <div class="project-note">
+        <p class="eyebrow">La exposición de esta mesa</p>
+        <h2 id="project-title">Lo que permanece</h2>
+        <p>Objetos, voces y un patio. Un recorrido que deja sitio a la pausa y a una duración todavía por decidir.</p>
+        <p class="fiction-note">Contenido ficticio para explorar la herramienta.</p>
+      </div>
+    </section>
+
+    <div class="filebar">
+      <div class="storage-line"><span class="storage-dot" id="storage-dot" aria-hidden="true"></span><span id="save-status">Ejemplo listo · aún sin cambios</span></div>
+      <div class="file-actions">
+        <button id="export-button" class="quiet">Guardar archivo</button>
+        <button id="import-button" class="quiet">Abrir archivo</button>
+        <input id="import-file" type="file" accept=".json,application/json" hidden>
+        <button id="restore-previous" class="quiet" hidden>Recuperar mesa anterior</button>
+        <button id="retained-copy" class="quiet" hidden>Descargar copia conservada</button>
+      </div>
+    </div>
+    <section id="storage-warning" class="notice storage-warning" aria-labelledby="storage-warning-title" hidden>
+      <h2 id="storage-warning-title">Tu copia necesita atención</h2>
+      <p id="storage-warning-text"></p>
+      <div class="button-row">
+        <button id="download-original" class="quiet">Descargar copia conservada</button>
+        <button id="reload-storage" class="quiet">Examinar copia del navegador</button>
+        <button id="replace-storage" class="quiet">Guardar esta mesa en su lugar</button>
+      </div>
+    </section>
+    <p id="announcement" class="announcement" role="status" aria-live="polite" aria-atomic="true">Selecciona un fragmento para cambiar su duración o anotar una intención.</p>
+
+    <section id="workspace" class="workspace" aria-label="Mesa de trabajo" tabindex="-1">
+      <div class="board">
+        <section class="comparison" aria-labelledby="comparison-title">
+          <div class="section-heading"><h2 id="comparison-title">Una referencia. Otro posible ritmo.</h2><span class="small-index">01 / comparar</span></div>
+          <div class="metrics">
+            <div class="metric reference-metric"><p>Referencia de ejemplo</p><strong id="reference-total"></strong><span id="reference-expression"></span></div>
+            <div class="metric draft-metric"><p>Tu ensayo</p><strong id="draft-total"></strong><span id="draft-expression"></span></div>
+          </div>
+          <div class="ribbon-label"><span>Duraciones conocidas · una misma escala</span><span>Las pendientes no tienen anchura asignada</span></div>
+          <div class="ribbon-pair"><span class="ribbon-key">Referencia</span><div id="reference-ribbon" class="ribbon" aria-label="Duraciones conocidas de la referencia"></div></div>
+          <div class="ribbon-pair"><span class="ribbon-key">Ensayo</span><div id="draft-ribbon" class="ribbon" aria-label="Duraciones conocidas del ensayo"></div></div>
+          <p id="ribbon-note" class="ribbon-note"></p>
+          <div class="correspondence">
+            <h3>Comparar fragmento a fragmento</h3>
+            <p>Misma fila, mismo fragmento. El orden puede cambiar sin perder la comparación.</p>
+            <table aria-label="Comparación por fragmento"><thead><tr><th scope="col">Fragmento</th><th scope="col">Referencia</th><th scope="col">Ensayo</th></tr></thead><tbody id="correspondence-body"></tbody></table>
+          </div>
+          <div class="time-constraint">
+            <label for="available-minutes">Tiempo disponible <span>(min)</span></label>
+            <input id="available-minutes" type="number" min="1" max="600" step="1" value="40">
+            <p id="fit-status"></p>
+          </div>
+        </section>
+
+        <section class="sequence" aria-labelledby="sequence-title">
+          <div class="section-heading"><h2 id="sequence-title">El orden que estás ensayando</h2><span class="small-index">02 / disponer</span></div>
+          <p class="section-note">Mover un fragmento cambia su lugar en el ensayo. Sus notas y su identidad viajan con él.</p>
+          <ol id="scene-list" class="scene-list"></ol>
+          <div class="history-bar">
+            <div class="button-row"><button id="undo-button" class="quiet" disabled>Deshacer</button><button id="redo-button" class="quiet" disabled>Rehacer</button></div>
+            <button id="reset-button" class="text-button">Volver a la referencia</button>
+          </div>
+          <p id="history-help" class="microcopy"></p>
+        </section>
+      </div>
+
+      <aside class="inspector" aria-labelledby="inspector-title">
+        <div class="inspector-heading"><span class="small-index">03 / precisar</span><span id="selected-number" class="scene-number"></span></div>
+        <p id="selected-kind" class="eyebrow"></p>
+        <h2 id="inspector-title"></h2>
+        <p id="selected-description" class="scene-description"></p>
+        <p id="reference-detail" class="reference-detail"></p>
+        <form id="editor-form" novalidate>
+          <div class="field">
+            <label for="duration-input">Duración en minutos</label>
+            <input id="duration-input" type="text" inputmode="decimal" maxlength="20" autocomplete="off" aria-describedby="duration-help duration-error">
+            <p id="duration-help" class="microcopy">Admite decimales. Una duración vacía no significa cero.</p>
+            <label class="check-label"><input id="duration-pending" type="checkbox">Todavía está por decidir</label>
+            <p id="duration-error" class="field-error" hidden></p>
+          </div>
+          <div class="field"><label for="note-input">Intención de este fragmento</label><textarea id="note-input" rows="4" maxlength="3000" placeholder="Qué te gustaría conservar, probar o recordar…"></textarea><p class="microcopy">La nota pertenece al ensayo. No modifica la referencia.</p></div>
+          <p id="editor-state" class="editor-state"></p>
+          <div class="editor-actions"><button id="apply-button" class="primary" type="submit">Aplicar a mi ensayo</button><button id="discard-button" class="text-button" type="button" disabled>Descartar edición de ficha</button></div>
+        </form>
+        <div class="margin-note"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 20 20 4M6 4h14v14" stroke="currentColor" stroke-width="1.3"/></svg><p>Una duración pendiente conserva la pregunta. Puedes seguir pensando el resto del recorrido.</p></div>
+      </aside>
+    </section>
+    <footer class="footer"><p>Mesa de montaje <span>·</span> Un ejercicio de VALIRIS integrado</p><p>Sin cuenta ni servidor. El guardado del navegador es local; un archivo descargado permite llevar la mesa contigo.</p></footer>
+  </main>
+  <dialog id="import-dialog" aria-labelledby="import-title">
+    <form method="dialog"><button class="dialog-close quiet" value="cancel" aria-label="Cerrar">×</button></form>
+    <p class="eyebrow">Una mesa recuperable</p><h2 id="import-title">Abrir otra mesa</h2><p id="import-description"></p><p>Antes de sustituir la mesa se conservará una copia local de la actual. Podrás recuperarla desde «Recuperar mesa anterior».</p>
+    <p id="import-error" class="field-error" hidden></p>
+    <div class="button-row"><button id="confirm-import" class="primary">Conservar actual y abrir</button><button id="cancel-import" class="quiet">Cancelar</button></div>
+  </dialog>
+  <dialog id="replace-dialog" aria-labelledby="replace-title"><p class="eyebrow">Elegir qué continúa</p><h2 id="replace-title">Guardar esta mesa</h2><p>Se guardará una copia de los datos conservados antes de reemplazarlos. La nueva mesa ocupará el guardado principal de este navegador.</p><div class="button-row"><button id="confirm-replace" class="primary">Conservar copia y guardar</button><button id="cancel-replace" class="quiet">Cancelar</button></div><p id="replace-error" class="field-error" hidden></p></dialog>
+</body>
+</html>

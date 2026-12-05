@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "essayId": "7c959534-2c87-4393-9383-d01ff50e1138",
+  "exportedAt": "2026-12-05T13:45:14.428Z",
+  "revisions": [
+    {
+      "id": "0c805227-a7b0-420f-b483-db5a28c935eb",
+      "essayId": "7c959534-2c87-4393-9383-d01ff50e1138",
+      "field": "notes",
+      "value": "Mi jardinera: comprobar la sujeción antes de perforar; conservar lo que averigüe.",
+      "base": "221ec931-e422-4842-af1a-66747842922a",
+      "writer": "9b568836-76db-4b8c-8267-f9cf212279d1",
+      "createdAt": "2026-12-05T13:45:13.278Z",
+      "outcome": "current",
+      "documentRevision": 3
+    },
+    {
+      "id": "04ea9ebc-8a40-44a5-a134-801702f1c031",
+      "essayId": "7c959534-2c87-4393-9383-d01ff50e1138",
+      "field": "intention",
+      "value": "Reparar una jardinera que ya tengo",
+      "base": "c3c762c2-c873-499d-bdfa-92422d2820dd",
+      "writer": "9b568836-76db-4b8c-8267-f9cf212279d1",
+      "createdAt": "2026-12-05T13:45:13.265Z",
+      "outcome": "current",
+      "documentRevision": 2
+    },
+    {
+      "id": "221ec931-e422-4842-af1a-66747842922a",
+      "essayId": "7c959534-2c87-4393-9383-d01ff50e1138",
+      "field": "notes",
+      "value": "",
+      "base": null,
+      "writer": "migration",
+      "createdAt": "2026-12-05T13:45:12.945Z",
+      "documentRevision": 0,
+      "outcome": "initial"
+    },
+    {
+      "id": "c3c762c2-c873-499d-bdfa-92422d2820dd",
+      "essayId": "7c959534-2c87-4393-9383-d01ff50e1138",
+      "field": "intention",
+      "value": "",
+      "base": null,
+      "writer": "migration",
+      "createdAt": "2026-12-05T13:45:12.945Z",
+      "documentRevision": 0,
+      "outcome": "initial"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "source": "/workspace/scratch/ccb1dfc35657/dist/prototype-01",
+  "baseline_status": "PASS",
+  "after_status": "PASS",
+  "literal_code_parser_probe": {
+    "passed": true,
+    "references": [
+      {
+        "target": "actual two.md",
+        "line": 9,
+        "syntax": "reference-definition",
+        "quoted": false
+      },
+      {
+        "target": "actual.md",
+        "line": 7,
+        "syntax": "inline",
+        "quoted": false
+      },
+      {
+        "target": "actual two.md",
+        "line": 7,
+        "syntax": "reference",
+        "quoted": false
+      }
+    ]
+  },
+  "probes": [
+    {
+      "probe": "corrupt_file",
+      "expected_error": "integrity.sha256",
+      "observed_status": "FAIL",
+      "observed_error_codes": [
+        "canonical.blob",
+        "integrity.sha256",
+        "integrity.size",
+        "provenance.blob",
+        "provenance.sha256"
+      ],
+      "passed": true,
+      "source_distribution_unchanged": true
+    },
+    {
+      "probe": "missing_skill",
+      "expected_error": "canonical.missing",
+      "observed_status": "FAIL",
+      "observed_error_codes": [
+        "canonical.missing",
+        "catalog.missing",
+        "integrity.missing",
+        "markdown.missing-path"
+      ],
+      "passed": true,
+      "source_distribution_unchanged": true
+    },
+    {
+      "probe": "escaped_manifest_path",
+      "expected_error": "manifest.path",
+      "observed_status": "FAIL",
+      "observed_error_codes": [
+        "manifest.path"
+      ],
+      "passed": true,
+      "source_distribution_unchanged": true
+    },
+    {
+      "probe": "duplicate_skill_name_rehashed",
+      "expected_error": "catalog.duplicate-name",
+      "observed_status": "FAIL",
+      "observed_error_codes": [
+        "catalog.duplicate-name",
+        "catalog.frontmatter-name",
+        "catalog.identity",
+        "catalog.names"
+      ],
+      "passed": true,
+      "source_distribution_unchanged": true
+    },
+    {
+      "probe": "extra_file",
+      "expected_error": "inventory.extra",
+      "observed_status": "FAIL",
+      "observed_error_codes": [
+        "inventory.extra"
+      ],
+      "passed": true,
+      "source_distribution_unchanged": true
+    },
+    {
+      "probe": "truncated_canonical_rehashed",
+      "expected_error": "canonical.blob",
+      "observed_status": "FAIL",
+      "observed_error_codes": [
+        "canonical.blob"
+      ],
+      "passed": true,
+      "source_distribution_unchanged": true
+    },
+    {
+      "probe": "broken_operational_link_rehashed",
+      "expected_error": "markdown.missing-path",
+      "observed_status": "FAIL",
+      "observed_error_codes": [
+        "markdown.missing-path"
+      ],
+      "passed": true,
+      "source_distribution_unchanged": true
+    },
+    {
+      "probe": "symlink_escape",
+      "expected_error": "security.symlink",
+      "observed_status": "FAIL",
+      "observed_error_codes": [
+        "security.symlink"
+      ],
+      "passed": true,
+      "source_distribution_unchanged": true
+    }
+  ],
+  "scope": "Eight destructive mutations applied only to independent temporary copies; original package verified before and after."
+}

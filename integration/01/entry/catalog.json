@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "name": "VALIRIS",
+  "version": "integration-01",
+  "entrypoint": "START.md",
+  "orientation": "ORIENTATION.md",
+  "selection": "Situated judgment of the active agent; this catalog does not implement a keyword classifier or native activation.",
+  "skills": [
+    {
+      "name": "valiris-concepto-creativo",
+      "engine": "creative",
+      "title": "Concepto creativo",
+      "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "contribution_question": "¿Qué relación merece existir y qué le daría valor propio en esta situación?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "name": "valiris-soluciones-funcionales",
+      "engine": "creative",
+      "title": "Soluciones funcionales",
+      "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "contribution_question": "¿Qué realidad o transformación puede abrir una capacidad y bajo qué condiciones?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "name": "valiris-arquitectura-experiencia",
+      "engine": "creative",
+      "title": "Arquitectura de la experiencia",
+      "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "contribution_question": "¿Cómo se encuentran, coexisten y vuelven los ámbitos y momentos de la experiencia?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "name": "valiris-experiencia-usuario",
+      "engine": "creative",
+      "title": "Experiencia del usuario",
+      "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "contribution_question": "¿Cómo se vive la participación, la agencia, el aprendizaje, el esfuerzo o la salida?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "name": "valiris-conceptos-interaccion",
+      "engine": "creative",
+      "title": "Conceptos de interacción",
+      "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "contribution_question": "¿Qué relación entre intención, acción, transformación y continuación conviene concebir?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "name": "valiris-conceptos-interfaz",
+      "engine": "creative",
+      "title": "Conceptos de interfaz",
+      "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "contribution_question": "¿Qué representación hace la realidad pensable y qué capacidad podría revelar?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "name": "valiris-direccion-artistica",
+      "engine": "creative",
+      "title": "Dirección artística",
+      "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "contribution_question": "¿Qué visión sensible tiene carácter propio y cómo permite manifestaciones diversas?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+    },
+    {
+      "name": "valiris-realizacion-visual",
+      "engine": "realization",
+      "title": "Realización visual y material",
+      "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/SKILL.md",
+      "contribution_question": "¿Qué composición, tipografía, espacio y materia realizan esta intención en estas superficies?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38"
+    },
+    {
+      "name": "valiris-interaccion-acceso",
+      "engine": "realization",
+      "title": "Interacción y acceso",
+      "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+      "contribution_question": "¿Qué referentes, estados, modalidades y recuperación permiten realizar y continuar la operación?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38"
+    },
+    {
+      "name": "valiris-movimiento-medios",
+      "engine": "realization",
+      "title": "Movimiento y medios temporales",
+      "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/SKILL.md",
+      "contribution_question": "¿Qué función cumplen tiempo, interrupción, ritmo o medios y cómo debe observarse?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38"
+    },
+    {
+      "name": "valiris-ingenieria-realizacion",
+      "engine": "realization",
+      "title": "Ingeniería de realización",
+      "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/SKILL.md",
+      "contribution_question": "¿Qué identidad, estado, datos, persistencia y causalidad hacen efectiva la capacidad?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38"
+    },
+    {
+      "name": "valiris-diagnostico-perfeccionamiento",
+      "engine": "realization",
+      "title": "Diagnóstico y perfeccionamiento",
+      "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+      "contribution_question": "¿Qué evidencia distingue causas y permite perfeccionar sin perder la virtud existente?",
+      "read_next": "Follow the nucleus references for the actual question; do not activate related skills by default.",
+      "source_commit": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38"
+    }
+  ]
+}

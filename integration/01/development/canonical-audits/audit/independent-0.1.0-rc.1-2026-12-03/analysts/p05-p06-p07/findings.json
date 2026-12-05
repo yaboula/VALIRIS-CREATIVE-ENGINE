@@ -1,0 +1,210 @@
+{
+  "metadata": {
+    "analyst": "/root/audit_p05_p06_p07",
+    "candidate": "VALIRIS CE 0.1.0-rc.1",
+    "source_root": "/workspace/scratch/55235b97f453/valiris-source",
+    "candidate_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+    "historical_commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c",
+    "date": "2026-12-03",
+    "scope": "P05, P06, P07; catorce elementos patrimoniales asignados; no dictamen global",
+    "no_new_material_observation": true,
+    "no_execution_exercises_by_this_analyst": true
+  },
+  "findings": [
+    {
+      "id": "IP567-R01",
+      "tipo": "riesgo",
+      "severidad": "baja",
+      "bloqueo": false,
+      "titulo": "Descubribilidad y aprendizaje de acciones tienen menor proximidad explícita en P05",
+      "localizadores": [
+        {
+          "path": "research/29-creative-engine-master-transfer.md",
+          "lines": [
+            314,
+            314
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        },
+        {
+          "path": "research/piece-05/06-p05-operational-closure.md",
+          "lines": [
+            10,
+            14
+          ],
+          "commit": "71834e4b155cb9f1bed11a95738e2a6b25c3ee2c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            17,
+            21
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            63,
+            63
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            17,
+            23
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            1,
+            74
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "lines": [
+            1,
+            76
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+          "lines": [
+            1,
+            41
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "evidencia": "El contrato original pide considerar acciones descubribles y ajustar aprendizaje. La lectura completa de las tres piezas P05 muestra desarrollo próximo de efectos, referente, control, reversibilidad y modalidades, pero no una elaboración de comparable proximidad sobre cómo una persona reconoce una acción nueva o aprende su gramática. La palabra descubrir suele describir invención del agente o de la actividad. No se diagnostica ausencia completa de inteligencia sobre comprensión.",
+      "mitigantes": [
+        "P05-N17 advierte que apariencia física no garantiza comprensión.",
+        "P05-N19 pide hacer comprensible qué puede pasar y qué permite continuar.",
+        "P05-N63 puede incorporar juicio de esfuerzo o exclusión desde P04.",
+        "El contrato y el canon permanecen disponibles; no hay pérdida binaria de la fuente.",
+        "No se ha observado una ejecución que produzca una acción inaprendible."
+      ],
+      "consecuencia": "Un encargo que nace de un gesto novedoso podría activar las consecuencias del mecanismo con más facilidad que su descubrimiento y aprendizaje por la persona. Es una vulnerabilidad de saliencia, no un fallo probado.",
+      "orientacion": "Contrastar con un caso de gesto fértil pero poco descubrible. Si se confirma el hueco, acercar una pregunta o un ejemplo situado sobre reconocimiento y aprendizaje; no imponer tutoriales, onboarding, convenciones ni una secuencia universal.",
+      "grado_de_confianza": "alto sobre diferencia textual; no establecido sobre consecuencia conductual",
+      "estado": "pendiente de contraste independiente de ejecución"
+    },
+    {
+      "id": "IP567-H01",
+      "tipo": "hipótesis",
+      "severidad": "baja",
+      "bloqueo": false,
+      "titulo": "Un repertorio próximo concentrado puede anclar las respuestas en huella, persistencia y retorno",
+      "localizadores": [
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            8,
+            16
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            23,
+            29
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            36,
+            44
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            51,
+            59
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            100,
+            106
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "lines": [
+            115,
+            115
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "research/piece-08/consolidated/creative/observacion-transformacion.md",
+          "lines": [
+            59,
+            67
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "research/piece-08/complementary/C003-artistic-perception-and-composition.md",
+          "lines": [
+            65,
+            69
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            38,
+            40
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "lines": [
+            47,
+            51
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "lines": [
+            21,
+            21
+          ],
+          "commit": "051a01726708b41572b0d70864e7a079ac48a73c"
+        }
+      ],
+      "evidencia": "La constitución P07 desarrolla reiteradamente una misma hipótesis de huellas, próxima al ejemplo A02/C003. Eso ofrece continuidad interdisciplinaria real, pero no acredita transferencia generativa distante. En el conjunto P05–P07 abundan edición, archivo, comparación, dependencias, pausa y retorno. No hay ejercicio de este analista que demuestre anclaje efectivo.",
+      "mitigantes": [
+        "P07 permite explícitamente composición exuberante y no prescribe sobriedad o espectáculo.",
+        "P07 conserva fusión, quietud, forma fija, duración libre y contemplación.",
+        "P05 preserva el instrumento que suena inmediatamente al contacto como contracaso de selección y confirmación.",
+        "Una familia de ejemplos sostenida tiene valor pedagógico y no tiene que representar todo el arte."
+      ],
+      "consecuencia": "Podría favorecer ciertas relaciones aun cuando un encargo lúdico, inmediato, estridente o sin memoria exigiera otras. La posible consecuencia no debe presentarse como defecto observado ni como gusto incorrecto.",
+      "orientacion": "Examinar casos nuevos con valor inmediato, poco solemne y sin obligación de archivo, utilidad o regreso. Juzgar la manifestación y su pertinencia. Sólo ampliar o variar los ejemplos si la evidencia lo aconseja; no exigir cobertura enciclopédica.",
+      "grado_de_confianza": "alto sobre concentración de ejemplos; bajo sobre anclaje conductual todavía no observado",
+      "estado": "hipótesis falsable; contracasos comunicados al coordinador"
+    }
+  ],
+  "blocking_findings": 0,
+  "proven_defects": 0
+}

@@ -1,0 +1,13 @@
+{
+  "surface": "independent startup diagnostic",
+  "command": [
+    "codex",
+    "app-server"
+  ],
+  "exit_code": 1,
+  "stdout": "",
+  "error_excerpt": [
+    "Error: failed to initialize sqlite state runtime under /home/agent/.codex: failed to initialize state runtime at /home/agent/.codex: failed to open state DB at /home/agent/.codex/state_5.sqlite: error returned from database: (code: 14) unable to open database file: error returned from database: (code: 14) unable to open database file: (code: 14) unable to open database file"
+  ],
+  "permission_auth_configuration_changed": false
+}

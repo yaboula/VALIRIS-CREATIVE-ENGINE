@@ -1,0 +1,15 @@
+{
+  "id": "clone-final",
+  "command": [
+    "git",
+    "clone",
+    "--shared",
+    "--no-checkout",
+    "/workspace/scratch/55235b97f453/valiris-source",
+    "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/source-final"
+  ],
+  "cwd": "/workspace/scratch/55235b97f453",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "Cloning into '/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/source-final'...\ndone.\n"
+}

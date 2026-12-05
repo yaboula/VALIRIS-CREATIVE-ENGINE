@@ -1,0 +1,9 @@
+/* Opening a downloaded writing copy belongs to the existing recovery sheet. */
+.portable-writing { border-block-start: 1px solid var(--line); margin-block-start: 1.2rem; padding-block-start: .5rem; min-inline-size: 0; }
+.portable-writing h3 { font-size: 1rem; font-weight: 500; }
+.portable-writing label { display: block; font-size: .85rem; margin-block: .9rem .35rem; }
+.portable-writing input[type=file] { display: block; font: inherit; font-size: .85rem; max-inline-size: 100%; padding-block: .65rem; }
+.portable-writing input::file-selector-button { font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--line); padding: .6rem; margin-inline-end: .6rem; cursor: pointer; }
+#portable-status, #portable-origin { overflow-wrap: anywhere; }
+#portable-origin { color: var(--muted); }
+#portable-close { display: block; }

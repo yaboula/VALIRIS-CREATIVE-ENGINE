@@ -1,0 +1,125 @@
+{
+  "schema": "valiris.audit.supplement-coverage.v1",
+  "analyst": "audit_p05_p06_p07",
+  "candidate_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "prior_full_destination_reading": "analysts/p05-p06-p07/coverage.json",
+  "new_original_source_readings": [],
+  "note": "No se necesitó nueva lectura de unidades originales; se recuperaron sólo pasajes de destinos ya leídos para individualizar profundidad y límites. No se repitieron ejercicios.",
+  "records": [
+    {
+      "path": "evidence/knowledge-normalized.json",
+      "mode": "partial_structured",
+      "selectors": [
+        "metadata keys",
+        "items[id in selected 29 units]/id,title,source,judgment,nuances_limits",
+        "items[*]/destinations[*]/status,specialization",
+        "selected pair identifiers"
+      ],
+      "note": "La primera salida de destinos completos se truncó y no se cuenta como lectura íntegra; campos pertinentes recuperados selectivamente."
+    },
+    {
+      "path": "analysts/p01-p02/knowledge-assessment.json",
+      "mode": "metadata",
+      "selectors": [
+        "top-level keys",
+        "items length"
+      ],
+      "note": "Juicios fuente consultados mediante su normalización, no se declara relectura completa de este archivo."
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "mode": "focused_rereading",
+      "ranges": [
+        [
+          21,
+          29
+        ],
+        [
+          34,
+          42
+        ],
+        [
+          47,
+          57
+        ],
+        [
+          62,
+          72
+        ],
+        [
+          77,
+          85
+        ],
+        [
+          90,
+          98
+        ]
+      ]
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "mode": "focused_rereading",
+      "ranges": [
+        [
+          36,
+          58
+        ]
+      ]
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "mode": "focused_rereading",
+      "ranges": [
+        [
+          70,
+          74
+        ]
+      ],
+      "note": "70–72 recuperado por separado tras truncación."
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "mode": "focused_rereading",
+      "ranges": [
+        [
+          53,
+          59
+        ],
+        [
+          100,
+          110
+        ],
+        [
+          115,
+          123
+        ]
+      ]
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "mode": "focused_rereading",
+      "ranges": [
+        [
+          29,
+          32
+        ]
+      ]
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+      "mode": "focused_rereading",
+      "ranges": [
+        [
+          27,
+          31
+        ]
+      ]
+    }
+  ]
+}

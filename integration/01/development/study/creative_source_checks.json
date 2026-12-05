@@ -1,0 +1,3493 @@
+{
+  "scope": "Creative source study for internal integration; not an independent audit",
+  "creative_commit": "051a01726708b41572b0d70864e7a079ac48a73c",
+  "rc2_base": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38",
+  "exact_git_subtrees": {
+    "collection": {
+      "creative": "b037b32d5e34b19b84552e8d46cc2520f045a67a",
+      "rc2": "b037b32d5e34b19b84552e8d46cc2520f045a67a"
+    },
+    "research": {
+      "creative": "7df03c187f66b10a15df294ae9b3f523964a9ba8",
+      "rc2": "7df03c187f66b10a15df294ae9b3f523964a9ba8"
+    },
+    "architecture": {
+      "creative": "3e7fb05c7947dafcc2a7fae4a6a50e4987451ad0",
+      "rc2": "3e7fb05c7947dafcc2a7fae4a6a50e4987451ad0"
+    },
+    "creative-engine": {
+      "creative": "8eb9a4e363a1ec60f4d13fa50036d33a6c192cd6",
+      "rc2": "8eb9a4e363a1ec60f4d13fa50036d33a6c192cd6"
+    },
+    "AGENTS.md": {
+      "creative": "59c0329a12a7a0c2b18ac4cf683c6b274b3b6d70",
+      "rc2": "59c0329a12a7a0c2b18ac4cf683c6b274b3b6d70"
+    },
+    "COLLECTION.md": {
+      "creative": "510e257fc2f7ae49ec1f8076f256e68d936add28",
+      "rc2": "510e257fc2f7ae49ec1f8076f256e68d936add28"
+    }
+  },
+  "historical_sha256_files": 417,
+  "historical_differences": [],
+  "operational_markdown_files": 25,
+  "targets_scanned": 797,
+  "link_errors": [],
+  "read_manifest": [
+    {
+      "path": "AGENTS.md",
+      "read_scope": "full",
+      "bytes": 8312,
+      "sha256": "c72758759e6562a723b0586967555e42c0af775366f8025befb079149239621e"
+    },
+    {
+      "path": "COLLECTION.md",
+      "read_scope": "full",
+      "bytes": 1071,
+      "sha256": "35867ddec769bcd41c8819f944407c84b2de14f8384dfb4043850a7afe753a75"
+    },
+    {
+      "path": "architecture/12-owner-architecture-approval.md",
+      "read_scope": "full",
+      "bytes": 5054,
+      "sha256": "9950dbdc25a11982d2340ffacda5350a8aa1d794cdeaa17977dfa00c4ad5b65b"
+    },
+    {
+      "path": "collection/README.md",
+      "read_scope": "full",
+      "bytes": 4235,
+      "sha256": "3b3c53ae9433aa1a5087bfdffd41969477c6f0889f15af1af5c17b8245812b13"
+    },
+    {
+      "path": "collection/docs/02-integration-decisions.md",
+      "read_scope": "full",
+      "bytes": 7804,
+      "sha256": "83a58d4821890dbc2d9b37f19baa7196b3835c4f91b2a62096b28c61ab63c3f7"
+    },
+    {
+      "path": "collection/docs/04-runtime-and-distribution.md",
+      "read_scope": "full",
+      "bytes": 8761,
+      "sha256": "3d03304c06649f4a82e2c321b85931d6fee8141787f797b19d1bc952da07f1b1"
+    },
+    {
+      "path": "collection/manifest.json",
+      "read_scope": "full",
+      "bytes": 3045,
+      "sha256": "6cd1504a46d9c0992528382376d4c8abb8701985942078df43dd970f4d42a48a"
+    },
+    {
+      "path": "collection/scripts/build.py",
+      "read_scope": "full",
+      "bytes": 3307,
+      "sha256": "2f72852eeae249aec3c806dbdf3623e3633be313314847d8af74976d659eb2b5"
+    },
+    {
+      "path": "collection/scripts/common.py",
+      "read_scope": "full",
+      "bytes": 4061,
+      "sha256": "6c320f7098c0988d11305d140a554b08ed0724b519102cde60ae1528480914ce"
+    },
+    {
+      "path": "collection/scripts/expose.py",
+      "read_scope": "full",
+      "bytes": 2233,
+      "sha256": "bd3d305c9ff662fb36a1155ecb4f735ccd48eaf2b3ca3d0a3b130f34d7e9118a"
+    },
+    {
+      "path": "collection/shared/context.md",
+      "read_scope": "full",
+      "bytes": 6912,
+      "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f"
+    },
+    {
+      "path": "collection/shared/interdisciplinary.md",
+      "read_scope": "full",
+      "bytes": 9987,
+      "sha256": "815e83c25d00ba7c08f1410050322e91d8c142f5ed75a90912d97001291e9bdd"
+    },
+    {
+      "path": "collection/shared/knowledge-index.md",
+      "read_scope": "full",
+      "bytes": 12471,
+      "sha256": "c706cfd40e7a7a74d1fdf4a5b4f0520e490a68aacff697fd98c2a4268705a961"
+    },
+    {
+      "path": "collection/shared/orientation.md",
+      "read_scope": "full",
+      "bytes": 8024,
+      "sha256": "bca69323c5aa61cd964e93e6f9fbce93dc4fd681cfc58c3819e6bc970f3b9c92"
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "read_scope": "full",
+      "bytes": 10171,
+      "sha256": "81b5575d2de4b6efac5bfe1de5f81b77050db69b60d78ac610fff513c57974ed"
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "read_scope": "full",
+      "bytes": 22209,
+      "sha256": "7467d1932320b44f47a6f9bfcf2c2d522c1e73b555e884fc8aae6f5d8577a577"
+    },
+    {
+      "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "read_scope": "full",
+      "bytes": 13351,
+      "sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624"
+    },
+    {
+      "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "read_scope": "full",
+      "bytes": 20281,
+      "sha256": "33bce1c841035d863203c3e4c4f2fad07b5b29577352697871b6979931630cea"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "read_scope": "full",
+      "bytes": 12685,
+      "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "read_scope": "full",
+      "bytes": 13579,
+      "sha256": "e0ae39d8ca8760c695a11464f8c72a5c7906f1f0211c8e5f950089e2253afe35"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "read_scope": "full",
+      "bytes": 13041,
+      "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "read_scope": "full",
+      "bytes": 19853,
+      "sha256": "fc3831e6c4922d83590e802287fe642af3cb515431a6a0e29bb2062d043de119"
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "read_scope": "full",
+      "bytes": 13591,
+      "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4"
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "read_scope": "full",
+      "bytes": 24964,
+      "sha256": "53da520912d168126dd2e60c4c099a0a431218e610fa23c9fd9bfe047d05aacd"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "read_scope": "full",
+      "bytes": 12057,
+      "sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "read_scope": "full",
+      "bytes": 25072,
+      "sha256": "63f9f3cf759f1404f80807540b45e01f6c447987ef9044f0defc5d6bb4828623"
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "read_scope": "full",
+      "bytes": 14558,
+      "sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661"
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "read_scope": "full",
+      "bytes": 33340,
+      "sha256": "d0919fce9b37722737fa90e905d5945ff80f1b69ac00f8de9b3986dfd44c7a48"
+    },
+    {
+      "path": "creative-engine/SKILL.md",
+      "read_scope": "full",
+      "bytes": 6242,
+      "sha256": "23f1c4d375f55886053df685aa0b19f475b2d78dfd52ec3a4d62b1a94f7ff411"
+    },
+    {
+      "path": "research/piece-01/11-p01-operational-closure.md",
+      "read_scope": "full",
+      "bytes": 5249,
+      "sha256": "0e095ed5763142a4913fb5c4bda77edf998dd789ce8cc8d686904e67d5aaf855"
+    },
+    {
+      "path": "research/piece-02/06-p02-operational-closure.md",
+      "read_scope": "full",
+      "bytes": 5181,
+      "sha256": "5d488e3699e89fc18c40993a72a5f00002bb4a9a3c480c5406a755aa37296a10"
+    },
+    {
+      "path": "research/piece-03/06-p03-operational-closure.md",
+      "read_scope": "full",
+      "bytes": 5181,
+      "sha256": "7e084cdde72ffff34484ce883c9b399676f58b8345dcacfb9956406b03b8eca7"
+    },
+    {
+      "path": "research/piece-04/06-p04-operational-closure.md",
+      "read_scope": "full",
+      "bytes": 5361,
+      "sha256": "46d7a489f0ccea141f5fc6b2df25fdfd1460d4fd6712a071d316dd1f86ae0334"
+    },
+    {
+      "path": "research/piece-05/06-p05-operational-closure.md",
+      "read_scope": "full",
+      "bytes": 5491,
+      "sha256": "98d456230a72a488152e90c9e59f4c9ad4a1d1aec267d09dde78ae4b1bb1834f"
+    },
+    {
+      "path": "research/piece-06/06-p06-operational-closure.md",
+      "read_scope": "full",
+      "bytes": 5972,
+      "sha256": "0cd5b2818a5f099c0068edce43b3dce3bc2a0906649096908299415f94208341"
+    },
+    {
+      "path": "research/piece-07/06-p07-operational-closure.md",
+      "read_scope": "full",
+      "bytes": 6330,
+      "sha256": "79bbc298e62b94a99bf1f63537eb3de9cd609d7a72db067dfb131dfb911db117"
+    },
+    {
+      "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "read_scope": "structural links and identity; prose not fully read",
+      "bytes": 8917,
+      "sha256": "a2df012bb36f970ffa67bd1325abe0178013c85cf2f87e453f0c0b6a7e639f8c"
+    },
+    {
+      "path": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "read_scope": "structural links and identity; prose not fully read",
+      "bytes": 13673,
+      "sha256": "49be324194961efaecd1d99d2e37d4d6ae6e18f46d9851d0a0b9b8ff7202af46"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "read_scope": "structural links and identity; prose not fully read",
+      "bytes": 6747,
+      "sha256": "4085edd6aa514e9bbf6a7b3ada6047929a63c5d164d7c2ed88afa513894476d8"
+    },
+    {
+      "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "read_scope": "structural links and identity; prose not fully read",
+      "bytes": 11301,
+      "sha256": "12ca9066f23f9a4a2cf17bd1cd4747c233cc2af3ccda369d7f224f13ab21c260"
+    },
+    {
+      "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "read_scope": "structural links and identity; prose not fully read",
+      "bytes": 11646,
+      "sha256": "328c13a5f64cf6a21ee2c9f23e54ae429dba282c50a0ae898e58218cb2638411"
+    },
+    {
+      "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "read_scope": "structural links and identity; prose not fully read",
+      "bytes": 9883,
+      "sha256": "4765928a81f09a1492a60ddf073b3e06b81da80e69212dff52b0a60e43b68bc9"
+    },
+    {
+      "path": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "read_scope": "structural links and identity; prose not fully read",
+      "bytes": 14664,
+      "sha256": "99c3445d2e937256d661d18f406678d9cb80fe81c380e29f239a8a95b15940f5"
+    }
+  ],
+  "link_records": [
+    {
+      "source": "collection/shared/context.md",
+      "target": "../../architecture/deliberation-02/06-context-authority-and-sufficiency.md"
+    },
+    {
+      "source": "collection/shared/context.md",
+      "target": "../../research/piece-08/consolidated/creative/accion-continuidad.md"
+    },
+    {
+      "source": "collection/shared/context.md",
+      "target": "../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/shared/context.md",
+      "target": "../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/tiempo-memoria.md"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f17"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/atlas-materiales.md"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f16"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f31"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a09"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/atlas-materiales.md"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21"
+    },
+    {
+      "source": "collection/shared/interdisciplinary.md",
+      "target": "../../research/piece-08/consolidated/creative/expresion-significado.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../skills/valiris-concepto-creativo/references/questions.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../skills/valiris-soluciones-funcionales/references/questions.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../skills/valiris-arquitectura-experiencia/references/questions.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../skills/valiris-experiencia-usuario/references/questions.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../skills/valiris-conceptos-interaccion/references/questions.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../skills/valiris-conceptos-interfaz/references/questions.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../skills/valiris-direccion-artistica/references/questions.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f02"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f04"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f05"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f07"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f12"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f13"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f14"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f15"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f16"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f17"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f29"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f30"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f31"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f32"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f37"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a01"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a03"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a04"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a05"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a09"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a10"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j03"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "interdisciplinary.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/creative/atlas-materiales.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/04-candidate-register.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/34-intellectual-atlas.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/37-integral-traceability.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/36-consolidation-decisions.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/29-creative-engine-master-transfer.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../architecture/deliberation-02/04-contractual-conceptual-adaptation.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../architecture/deliberation-02/05-intellectual-constitution-and-knowledge.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../architecture/12-owner-architecture-approval.md"
+    },
+    {
+      "source": "collection/shared/knowledge-index.md",
+      "target": "../../research/piece-08/consolidated/realization/00-index.md"
+    },
+    {
+      "source": "collection/shared/orientation.md",
+      "target": "../skills/valiris-concepto-creativo/SKILL.md"
+    },
+    {
+      "source": "collection/shared/orientation.md",
+      "target": "../skills/valiris-soluciones-funcionales/SKILL.md"
+    },
+    {
+      "source": "collection/shared/orientation.md",
+      "target": "../skills/valiris-arquitectura-experiencia/SKILL.md"
+    },
+    {
+      "source": "collection/shared/orientation.md",
+      "target": "../skills/valiris-experiencia-usuario/SKILL.md"
+    },
+    {
+      "source": "collection/shared/orientation.md",
+      "target": "../skills/valiris-conceptos-interaccion/SKILL.md"
+    },
+    {
+      "source": "collection/shared/orientation.md",
+      "target": "../skills/valiris-conceptos-interfaz/SKILL.md"
+    },
+    {
+      "source": "collection/shared/orientation.md",
+      "target": "../skills/valiris-direccion-artistica/SKILL.md"
+    },
+    {
+      "source": "collection/shared/orientation.md",
+      "target": "interdisciplinary.md"
+    },
+    {
+      "source": "collection/shared/orientation.md",
+      "target": "knowledge-index.md"
+    },
+    {
+      "source": "collection/shared/orientation.md",
+      "target": "context.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "target": "../../shared/orientation.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "target": "../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "target": "references/constitution.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "target": "references/questions.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "target": "../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "target": "../../../research/piece-03/06-p03-operational-closure.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+      "target": "../../shared/knowledge-index.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f07"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/analyses/S022-storylet-system.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/complementary/C005-shared-agency.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-kentridge"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-matisse"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-lewitt"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../shared/orientation.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+      "target": "../../../../research/piece-03/06-p03-operational-closure.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "constitution.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../shared/knowledge-index.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f02"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "constitution.md#p03-identidad"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f07"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "constitution.md#p03-contextos"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f17"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S022-storylet-system.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "constitution.md#p03-oportunidades"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f13"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "constitution.md#p03-trabajo"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C005-shared-agency.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "constitution.md#p03-compartido"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-kentridge"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "constitution.md#p03-sensible"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "constitution.md#p03-juicio"
+    },
+    {
+      "source": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+      "target": "../../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "../../shared/orientation.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "references/constitution.md#transformaciones"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "references/constitution.md#medios"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "references/constitution.md#autoria"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/atlas-materiales.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "references/constitution.md#arte"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "references/constitution.md#retorno"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "references/constitution.md#juicio"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "../valiris-soluciones-funcionales/SKILL.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "references/constitution.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "references/questions.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/SKILL.md",
+      "target": "../../shared/knowledge-index.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "#valor"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "#transformaciones"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "#medios"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "#retorno"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "#autoria"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "#arte"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "#juicio"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f05"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f12"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f13"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f14"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f15"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f16"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../valiris-soluciones-funcionales/SKILL.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a01"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-matisse-estados"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-lewitt"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a03"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a09"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j03"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a10"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "#q-valor"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "#q-tension"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "#q-representacion"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "#q-retorno"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "#q-autoria"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "#q-arte"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "#q-eleccion"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "#q-evidencia"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "constitution.md#valor"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f05"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S004-product-brainstorming.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S018-product-breadboarding.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "constitution.md#transformaciones"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S026-thinking-triz.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S027-generative-thinking.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "constitution.md#medios"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C002-cognition-and-dynamic-representations.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C008-uncertainty-and-model-exploration.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "constitution.md#retorno"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S022-storylet-system.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S030-live-programming-holes.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "constitution.md#autoria"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C006-computational-possibilities.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C005-shared-agency.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "constitution.md#arte"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/observacion-transformacion.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C003-artistic-perception-and-composition.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C007-artistic-judgment-through-real-works.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S023-scene-distillation-zine.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "constitution.md#juicio"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a03"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a09"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S006-audit-reference-originality.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S009-anthropic-design-critique.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S007-avoid-ai-design.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "constitution.md#juicio"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C004-generative-thinking-evidence.md"
+    },
+    {
+      "source": "collection/skills/valiris-concepto-creativo/references/questions.md",
+      "target": "../../../shared/knowledge-index.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../shared/orientation.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "references/constitution.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "references/questions.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/accion-continuidad.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/creacion-compartida.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "references/questions.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../research/piece-05/06-p05-operational-closure.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+      "target": "../../../architecture/12-owner-architecture-approval.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "#referente"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "#instrumento"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "#construccion"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "#mundo"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "#medios"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "#juicio"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f07"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/complementary/C001-instrumental-interaction.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/complementary/C006-computational-possibilities.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/complementary/C006-computational-possibilities.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/analyses/S030-live-programming-holes.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f07"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C001-instrumental-interaction.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C006-computational-possibilities.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C001-instrumental-interaction.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C006-computational-possibilities.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S030-live-programming-holes.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C005-shared-agency.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S029-negotiation-skill.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+      "target": "../../../shared/orientation.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "target": "../../shared/orientation.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "target": "../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "target": "../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "target": "references/constitution.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "target": "references/questions.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "target": "references/questions.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+      "target": "../../shared/knowledge-index.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../SKILL.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/complementary/C002-cognition-and-dynamic-representations.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/analyses/S020-data-visualization.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../shared/orientation.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+      "target": "../../../../research/piece-06/05-p06-01-result.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "constitution.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../shared/knowledge-index.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "constitution.md#trabajo-mental-y-topologia"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C002-cognition-and-dynamic-representations.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S020-data-visualization.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "constitution.md#referente-y-transformacion"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "constitution.md#modelo-expresado-y-capacidad"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "constitution.md#evidencia-y-argumento"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f29"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f30"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f31"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f32"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "constitution.md#construcciones-y-libertades"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "constitution.md#construcciones-y-libertades"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "constitution.md#referencias-y-compromisos"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f37"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "constitution.md#juicio-y-continuidad-creativa"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../../research/piece-06/05-p06-01-result.md"
+    },
+    {
+      "source": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+      "target": "../../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "target": "../../shared/orientation.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "target": "../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "target": "../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "target": "references/constitution.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "target": "references/questions.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "target": "../../../research/piece-08/consolidated/creative/atlas-materiales.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "target": "references/questions.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/SKILL.md",
+      "target": "../../shared/knowledge-index.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../SKILL.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/observacion-transformacion.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/analyses/S024-idea-to-visual.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/complementary/C003-artistic-perception-and-composition.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/complementary/C007-artistic-judgment-through-real-works.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-matisse-estados"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a04"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a05"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#s011-familia"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#s015-comparativa"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/analyses/S025-music-composition.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-lewitt"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#s011-familia"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#s015-comparativa"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#s023-time-waves-back"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c003-pedagogia-y-testimonio"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-kentridge"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-matisse-estados"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-lewitt"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a03"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/complementary/C003-artistic-perception-and-composition.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/complementary/C007-artistic-judgment-through-real-works.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a09"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-07/05-p07-01-result.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "constitution.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../shared/knowledge-index.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "constitution.md#origen-transformacion-materia"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a01"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S024-idea-to-visual.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C003-artistic-perception-and-composition.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C007-artistic-judgment-through-real-works.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "constitution.md#gramatica-atencion"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a04"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a05"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#s011-familia"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#s015-comparativa"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "constitution.md#desarrollo-recontextualizacion-contrapunto"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a06"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S025-music-composition.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-mine-fotogramas"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-matisse-estados"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "constitution.md#campos-abiertos"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-lewitt"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "constitution.md#campos-abiertos"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "constitution.md#expresion-y-significado"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "constitution.md#referencias-materiales"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a03"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C003-artistic-perception-and-composition.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C007-artistic-judgment-through-real-works.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#s023-time-waves-back"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#s023-snow-falls-lightly"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "constitution.md#juicio-transferencia"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a09"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-referencias.md#ce-a10"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "constitution.md#colaboracion-y-evidencia"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-direccion-artistica/references/questions.md",
+      "target": "../../../../research/piece-07/05-p07-01-result.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "target": "../../shared/orientation.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "target": "../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "target": "references/constitution.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "target": "references/questions.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "target": "../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "target": "../../../research/piece-04/06-p04-operational-closure.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+      "target": "../../shared/knowledge-index.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-04/06-p04-operational-closure.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f05"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f12"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/complementary/C005-shared-agency.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-kentridge"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#s023-snow-falls-lightly"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../../research/piece-04/05-p04-01-result.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+      "target": "../../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "constitution.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../shared/knowledge-index.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-04/06-p04-operational-closure.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "constitution.md#p04-situacion"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f05"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f12"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "constitution.md#p04-esfuerzo"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "constitution.md#p04-efectos"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f29"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "constitution.md#p04-abierto"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C005-shared-agency.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "constitution.md#p04-cooperacion"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#c007-matisse"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "constitution.md#p04-temporalidad"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md#s023-snow-falls-lightly"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "constitution.md#p04-modalidades"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "constitution.md#p04-criterio"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../../research/piece-04/05-p04-01-result.md"
+    },
+    {
+      "source": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+      "target": "../../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "../../shared/orientation.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "references/constitution.md#alternativas"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "references/constitution.md#continuidad"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "references/constitution.md#construcciones"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "../../../research/piece-08/complementary/C006-computational-possibilities.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "../../../research/piece-08/analyses/S030-live-programming-holes.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "references/constitution.md#incertidumbre"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "references/constitution.md#compartida"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "references/constitution.md#cruces"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "references/constitution.md#juicio"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "../../shared/interdisciplinary.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "../../shared/context.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "references/constitution.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "references/questions.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+      "target": "../../shared/knowledge-index.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "#identidad"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "#efecto"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "#alternativas"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "#continuidad"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "#construcciones"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "#incertidumbre"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "#compartida"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "#cruces"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "#juicio"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f01"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f02"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f03"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f04"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md#ce-f05"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f06"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f07"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f08"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f09"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f10"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md#ce-f11"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f12"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f13"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f14"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f15"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md#ce-f16"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f17"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md#ce-f18"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f19"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f20"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f21"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md#ce-f22"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f23"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f24"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f25"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f26"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f27"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md#ce-f28"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/complementary/C006-computational-possibilities.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/analyses/S030-live-programming-holes.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f29"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f30"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f31"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f32"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md#ce-f33"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f34"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f35"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f36"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f37"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md#ce-f38"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en01--conservar-una-realidad-y-transformar-lo-que-significa-encontrarla"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en02--una-propuesta-compartida-puede-convertirse-en-material-de-trabajo"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en03--lo-incompleto-lo-incierto-y-lo-abierto-pueden-producir-trabajo-diferente"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en04--componer-encuentros-posibles-requiere-dos-juicios-distintos"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en05--una-creación-puede-ampliar-el-instrumento-sin-perder-su-condición-de-obra"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en06--una-representación-puede-permitir-discutir-la-decisión-que-organiza"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en07--una-alternativa-rechazada-puede-enriquecer-otra-sin-mezclarse-con-ella"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md#en08--cambiar-de-medio-puede-conservar-una-pregunta-y-transformar-una-experiencia"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j01"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j02"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j03"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j04"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md#ce-j05"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "#q-realidades"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "#q-efecto"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "#q-transformacion"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "#q-continuidad"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "#q-construccion"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "#q-conocimiento"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "#q-agencia"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "#q-cruces"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "#q-juicio"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "constitution.md#identidad"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/realidades-relaciones.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S019-ooux-facilitator.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S018-product-breadboarding.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S028-information-state.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "constitution.md#efecto"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/accion-continuidad.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C001-instrumental-interaction.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S016-apple-design-skill.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S028-information-state.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "constitution.md#alternativas"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/transformacion-funcional.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S026-thinking-triz.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S027-generative-thinking.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "constitution.md#continuidad"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/tiempo-memoria.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/representaciones-razonamiento.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S022-storylet-system.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C002-cognition-and-dynamic-representations.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S020-data-visualization.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "constitution.md#construcciones"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/operaciones-construcciones.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C006-computational-possibilities.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S030-live-programming-holes.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "constitution.md#incertidumbre"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/incertidumbre-decisiones.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C008-uncertainty-and-model-exploration.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S031-what-if-oracle.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S030-live-programming-holes.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "constitution.md#compartida"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/creacion-compartida.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C005-shared-agency.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S029-negotiation-skill.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "constitution.md#cruces"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/35-intellectual-enrichments.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/observacion-transformacion.md#ce-a02"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/lenguaje-composicion.md#ce-a07"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/expresion-significado.md#ce-a08"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/atlas-materiales.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C007-artistic-judgment-through-real-works.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "constitution.md#juicio"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/consolidated/creative/juicio-evidencia.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/complementary/C004-generative-thinking-evidence.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../../research/piece-08/analyses/S009-anthropic-design-critique.md"
+    },
+    {
+      "source": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+      "target": "../../../shared/knowledge-index.md"
+    }
+  ],
+  "not_claimed": [
+    "full deep corpus reading",
+    "independent audit",
+    "native host activation",
+    "executed joint exercise",
+    "comparative superiority"
+  ]
+}

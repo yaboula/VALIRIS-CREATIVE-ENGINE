@@ -1,0 +1,47 @@
+{
+  "source_commit": "558b1c7ec45a7c4ed9dc1b2c8a5f61851ed58e38",
+  "status": "PASS",
+  "checks": [
+    {
+      "path": "collection/evidence/exercises/E02-representation-response.md",
+      "status": "PASS",
+      "sha256": "dfaa657bf023a0d6054f06a85b572c6bf7a9db0d27a9d4416b8643613043aedb"
+    },
+    {
+      "path": "collection/evidence/exercises/E05-continuity-context.md",
+      "status": "PASS",
+      "sha256": "ad0f188f25ffc6a4c89570742d46c44ae96175992d7f67a0fba6362898f13af0"
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/CASE.md",
+      "status": "PASS",
+      "sha256": "b3ef5ce31b9c8c35c6670b47a2e64fb8e206b88aa571e4466d5ca2c5cfa62249"
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/index.html",
+      "status": "PASS",
+      "sha256": "f30c3f7f07a387f393ee819ec11a975697000d887b9c939dfa6151b61afc5273"
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/app.js",
+      "status": "PASS",
+      "sha256": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e"
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/style.css",
+      "status": "PASS",
+      "sha256": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484"
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/persistence.js",
+      "status": "PASS",
+      "sha256": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06"
+    },
+    {
+      "path": "realization-engine/mission-02/cases/claros/persistence.css",
+      "status": "PASS",
+      "sha256": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06"
+    }
+  ],
+  "before_snapshot": "All five B files equal canonical inputs byte for byte"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "build-portable-f9-a",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/source-f9/collection/scripts/build.py",
+    "--out",
+    "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/portable-f9-a"
+  ],
+  "cwd": "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/source-f9",
+  "exit_code": 0,
+  "stdout": "{'output': '/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/portable-f9-a', 'files': 576, 'historical_files': 417, 'bytes': 33108232, 'skills': 7, 'orientation_bytes': 8312, 'materialized': True}\n",
+  "stderr": ""
+}

@@ -1,0 +1,13 @@
+{
+  "id": "checkout-final",
+  "command": [
+    "git",
+    "checkout",
+    "--detach",
+    "051a01726708b41572b0d70864e7a079ac48a73c"
+  ],
+  "cwd": "/workspace/scratch/55235b97f453/audit-valiris-rc1/technical/source-final",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "HEAD is now at 051a017 Record clean-commit distribution verification and publication receipt\n"
+}

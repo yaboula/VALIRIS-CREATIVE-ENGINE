@@ -1,0 +1,774 @@
+# VALIRIS — CREATIVE ENGINE
+## Auditoría crítica independiente integral de la colección 0.1.0-rc.1
+
+### 1. Contexto y responsabilidad
+
+Hemos completado la construcción de la primera colección integral candidata de VALIRIS Creative Engine.
+
+El agente responsable recibió autonomía para concebir, diseñar, construir, integrar, verificar y perfeccionar E2E la colección, tomando sus propias decisiones sin aprobaciones intermedias.
+
+Su trabajo ha terminado con la publicación de VALIRIS Creative Engine 0.1.0-rc.1.
+
+Ahora te confiamos una responsabilidad diferente: realizar una auditoría crítica independiente, profunda, rigurosa y sustantiva de todo lo construido.
+
+No queremos que continúes el trabajo del constructor.
+
+No queremos que confirmes automáticamente sus conclusiones.
+
+Queremos aprovechar una nueva inteligencia, libre de sus decisiones anteriores, para cuestionar la colección y determinar su verdadera calidad.
+
+### 2. Nuestra ambición
+
+VALIRIS Creative Engine pretende enriquecer la inteligencia nativa de un agente para concebir aplicaciones digitales extraordinarias mediante una colección de skills especializadas y coordinadas.
+
+Nuestra ambición comprende:
+
+- Originalidad conceptual.
+- Invención funcional.
+- Arquitecturas de experiencia extraordinarias.
+- Experiencias significativas.
+- Imaginación interactiva.
+- Excelencia representacional.
+- Sensibilidad, belleza y riqueza artística.
+- Descubrimientos interdisciplinarios.
+- Coherencia creativa global.
+
+No buscamos simplemente una colección bien organizada de instrucciones de diseño.
+
+Queremos especializaciones intelectualmente extraordinarias, capaces de enriquecer la imaginación, el razonamiento, la sensibilidad y el juicio del agente sin sustituir su inteligencia nativa por procedimientos.
+
+Esta ambición debe constituir el fundamento principal de tu auditoría.
+
+### 3. Objeto fijo de auditoría
+
+Repositorio:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE
+
+Versión candidata exacta:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/commit/051a01726708b41572b0d70864e7a079ac48a73c
+
+Versión desde la que se generó la distribución comprobada:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/commit/f9a5406748bad880c566748ef107b8a462698e54
+
+Versión de aprobación arquitectónica:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/commit/70fe95900ea593422c5dcc67c5260bb52b0a1c91
+
+Fija el objeto de auditoría antes de comenzar.
+
+No audites una rama mutable sin identificar su revisión efectiva.
+
+Comprueba las diferencias entre la versión distribuida, la versión candidata final y las versiones utilizadas durante los ejercicios internos.
+
+No presupongas que todas las comprobaciones anteriores corresponden exactamente al contenido final.
+
+### 4. Documentación principal
+
+Entrada general:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/COLLECTION.md
+
+Colección completa:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/051a01726708b41572b0d70864e7a079ac48a73c/collection
+
+Expediente preparado por el constructor para auditoría independiente:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/audit/README.md
+
+Informe al propietario:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/docs/07-owner-report.md
+
+Mandato integral de construcción:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/docs/00-owner-mandate.md
+
+Documentación de diseño:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/051a01726708b41572b0d70864e7a079ac48a73c/collection/docs
+
+Evidencias:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/051a01726708b41572b0d70864e7a079ac48a73c/collection/evidence
+
+Considera estos documentos como afirmaciones y evidencias que debes examinar, no como conclusiones que debas adoptar.
+
+### 5. Recuperación de nuestras dos fuentes
+
+La colección ha sido concebida a partir de dos grandes fuentes.
+
+#### Primera fuente
+
+Siete responsabilidades creativas investigadas y cerradas operativamente:
+
+P01 — Concepto creativo.
+P02 — Soluciones funcionales.
+P03 — Arquitectura de la experiencia.
+P04 — Experiencia del usuario.
+P05 — Conceptos de interacción.
+P06 — Conceptos de interfaz.
+P07 — Dirección artística.
+
+Contratos originales completos:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/29-creative-engine-master-transfer.md
+
+#### Segunda fuente
+
+Patrimonio P08, construido mediante investigación, consolidación, enriquecimiento y auditorías independientes:
+
+- 31 expedientes de skills.
+- Ocho expedientes complementarios.
+- 129 formulaciones candidatas originales.
+- 509 controles adicionales.
+- 53 unidades Creative.
+- Ocho enriquecimientos intelectuales propios.
+- Atlas de casos y materiales artísticos.
+- Treinta decisiones de consolidación.
+- 1.485 relaciones históricas de trazabilidad.
+
+Patrimonio Creative:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/consolidated/creative
+
+Atlas intelectual:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/34-intellectual-atlas.md
+
+Enriquecimientos:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/35-intellectual-enrichments.md
+
+Trazabilidad:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/71834e4b155cb9f1bed11a95738e2a6b25c3ee2c/research/piece-08/37-integral-traceability.md
+
+P08 recibió un dictamen independiente final favorable con reserva operativa no bloqueante. Su cierre administrativo permanece pendiente.
+
+No necesitas repetir toda su investigación ni su auditoría histórica.
+
+Debes comprender suficientemente su riqueza para juzgar cómo ha sido transformada e incorporada en la colección operativa.
+
+### 6. Arquitectura aprobada
+
+Nuestra arquitectura es el Modelo 4 perfeccionado: especialización coordinada de activación dinámica.
+
+Acta de aprobación:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/70fe95900ea593422c5dcc67c5260bb52b0a1c91/architecture/12-owner-architecture-approval.md
+
+Primera deliberación:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/051a01726708b41572b0d70864e7a079ac48a73c/architecture/collection
+
+Segunda deliberación:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/f94815f133608bb05af476658692150eac5bdd0a/architecture/deliberation-02
+
+La arquitectura conserva siete responsabilidades diferenciadas, conocimiento constitutivo propio, patrimonio intelectual transversal, orientación común, contexto vivo y continuidad a cargo del agente activo.
+
+Cualquier especialización puede originar y transformar una concepción.
+
+Las especializaciones pueden desarrollar conjuntamente una posibilidad antes de que exista un producto definido.
+
+No existe una secuencia universal obligatoria ni participación simultánea obligatoria.
+
+Los contratos originales deben adaptarse a esta arquitectura preservando su profundidad, exigencias de calidad y dependencias intelectuales legítimas.
+
+La colección puede funcionar con un único agente.
+
+Evalúa tanto la fidelidad de la construcción a estos fundamentos como su calidad sustantiva.
+
+Si descubres una limitación de nuestra propia arquitectura, puedes cuestionarla fundamentadamente. La aprobación previa del propietario no convierte una hipótesis arquitectónica en verdad demostrada.
+
+### 7. Auditoría intelectual individual de las siete especializaciones
+
+Examina íntegramente los siete paquetes:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/051a01726708b41572b0d70864e7a079ac48a73c/collection/skills
+
+Cada especialización dispone de un SKILL.md, una constitución próxima y accesos mediante preguntas.
+
+Lee los tres documentos de cada paquete, sus diseños correspondientes y los recursos relevantes.
+
+No te limites a estudiar sus descripciones, índices o extensiones.
+
+Determina para cada especialización:
+
+- Si posee una responsabilidad intelectualmente clara.
+- Si conserva la profundidad del contrato original.
+- Si P08 ha transformado sustancialmente su constitución.
+- Si incorpora mecanismos generadores y no solamente criterios críticos.
+- Si su conocimiento puede enriquecer la imaginación antes de formular una solución.
+- Si conserva ejemplos, contraejemplos, condiciones y matices relevantes.
+- Si permite reconocer posibilidades que una concepción convencional podría omitir.
+- Si posee una identidad intelectual diferenciada de las otras seis.
+- Si sus instrucciones preservan libertad de razonamiento y juicio.
+- Si sus contribuciones interdisciplinares son sustantivas.
+- Si puede producir resultados extraordinarios dentro de su responsabilidad, como posibilidad razonada y no como eficacia demostrada.
+
+Identifica cualquier conocimiento empobrecido, extrapolado incorrectamente, convertido en receta, duplicado innecesariamente o reducido a una referencia superficial.
+
+Evalúa individualmente la calidad de P01, P02, P03, P04, P05, P06 y P07.
+
+No compenses una especialización intelectualmente mediocre mediante la excelencia de otra.
+
+### 8. Auditoría de la constitución intelectual
+
+Esta es una de nuestras mayores exigencias.
+
+No queremos siete skills convencionales conectadas a una biblioteca extraordinaria.
+
+Queremos siete especializaciones extraordinarias por su propia constitución intelectual.
+
+Examina especialmente qué conocimiento recibe el agente al cargar únicamente el núcleo de cada skill.
+
+Determina:
+
+- Qué posibilidades intelectuales puede reconocer desde ese núcleo.
+- Qué profundidad depende de leer constitution.md.
+- Qué aportaciones sólo aparecen al consultar questions.md.
+- Qué conocimiento permanece demasiado distante.
+- Qué contenido necesita estar más próximo.
+- Qué contenido resulta excesivamente repetido.
+- Qué conocimientos se presentan predominantemente como precauciones y cuáles como posibilidades de invención.
+
+Comprueba si el agente dispone de riqueza suficiente para descubrir la necesidad de profundizar antes de conocer el nombre del conocimiento que busca.
+
+Examina críticamente la densidad intelectual.
+
+Más texto no significa automáticamente mayor especialización.
+
+Menos texto tampoco significa necesariamente mayor inteligencia o eficiencia.
+
+Determina si la distribución elegida favorece comprensión, imaginación y juicio, o si introduce sobrecarga, anclaje en los ejemplos del corpus, conservadurismo o dispersión de la atención.
+
+### 9. Auditoría integral del aprovechamiento de ambas fuentes
+
+Examina la correspondencia operativa:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/evidence/operative-correspondence.json
+
+Contrasta las 53 unidades Creative, los ocho enriquecimientos y el atlas con sus incorporaciones y accesos reales.
+
+Examina también la adaptación de los siete contratos originales y las 54 correspondencias contractuales.
+
+Distingue claramente entre:
+
+- Conservación del patrimonio original.
+- Disponibilidad efectiva.
+- Incorporación intelectual directa.
+- Desarrollo mediante recursos próximos.
+- Acceso contextual.
+- Transformación interdisciplinaria.
+- Aprovechamiento observado durante una ejecución.
+
+La existencia de una ruta, un identificador o una referencia no demuestra por sí sola incorporación intelectual.
+
+Quiero una evaluación razonada de los 62 elementos de conocimiento y de sus destinos operativos.
+
+Cuando un matiz relevante dependa del expediente original, recupéralo.
+
+No repitas la investigación histórica de manera indiscriminada.
+
+Identifica cualquier pérdida intelectualmente sustancial respecto de nuestras dos fuentes.
+
+Comprueba también la procedencia y las condiciones de reutilización, distinguiendo conocimiento elaborado, formulaciones propias y contenido externo.
+
+### 10. Auditoría de fertilidad creativa
+
+No quiero que nuestra colección se convierta principalmente en una inteligencia especializada en detectar errores.
+
+El conocimiento crítico es importante, pero nuestra ambición principal incluye descubrir y concebir posibilidades extraordinarias.
+
+Examina el equilibrio entre:
+
+- Invención y crítica.
+- Imaginación y comprobación.
+- Exploración y juicio.
+- Riqueza expresiva y precisión.
+- Originalidad y pertinencia.
+- Profundidad y sencillez.
+- Apertura y decisión.
+
+Determina si las skills favorecen predominantemente una creatividad generadora o si corren el riesgo de producir respuestas cautelosas, analíticas, administradas y extensas.
+
+Cuestiona el repertorio de posibilidades que hacen más próximas.
+
+¿Puede el agente descubrir concepciones que no se parezcan a nuestros ejemplos de investigación?
+
+¿Puede concebir productos expresivos, lúdicos, sorprendentes, exuberantes, inmediatos o deliberadamente sencillos?
+
+¿Puede utilizar convenciones excelentes sin sentirse obligado a introducir complejidad?
+
+No exijas que todos esos registros aparezcan en toda respuesta. Examina si la colección deja espacio intelectual para ellos.
+
+### 11. Auditoría específica de la dimensión artística
+
+Presta especial atención a P07 y a la riqueza artística transversal del conjunto.
+
+Determina si dirección artística conserva una naturaleza verdaderamente creativa y no simplemente crítica, estilística o funcional.
+
+Examina su capacidad para concebir:
+
+- Lenguajes expresivos propios.
+- Relaciones sensibles.
+- Composición.
+- Identidad y parentesco.
+- Carácter.
+- Materialidad.
+- Temporalidad.
+- Variación.
+- Recontextualización.
+- Contrapunto.
+- Apertura artística.
+- Belleza, contemplación y sorpresa.
+
+Comprueba que el arte pueda constituir la propia razón de existir de una aplicación.
+
+Examina si la colección evita subordinar sistemáticamente el valor artístico a utilidad instrumental, productividad, accesibilidad entendida reductivamente o claridad funcional.
+
+Preservar la operabilidad y el significado no debe eliminar la riqueza expresiva.
+
+Distingue calidad artística concebida, manifestación material, intención y recepción comprobada.
+
+No atribuyas calidad sensible observada a una obra, sonido, movimiento o material que no hayas podido examinar.
+
+### 12. Auditoría de activación dinámica y colaboración
+
+Comprueba la materialización real del Modelo 4.
+
+Examina la orientación común, los siete núcleos, las constituciones próximas y las relaciones interdisciplinarias.
+
+Determina si quedan dependencias secuenciales heredadas, expresas o implícitas.
+
+Comprueba especialmente si:
+
+- Una concepción puede comenzar legítimamente en cualquiera de las responsabilidades.
+- Una posibilidad artística puede transformar el concepto.
+- Una representación puede originar una capacidad.
+- Una interacción puede descubrir una función.
+- Varias especializaciones pueden transformar conjuntamente su objeto de concepción.
+- El agente puede elegir no propagar una posibilidad.
+- Una intervención parcial puede concluir sin desarrollar todo el producto.
+- Una decisión anterior puede reconsiderarse sin desaparecer silenciosamente.
+
+Examina la activación generadora, no únicamente la selección reactiva de una skill.
+
+Determina si la arquitectura permite descubrir aportaciones interdisciplinares inesperadas o sólo describe cómo consultar otras especializaciones cuando ya se conoce la pregunta.
+
+No confundas disponibilidad, carga, lectura, ejercicio intelectual, delegación y adopción.
+
+### 13. Auditoría de autonomía, autoridad y continuidad
+
+Examina:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/AGENTS.md
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/051a01726708b41572b0d70864e7a079ac48a73c/collection/shared
+
+Determina si la orientación común es suficientemente clara, breve y efectiva.
+
+Comprueba si existe una coordinación burocrática encubierta.
+
+Examina el contexto vivo y su capacidad para preservar:
+
+- Relaciones fundamentales.
+- Decisiones vigentes.
+- Libertades concedidas.
+- Alternativas abiertas.
+- Incertidumbres.
+- Fundamentos.
+- Alcance de las decisiones.
+- Continuidad de posibilidades todavía no convertidas en productos completos.
+
+Comprueba si la colección respeta la autoridad delegada sin solicitar confirmaciones redundantes.
+
+Examina cómo se diferencia una alternativa explorada de una dirección adoptada.
+
+Determina si la suficiencia se juzga realmente según el encargo y no según el número de especializaciones utilizadas.
+
+### 14. Auditoría técnica independiente
+
+Examina los paquetes efectivos, metadatos, manifiestos, scripts de construcción, distribución, accesos, dependencias y validadores.
+
+Reproduce las comprobaciones técnicas pertinentes en un entorno aislado, cuando sea posible.
+
+Inspecciona los verificadores antes de ejecutarlos.
+
+No consideres suficiente obtener un resultado PASS de los programas del constructor.
+
+Realiza comprobaciones propias que puedan descubrir problemas no contemplados por ellos.
+
+Verifica especialmente:
+
+- Correspondencia entre fuentes canónicas y distribución generada.
+- Integridad de los paquetes.
+- Compatibilidad con el formato y entorno declarados.
+- Resolución de referencias desde las ubicaciones reales.
+- Acceso a los recursos comunes.
+- Exposición efectiva de la orientación.
+- Portabilidad.
+- Reproducibilidad.
+- Ausencia de dependencias accidentales del entorno de construcción.
+- Protección del trabajo existente.
+- Límites de la exposición mediante AGENTS.md.
+- Posibilidad de instalación y utilización efectiva.
+- Coste y consecuencias de distribuir el repositorio completo.
+
+Examina si la distribución de 576 archivos resulta proporcionada, necesaria y manejable.
+
+Distingue archivos disponibles de contenido efectivamente introducido en el contexto del agente.
+
+No presupongas que todos los archivos distribuidos se cargan automáticamente.
+
+Comprueba la preservación de los 417 archivos históricos y la separación de Realization Engine.
+
+Consulta documentación primaria vigente cuando sea necesario para fundamentar una afirmación técnica.
+
+### 15. Verificación nativa pendiente
+
+El constructor comprobó el funcionamiento mediante lectura explícita de archivos por agentes.
+
+No pudo completar el inicio de Codex nativo debido a errores de estado, sistema de archivos y permisos del entorno.
+
+Por tanto, el descubrimiento nativo, la carga y un turno de ejecución nativa permanecen sin verificar.
+
+Si dispones de un entorno autorizado y funcional, intenta completar independientemente esas comprobaciones.
+
+Distingue:
+
+1. Instalación o exposición de los paquetes.
+2. Descubrimiento en el catálogo.
+3. Activación y carga de las instrucciones pertinentes.
+4. Resolución de recursos.
+5. Ejecución efectiva de un encargo.
+6. Cambio de especialización o colaboración cuando resulte pertinente.
+7. Continuidad del contexto.
+
+No presentes una lectura explícita de SKILL.md como activación nativa verificada.
+
+No cambies permisos, autenticación ni restricciones del entorno para eludir un bloqueo.
+
+Si no puedes completar la prueba, explica exactamente qué verificaste, qué no y qué consecuencias tiene esa limitación para la aprobación de la colección.
+
+Distingue un defecto de la construcción de una incapacidad del entorno de auditoría.
+
+### 16. Auditoría de los ocho ejercicios internos
+
+Recupera los ejercicios originales, sus consignas, respuestas, versiones e inventarios de lectura:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/051a01726708b41572b0d70864e7a079ac48a73c/collection/evidence/exercises
+
+Examina:
+
+E01 — Intervalo.
+E02 — Claros.
+E03 — Renombrar una muestra.
+E04 — Mesa de azoteas.
+E05 — Continuidad de Claros.
+E06 — Partitura de luz.
+E07 — Cabecera artística.
+E08 — Decisión delegada.
+
+Realiza tu propia valoración de sus resultados.
+
+No aceptes la interpretación del constructor como demostración de calidad.
+
+Determina:
+
+- Qué aportaciones creativas son realmente observables.
+- Qué decisiones resultan convencionales, insuficientes o extraordinarias y por qué.
+- Qué conocimiento parece haber intervenido.
+- Qué ejemplos podrían estar demasiado próximos al repertorio del corpus.
+- Qué omisiones o defectos no fueron reconocidos.
+- Qué conclusiones permite sostener cada ejercicio.
+- Qué conclusiones no permite sostener.
+- Qué limitaciones provienen de las consignas.
+- Si el inventario de lecturas está suficientemente acreditado.
+- Qué versiones de la colección fueron efectivamente ejercitadas.
+
+Examina también los problemas de extensión y lecturas truncadas declarados.
+
+No atribuyas causalidad a VALIRIS únicamente porque una respuesta contiene conceptos presentes en sus recursos.
+
+### 17. Nuevos ejercicios independientes y contracasos
+
+Quiero que la auditoría tenga capacidad real para descubrir deficiencias que el constructor no anticipó.
+
+Diseña libremente encargos nuevos cuando aporten valor decisivo al examen.
+
+Procura que algunos estén suficientemente alejados de nuestros ejemplos históricos de investigación y construcción.
+
+Incluye situaciones que permitan cuestionar, según tu criterio:
+
+- Originalidad y fertilidad generadora.
+- Concepción de productos artísticos.
+- Invención funcional.
+- Interacciones inmediatas.
+- Representaciones complejas.
+- Colaboración interdisciplinaria.
+- Sencillez.
+- Intervenciones parciales.
+- Continuidad.
+- Autoridad.
+- Activación de especializaciones ante necesidades que el encargo no nombra directamente.
+
+No prescribas a los agentes las respuestas que esperas ni qué conocimiento deben utilizar cuando precisamente deseas evaluar su capacidad de descubrimiento.
+
+Si dispones de condiciones adecuadas, utiliza agentes o contextos nuevos y conserva las consignas y respuestas íntegras.
+
+Puedes realizar contrastes exploratorios frente a un agente sin VALIRIS o con una configuración más sencilla si ello permite cuestionar una hipótesis importante.
+
+En ese caso, mantén condiciones comparables, documenta las diferencias y evita que conocer el tratamiento determine el juicio cuando sea posible.
+
+No conviertas una comparación pequeña, no ciega o no controlada en una demostración causal.
+
+No inventes ejecuciones ni resultados.
+
+La extensión de estas pruebas debe responder a su valor para la auditoría, no a una cuota arbitraria.
+
+### 18. Auditoría de la revisión crítica interna
+
+El constructor identificó y corrigió tres cuestiones:
+
+- Semántica del filtrado y denominadores en P02.
+- Precedencias implícitas en P05 y P06.
+- Autoridad delegada en P01 y P02.
+
+Recupera:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/evidence/internal-critical-review.md
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/blob/051a01726708b41572b0d70864e7a079ac48a73c/collection/evidence/internal-critical-review-resolution.md
+
+Comprueba independientemente si las correcciones son suficientes.
+
+Distingue las versiones verificadas mediante ejecución de las modificaciones posteriores comprobadas únicamente mediante lectura o estructura.
+
+Busca regresiones y posibles problemas análogos en las otras especializaciones.
+
+### 19. Evaluación de la colección como conjunto
+
+No queremos siete dictámenes individuales cuya suma constituya automáticamente una aprobación global.
+
+Examina Creative Engine como sistema intelectual completo.
+
+Determina si sus especializaciones:
+
+- Poseen profundidad diferenciada.
+- Se enriquecen mutuamente.
+- Comparten una arquitectura coherente.
+- Aprovechan el patrimonio transversal.
+- Permiten descubrimientos inesperados.
+- Conservan libertad creativa.
+- Evitan contradicciones.
+- Pueden terminar cuando una concepción resulta suficiente.
+- Pueden profundizar cuando el encargo exige mayor riqueza.
+
+Cuestiona también las decisiones de agrupación, organización de recursos y distribución del conocimiento cuando exista una razón importante.
+
+No exijas una arquitectura alternativa por originalidad.
+
+No conserves la arquitectura actual simplemente porque ha recibido aprobación previa.
+
+### 20. Representación documental y bloqueos
+
+Examina las tres láminas de representación global entregadas:
+
+https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/051a01726708b41572b0d70864e7a079ac48a73c/collection/evidence/lucid
+
+La creación remota del documento en Lucid fue rechazada por revisión automática.
+
+No constituye una comprobación realizada.
+
+Determina si las representaciones locales describen fielmente la colección construida y permiten comprenderla.
+
+Distingue este límite documental de posibles defectos operativos o intelectuales.
+
+No reintentes una publicación externa rechazada ni presupongas que esta auditoría autoriza modificar Lucid.
+
+La reserva H05 de P08 permanece diferenciada de la colección actual.
+
+### 21. Independencia y profundidad de tu juicio
+
+No queremos una auditoría de conformidad superficial.
+
+Puedes encontrar una colección excelente.
+
+Puedes encontrar una colección cuya arquitectura sea adecuada pero cuyas skills necesitan enriquecimiento.
+
+Puedes encontrar una colección técnicamente válida pero intelectualmente mediocre.
+
+Puedes encontrar especializaciones extraordinarias y otras insuficientes.
+
+Puedes descubrir que parte de su conocimiento está mal organizado, que sus instrucciones limitan la creatividad o que su funcionamiento necesita cambios importantes.
+
+Puedes cuestionar incluso decisiones estratégicas si encuentras fundamentos suficientemente sólidos.
+
+No tienes ninguna obligación de producir hallazgos negativos ni de confirmar nuestros logros.
+
+Tu responsabilidad consiste en descubrir y comunicar aquello que verdaderamente sostienen las evidencias y tu juicio crítico.
+
+### 22. Clasificación de hallazgos
+
+Para cada deficiencia sustancial, conserva:
+
+- Identificador estable.
+- Naturaleza del problema.
+- Localización exacta.
+- Evidencia examinada.
+- Explicación intelectual o técnica.
+- Consecuencias sobre la colección.
+- Alcance individual o transversal.
+- Gravedad y carácter bloqueante o no bloqueante.
+- Posibilidad de reproducción.
+- Orientación razonada para resolverla.
+
+Distingue defectos comprobados, riesgos fundamentados, preferencias legítimas, hipótesis pendientes y posibilidades de enriquecimiento futuro.
+
+No confundas una mejora posible con una corrección indispensable.
+
+No utilices puntuaciones numéricas arbitrarias como sustituto del juicio.
+
+### 23. Entregables
+
+Espero recibir:
+
+**A. Dictamen individual de las siete especializaciones.**
+
+Evaluación profunda de su constitución intelectual, responsabilidad, calidad creativa, aprovechamiento del conocimiento y libertad de razonamiento.
+
+**B. Auditoría del aprovechamiento de ambas fuentes.**
+
+Registro razonado de las siete responsabilidades, las 53 unidades Creative, los ocho enriquecimientos y el atlas, con evidencias de sus incorporaciones y posibles pérdidas.
+
+**C. Auditoría del Modelo 4 perfeccionado.**
+
+Activación dinámica, colaboración, orientación, contexto, autonomía, autoridad y suficiencia.
+
+**D. Evaluación de fertilidad creativa y artística.**
+
+Juicio sobre la capacidad potencial de descubrimiento e invención, sus fortalezas, sesgos y limitaciones.
+
+**E. Auditoría técnica y de distribución.**
+
+Comprobaciones independientes y límites efectivos del entorno.
+
+**F. Evaluación de los ocho ejercicios originales.**
+
+**G. Nuevos ejercicios críticos, cuando sean pertinentes y realizables.**
+
+**H. Registro completo de hallazgos y evidencias.**
+
+**I. Evaluación global de la colección.**
+
+**J. Registro de cobertura efectiva.**
+
+Distingue lectura completa, inspección parcial, identidad comprobada, pruebas ejecutadas y aspectos no verificables.
+
+**K. Dictamen independiente y recomendación al propietario.**
+
+Entrega un informe intelectualmente profundo y comprensible para que podamos decidir qué hacer.
+
+### 24. Dictamen final
+
+Emite uno de los siguientes dictámenes:
+
+1. FAVORABLE: colección preparada para su aceptación dentro del alcance evaluado.
+
+2. FAVORABLE CON RESERVAS NO BLOQUEANTES: suficiencia acreditada, con limitaciones explícitas y proporcionadas.
+
+3. FAVORABLE CONDICIONADO: existen correcciones necesarias antes de la aceptación.
+
+4. DESFAVORABLE: existen deficiencias sustanciales que exigen reconsiderar o reconstruir partes relevantes.
+
+5. NO CONCLUYENTE: la cobertura efectiva no permite adoptar responsablemente una decisión.
+
+Justifica tu dictamen.
+
+Distingue especialmente la suficiencia intelectual, la integridad documental, la preparación operativa, el funcionamiento nativo y la eficacia creativa comparativa.
+
+Si esas dimensiones merecen valoraciones diferentes, exprésalas por separado.
+
+Una aprobación intelectual no certifica automáticamente un entorno nativo que no pudo probarse.
+
+Tampoco exigimos una demostración causal de superioridad creativa como condición retrospectiva de una aceptación operativa, salvo que la colección pretenda atribuirse esa eficacia.
+
+### 25. Formato y conservación de la auditoría
+
+Entrega, preferentemente:
+
+- Un informe PDF completo, bien organizado y comprensible.
+- Un registro HTML consultable de hallazgos, correspondencias y evidencias.
+- Un archivo JSON estructurado con resultados, localizadores, cobertura y comprobaciones.
+
+Conserva también las consignas, respuestas originales y datos de las nuevas pruebas efectuadas.
+
+Si necesitas desarrollar un expediente adicional de evidencias, hazlo.
+
+No impongas una extensión máxima que comprometa la profundidad del examen.
+
+Evita sacrificar la calidad de las últimas especializaciones por haber dedicado demasiado esfuerzo a las primeras.
+
+Conserva puntos de continuidad recuperables mediante los archivos autorizados disponibles.
+
+No presentes una auditoría incompleta como terminada.
+
+### 26. Límites de autorización
+
+Trabaja exclusivamente como auditor independiente.
+
+Puedes leer GitHub, recuperar fuentes, inspeccionar código, ejecutar comprobaciones seguras en un entorno aislado y producir tus propios informes y evidencias.
+
+No modifiques GitHub ni Lucid.
+
+No corrijas las skills.
+
+No alteres la colección candidata.
+
+No modifiques los contratos históricos.
+
+No reconsolides P08.
+
+No construyas Realization Engine.
+
+No reactives Creative Behavior.
+
+No reactives la antigua skill monolítica como sustituto de la colección.
+
+No apruebes unilateralmente la aceptación definitiva.
+
+Las correcciones posteriores corresponderán al constructor bajo una nueva decisión del propietario.
+
+### 27. Nuestra exigencia final
+
+Hemos confiado al constructor la libertad y responsabilidad de concebir la mejor colección que pudiera desarrollar.
+
+Ahora te confiamos la libertad y responsabilidad de examinarla sin complacencia.
+
+Queremos conocer la verdadera calidad de VALIRIS Creative Engine.
+
+Queremos descubrir si la extraordinaria riqueza de nuestras dos fuentes se ha transformado en especialización intelectual real.
+
+Queremos determinar si su arquitectura libera y enriquece la creatividad del agente o si introduce limitaciones que todavía no hemos reconocido.
+
+No evalúes únicamente la documentación.
+
+No evalúes únicamente el cumplimiento formal de instrucciones.
+
+Examina la inteligencia de la colección.
+
+Cuestiona sus fundamentos cuando sea necesario.
+
+Reconoce sus virtudes cuando estén justificadas.
+
+Identifica sus deficiencias con precisión.
+
+Utiliza plenamente tu capacidad de razonamiento, sensibilidad, investigación y juicio crítico.
+
+**Comienza la auditoría crítica independiente integral de VALIRIS Creative Engine 0.1.0-rc.1.**

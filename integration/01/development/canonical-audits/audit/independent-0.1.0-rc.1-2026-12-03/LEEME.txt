@@ -1,0 +1,48 @@
+VALIRIS — Creative Engine 0.1.0-rc.1
+AUDITORÍA CRÍTICA INDEPENDIENTE · 3 de diciembre de 2026
+
+DICTAMEN
+FAVORABLE CON RESERVAS NO BLOQUEANTES.
+Alcance: suficiencia intelectual, integridad documental y preparación/uso mediante
+lectura explícita de archivos. La aceptación definitiva corresponde al propietario.
+Funcionamiento nativo: no concluyente por bloqueo anterior a la inicialización.
+Eficacia creativa comparativa: no demostrada.
+
+LECTURA
+1. deliverables/VALIRIS_auditoria_integral.pdf: informe completo de 93 páginas,
+   dictámenes, hallazgos, registros, cobertura y originales de ensayos nuevos.
+2. deliverables/VALIRIS_registro_auditoria.html: registro autónomo consultable;
+   abrir localmente en un navegador. Incluye búsquedas, filtros y evidencia desplegable.
+3. deliverables/VALIRIS_auditoria_integral.json: datos completos estructurados,
+   evaluaciones originales y normalizadas, localizadores y comprobaciones.
+
+CONTENIDO DEL EXPEDIENTE
+- evidence/: síntesis, localizadores, cobertura, identidad y registro de lecturas.
+- analysts/: evaluaciones independientes y suplementos por destino.
+- experiments/: consignas, envoltorios, respuestas originales, recursos declarados,
+  evaluación ciega, clave de identidades, contexto realmente transferido y estudio
+  SVG de N03 con su representación PNG observada.
+- technical/: resultados de comprobaciones y tres manifiestos de distribución.
+- technical/deliverable-review/: controles de los entregables y hojas de contacto
+  de todas las páginas del PDF final. El HTML se comprobó estructuralmente y mediante
+  la ejecución de su JavaScript en un DOM mínimo; no se verificó en navegador.
+- scripts/: código utilizado para leer, contrastar, ensamblar, verificar y empaquetar.
+- sources/: mandato de auditoría proporcionado por el propietario.
+- MANIFIESTO_SHA256.json: tamaño y SHA-256 de cada miembro, salvo el propio manifiesto.
+
+IDENTIDAD Y REPRODUCCIÓN
+Repositorio: https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE
+Candidata: 051a01726708b41572b0d70864e7a079ac48a73c
+La identidad completa y las demás revisiones figuran en evidence/audit-object.json.
+Los enlaces a fuentes del informe fijan una revisión de Git; su consulta requiere
+acceso al repositorio. El expediente conserva el trabajo propio de auditoría y no
+duplica el repositorio completo. Los programas se entregan como evidencia del
+método utilizado: antes de reejecutarlos, revisar sus rutas locales y dependencias.
+Una reproducción nueva debe emplear copias aisladas y conservar las fuentes.
+Los resultados creativos originales no se regeneran determinísticamente; los
+parámetros internos no observables y la atribución de lecturas están declarados.
+
+Se distinguen lectura, verificación de identidad, acceso contextual, incorporación
+sustantiva, hipótesis y observación. Cinco ejecuciones creativas nuevas corresponden
+a N01 con/sin VALIRIS, N02, N03 y N04; la evaluación ciega es una tarea adicional.
+No se modificaron las fuentes auditadas, GitHub, Lucid ni la colección candidata.

@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "201c6dbd37bad903b5bbf467764c3d122bfbcc157f556e8f27877497ae4cc5a9"
+    },
+    {
+      "path": "styles.css",
+      "sha256": "b19b365caada7bb007972e271e4910895898db192aa5bf21072b5696212a4595"
+    },
+    {
+      "path": "app.js",
+      "sha256": "4fdba6997ac7f14399939bf63c33a69b59ced970b13ae77a56b1dc801cb44b1f"
+    }
+  ],
+  "runtime_attempts": [
+    {
+      "outcome": "failed before browser observation",
+      "executable": "/usr/bin/chromium",
+      "reason": "Launcher exists but /usr/lib/chromium/chromium is missing."
+    },
+    {
+      "outcome": "browser launched; page not observed",
+      "executable": "/tmp/chromium",
+      "reason": "A server started in a separate exec network namespace was not reachable."
+    },
+    {
+      "outcome": "completed",
+      "executable": "/tmp/chromium",
+      "server": "same Node process as browser harness",
+      "browser": "158.0.8127.0",
+      "evidence": "baseline-observation.json"
+    }
+  ]
+}
