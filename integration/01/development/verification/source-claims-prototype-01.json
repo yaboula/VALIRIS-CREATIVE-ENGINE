@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "package": "prototype-01",
+  "provisional": true,
+  "status": "PASS",
+  "distribution_manifest_sha256": "881715b65933bd145ced603cc5b398203d7f6736a31a2f9a6f36a249bf5b5db9",
+  "source_declarations_checked": 712,
+  "unique_commit_path_pairs_checked": 707,
+  "mismatches": [],
+  "method": "git cat-file --batch-check of every source_commit:source path; compare returned object name with recorded source_git_blob. Source objects already recovered from canonical remote commits.",
+  "reviewed_surface_identities": {
+    "AGENTS.md": {
+      "bytes": 1135,
+      "sha256": "4d67c5519990ec3890f2ae3f21b6e834411d8f7e8c0cdf99100f7c9db1c27f71"
+    },
+    "START.md": {
+      "bytes": 3430,
+      "sha256": "b4779179846f52318fe9d0bea195d37228a09035c70b0d670faaac8859f84398"
+    },
+    "ORIENTATION.md": {
+      "bytes": 7944,
+      "sha256": "8352f08b3491605d6b8f1b53c61135a021550d592e721e9afec834da7d7a5feb"
+    },
+    "USAGE.md": {
+      "bytes": 5821,
+      "sha256": "89749a7b107b9262b056bd0394af4b7b208df2380cf0bd695ebdd3a208dc8709"
+    },
+    "LIMITATIONS.md": {
+      "bytes": 3861,
+      "sha256": "99ec825d6dcc8076fd0ce158335e4e4cc1c542d66cc90c723994f70741083567"
+    },
+    "EXTERNAL-INTEGRATION.md": {
+      "bytes": 2467,
+      "sha256": "a6439103645ae238df65be17437c9bafb1efd6a21b0529e398d370bdf25049eb"
+    },
+    "catalog.json": {
+      "bytes": 6568,
+      "sha256": "eea36f9e04aa67363d0bb50dfadba074f94080e1d499f2c982c5e2e647f9e96b"
+    },
+    "integration-source/tools/build.py": {
+      "bytes": 15134,
+      "sha256": "7ce3483e19bf38401abdced9182faa9a52847f947a2e2a608936dbfd7ff26fe5"
+    },
+    "integration-source/tools/catalog.py": {
+      "bytes": 1930,
+      "sha256": "864820eb84c42f242fe96b312d7ca454fcafb54c7a73be16454bcc676466b183"
+    },
+    "integration-source/tools/verify.py": {
+      "bytes": 42615,
+      "sha256": "adb83a59129ed83d6ce37b1b08054418421b71d809eb71143b7142a89f2f6624"
+    },
+    "integration-source/tools/verify_negative.py": {
+      "bytes": 6587,
+      "sha256": "60e2c63578cfd685da2367530f68bc16d1acbf1777a43b36c7ed00001f74df85"
+    }
+  },
+  "scope": "Commit-to-path provenance corroboration, separate from standalone integrity and usage review."
+}

@@ -3,7 +3,16 @@
   const KEY = 'valiris.mesa-de-montaje.v1';
   const BACKUP = `${KEY}.previous`;
   const RAW_BACKUP = `${KEY}.unrecognized`;
-  const MAX_BYTES = 500000;
+  // Keep the ordinary document near 500 KB by retiring distant history only.
+  // The essential document may be larger: the existing schema admits 32 items,
+  // two versions and pending forms. Six bytes bounds JSON escaping per UTF-16
+  // code unit; the fixed allowances cover keys, numbers and container syntax.
+  const HISTORY_TARGET_BYTES = 500000;
+  const MAX_ITEM_BYTES = 48 + 6 * (160 + 60 + 2000 + 3000) + 128;
+  const MAX_FORM_BYTES = 48 + 6 * (20 + 3000) + 64;
+  const MAX_CORE_BYTES = 2 * 32 * MAX_ITEM_BYTES + 32 * MAX_FORM_BYTES + 4096;
+  const MAX_ARCHIVE_BYTES = MAX_CORE_BYTES + HISTORY_TARGET_BYTES;
+  const byteLength = raw => new TextEncoder().encode(raw).byteLength;
   const $ = id => document.getElementById(id);
   const clone = value => JSON.parse(JSON.stringify(value));
   const number = value => new Intl.NumberFormat('es-ES', { maximumFractionDigits: 2 }).format(value);
@@ -16,14 +25,16 @@
     {id:'silencio',title:'Un minuto para mirar otra vez',kind:'Pausa',minutes:1,note:'No llenar el intervalo con una nueva instrucción.',description:'Una pausa breve devuelve la atención a una pieza que ya se había visto.'},
     {id:'salida',title:'Una última mirada',kind:'Salida',minutes:3,note:'Cerrar sin exigir una conclusión ni otra participación.',description:'El mismo objeto del inicio aparece desde otro lugar. El recorrido puede terminar aquí.'}
   ];
-  function fresh() { return {schemaVersion:1,projectId:'lo-que-permanece',projectTitle:'Lo que permanece',revision:0,reference:clone(example),draft:clone(example),availableMinutes:40,selectedId:'umbral',forms:{},past:[],future:[]}; }
+  function fresh() { return {schemaVersion:1,projectId:'lo-que-permanece',projectTitle:'Lo que permanece',revision:0,reference:clone(example),draft:clone(example),availableMinutes:40,selectedId:'umbral',forms:{},past:[],future:[],historyPruned:0}; }
   function object(value) { return value !== null && typeof value === 'object' && !Array.isArray(value); }
   function text(value,max) { return typeof value === 'string' && value.length <= max; }
+  function knownKeys(value,keys) { if(Object.keys(value).some(key=>!keys.includes(key)))throw Error('El formato contiene propiedades que esta versión no reconoce.'); }
   function checkItems(items,expectedIds) {
     if (!Array.isArray(items) || items.length < 1 || items.length > 32) throw Error('La mesa necesita entre 1 y 32 fragmentos.');
     const ids = new Set();
     for (const item of items) {
       if (!object(item) || !text(item.id,48) || !/^[a-z0-9][a-z0-9-]*$/.test(item.id) || ids.has(item.id)) throw Error('Hay una identidad de fragmento ausente, repetida o inválida.');
+      knownKeys(item,['id','title','kind','description','note','minutes']);
       ids.add(item.id);
       if (!text(item.title,160) || !item.title.trim() || !text(item.kind,60) || !text(item.description,2000) || !text(item.note,3000)) throw Error('Un fragmento contiene textos no admitidos.');
       if (item.minutes !== null && (typeof item.minutes !== 'number' || !Number.isFinite(item.minutes) || item.minutes < 0 || item.minutes > 240 || Math.abs(item.minutes*100-Math.round(item.minutes*100))>1e-8)) throw Error('Una duración debe estar por decidir o ser un número de 0 a 240 con hasta dos decimales.');
@@ -33,21 +44,46 @@
   }
   function validate(raw) {
     if (!object(raw) || raw.schemaVersion !== 1) throw Error('El formato pertenece a otra versión o no es una mesa de montaje.');
+    knownKeys(raw,['schemaVersion','projectId','projectTitle','revision','reference','draft','availableMinutes','selectedId','forms','past','future','historyPruned']);
+    if(raw.historyPruned!==undefined&&(!Number.isSafeInteger(raw.historyPruned)||raw.historyPruned<0))throw Error('El horizonte del historial no es válido.');
     if (!text(raw.projectId,80) || !text(raw.projectTitle,160) || !raw.projectTitle.trim() || !Number.isInteger(raw.revision) || raw.revision < 0 || raw.revision > 1000000000) throw Error('La identidad o revisión del documento no es válida.');
     const ids = checkItems(raw.reference); checkItems(raw.draft,ids);
     if (!ids.has(raw.selectedId) || !Number.isInteger(raw.availableMinutes) || raw.availableMinutes < 1 || raw.availableMinutes > 600) throw Error('La selección o el tiempo disponible no es válido.');
     if (!object(raw.forms) || Object.keys(raw.forms).length > ids.size) throw Error('Las fichas en edición no son válidas.');
     for (const [id,form] of Object.entries(raw.forms)) {
       if (!ids.has(id) || !object(form) || !text(form.minutesText,20) || typeof form.pending !== 'boolean' || !text(form.note,3000)) throw Error('Una ficha pendiente no corresponde a esta mesa.');
+      knownKeys(form,['minutesText','pending','note']);
     }
     for (const history of [raw.past,raw.future]) {
       if (!Array.isArray(history) || history.length>30) throw Error('El historial no es válido.');
       for (const point of history) {
         if (!object(point)||!text(point.label,240)||!Number.isInteger(point.availableMinutes)||point.availableMinutes<1||point.availableMinutes>600) throw Error('Un punto de recuperación no es válido.');
+        knownKeys(point,['label','draft','availableMinutes']);
         checkItems(point.draft,ids);
       }
     }
-    return clone(raw);
+    return {...clone(raw),historyPruned:raw.historyPruned||0};
+  }
+  function countPruned(value,count) {value.historyPruned=Math.min(Number.MAX_SAFE_INTEGER,(value.historyPruned||0)+count);}
+  function limitHistoryCount(value,history) {const count=Math.max(0,history.length-30);if(count){history.splice(0,count);countPruned(value,count);}}
+  function portable(value) {
+    const next=clone(value),before=next.historyPruned||0;
+    next.historyPruned=before;
+    limitHistoryCount(next,next.past);limitHistoryCount(next,next.future);
+    let raw=JSON.stringify(next);
+    while(byteLength(raw)>HISTORY_TARGET_BYTES&&(next.past.length||next.future.length)) {
+      // Both stacks pop their nearest point from the end. Remove the farthest
+      // point from the longer side, preserving contiguous undo/redo sequences.
+      (next.past.length>=next.future.length?next.past:next.future).shift();
+      countPruned(next,1);raw=JSON.stringify(next);
+    }
+    validate(next);
+    if(byteLength(raw)>MAX_ARCHIVE_BYTES)throw Error('La mesa supera el dominio de tamaño admitido; la copia anterior no se reemplazará.');
+    return {state:next,raw,removed:next.historyPruned-before};
+  }
+  function readPortable(raw) {
+    if(byteLength(raw)>MAX_ARCHIVE_BYTES)throw Error(`La copia supera ${number(MAX_ARCHIVE_BYTES)} bytes UTF-8.`);
+    return portable(validate(JSON.parse(raw)));
   }
   let state = fresh(), lastRaw = null, blocked = false, blockedRaw = null, candidate = null, dirtyMemory = false;
   const rowNodes = new Map();
@@ -68,10 +104,10 @@
     try {
       const current=localStorage.getItem(KEY);
       if (current!==lastRaw) { showStorageWarning('Otra pestaña o sesión cambió la copia del navegador. Esta mesa sigue en pantalla; el guardado se ha detenido para no reemplazar ese trabajo.',current); return false; }
-      const raw=JSON.stringify(state);
+      const prepared=portable(state),raw=prepared.raw;
       localStorage.setItem(KEY,raw);
       if (localStorage.getItem(KEY)!==raw) throw Error('No se pudo verificar el guardado.');
-      lastRaw=raw;dirtyMemory=false;
+      state=prepared.state;lastRaw=raw;dirtyMemory=false;
       $('storage-dot').classList.remove('warning');
       $('save-status').textContent=Object.keys(state.forms).length?'Mesa y fichas pendientes guardadas en este navegador':'Guardado en este navegador';
       return true;
@@ -81,9 +117,9 @@
     try {
       lastRaw=localStorage.getItem(KEY);
       if (lastRaw!==null) {
-        if (lastRaw.length>MAX_BYTES) throw Error('La copia supera el tamaño admitido.');
-        state=validate(JSON.parse(lastRaw));
+        const prepared=readPortable(lastRaw);state=prepared.state;
         $('save-status').textContent=Object.keys(state.forms).length?'Mesa recuperada con fichas todavía sin aplicar':'Mesa recuperada de este navegador';
+        if(prepared.removed)$('save-status').textContent+=' · historial ajustado; escritura completa';
       }
     } catch(error) { showStorageWarning(`La copia existente no se abrió: ${error.message} Sus datos se conservan; el ejemplo que ves es una sesión temporal.`,lastRaw); }
     refreshBackupButton();
@@ -93,7 +129,7 @@
   function formula(items) { const s=summarize(items);return `${number(s.known)} min${s.unresolved.length?` + ${s.unresolved.length} ${s.unresolved.length===1?'duración pendiente':'duraciones pendientes'}`:''}`; }
   function snapshot(label) { return {label,draft:clone(state.draft),availableMinutes:state.availableMinutes}; }
   function transact(label,change) {
-    state.past.push(snapshot(label));state.past=state.past.slice(-30);state.future=[];change();state.revision++;
+    state.past.push(snapshot(label));limitHistoryCount(state,state.past);state.future=[];change();state.revision++;
     persist();render();announce(label);
   }
   function editorData(item) { return state.forms[item.id]||{minutesText:item.minutes===null?'':String(item.minutes),pending:item.minutes===null,note:item.note}; }
@@ -202,6 +238,8 @@
     $('undo-button').disabled=!state.past.length||Boolean(pending);$('redo-button').disabled=!state.future.length||Boolean(pending);
     $('reset-button').disabled=Boolean(pending)||JSON.stringify(state.draft)===JSON.stringify(state.reference);
     $('history-help').textContent=pending?`${pending} ${pending===1?'ficha tiene':'fichas tienen'} cambios sin aplicar. Aplícalos o descártalos antes de usar el historial.`:state.past.length?`Último cambio: ${state.past.at(-1).label}`:'Cada cambio aplicado y cada movimiento forman una unidad de deshacer.';
+    $('history-help').textContent+=` Historial disponible: ${state.past.length} para deshacer y ${state.future.length} para rehacer; hasta 30 por dirección, limitado también por tamaño.`;
+    if(state.historyPruned)$('history-help').textContent+=` Se han retirado ${state.historyPruned} puntos de historial; la referencia, el ensayo y las fichas pendientes se conservan completos.`;
   }
   function render() { $('project-title').textContent=state.projectTitle;renderTotals();renderList();renderEditor();refreshBackupButton(); }
   function writeForm() {
@@ -231,16 +269,16 @@
   function undo(redo=false) {
     if(Object.keys(state.forms).length)return;
     const source=redo?state.future:state.past,target=redo?state.past:state.future;if(!source.length)return;
-    const point=source.pop();target.push(snapshot(point.label));target.splice(0,Math.max(0,target.length-30));state.draft=clone(point.draft);state.availableMinutes=point.availableMinutes;state.revision++;persist();render();announce(`${redo?'Rehecho':'Deshecho'}: ${point.label}`);
+    const point=source.pop();target.push(snapshot(point.label));limitHistoryCount(state,target);state.draft=clone(point.draft);state.availableMinutes=point.availableMinutes;state.revision++;persist();render();announce(`${redo?'Rehecho':'Deshecho'}: ${point.label}`);
   }
   function download(raw,name) {
     const blob=new Blob([raw],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
   }
   function offerCandidate(raw,source) {
-    if(raw.length>MAX_BYTES)throw Error('El archivo supera 500 KB.');
-    candidate={state:validate(JSON.parse(raw)),source,raw};
+    const prepared=readPortable(raw);candidate={state:prepared.state,source,raw};
     $('import-title').textContent=source==='previous'?'Recuperar la mesa anterior':'Abrir otra mesa';
     $('import-description').textContent=`«${candidate.state.projectTitle}»: ${candidate.state.draft.length} fragmentos; ${formula(candidate.state.draft)}. ${Object.keys(candidate.state.forms).length} fichas con cambios todavía sin aplicar.`;
+    if(prepared.removed)$('import-description').textContent+=` Se conservará toda la escritura y se retirarán ${prepared.removed} puntos lejanos del historial para limitar su tamaño. El archivo original no cambia.`;
     $('import-error').hidden=true;importDialog.showModal();$('cancel-import').focus();
   }
   function installCandidate() {
@@ -249,10 +287,10 @@
       const current=localStorage.getItem(KEY);
       if(candidate.source==='storage') {if(current!==candidate.raw)throw Error('La copia del navegador volvió a cambiar. Cierra y examínala de nuevo antes de elegir.');}
       else if(blocked||current!==lastRaw)throw Error('El guardado está detenido o cambió en otra pestaña. Conserva tu archivo actual y resuelve primero la copia del navegador.');
-      const backup=JSON.stringify(state),incoming=JSON.stringify(candidate.state);
+      const backup=portable(state).raw,prepared=portable(candidate.state),incoming=prepared.raw;
       localStorage.setItem(BACKUP,backup);if(localStorage.getItem(BACKUP)!==backup)throw Error('La copia de recuperación no pudo verificarse.');
       localStorage.setItem(KEY,incoming);if(localStorage.getItem(KEY)!==incoming)throw Error('El archivo no pudo guardarse. La mesa actual sigue en pantalla.');
-      state=candidate.state;lastRaw=incoming;dirtyMemory=false;blocked=false;candidate=null;importDialog.close();$('storage-warning').hidden=true;$('storage-dot').classList.remove('warning');
+      state=prepared.state;lastRaw=incoming;dirtyMemory=false;blocked=false;candidate=null;importDialog.close();$('storage-warning').hidden=true;$('storage-dot').classList.remove('warning');
       $('save-status').textContent='Mesa abierta y guardada en este navegador';render();announce('Mesa abierta. La anterior está disponible en «Recuperar mesa anterior».');$('import-button').focus();
     } catch(error) {$('import-error').textContent=error.message;$('import-error').hidden=false;}
   }
@@ -266,11 +304,11 @@
     if(!$('available-minutes').value.trim()||!Number.isInteger(value)||value<1||value>600){$('available-minutes').value=String(state.availableMinutes);announce('El tiempo disponible necesita un número entero entre 1 y 600 minutos.');return;}
     if(value!==state.availableMinutes)transact(`Tiempo disponible: ${value} minutos.`,()=>{state.availableMinutes=value;});
   });
-  $('export-button').addEventListener('click',()=>{download(JSON.stringify(state,null,2),`mesa-de-montaje-revision-${state.revision}.json`);announce('Se ha solicitado la descarga de la mesa, incluidas las fichas pendientes y el historial. Comprueba el archivo en tus descargas.');});
+  $('export-button').addEventListener('click',()=>{try{const prepared=portable(state);download(prepared.raw,`mesa-de-montaje-revision-${state.revision}.json`);announce(`Se ha solicitado la descarga de la mesa, con toda su escritura y las fichas pendientes.${prepared.removed?` La copia retira ${prepared.removed} puntos lejanos de historial para limitar su tamaño.`:' Incluye el historial disponible.'} Comprueba el archivo en tus descargas.`);}catch(error){announce(`No se solicitó la descarga: ${error.message} El trabajo sigue en esta sesión.`);}});
   $('import-button').addEventListener('click',()=>$('import-file').click());
   $('import-file').addEventListener('change',async()=>{
     const file=$('import-file').files?.[0];$('import-file').value='';if(!file)return;
-    try {if(file.size>MAX_BYTES)throw Error('El archivo supera 500 KB.');offerCandidate(await file.text(),'file');}
+    try {if(file.size>MAX_ARCHIVE_BYTES)throw Error(`El archivo supera ${number(MAX_ARCHIVE_BYTES)} bytes UTF-8.`);offerCandidate(await file.text(),'file');}
     catch(error){announce(`El archivo no se abrió: ${error.message} Tu mesa sigue intacta.`);}
   });
   $('confirm-import').addEventListener('click',installCandidate);$('cancel-import').addEventListener('click',()=>{candidate=null;importDialog.close();$('import-button').focus();});

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-browser-observation",
+  "label": "Claros integration C/E continuity",
+  "startedAt": "2026-12-05T14:08:16.863Z",
+  "stage": "observation",
+  "status": "completed",
+  "observationStarted": true,
+  "root": "/workspace/scratch/ccb1dfc35657/valiris-integration/integration/01/examples/claros-continuidad",
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/chromium",
+      "executablePath": "/tmp/chromium",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "helperSha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+  "cleanup": {
+    "browser": "closed",
+    "server": "closed",
+    "errors": [],
+    "serverListening": false
+  },
+  "baseURL": "http://127.0.0.1:36595",
+  "scope": "Observation callback completed; application assertions are recorded by its runner.",
+  "finishedAt": "2026-12-05T14:08:19.408Z"
+}

@@ -191,12 +191,18 @@ La [guía de uso conjunta](../../USAGE.md) contiene los comandos actuales de nav
     projected = realization['manifest']
     projected['integrated_entrypoint'] = '../../START.md'
     projected['integrated_context'] = 'Constituent metadata preserved; current joint scope and twelve-source catalog live at distribution root.'
+    policy = projected.setdefault('distribution_policy', {})
+    policy['historical_constituent_verifier'] = policy.get('verify_integrity_and_resources')
+    policy['verify_integrity_and_resources'] = '../../tools/verify.py'
+    policy['integrated_verification_command_from_mission_directory'] = 'python3 ../../tools/verify.py ../..'
     write(RE_MISSION + 'manifest.json', json_bytes(projected), 'administrative-projection', **originals[RE_MISSION + 'manifest.json'])
     write(RE_MISSION + 'OPERATIONAL-PROFILE.json', json_bytes(realization['profile']), 'reused-operational-selection')
 
-    for name in ['catalog.py', 'verify.py']:
+    for name in ['catalog.py', 'verify.py', 'verify_portable_runtime.cjs']:
         source = HERE / name
-        write('tools/' + name, source.read_bytes(), 'integration-instrument', '100755', source=str(source.relative_to(ROOT)))
+        # All public commands invoke Python/Node explicitly; no executable bit
+        # is needed, including after extraction on filesystems without Unix modes.
+        write('tools/' + name, source.read_bytes(), 'integration-instrument', '100644', source=str(source.relative_to(ROOT)))
     for p in sorted((INTEGRATION / 'examples').rglob('*')):
         if p.is_file() and not any(part in EXCLUDE for part in p.parts) and p.suffix not in ('.pyc', '.pyo'):
             if p.is_symlink():

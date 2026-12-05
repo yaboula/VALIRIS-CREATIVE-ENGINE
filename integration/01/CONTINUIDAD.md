@@ -1,3 +1,11 @@
+# Estado actual de continuidad
+
+La integración está constituida y comprobada localmente. M-01 de Mesa y la reserva de preparación de Claros están cerrados, con originales y fallos conservados. Se congelan ahora las fuentes para construir y publicar las distribuciones definitivas. Pendiente concreto: recuperación de los paquetes definitivos desde GitHub y Drive, informe de cierre y recibo externo de publicación.
+
+Los registros que siguen describen puntos históricos, no tareas activas. La investigación y las decisiones definitivas están en `development/INTEGRATION-RECORD.md`.
+
+---
+
 # Continuidad · Integration 01
 
 ## Estado comprobado · punto 01

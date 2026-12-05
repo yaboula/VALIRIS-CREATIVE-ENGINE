@@ -19,4 +19,6 @@ La inteligencia constitutiva permanece en las especializaciones y su patrimonio.
 
 Preparar un adaptador implica proyectar rutas o metadatos de exposición y registrar la procedencia. No exige reescribir los fundamentos ni crear un pipeline de doce agentes. Las exposiciones históricas `.agents` permanecen en el expediente y el repositorio canónico; esta distribución usa las doce fuentes originales directamente para evitar una instalación implícita o dos catálogos activos.
 
+La exposición nativa debe seguir exactamente el catálogo vigente. No debe interpretar cada archivo llamado `SKILL.md` del patrimonio como una entrada activa: el monolito Creative suspendido permanece como antecedente y no constituye una decimotercera especialización.
+
 La siguiente comprobación externa debería utilizar una muestra de encargos con lectura y contribución observables, incluida una intervención pequeña. Tendrá que distinguir disponibilidad, descubrimiento, carga, uso, resultado y persistencia. Hasta ejecutarla, la activación nativa permanece pendiente; el acceso explícito por archivos ya es la modalidad de utilización prevista aquí.

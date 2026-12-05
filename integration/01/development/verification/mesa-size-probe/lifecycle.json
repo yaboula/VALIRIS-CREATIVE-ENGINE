@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-browser-observation",
+  "label": "Mesa focused size-bound cross-review",
+  "startedAt": "2026-12-05T13:53:52.719Z",
+  "stage": "observation",
+  "status": "completed",
+  "observationStarted": true,
+  "root": "/workspace/scratch/ccb1dfc35657/valiris-integration/integration/01/examples/mesa-de-montaje",
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/chromium",
+      "executablePath": "/tmp/chromium",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "helperSha256": "fd170f86d70c6526a962a4babd48d727176932e73a0eef2d3b288b31c47a30a5",
+  "cleanup": {
+    "browser": "closed",
+    "server": "closed",
+    "errors": [],
+    "serverListening": false
+  },
+  "baseURL": "http://127.0.0.1:45851",
+  "scope": "Observation callback completed; application assertions are recorded by its runner.",
+  "finishedAt": "2026-12-05T13:53:56.532Z"
+}

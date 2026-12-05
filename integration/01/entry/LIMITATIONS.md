@@ -4,6 +4,8 @@ Creative Engine conserva el dictamen favorable con reservas de su auditoría ind
 
 Realization cerró MAT-01, MAT-02, TI-01, TI-02 e IH-02. El enriquecimiento probatorio nativo independiente adicional de MAT-01 no vuelve a convertirse en condición bloqueante. Las reservas Creative sobre proximidad de destinatarios, descubribilidad/aprendizaje, repertorio, repetición y distancia de determinadas capacidades siguen como contexto de aplicación, sin una reescritura intelectual impuesta por esta misión.
 
+P08 mantiene también su reserva histórica H05 de navegación y su estado administrativo documentado. La integración no convierte ese antecedente en una nueva aceptación ni levanta sus límites de observación.
+
 ## Lo que la distribución permite comprobar
 
 El inventario y los hashes acreditan preservación e integridad de archivos. Las comprobaciones de rutas acreditan acceso local en la estructura distribuida. Los ejercicios nuevos documentan lecturas, decisiones, realizaciones y ejecuciones en las condiciones registradas. Ninguno de esos hechos, por separado, demuestra la calidad general de toda aplicación que se construya con VALIRIS.

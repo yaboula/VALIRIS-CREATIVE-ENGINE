@@ -1,0 +1,44 @@
+{
+  "schema": 3,
+  "intention": "Averiguar qué puedo conservar de mi macetero",
+  "notes": "Mi jardinera: comprobar la sujeción antes de perforar; conservar lo que averigüe.",
+  "references": [
+    {
+      "id": "bench",
+      "version": 1,
+      "excerpt": "",
+      "consultedAt": "2026-12-05",
+      "reviewedVersion": null
+    },
+    {
+      "id": "garden",
+      "version": 1,
+      "excerpt": "El sargento S-02 nos dejó las manos libres. Sujetamos las piezas antes de perforar con el taladro T-04. El relato no indica si el procedimiento sirve para otros materiales.",
+      "consultedAt": "2026-12-05",
+      "reviewedVersion": null
+    }
+  ],
+  "sourceState": "withdrawn",
+  "sourceVersion": 1,
+  "filter": "all",
+  "id": "essay",
+  "essayId": "27ea3adb-f43d-4e78-9803-b5aa276f3897",
+  "revision": 5,
+  "heads": {
+    "intention": "d61df4e2-e77f-4b18-836f-72957cf774be",
+    "notes": "0487852c-e6be-4542-ae5e-bfa07ea0e540"
+  },
+  "conflicts": {
+    "intention": [],
+    "notes": []
+  },
+  "referenceHeads": {
+    "bench": "5f3a1ee6-4db2-452c-92f0-625cf259c249",
+    "garden": "5f3a1ee6-4db2-452c-92f0-625cf259c249"
+  },
+  "sourceHead": "eb16282e-fae1-4980-be51-d614915cdd9f",
+  "withdrawalEpoch": 1,
+  "legacyIssue": null,
+  "createdAt": "2026-12-05T14:08:17.738Z",
+  "updatedAt": "2026-12-05T14:08:18.812Z"
+}

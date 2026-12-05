@@ -1,0 +1,13 @@
+{
+  "checkpoint": "02",
+  "status": "verified-construction-checkpoint",
+  "github_commit": "b793b280d4d774d2d123a9238169ab6f1eaa8a5c",
+  "github_tree": "a4e2103ffa185f006585cbeaddc98bedf34b3ad4",
+  "github_readback": "git fetch recovered exact published commit and expected staged tree",
+  "drive_id": "14bsh84zKCm6gBmkffZA9qRgaBYChsHM5",
+  "drive_url": "https://drive.google.com/file/d/14bsh84zKCm6gBmkffZA9qRgaBYChsHM5/view?usp=drivesdk",
+  "archive_bytes": 34742452,
+  "archive_sha256": "fe110a3933cf285083cb322a1855fafa193475a2f2499b9de0f38adf6beb6972",
+  "drive_readback": "downloaded exact archive; CRC passed; all247 entries matched SHA256",
+  "construction_state": "Joint entry and first portable package verified; cross-review later identified Mesa size-domain issue and Claros test precondition issue, both being closed before final release."
+}

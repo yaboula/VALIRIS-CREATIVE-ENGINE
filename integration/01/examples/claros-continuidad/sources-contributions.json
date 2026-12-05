@@ -188,5 +188,18 @@
   "limits": [
     "No efficacy inference from source availability or reading volume.",
     "E uses one selected responsibility within an agent that had already read other sources; not a clean-room isolated context experiment."
-  ]
+  ],
+  "evidence_closure": {
+    "reservation": "final-run prepared an empty prior note; the intended nonempty-note claim required literal preconditions",
+    "status": "closed by subsequent focused evidence; original run preserved unchanged",
+    "instrument": "scripts/verify-continuity.cjs",
+    "instrument_sha256": "4a4dec1ef62217a8efe1461e8f0d7923a44368f9447f72d4469777096757298d",
+    "report": "evidence/post-review-focused-run/results.json",
+    "report_sha256": "8a8681c6b5c8809c078d5316bd541a7e7ffd07f8a2ca86596bca08a0058c4bc9",
+    "checks_passed": 8,
+    "product_files_changed": 0,
+    "prior_evidence_files_preserved": 8,
+    "contribution": "Observation discipline: wait for the processed close event and known focus, assert literal DOM and persisted fields, then verify one-field adoption and exact preservation of every historical row.",
+    "limits": "No new product skill activation, causal diagnosis of the canonical dialog, full-suite rerun, independent audit, or relaxation of browser/accessibility/reception reserves."
+  }
 }

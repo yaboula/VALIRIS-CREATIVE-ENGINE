@@ -1,0 +1,59 @@
+{
+  "scope": "final integration entry sources before release",
+  "method": "UTF8 bytes and whitespace-delimited word counts; no token estimate and no measured per-task context saving",
+  "surfaces": {
+    "initial_with_agents": {
+      "files": [
+        "AGENTS.md",
+        "START.md",
+        "ORIENTATION.md"
+      ],
+      "bytes": 12651,
+      "words_whitespace": 1528,
+      "sha256": {
+        "AGENTS.md": "4d67c5519990ec3890f2ae3f21b6e834411d8f7e8c0cdf99100f7c9db1c27f71",
+        "START.md": "d1e4a9fb8baf80a6d26baae5e406823efae6210b5f40ada1ea32185635cd6270",
+        "ORIENTATION.md": "8352f08b3491605d6b8f1b53c61135a021550d592e721e9afec834da7d7a5feb"
+      }
+    },
+    "start_and_orientation": {
+      "files": [
+        "START.md",
+        "ORIENTATION.md"
+      ],
+      "bytes": 11516,
+      "words_whitespace": 1384,
+      "sha256": {
+        "START.md": "d1e4a9fb8baf80a6d26baae5e406823efae6210b5f40ada1ea32185635cd6270",
+        "ORIENTATION.md": "8352f08b3491605d6b8f1b53c61135a021550d592e721e9afec834da7d7a5feb"
+      }
+    },
+    "orientation": {
+      "files": [
+        "ORIENTATION.md"
+      ],
+      "bytes": 7944,
+      "words_whitespace": 964,
+      "sha256": {
+        "ORIENTATION.md": "8352f08b3491605d6b8f1b53c61135a021550d592e721e9afec834da7d7a5feb"
+      }
+    },
+    "catalog": {
+      "files": [
+        "catalog.json"
+      ],
+      "bytes": 6568,
+      "words_whitespace": 548,
+      "sha256": {
+        "catalog.json": "eea36f9e04aa67363d0bb50dfadba074f94080e1d499f2c982c5e2e647f9e96b"
+      }
+    }
+  },
+  "source_union": {
+    "creative": 545,
+    "realization": 570,
+    "shared_paths": 411,
+    "unique_original_paths": 704,
+    "shared_bytes_stored_once": 30570548
+  }
+}

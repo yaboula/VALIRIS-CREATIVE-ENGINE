@@ -26,9 +26,10 @@ El catálogo también puede consultarse sin abrir un editor:
 python3 tools/catalog.py
 python3 tools/catalog.py --engine realization
 python3 tools/catalog.py --skill valiris-conceptos-interfaz
+python3 tools/catalog.py --skill valiris-conceptos-interfaz --read
 ```
 
-Estos comandos muestran rutas y contenido disponible; no seleccionan por el agente ni acreditan utilización intelectual.
+Sin `--read`, el comando muestra metadatos y ruta. Con `--read`, devuelve el núcleo completo elegido. Ninguna de las dos operaciones selecciona por el agente ni acredita utilización intelectual.
 
 ## Comprobar y empezar a utilizar
 

@@ -1,0 +1,1125 @@
+{
+  "schema_version": 1,
+  "package": "prototype-01",
+  "provisional": true,
+  "distribution_manifest_sha256": "881715b65933bd145ced603cc5b398203d7f6736a31a2f9a6f36a249bf5b5db9",
+  "method": {
+    "bytes": "Length of exact UTF-8 bytes for each text file.",
+    "words": "len(text.split()), whitespace-delimited units including metadata, tables and code. Not a linguistic tokenizer.",
+    "tokens": "Not measured and not estimated.",
+    "reading_policy": "These are access-surface costs, not observed per-task prompt consumption, latency or evidence of cognitive quality."
+  },
+  "layers": {
+    "first_explicit_entry": {
+      "files": 2,
+      "bytes": 11374,
+      "whitespace_words": 1367,
+      "members": [
+        {
+          "path": "ORIENTATION.md",
+          "bytes": 7944,
+          "whitespace_words": 964,
+          "sha256": "8352f08b3491605d6b8f1b53c61135a021550d592e721e9afec834da7d7a5feb"
+        },
+        {
+          "path": "START.md",
+          "bytes": 3430,
+          "whitespace_words": 403,
+          "sha256": "b4779179846f52318fe9d0bea195d37228a09035c70b0d670faaac8859f84398"
+        }
+      ]
+    },
+    "first_entry_if_agents_also_read": {
+      "files": 3,
+      "bytes": 12509,
+      "whitespace_words": 1511,
+      "members": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 1135,
+          "whitespace_words": 144,
+          "sha256": "4d67c5519990ec3890f2ae3f21b6e834411d8f7e8c0cdf99100f7c9db1c27f71"
+        },
+        {
+          "path": "ORIENTATION.md",
+          "bytes": 7944,
+          "whitespace_words": 964,
+          "sha256": "8352f08b3491605d6b8f1b53c61135a021550d592e721e9afec834da7d7a5feb"
+        },
+        {
+          "path": "START.md",
+          "bytes": 3430,
+          "whitespace_words": 403,
+          "sha256": "b4779179846f52318fe9d0bea195d37228a09035c70b0d670faaac8859f84398"
+        }
+      ]
+    },
+    "orientation_only_on_return": {
+      "files": 1,
+      "bytes": 7944,
+      "whitespace_words": 964,
+      "members": [
+        {
+          "path": "ORIENTATION.md",
+          "bytes": 7944,
+          "whitespace_words": 964,
+          "sha256": "8352f08b3491605d6b8f1b53c61135a021550d592e721e9afec834da7d7a5feb"
+        }
+      ]
+    },
+    "usage_limits_external_optional": {
+      "files": 3,
+      "bytes": 12149,
+      "whitespace_words": 1576,
+      "members": [
+        {
+          "path": "EXTERNAL-INTEGRATION.md",
+          "bytes": 2467,
+          "whitespace_words": 336,
+          "sha256": "a6439103645ae238df65be17437c9bafb1efd6a21b0529e398d370bdf25049eb"
+        },
+        {
+          "path": "LIMITATIONS.md",
+          "bytes": 3861,
+          "whitespace_words": 474,
+          "sha256": "99ec825d6dcc8076fd0ce158335e4e4cc1c542d66cc90c723994f70741083567"
+        },
+        {
+          "path": "USAGE.md",
+          "bytes": 5821,
+          "whitespace_words": 766,
+          "sha256": "89749a7b107b9262b056bd0394af4b7b208df2380cf0bd695ebdd3a208dc8709"
+        }
+      ]
+    },
+    "machine_catalog_alternative": {
+      "files": 1,
+      "bytes": 6568,
+      "whitespace_words": 548,
+      "members": [
+        {
+          "path": "catalog.json",
+          "bytes": 6568,
+          "whitespace_words": 548,
+          "sha256": "eea36f9e04aa67363d0bb50dfadba074f94080e1d499f2c982c5e2e647f9e96b"
+        }
+      ]
+    },
+    "creative_cores": {
+      "files": 7,
+      "bytes": 89454,
+      "whitespace_words": 11824,
+      "members": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "bytes": 10171,
+          "whitespace_words": 1325,
+          "sha256": "81b5575d2de4b6efac5bfe1de5f81b77050db69b60d78ac610fff513c57974ed"
+        },
+        {
+          "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+          "bytes": 13351,
+          "whitespace_words": 1792,
+          "sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "bytes": 12685,
+          "whitespace_words": 1556,
+          "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "bytes": 13041,
+          "whitespace_words": 1797,
+          "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "bytes": 13591,
+          "whitespace_words": 1869,
+          "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "bytes": 12057,
+          "whitespace_words": 1588,
+          "sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd"
+        },
+        {
+          "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+          "bytes": 14558,
+          "whitespace_words": 1897,
+          "sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661"
+        }
+      ]
+    },
+    "realization_cores": {
+      "files": 5,
+      "bytes": 75391,
+      "whitespace_words": 10368,
+      "members": [
+        {
+          "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+          "bytes": 10676,
+          "whitespace_words": 1443,
+          "sha256": "a157e288ad53f1567a253b03aef77db3c58b1b8429e5db83a071b87ea52cd188"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/SKILL.md",
+          "bytes": 17562,
+          "whitespace_words": 2384,
+          "sha256": "9a8f68f7972fd4ff197f5520a44db15f543405a075634702d128ac9bd0d27194"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+          "bytes": 15795,
+          "whitespace_words": 2197,
+          "sha256": "0e44c16b06071441113abe71e9fc4a5e6e5d978156d85c53b77be6f83f5a7b22"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/SKILL.md",
+          "bytes": 15801,
+          "whitespace_words": 2151,
+          "sha256": "639f4d5c673cddf056a91a4babb43914462dfa478491b642fa2ce227aa9d08f1"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/SKILL.md",
+          "bytes": 15557,
+          "whitespace_words": 2193,
+          "sha256": "7e6520b925069a19b665af46008e3ee8bf23b6f0b38eb98cc544ffbac48f3e46"
+        }
+      ]
+    },
+    "all_twelve_cores": {
+      "files": 12,
+      "bytes": 164845,
+      "whitespace_words": 22192,
+      "members": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "bytes": 10171,
+          "whitespace_words": 1325,
+          "sha256": "81b5575d2de4b6efac5bfe1de5f81b77050db69b60d78ac610fff513c57974ed"
+        },
+        {
+          "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+          "bytes": 13351,
+          "whitespace_words": 1792,
+          "sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "bytes": 12685,
+          "whitespace_words": 1556,
+          "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "bytes": 13041,
+          "whitespace_words": 1797,
+          "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "bytes": 13591,
+          "whitespace_words": 1869,
+          "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "bytes": 12057,
+          "whitespace_words": 1588,
+          "sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd"
+        },
+        {
+          "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+          "bytes": 14558,
+          "whitespace_words": 1897,
+          "sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+          "bytes": 10676,
+          "whitespace_words": 1443,
+          "sha256": "a157e288ad53f1567a253b03aef77db3c58b1b8429e5db83a071b87ea52cd188"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/SKILL.md",
+          "bytes": 17562,
+          "whitespace_words": 2384,
+          "sha256": "9a8f68f7972fd4ff197f5520a44db15f543405a075634702d128ac9bd0d27194"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+          "bytes": 15795,
+          "whitespace_words": 2197,
+          "sha256": "0e44c16b06071441113abe71e9fc4a5e6e5d978156d85c53b77be6f83f5a7b22"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/SKILL.md",
+          "bytes": 15801,
+          "whitespace_words": 2151,
+          "sha256": "639f4d5c673cddf056a91a4babb43914462dfa478491b642fa2ce227aa9d08f1"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/SKILL.md",
+          "bytes": 15557,
+          "whitespace_words": 2193,
+          "sha256": "7e6520b925069a19b665af46008e3ee8bf23b6f0b38eb98cc544ffbac48f3e46"
+        }
+      ]
+    },
+    "all_proximal_markdown": {
+      "files": 26,
+      "bytes": 435237,
+      "whitespace_words": 54908,
+      "members": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "bytes": 22209,
+          "whitespace_words": 2762,
+          "sha256": "7467d1932320b44f47a6f9bfcf2c2d522c1e73b555e884fc8aae6f5d8577a577"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "bytes": 8917,
+          "whitespace_words": 741,
+          "sha256": "a2df012bb36f970ffa67bd1325abe0178013c85cf2f87e453f0c0b6a7e639f8c"
+        },
+        {
+          "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+          "bytes": 20281,
+          "whitespace_words": 2344,
+          "sha256": "33bce1c841035d863203c3e4c4f2fad07b5b29577352697871b6979931630cea"
+        },
+        {
+          "path": "collection/skills/valiris-concepto-creativo/references/questions.md",
+          "bytes": 13673,
+          "whitespace_words": 1292,
+          "sha256": "49be324194961efaecd1d99d2e37d4d6ae6e18f46d9851d0a0b9b8ff7202af46"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "bytes": 13579,
+          "whitespace_words": 1677,
+          "sha256": "e0ae39d8ca8760c695a11464f8c72a5c7906f1f0211c8e5f950089e2253afe35"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+          "bytes": 6747,
+          "whitespace_words": 616,
+          "sha256": "4085edd6aa514e9bbf6a7b3ada6047929a63c5d164d7c2ed88afa513894476d8"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "bytes": 19853,
+          "whitespace_words": 2567,
+          "sha256": "fc3831e6c4922d83590e802287fe642af3cb515431a6a0e29bb2062d043de119"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+          "bytes": 11301,
+          "whitespace_words": 1044,
+          "sha256": "12ca9066f23f9a4a2cf17bd1cd4747c233cc2af3ccda369d7f224f13ab21c260"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "bytes": 24964,
+          "whitespace_words": 3194,
+          "sha256": "53da520912d168126dd2e60c4c099a0a431218e610fa23c9fd9bfe047d05aacd"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+          "bytes": 11646,
+          "whitespace_words": 1107,
+          "sha256": "328c13a5f64cf6a21ee2c9f23e54ae429dba282c50a0ae898e58218cb2638411"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "bytes": 25072,
+          "whitespace_words": 3108,
+          "sha256": "63f9f3cf759f1404f80807540b45e01f6c447987ef9044f0defc5d6bb4828623"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "bytes": 9883,
+          "whitespace_words": 809,
+          "sha256": "4765928a81f09a1492a60ddf073b3e06b81da80e69212dff52b0a60e43b68bc9"
+        },
+        {
+          "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+          "bytes": 33340,
+          "whitespace_words": 3852,
+          "sha256": "d0919fce9b37722737fa90e905d5945ff80f1b69ac00f8de9b3986dfd44c7a48"
+        },
+        {
+          "path": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+          "bytes": 14664,
+          "whitespace_words": 1607,
+          "sha256": "99c3445d2e937256d661d18f406678d9cb80fe81c380e29f239a8a95b15940f5"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md",
+          "bytes": 8784,
+          "whitespace_words": 1261,
+          "sha256": "060ec56143802684c17f84c7223404ece605416d80a7ab30781ab0cec70a67ef"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md",
+          "bytes": 4111,
+          "whitespace_words": 583,
+          "sha256": "270e5a115c435d684505f5af977d85f39caa4aba29d1b34e3a21dc4e82f7159c"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+          "bytes": 15168,
+          "whitespace_words": 2085,
+          "sha256": "412ff231a1bea58b0bd870a15e167fca2f2857ebfbe4eb499938f2401f434d16"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/rendering-and-performance.md",
+          "bytes": 12665,
+          "whitespace_words": 1751,
+          "sha256": "8d959b6e367ca17a99d8b7780ed8cbf29c80ec6baa57f8f3ce09a13214bd89d3"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/state-and-recovery.md",
+          "bytes": 14593,
+          "whitespace_words": 2063,
+          "sha256": "5497154635df79b883c21be36cccef4019be953cdff8a1b5fe8d7e491ac4d357"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md",
+          "bytes": 23441,
+          "whitespace_words": 3193,
+          "sha256": "1e08d6a3c4b425f5dd0b717ada1467fc4ec233beba24dbcfcd55d02c93592167"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+          "bytes": 23723,
+          "whitespace_words": 3379,
+          "sha256": "5481b9c1781072460bdf1105ae5517df30f078a43de838c025dd5a9791b9bb1a"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/references/composition-and-media.md",
+          "bytes": 23007,
+          "whitespace_words": 3283,
+          "sha256": "b071426f2e69d9c533d966df5a27cddb6b16d26124a2fa9a5825d29289b0e15d"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/references/temporal-mechanics.md",
+          "bytes": 18022,
+          "whitespace_words": 2506,
+          "sha256": "64395dc41bb5833a3e9aec026c30efabe9e816dbfd457b1e7ab5cbaf9f3eb6b7"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/color-image-and-matter.md",
+          "bytes": 17186,
+          "whitespace_words": 2517,
+          "sha256": "40620c2046b6d285f98b843269789610bbe11be5f4a671d165887b43c321b69d"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/composition-and-type.md",
+          "bytes": 18584,
+          "whitespace_words": 2703,
+          "sha256": "390db76191caeea0984da6a5a28ccc9f3fc5128adb4dee91c2f3400ed0902d37"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/responsive-craft.md",
+          "bytes": 19824,
+          "whitespace_words": 2864,
+          "sha256": "08d6bbdb612443e212dcd806efcaf85ac8bc3b863c7e104a4f6a81b99531273b"
+        }
+      ]
+    },
+    "all_eight_shared_resources": {
+      "files": 8,
+      "bytes": 72050,
+      "whitespace_words": 7979,
+      "members": [
+        {
+          "path": "collection/shared/context.md",
+          "bytes": 6912,
+          "whitespace_words": 950,
+          "sha256": "045076ae599d236aebd0f32f8132d7cb2f9b50c4fd789442c445a568926a709f"
+        },
+        {
+          "path": "collection/shared/interdisciplinary.md",
+          "bytes": 9987,
+          "whitespace_words": 1159,
+          "sha256": "815e83c25d00ba7c08f1410050322e91d8c142f5ed75a90912d97001291e9bdd"
+        },
+        {
+          "path": "collection/shared/knowledge-index.md",
+          "bytes": 12471,
+          "whitespace_words": 1063,
+          "sha256": "c706cfd40e7a7a74d1fdf4a5b4f0520e490a68aacff697fd98c2a4268705a961"
+        },
+        {
+          "path": "collection/shared/orientation.md",
+          "bytes": 8024,
+          "whitespace_words": 1072,
+          "sha256": "bca69323c5aa61cd964e93e6f9fbce93dc4fd681cfc58c3819e6bc970f3b9c92"
+        },
+        {
+          "path": "realization-engine/mission-02/shared/continuity.md",
+          "bytes": 3278,
+          "whitespace_words": 481,
+          "sha256": "d0bfb1a4a7c7d9f6d2db1a97e1bac5379ae6b14a646d66830b885980ac580e32"
+        },
+        {
+          "path": "realization-engine/mission-02/shared/creative-bridge.md",
+          "bytes": 5284,
+          "whitespace_words": 744,
+          "sha256": "ef77f951b81dda1230071106a779840e336bb9ea024062f2da8a4df9a2311cb7"
+        },
+        {
+          "path": "realization-engine/mission-02/shared/heritage-index.md",
+          "bytes": 20895,
+          "whitespace_words": 1862,
+          "sha256": "ecb4d6c2db10599f2151011a26edc133b578496e503bc9780fb14952dfd45813"
+        },
+        {
+          "path": "realization-engine/mission-02/shared/orientation.md",
+          "bytes": 5199,
+          "whitespace_words": 648,
+          "sha256": "d2235aa6a0e67bc245e22b247d17dedd6f8fadf2b6b618dbb23fc70f4224cc41"
+        }
+      ]
+    },
+    "all_skill_markdown_if_indiscriminately_read": {
+      "files": 38,
+      "bytes": 600082,
+      "whitespace_words": 77100,
+      "members": [
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/SKILL.md",
+          "bytes": 10171,
+          "whitespace_words": 1325,
+          "sha256": "81b5575d2de4b6efac5bfe1de5f81b77050db69b60d78ac610fff513c57974ed"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/constitution.md",
+          "bytes": 22209,
+          "whitespace_words": 2762,
+          "sha256": "7467d1932320b44f47a6f9bfcf2c2d522c1e73b555e884fc8aae6f5d8577a577"
+        },
+        {
+          "path": "collection/skills/valiris-arquitectura-experiencia/references/questions.md",
+          "bytes": 8917,
+          "whitespace_words": 741,
+          "sha256": "a2df012bb36f970ffa67bd1325abe0178013c85cf2f87e453f0c0b6a7e639f8c"
+        },
+        {
+          "path": "collection/skills/valiris-concepto-creativo/SKILL.md",
+          "bytes": 13351,
+          "whitespace_words": 1792,
+          "sha256": "ae280a68e763100a384ca14073ca42175a7882e9136d303d497c15add1ca6624"
+        },
+        {
+          "path": "collection/skills/valiris-concepto-creativo/references/constitution.md",
+          "bytes": 20281,
+          "whitespace_words": 2344,
+          "sha256": "33bce1c841035d863203c3e4c4f2fad07b5b29577352697871b6979931630cea"
+        },
+        {
+          "path": "collection/skills/valiris-concepto-creativo/references/questions.md",
+          "bytes": 13673,
+          "whitespace_words": 1292,
+          "sha256": "49be324194961efaecd1d99d2e37d4d6ae6e18f46d9851d0a0b9b8ff7202af46"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/SKILL.md",
+          "bytes": 12685,
+          "whitespace_words": 1556,
+          "sha256": "054536257be411845cf0905f4f2bb33363f7178566145d475e619df067412b6f"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/constitution.md",
+          "bytes": 13579,
+          "whitespace_words": 1677,
+          "sha256": "e0ae39d8ca8760c695a11464f8c72a5c7906f1f0211c8e5f950089e2253afe35"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interaccion/references/questions.md",
+          "bytes": 6747,
+          "whitespace_words": 616,
+          "sha256": "4085edd6aa514e9bbf6a7b3ada6047929a63c5d164d7c2ed88afa513894476d8"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/SKILL.md",
+          "bytes": 13041,
+          "whitespace_words": 1797,
+          "sha256": "bd0db33a86a545efaf3c3047bcf27ecc98724bb06bea471b807ce6b431bb716b"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/constitution.md",
+          "bytes": 19853,
+          "whitespace_words": 2567,
+          "sha256": "fc3831e6c4922d83590e802287fe642af3cb515431a6a0e29bb2062d043de119"
+        },
+        {
+          "path": "collection/skills/valiris-conceptos-interfaz/references/questions.md",
+          "bytes": 11301,
+          "whitespace_words": 1044,
+          "sha256": "12ca9066f23f9a4a2cf17bd1cd4747c233cc2af3ccda369d7f224f13ab21c260"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/SKILL.md",
+          "bytes": 13591,
+          "whitespace_words": 1869,
+          "sha256": "8a936ad0db7c5c337218fe664b9af3a07d844a7a1dfaae5656bec25703899ac4"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/constitution.md",
+          "bytes": 24964,
+          "whitespace_words": 3194,
+          "sha256": "53da520912d168126dd2e60c4c099a0a431218e610fa23c9fd9bfe047d05aacd"
+        },
+        {
+          "path": "collection/skills/valiris-direccion-artistica/references/questions.md",
+          "bytes": 11646,
+          "whitespace_words": 1107,
+          "sha256": "328c13a5f64cf6a21ee2c9f23e54ae429dba282c50a0ae898e58218cb2638411"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/SKILL.md",
+          "bytes": 12057,
+          "whitespace_words": 1588,
+          "sha256": "b2d427b03ccabde36bff1b617105ae61f43dc2d8d3c60fb3dd974c7da92540fd"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/constitution.md",
+          "bytes": 25072,
+          "whitespace_words": 3108,
+          "sha256": "63f9f3cf759f1404f80807540b45e01f6c447987ef9044f0defc5d6bb4828623"
+        },
+        {
+          "path": "collection/skills/valiris-experiencia-usuario/references/questions.md",
+          "bytes": 9883,
+          "whitespace_words": 809,
+          "sha256": "4765928a81f09a1492a60ddf073b3e06b81da80e69212dff52b0a60e43b68bc9"
+        },
+        {
+          "path": "collection/skills/valiris-soluciones-funcionales/SKILL.md",
+          "bytes": 14558,
+          "whitespace_words": 1897,
+          "sha256": "8b28d35d345816341e71b79fc93d8a77e4e38d99de5de705edcc07f0a3e0f661"
+        },
+        {
+          "path": "collection/skills/valiris-soluciones-funcionales/references/constitution.md",
+          "bytes": 33340,
+          "whitespace_words": 3852,
+          "sha256": "d0919fce9b37722737fa90e905d5945ff80f1b69ac00f8de9b3986dfd44c7a48"
+        },
+        {
+          "path": "collection/skills/valiris-soluciones-funcionales/references/questions.md",
+          "bytes": 14664,
+          "whitespace_words": 1607,
+          "sha256": "99c3445d2e937256d661d18f406678d9cb80fe81c380e29f239a8a95b15940f5"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/SKILL.md",
+          "bytes": 10676,
+          "whitespace_words": 1443,
+          "sha256": "a157e288ad53f1567a253b03aef77db3c58b1b8429e5db83a071b87ea52cd188"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/causal-investigation.md",
+          "bytes": 8784,
+          "whitespace_words": 1261,
+          "sha256": "060ec56143802684c17f84c7223404ece605416d80a7ab30781ab0cec70a67ef"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-diagnostico-perfeccionamiento/references/material-judgment.md",
+          "bytes": 4111,
+          "whitespace_words": 583,
+          "sha256": "270e5a115c435d684505f5af977d85f39caa4aba29d1b34e3a21dc4e82f7159c"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/SKILL.md",
+          "bytes": 17562,
+          "whitespace_words": 2384,
+          "sha256": "9a8f68f7972fd4ff197f5520a44db15f543405a075634702d128ac9bd0d27194"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/computational-representations.md",
+          "bytes": 15168,
+          "whitespace_words": 2085,
+          "sha256": "412ff231a1bea58b0bd870a15e167fca2f2857ebfbe4eb499938f2401f434d16"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/rendering-and-performance.md",
+          "bytes": 12665,
+          "whitespace_words": 1751,
+          "sha256": "8d959b6e367ca17a99d8b7780ed8cbf29c80ec6baa57f8f3ce09a13214bd89d3"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-ingenieria-realizacion/references/state-and-recovery.md",
+          "bytes": 14593,
+          "whitespace_words": 2063,
+          "sha256": "5497154635df79b883c21be36cccef4019be953cdff8a1b5fe8d7e491ac4d357"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/SKILL.md",
+          "bytes": 15795,
+          "whitespace_words": 2197,
+          "sha256": "0e44c16b06071441113abe71e9fc4a5e6e5d978156d85c53b77be6f83f5a7b22"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/access-and-input.md",
+          "bytes": 23441,
+          "whitespace_words": 3193,
+          "sha256": "1e08d6a3c4b425f5dd0b717ada1467fc4ec233beba24dbcfcd55d02c93592167"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-interaccion-acceso/references/operations-and-continuity.md",
+          "bytes": 23723,
+          "whitespace_words": 3379,
+          "sha256": "5481b9c1781072460bdf1105ae5517df30f078a43de838c025dd5a9791b9bb1a"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/SKILL.md",
+          "bytes": 15801,
+          "whitespace_words": 2151,
+          "sha256": "639f4d5c673cddf056a91a4babb43914462dfa478491b642fa2ce227aa9d08f1"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/references/composition-and-media.md",
+          "bytes": 23007,
+          "whitespace_words": 3283,
+          "sha256": "b071426f2e69d9c533d966df5a27cddb6b16d26124a2fa9a5825d29289b0e15d"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-movimiento-medios/references/temporal-mechanics.md",
+          "bytes": 18022,
+          "whitespace_words": 2506,
+          "sha256": "64395dc41bb5833a3e9aec026c30efabe9e816dbfd457b1e7ab5cbaf9f3eb6b7"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/SKILL.md",
+          "bytes": 15557,
+          "whitespace_words": 2193,
+          "sha256": "7e6520b925069a19b665af46008e3ee8bf23b6f0b38eb98cc544ffbac48f3e46"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/color-image-and-matter.md",
+          "bytes": 17186,
+          "whitespace_words": 2517,
+          "sha256": "40620c2046b6d285f98b843269789610bbe11be5f4a671d165887b43c321b69d"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/composition-and-type.md",
+          "bytes": 18584,
+          "whitespace_words": 2703,
+          "sha256": "390db76191caeea0984da6a5a28ccc9f3fc5128adb4dee91c2f3400ed0902d37"
+        },
+        {
+          "path": "realization-engine/mission-02/skills/valiris-realizacion-visual/references/responsive-craft.md",
+          "bytes": 19824,
+          "whitespace_words": 2864,
+          "sha256": "08d6bbdb612443e212dcd806efcaf85ac8bc3b863c7e104a4f6a81b99531273b"
+        }
+      ]
+    }
+  },
+  "per_skill": [
+    {
+      "name": "valiris-concepto-creativo",
+      "engine": "creative",
+      "core": {
+        "files": 1,
+        "bytes": 13351,
+        "whitespace_words": 1792
+      },
+      "proximal": {
+        "files": 2,
+        "bytes": 33954,
+        "whitespace_words": 3636
+      }
+    },
+    {
+      "name": "valiris-soluciones-funcionales",
+      "engine": "creative",
+      "core": {
+        "files": 1,
+        "bytes": 14558,
+        "whitespace_words": 1897
+      },
+      "proximal": {
+        "files": 2,
+        "bytes": 48004,
+        "whitespace_words": 5459
+      }
+    },
+    {
+      "name": "valiris-arquitectura-experiencia",
+      "engine": "creative",
+      "core": {
+        "files": 1,
+        "bytes": 10171,
+        "whitespace_words": 1325
+      },
+      "proximal": {
+        "files": 2,
+        "bytes": 31126,
+        "whitespace_words": 3503
+      }
+    },
+    {
+      "name": "valiris-experiencia-usuario",
+      "engine": "creative",
+      "core": {
+        "files": 1,
+        "bytes": 12057,
+        "whitespace_words": 1588
+      },
+      "proximal": {
+        "files": 2,
+        "bytes": 34955,
+        "whitespace_words": 3917
+      }
+    },
+    {
+      "name": "valiris-conceptos-interaccion",
+      "engine": "creative",
+      "core": {
+        "files": 1,
+        "bytes": 12685,
+        "whitespace_words": 1556
+      },
+      "proximal": {
+        "files": 2,
+        "bytes": 20326,
+        "whitespace_words": 2293
+      }
+    },
+    {
+      "name": "valiris-conceptos-interfaz",
+      "engine": "creative",
+      "core": {
+        "files": 1,
+        "bytes": 13041,
+        "whitespace_words": 1797
+      },
+      "proximal": {
+        "files": 2,
+        "bytes": 31154,
+        "whitespace_words": 3611
+      }
+    },
+    {
+      "name": "valiris-direccion-artistica",
+      "engine": "creative",
+      "core": {
+        "files": 1,
+        "bytes": 13591,
+        "whitespace_words": 1869
+      },
+      "proximal": {
+        "files": 2,
+        "bytes": 36610,
+        "whitespace_words": 4301
+      }
+    },
+    {
+      "name": "valiris-realizacion-visual",
+      "engine": "realization",
+      "core": {
+        "files": 1,
+        "bytes": 15557,
+        "whitespace_words": 2193
+      },
+      "proximal": {
+        "files": 3,
+        "bytes": 55594,
+        "whitespace_words": 8084
+      }
+    },
+    {
+      "name": "valiris-interaccion-acceso",
+      "engine": "realization",
+      "core": {
+        "files": 1,
+        "bytes": 15795,
+        "whitespace_words": 2197
+      },
+      "proximal": {
+        "files": 2,
+        "bytes": 47164,
+        "whitespace_words": 6572
+      }
+    },
+    {
+      "name": "valiris-movimiento-medios",
+      "engine": "realization",
+      "core": {
+        "files": 1,
+        "bytes": 15801,
+        "whitespace_words": 2151
+      },
+      "proximal": {
+        "files": 2,
+        "bytes": 41029,
+        "whitespace_words": 5789
+      }
+    },
+    {
+      "name": "valiris-ingenieria-realizacion",
+      "engine": "realization",
+      "core": {
+        "files": 1,
+        "bytes": 17562,
+        "whitespace_words": 2384
+      },
+      "proximal": {
+        "files": 3,
+        "bytes": 42426,
+        "whitespace_words": 5899
+      }
+    },
+    {
+      "name": "valiris-diagnostico-perfeccionamiento",
+      "engine": "realization",
+      "core": {
+        "files": 1,
+        "bytes": 10676,
+        "whitespace_words": 1443
+      },
+      "proximal": {
+        "files": 2,
+        "bytes": 12895,
+        "whitespace_words": 1844
+      }
+    }
+  ],
+  "stored_package": {
+    "files_including_manifest": 790,
+    "bytes_including_manifest": 80289918,
+    "by_kind": {
+      "administrative-projection": {
+        "files": 5,
+        "bytes": 7448
+      },
+      "byte-identical-source": {
+        "files": 707,
+        "bytes": 68713987
+      },
+      "integration-entry": {
+        "files": 6,
+        "bytes": 30091
+      },
+      "integration-realization": {
+        "files": 67,
+        "bytes": 10967831
+      },
+      "integration-provenance": {
+        "files": 1,
+        "bytes": 4038
+      },
+      "reused-operational-selection": {
+        "files": 1,
+        "bytes": 90201
+      },
+      "integration-instrument": {
+        "files": 2,
+        "bytes": 44545
+      }
+    },
+    "all_distributed_markdown": {
+      "files": 355,
+      "bytes": 5159272,
+      "whitespace_words": 653143
+    }
+  },
+  "source_selection_deduplication": {
+    "creative_paths": 545,
+    "realization_paths": 570,
+    "common_paths": 411,
+    "union_paths": 704,
+    "shared_bytes_stored_once": 30570548,
+    "interpretation": "Both source selections address the same canonical files; union avoids copying their overlap twice."
+  },
+  "byte_identical_duplicates": {
+    "groups": 18,
+    "additional_stored_bytes": 723791,
+    "largest_groups": [
+      {
+        "sha256": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+        "copies": 4,
+        "bytes_each": 36086,
+        "additional_stored_bytes": 108258,
+        "paths": [
+          "examples/claros-continuidad/app.js",
+          "examples/claros-continuidad/evidence/before-source/app.js",
+          "examples/claros-continuidad/evidence/refinement-source/app.js",
+          "realization-engine/mission-02/cases/claros/app.js"
+        ],
+        "kinds": [
+          "byte-identical-source",
+          "integration-realization"
+        ]
+      },
+      {
+        "sha256": "593a83f3942dc4c8a89276917facb52c3be8439d2dc15185c116718b875ee74f",
+        "copies": 2,
+        "bytes_each": 107801,
+        "additional_stored_bytes": 107801,
+        "paths": [
+          "research/piece-08/evidence/stage06-lucid/raw/general-after-authoritative-tree.json",
+          "research/piece-08/evidence/stage06-lucid/raw/general-reload-authoritative-tree.json"
+        ],
+        "kinds": [
+          "byte-identical-source"
+        ]
+      },
+      {
+        "sha256": "ffc180f19c55f8a330ee622e20f1218e88acda038591e968d3049e8856b2b4ee",
+        "copies": 2,
+        "bytes_each": 90570,
+        "additional_stored_bytes": 90570,
+        "paths": [
+          "examples/claros-continuidad/evidence/local-adjustment-run/preview-desktop.png",
+          "examples/claros-continuidad/evidence/refinement-run/preview-desktop.png"
+        ],
+        "kinds": [
+          "integration-realization"
+        ]
+      },
+      {
+        "sha256": "f92e0ce2757df9a22ff93ef905f17999e344e257ca9b5eb95c22da688d0fab72",
+        "copies": 2,
+        "bytes_each": 88691,
+        "additional_stored_bytes": 88691,
+        "paths": [
+          "examples/claros-continuidad/evidence/local-adjustment-run/preview-narrow.png",
+          "examples/claros-continuidad/evidence/refinement-run/preview-narrow.png"
+        ],
+        "kinds": [
+          "integration-realization"
+        ]
+      },
+      {
+        "sha256": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+        "copies": 4,
+        "bytes_each": 19689,
+        "additional_stored_bytes": 59067,
+        "paths": [
+          "examples/claros-continuidad/evidence/before-source/style.css",
+          "examples/claros-continuidad/evidence/refinement-source/style.css",
+          "examples/claros-continuidad/style.css",
+          "realization-engine/mission-02/cases/claros/style.css"
+        ],
+        "kinds": [
+          "byte-identical-source",
+          "integration-realization"
+        ]
+      },
+      {
+        "sha256": "8dfd8fa0197a546ee3f45522bbfbaec1369c650e757758441fdd37192755d285",
+        "copies": 2,
+        "bytes_each": 57625,
+        "additional_stored_bytes": 57625,
+        "paths": [
+          "research/piece-08/evidence/stage06-lucid/raw/atlas-after-authoritative-tree.json",
+          "research/piece-08/evidence/stage06-lucid/raw/atlas-reload-authoritative-tree.json"
+        ],
+        "kinds": [
+          "byte-identical-source"
+        ]
+      },
+      {
+        "sha256": "5f8adeeb828ce0005a60d43ba6c971d5882b34d08c4132724ba1a119e4cf86d7",
+        "copies": 2,
+        "bytes_each": 57417,
+        "additional_stored_bytes": 57417,
+        "paths": [
+          "research/piece-08/evidence/stage06-lucid/raw/atlas-after-full-readback.json",
+          "research/piece-08/evidence/stage06-lucid/raw/atlas-reload-full-readback.json"
+        ],
+        "kinds": [
+          "byte-identical-source"
+        ]
+      },
+      {
+        "sha256": "f19f9f9b2d1a7cfe3858cfb2b898c3323cf26557126b387cad745be0793bc9c2",
+        "copies": 2,
+        "bytes_each": 49243,
+        "additional_stored_bytes": 49243,
+        "paths": [
+          "research/piece-08/evidence/stage06-lucid/raw/general-after-row-data.json",
+          "research/piece-08/evidence/stage06-lucid/raw/general-reload-row-data.json"
+        ],
+        "kinds": [
+          "byte-identical-source"
+        ]
+      },
+      {
+        "sha256": "97a07b8c54d3fa54b4a2239b07de0cd53eaa79b67ba1cad9a39807481dd51d54",
+        "copies": 2,
+        "bytes_each": 24947,
+        "additional_stored_bytes": 24947,
+        "paths": [
+          "research/piece-08/evidence/stage06-lucid/raw/atlas-after-row-data.json",
+          "research/piece-08/evidence/stage06-lucid/raw/atlas-reload-row-data.json"
+        ],
+        "kinds": [
+          "byte-identical-source"
+        ]
+      },
+      {
+        "sha256": "fc7b95e2a3ba5c0e082e0c4a2bf70bc1c265ccc631151f54d3562ab20bb3eab1",
+        "copies": 2,
+        "bytes_each": 18453,
+        "additional_stored_bytes": 18453,
+        "paths": [
+          "examples/claros-continuidad/evidence/refinement-source/persistence.js",
+          "examples/claros-continuidad/persistence.js"
+        ],
+        "kinds": [
+          "integration-realization"
+        ]
+      },
+      {
+        "sha256": "3031962c76c913a08f332a6474683c4bae5987e48621d1e885d6d1d9eda5ad06",
+        "copies": 2,
+        "bytes_each": 18307,
+        "additional_stored_bytes": 18307,
+        "paths": [
+          "examples/claros-continuidad/evidence/before-source/persistence.js",
+          "realization-engine/mission-02/cases/claros/persistence.js"
+        ],
+        "kinds": [
+          "byte-identical-source",
+          "integration-realization"
+        ]
+      },
+      {
+        "sha256": "1cbc717aeb97206410ca20615f5ae75a8b172983a16cbf65862c30c3784c3e43",
+        "copies": 2,
+        "bytes_each": 13376,
+        "additional_stored_bytes": 13376,
+        "paths": [
+          "examples/claros-continuidad/evidence/refinement-source/index.html",
+          "examples/claros-continuidad/index.html"
+        ],
+        "kinds": [
+          "integration-realization"
+        ]
+      }
+    ],
+    "interpretation": "Duplicate bytes are inventory facts, not a deletion recommendation; original heritage aliases and working examples retain distinct provenance and roles."
+  },
+  "judgment": {
+    "progressive_access": "Start and common orientation select relevant cores; constitutions, resources, shared context and deep indexes are demand-driven. No imposed ceiling.",
+    "intentional_overlap": [
+      "AGENTS provides a short host-recognizable pointer; START provides explicit entry and commands; ORIENTATION provides intellectual selection.",
+      "The situation table and catalog.json are human/machine discovery alternatives, not additive mandatory reading.",
+      "The two existing continuity texts describe the same project support; the integrated entry does not require two records.",
+      "Canonical examples and new working copies remain separate so refinements do not mutate approved sources."
+    ],
+    "recovery": "Constitutive knowledge is direct local text; one selected historical multipart trace is optional and was actually reconstructed in a disposable copy.",
+    "measured_tradeoff": "The initial orientation adds access cost but avoids mandatory loading of all twelve packages; this measurement alone does not prove a net token or quality improvement."
+  }
+}

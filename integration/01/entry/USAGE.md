@@ -48,6 +48,7 @@ Los README de los ejemplos documentan su concepción, ejecución, pruebas, lími
 ```bash
 python3 tools/verify.py .
 python3 tools/catalog.py --skill valiris-ingenieria-realizacion
+python3 tools/catalog.py --skill valiris-ingenieria-realizacion --read
 ```
 
 El verificador integrado comprueba el inventario, hashes, rutas y doce núcleos. Los verificadores originales Creative y Realization siguen conservados como instrumentos de sus respectivos paquetes; algunos esperan una exposición de siete o cinco entradas y no deben aplicarse sin más a esta raíz integrada.
@@ -58,6 +59,6 @@ El patrimonio normal se lee directamente, sin red ni reconstrucción. Algunos or
 python3 realization-engine/mission-02/scripts/materialize_archive.py --help
 ```
 
-Sigue los argumentos que muestra y el índice concreto del recurso. La reconstrucción comprueba partes y resultado, confina las rutas y rechaza sobrescribir archivos existentes. No es necesaria para leer los doce núcleos ni para abrir las aplicaciones. Los archivos materializados son salidas de usuario posteriores al inventario de distribución; consérvalos fuera de la copia que utilices para verificar el paquete limpio.
+Sigue los argumentos que muestra y el índice concreto del recurso. La reconstrucción comprueba partes y resultado, confina las rutas y rechaza sobrescribir archivos existentes. Escribe el resultado dentro del árbol según el índice: ejecútala en una copia de trabajo de la distribución para conservar intacta la copia destinada a verificación. No es necesaria para leer los doce núcleos ni para abrir las aplicaciones. Los archivos materializados son salidas de usuario posteriores al inventario del paquete limpio.
 
 Las dependencias Node y el navegador sólo son necesarios para reproducir los instrumentos de navegador, no para consultar VALIRIS ni ejecutar las aplicaciones estáticas. Reutiliza un navegador disponible y autorizado; no atribuyas a la presencia de `package.json` una ejecución realizada. Cada informe conserva las versiones observadas.

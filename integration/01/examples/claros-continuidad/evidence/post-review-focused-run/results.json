@@ -1,0 +1,222 @@
+{
+  "kind": "post-cross-review-focused-continuity",
+  "stage": "final",
+  "scope": "focused",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Preparation waits for the processed close event and focus returned to writing",
+      "status": "PASS",
+      "focus": {
+        "closeProcessed": true,
+        "events": [
+          {
+            "event": "focusin",
+            "target": "compare-open"
+          },
+          {
+            "event": "focusin",
+            "target": "intention"
+          },
+          {
+            "event": "close",
+            "target": "intention"
+          }
+        ],
+        "activeElement": "intention"
+      }
+    },
+    {
+      "name": "Literal intention and nonempty prior notes match DOM, persisted document and exact current history revision",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual exported history opens across essay contexts without writing or adopting identity",
+      "status": "PASS",
+      "incomingVersions": 4
+    },
+    {
+      "name": "One explicit choice continues notes while preserving prior text, current identity, intention and withdrawn-source authority",
+      "status": "PASS"
+    },
+    {
+      "name": "E: adopting text returns the chosen writing field visibly to the viewport",
+      "status": "PASS",
+      "focus": {
+        "id": "notes",
+        "top": 388.484375,
+        "bottom": 531.859375,
+        "viewport": 900,
+        "fullyVisible": true
+      }
+    },
+    {
+      "name": "Chosen writing survives reload; preview itself is transient and references remain unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Exact previous nonempty note remains available in the visible history after reload",
+      "status": "PASS"
+    },
+    {
+      "name": "No page JavaScript errors observed",
+      "status": "PASS"
+    }
+  ],
+  "sources": {
+    "index.html": "1cbc717aeb97206410ca20615f5ae75a8b172983a16cbf65862c30c3784c3e43",
+    "app.js": "31c79c45044c0bb59f1e8b94cd65cf7c65fa35d8df8dd1e5276ac03a8805f27e",
+    "style.css": "5cea3980f90ad3fd5974b6a81a7035c450cb622e965d758a64ffdb14bc0b0484",
+    "persistence.js": "fc7b95e2a3ba5c0e082e0c4a2bf70bc1c265ccc631151f54d3562ab20bb3eab1",
+    "persistence.css": "050240f5cfa9729610d7a58df5f291f2d5882414173eb783ee16d3ddc5c8bd06",
+    "portable-writing.js": "0327d5d1fa16032a4e98b498c6b176326ee76e5cbc72d1acc366d3f94dff55e6",
+    "portable-writing.css": "81694dad74ddd840dcd481963dd24b37beb5cc0100e892c615a8f3740811977e"
+  },
+  "instrument": "4a4dec1ef62217a8efe1461e8f0d7923a44368f9447f72d4469777096757298d",
+  "inputArchive": {
+    "path": "evidence/before-run/claros-versiones-escritura.json",
+    "sha256": "947759b01b580ec8c1c09657a9ede9d5d9d62ceb17fa866ee101b7b299a5e0d7"
+  },
+  "limits": [
+    "Chromium headless in isolated contexts; no human reception or assistive technology observation",
+    "Only personal writing is continued; full essay identity, references and source state are not imported",
+    "Not an independent audit or a rerun of the complete RC2 suite"
+  ],
+  "preservedPriorEvidence": {
+    "directory": "evidence/final-run",
+    "files": {
+      "after-choice-narrow-viewport.png": "e1c9c8ac73e7db6ad3a80f05270312603509bfb63c2ed04a398ea484aace609c",
+      "after-choice-viewport.png": "c83e890c38b3beca085521283e2c314b010d3bfc36ce8da4705c4f47a2db95b3",
+      "executed-instrument.cjs": "373f8fbb9a15b7341be3251e31fc5faba3f228ece527dc4768733364c2fe4956",
+      "lifecycle.json": "86a5195d0fda07a6d729bd130f53c247c46a3bd272719e86df3337c4ec5a3276",
+      "preview-desktop.png": "ffc180f19c55f8a330ee622e20f1218e88acda038591e968d3049e8856b2b4ee",
+      "preview-narrow.png": "f92e0ce2757df9a22ff93ef905f17999e344e257ca9b5eb95c22da688d0fab72",
+      "results.json": "b585248fa9efbfe448357a89c2bb96193655008cc4554841b4a721f5071a1be2",
+      "trace.zip": "ae52005ce59a417c293ab15ed6dbea75c9678d97b06fe23f4f6deabf4c37e313"
+    },
+    "unchanged": true
+  },
+  "runtime": {
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "launch": {
+      "source": "BROWSER_EXECUTABLE",
+      "requested": "/tmp/chromium",
+      "executablePath": "/tmp/chromium",
+      "ignoredLegacyAlias": false,
+      "playwrightBrowsersPath": null,
+      "headless": true,
+      "fallbackOnLaunchFailure": false
+    },
+    "browser": "158.0.8127.0"
+  },
+  "preparationFocus": {
+    "closeProcessed": true,
+    "events": [
+      {
+        "event": "focusin",
+        "target": "compare-open"
+      },
+      {
+        "event": "focusin",
+        "target": "intention"
+      },
+      {
+        "event": "close",
+        "target": "intention"
+      }
+    ],
+    "activeElement": "intention"
+  },
+  "preconditions": {
+    "expected": {
+      "intention": "Averiguar qué puedo conservar de mi macetero",
+      "notes": "Ya he medido mi espacio. Esta nota debe poder recuperarse."
+    },
+    "dom": {
+      "intention": "Averiguar qué puedo conservar de mi macetero",
+      "notes": "Ya he medido mi espacio. Esta nota debe poder recuperarse."
+    },
+    "persisted": {
+      "intention": "Averiguar qué puedo conservar de mi macetero",
+      "notes": "Ya he medido mi espacio. Esta nota debe poder recuperarse.",
+      "heads": {
+        "intention": "d61df4e2-e77f-4b18-836f-72957cf774be",
+        "notes": "4b890ef4-fd1c-43ba-b8f2-69f7f5b218cd"
+      },
+      "revision": 4
+    },
+    "priorNote": {
+      "id": "4b890ef4-fd1c-43ba-b8f2-69f7f5b218cd",
+      "essayId": "27ea3adb-f43d-4e78-9803-b5aa276f3897",
+      "field": "notes",
+      "value": "Ya he medido mi espacio. Esta nota debe poder recuperarse.",
+      "base": "674f0c93-31cd-4918-8a8b-ce86ca8ad429",
+      "writer": "f66ddf6d-4114-4631-8db2-80f5677304b5",
+      "createdAt": "2026-12-05T14:08:18.244Z",
+      "outcome": "current",
+      "documentRevision": 3
+    }
+  },
+  "adoption": {
+    "priorNotePreservedExactly": true,
+    "addedHistoryRows": [
+      {
+        "id": "0487852c-e6be-4542-ae5e-bfa07ea0e540",
+        "essayId": "27ea3adb-f43d-4e78-9803-b5aa276f3897",
+        "field": "notes",
+        "value": "Mi jardinera: comprobar la sujeción antes de perforar; conservar lo que averigüe.",
+        "base": "4b890ef4-fd1c-43ba-b8f2-69f7f5b218cd",
+        "writer": "f66ddf6d-4114-4631-8db2-80f5677304b5",
+        "createdAt": "2026-12-05T14:08:18.812Z",
+        "outcome": "restored",
+        "documentRevision": 5
+      }
+    ],
+    "unchangedIntentionHead": true,
+    "documentRevisionDelta": 1
+  },
+  "localObservation": {
+    "kind": "adoption-focus",
+    "id": "notes",
+    "top": 388.484375,
+    "bottom": 531.859375,
+    "viewport": 900,
+    "fullyVisible": true
+  },
+  "focusEvents": [
+    {
+      "event": "focusin",
+      "target": "compare-open"
+    },
+    {
+      "event": "focusin",
+      "target": "intention"
+    },
+    {
+      "event": "close",
+      "target": "intention"
+    },
+    {
+      "event": "focusin",
+      "target": "notes"
+    },
+    {
+      "event": "focusin",
+      "target": "SUMMARY"
+    },
+    {
+      "event": "focusin",
+      "target": "recovery-summary"
+    },
+    {
+      "event": "focusin",
+      "target": "BUTTON"
+    },
+    {
+      "event": "focusin",
+      "target": "notes"
+    }
+  ],
+  "errors": []
+}
