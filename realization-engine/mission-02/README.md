@@ -1,12 +1,14 @@
 # VALIRIS Realization Engine
 
-## Colección 0.1.0-rc.1 · candidata para auditoría
+## Colección 0.1.0-rc.2 · candidata para comprobación de cierre
 
 Cinco especializaciones para materializar y perfeccionar aplicaciones, interfaces y relaciones locales con oficio visual, interactivo, temporal y técnico. La colección se construye sobre Misión 1, preservada íntegramente. Un agente activo conserva el objeto, su intención, revisión y evidencia; no existe una secuencia universal ni infraestructura multiagente necesaria.
 
 **Entrada recomendada:** leer [orientación común](shared/orientation.md) y la especialización que corresponda al trabajo. La integración con [Creative](shared/creative-bridge.md) conserva relaciones, decisiones y libertades sin exigir que Creative determine cada detalle. Puede utilizarse igualmente sobre una aplicación existente.
 
-El [informe al propietario](REPORT.md) explica qué se construyó, qué se realizó y los límites de la candidata. El [expediente de auditoría](AUDIT.md) enlaza las afirmaciones con sus originales y comprobaciones. La [distribución publicada](https://github.com/yaboula/VALIRIS-CREATIVE-ENGINE/tree/realization/mission-02/realization-engine/mission-02/releases) reúne el paquete portátil y su recibo de verificación.
+La [resolución RC2](resolution-rc2/README.md) continúa exactamente la candidata auditada `0d09e2304643aa68a915efd847db874b6105bddd`. El [informe RC2 al propietario](resolution-rc2/REPORT.md), el [registro individual](resolution-rc2/resolutions.json) y la [verificación final](resolution-rc2/verification.json) delimitan las cinco correcciones y sus regresiones. Los [informe](REPORT.md), [continuidad](CONTINUITY.md) y [expediente](AUDIT.md) originales de Misión 2 se conservan como antecedentes de RC1. La evidencia de esa revisión no se atribuye automáticamente a RC2. La [distribución RC2](resolution-rc2/distribution/README.md) distingue uso operativo, desarrollo y comprobación reducida de cierre.
+
+La entrega local está preparada; la publicación permanece pendiente de confirmación expresa del destino público y del expediente, tras un [rechazo de la revisión automática](resolution-rc2/publication-status.json). No se afirma que la rama RC2 exista ya en GitHub. El bundle entregado permite importar la candidata y comprobarla antes de publicar.
 
 | Especialización | Entrada | Recursos próximos |
 |---|---|---|
@@ -20,7 +22,7 @@ Cada núcleo incorpora técnicas, mecanismos, condiciones y decisiones. Los recu
 
 ## Utilización en el repositorio
 
-Conservar la rama `realization/mission-02` y este subárbol. Leer orientación y núcleo directamente mediante las herramientas del agente. No es necesario instalar cinco procesos ni activar las cinco entradas.
+RC2 vive en la rama local independiente `realization/rc2-audit-resolution`. La rama `realization/mission-02` y el commit auditado siguen preservados. Leer orientación y núcleo directamente mediante las herramientas del agente. No es necesario instalar cinco procesos ni activar las cinco entradas.
 
 El catálogo explícito permite localizar nombres, descripciones, rutas y hashes:
 
@@ -37,9 +39,9 @@ Ejemplos de encargos:
 - «Usa interacción y acceso para realizar este gesto, con cancelación y otra modalidad que conserve la operación». 
 - «Usa diagnóstico para investigar esta pérdida de continuidad; conserva la densidad de comparación y comprueba la reparación». 
 
-## Distribución completa
+## Distribución completa de desarrollo
 
-El constructor genera un espacio portátil con recursos profundos locales, orientación visible y copias de descubrimiento en `.agents/skills/`. Las rutas de esas copias se rebasan automáticamente hacia el soporte incluido. La fuente editorial sigue siendo única. **Una carpeta de skill aislada no es la distribución completa.**
+RC2 ofrece además un [perfil operativo con cierre local íntegro](resolution-rc2/distribution/README.md) y un expediente reducido para el auditor. El constructor completo genera un espacio portátil con recursos profundos locales, orientación visible y copias de descubrimiento en `.agents/skills/`. Las rutas de esas copias se rebasan automáticamente hacia el soporte incluido. La fuente editorial sigue siendo única. **Una carpeta de skill aislada no es la distribución completa.**
 
 ```bash
 python3 realization-engine/mission-02/scripts/build.py \
@@ -71,7 +73,7 @@ Para reproducir el entorno de observación desde `realization-engine/mission-02/
 npm ci --ignore-scripts --no-audit --no-fund
 ```
 
-Usar un Chromium disponible mediante `BROWSER_EXECUTABLE=/ruta/al/chromium`. Si el entorno Linux admite el paquete opcional fijado, `node scripts/prepare-browser.cjs` extrae el ejecutable y devuelve su ruta. Su presencia no demuestra que arranque: ejecutar después la comprobación pertinente. El test aislado de movimiento utiliza `VALIRIS_BROWSER_PATH`; los runners de los casos usan `BROWSER_EXECUTABLE`. Las aplicaciones no necesitan estas dependencias para ser servidas y utilizadas.
+Usar un Chromium disponible mediante `BROWSER_EXECUTABLE=/ruta/al/chromium`. Si el entorno Linux admite el paquete opcional fijado, `node scripts/prepare-browser.cjs` extrae el ejecutable y devuelve su ruta. Su presencia no demuestra que arranque: ejecutar después la comprobación pertinente. Todos los instrumentos activos comparten esta resolución: `BROWSER_EXECUTABLE`, después el alias `VALIRIS_BROWSER_PATH`, y en su ausencia Chromium gestionado por Playwright. Una ruta explícita que falla no se reemplaza silenciosamente. Cada ejecución registra la ruta y el alcance; véase [reproducción portable y gestión del fallo](resolution-rc2/instruments/README.md). Las aplicaciones no necesitan estas dependencias para ser servidas y utilizadas.
 
 ## Comprobar y volver a juzgar
 
@@ -98,6 +100,6 @@ Las pruebas concretas de cada realización viven junto a su evidencia. Leer cond
 
 ## Continuar y auditar
 
-[CONTINUITY.md](CONTINUITY.md) describe la revisión actual y la siguiente acción. [Correspondencia del patrimonio](evidence/heritage-correspondence.json) vincula las 42 unidades a recursos y decisiones; [baseline](evidence/source-baseline.json) permite comprobar los 582 archivos previos. Los registros de autoría conservan lectura y límites. El [expediente de auditoría](AUDIT.md) reúne realizaciones, originales antes/después, revisión crítica, resolución y recibos de publicación.
+[La continuidad RC2](resolution-rc2/CONTINUITY.md) describe la revisión actual y la comprobación de cierre; [CONTINUITY.md](CONTINUITY.md) conserva el cierre histórico de RC1. [Correspondencia del patrimonio](evidence/heritage-correspondence.json) vincula las 42 unidades a recursos y decisiones; [baseline](evidence/source-baseline.json) permite comprobar los 582 archivos previos. Los registros de autoría conservan lectura y límites. El [expediente de auditoría](AUDIT.md) reúne realizaciones, originales antes/después, revisión crítica, resolución y recibos de publicación.
 
 Esta entrega no modifica Creative Engine, sus auditorías ni los patrimonios históricos. Creative Behavior sigue suspendido. No se afirma superioridad artística, eficacia comparativa general, conformidad total ni instalación personal.

@@ -1,6 +1,5 @@
 /* Claros: relatos ficticios y un ensayo local. No hay un servicio remoto. */
 'use strict';
-const KEY = 'valiris.claros.essay.v1'; // Conserva y migra los ensayos de la primera realización.
 const tools = { t04: 'T-04 · Taladro', s02: 'S-02 · Sargento', unknown: 'Aguja sin identificar' };
 const stories = {
   bench: {
@@ -26,7 +25,11 @@ const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
 const freshState = () => ({ schema: 2, intention: '', notes: '', references: [], sourceState: 'original', sourceVersion: 1, filter: 'all' });
 let state = freshState();
-let writable = true, dirty = false, unreadStorage = null, saveTimer;
+let persisted = null, storageFailure = null, recoveryLimit = 12, recoveryGeneration = 0;
+const fieldBases = { intention: 'uninitialized', notes: 'uninitialized' };
+const fieldPending = { intention: new Set(), notes: new Set() };
+const inFlight = new Set();
+const localBranches = { intention: false, notes: false };
 let sourceId = null, compareTool = 't04', undo = null, lastField = 'intention';
 const dialogReturns = new WeakMap();
 const knownConditions = ['original', 'changed', 'withdrawn', 'unavailable'];
@@ -75,25 +78,115 @@ function download(name, text) {
   document.body.append(anchor); anchor.click(); anchor.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+const essayStore = new ClarosStore({ freshState, readLegacy: readState });
+function saveStatus() {
+  if (storageFailure) $('#save-status').textContent = 'Guardado sin confirmar';
+  else if (inFlight.size) $('#save-status').textContent = 'Guardando…';
+  else if (!persisted) $('#save-status').textContent = 'Abriendo el guardado local…';
+  else {
+    const conflicts = persisted.conflicts.intention.length + persisted.conflicts.notes.length;
+    const outside = ['intention', 'notes'].some(f => state[f] !== persisted[f] && !fieldPending[f].size);
+    $('#save-status').textContent = conflicts ? 'Versiones conservadas · revisión ' + persisted.revision :
+      outside ? 'Otra pestaña guardó cambios · tu versión sigue en el historial' : 'Guardado en este navegador · revisión ' + persisted.revision;
+  }
+}
 function warnStorage(message) {
-  writable = false;
-  $('#save-status').textContent = 'Sin guardado disponible';
+  storageFailure = message; saveStatus();
   const warning = $('#storage-warning'); warning.hidden = false;
   warning.replaceChildren(node('p', message));
-  if (unreadStorage !== null) warning.append(action('Descargar el guardado anterior', () => download('claros-guardado-anterior.txt', unreadStorage)));
-  warning.append(action('Guardar lo que tengo como nueva copia local', () => {
-    try {
-      localStorage.setItem(KEY, JSON.stringify(state));
-      writable = true; dirty = false; unreadStorage = null; warning.hidden = true;
-      $('#save-status').textContent = 'Guardado en este navegador';
-    } catch { warnStorage('El navegador sigue sin permitir guardar. Tu escritura continúa en esta página; descarga una copia antes de salir.'); }
-  }));
+  warning.append(action('Reintentar guardado y recuperar pendientes', retryStorage, 'text-button'));
+  warning.append(action('Descargar mi escritura visible', () => download('claros-escritura-pendiente.txt', 'INTENCIÓN\n' + state.intention + '\n\nNOTAS\n' + state.notes), 'text-button'));
+  warning.append(action('Descargar copias pendientes de recuperación', () => download('claros-recuperacion-pendiente.json', JSON.stringify(essayStore.recoveryCopies(), null, 2)), 'text-button'));
 }
-try {
-  unreadStorage = localStorage.getItem(KEY);
-  if (unreadStorage !== null) state = readState(unreadStorage);
-  unreadStorage = null;
-} catch { warnStorage('No hemos podido recuperar el guardado anterior y no lo hemos sobrescrito. Puedes descargarlo antes de reemplazarlo por esta nueva copia.'); }
+async function renderLegacyWarning() {
+  if (!persisted?.legacyIssue) return;
+  const warning = $('#legacy-warning'); warning.hidden = false;
+  warning.replaceChildren(node('p', 'El guardado anterior no se ha podido interpretar y sigue intacto. Este ensayo nuevo conserva por separado lo que escribas ahora.'));
+  try {
+    const raw = await essayStore.unreadLegacy();
+    if (raw !== null) warning.append(action('Descargar el guardado anterior', () => download('claros-guardado-anterior.txt', raw), 'text-button'));
+  } catch {
+    warning.append(node('p', 'No se ha podido abrir su copia original. Puedes volver a intentarlo sin reemplazarla.'));
+    warning.append(action('Volver a abrir el guardado anterior', renderLegacyWarning, 'text-button'));
+  }
+}
+function adoptDocument(document, forceText = false) {
+  if (persisted && document.revision < persisted.revision) return;
+  const old = state;
+  persisted = document;
+  state = { ...document };
+  for (const field of ['intention', 'notes']) {
+    const control = $('#' + field);
+    const keep = fieldPending[field].size || localBranches[field] || (!forceText && window.document.activeElement === control);
+    if (keep) state[field] = old[field];
+    else {
+      fieldBases[field] = document.heads[field];
+      if (control.value !== document[field]) control.value = document[field];
+    }
+  }
+  // document is the persisted record; focus belongs to the actual DOM document.
+  $('#source-state').value = state.sourceState;
+  if (undo?.before?.id === 'bench' && (state.sourceState === 'withdrawn' || undo.withdrawalEpoch !== state.withdrawalEpoch)) undo.before.excerpt = '';
+  if (old.sourceState !== state.sourceState || old.sourceVersion !== state.sourceVersion || !old.heads) renderLandscape();
+  else if (old.filter !== state.filter) renderFilter();
+  if (JSON.stringify(old.references) !== JSON.stringify(state.references) || old.sourceState !== state.sourceState || old.sourceVersion !== state.sourceVersion || !old.heads) renderReferences();
+  renderUndo();
+  if ($('#story-dialog').open) renderStory();
+  if ($('#compare-dialog').open) renderComparison();
+  saveStatus(); updateRecovery();
+}
+async function refreshDocument() {
+  try { adoptDocument(await essayStore.read()); }
+  catch (error) { warnStorage('No se pudo consultar el guardado local. Tu escritura visible se conserva en esta página. Descarga una copia si necesitas salir.'); }
+}
+async function executeOperation(operation) {
+  inFlight.add(operation.id); saveStatus();
+  try {
+    const result = await essayStore.submit(operation);
+    if (operation.kind === 'write') {
+      fieldPending[operation.field].delete(operation.id);
+      if (!fieldPending[operation.field].size && fieldBases[operation.field] === operation.id) localBranches[operation.field] = result.conflict;
+    }
+    storageFailure = essayStore.pending.size || essayStore.recoveryIssues.length ? storageFailure : null;
+    if (!storageFailure) $('#storage-warning').hidden = true;
+    adoptDocument(result.document);
+    return result;
+  } catch (error) {
+    warnStorage('No se ha confirmado esta operación. La escritura visible permanece aquí; intentaremos recuperar sus copias pendientes. Si el navegador no permite almacenarlas, descarga una copia antes de salir.');
+    return null;
+  } finally { inFlight.delete(operation.id); saveStatus(); }
+}
+function persist(action) { return executeOperation(essayStore.makeOperation(action)); }
+function writeField(field, value, options = {}) {
+  state[field] = value;
+  const operation = essayStore.makeOperation({ kind: 'write', field, value, base: fieldBases[field], ...options });
+  fieldBases[field] = operation.id;
+  fieldPending[field].add(operation.id);
+  const staged = essayStore.stage(operation);
+  // Even when the synchronous recovery journal is unavailable, the transaction may still succeed.
+  if (!staged) $('#save-status').textContent = 'Guardando… no cierres esta página todavía';
+  return executeOperation(operation);
+}
+async function retryStorage() {
+  try {
+    if (!essayStore.document) await essayStore.initialize();
+    const recovery = await essayStore.recover();
+    if (recovery.issues.length) {
+      adoptDocument(await essayStore.read());
+      warnStorage('Algunas copias pendientes no se han podido recuperar. Se conservan sin cambios y puedes descargarlas; las demás operaciones se han comprobado por separado.');
+      await renderLegacyWarning();
+      return;
+    }
+    storageFailure = null;
+    for (const field of ['intention', 'notes']) {
+      fieldPending[field].clear(); localBranches[field] = false;
+    }
+    adoptDocument(await essayStore.read(), true);
+    $('#storage-warning').hidden = true;
+    await renderLegacyWarning();
+    announce('Se han recuperado las operaciones pendientes. Las versiones distintas permanecen disponibles.');
+  } catch (error) { warnStorage('El guardado sigue sin estar disponible. No se han descartado las operaciones pendientes; descarga tu escritura visible antes de salir.'); }
+}
 function purgeWithdrawn() {
   if (condition('bench') !== 'withdrawn') return false;
   let changed = false;
@@ -101,29 +194,20 @@ function purgeWithdrawn() {
   if (undo && undo.before && undo.before.id === 'bench') undo.before.excerpt = '';
   return changed;
 }
-function save() {
-  clearTimeout(saveTimer);
-  if (!writable) return false;
-  try {
-    localStorage.setItem(KEY, JSON.stringify(state)); dirty = false;
-    $('#save-status').textContent = 'Guardado en este navegador'; return true;
-  } catch { warnStorage('Tu escritura permanece en esta página, pero no se ha podido guardar. Descarga una copia antes de salir.'); return false; }
-}
-function scheduleSave() {
-  dirty = true;
-  if (writable) $('#save-status').textContent = 'Guardando…';
-  clearTimeout(saveTimer); saveTimer = setTimeout(save, 180);
-}
 $('#intention').value = state.intention;
 $('#notes').value = state.notes;
 $('#source-state').value = state.sourceState;
-if (writable && (state.intention || state.notes || state.references.length)) $('#save-status').textContent = 'Recuperado de este navegador';
 for (const name of ['intention', 'notes']) {
   $('#' + name).addEventListener('focus', () => { lastField = name; });
-  $('#' + name).addEventListener('input', event => { state[name] = event.target.value; scheduleSave(); });
+  $('#' + name).addEventListener('input', event => { writeField(name, event.target.value); });
 }
-window.addEventListener('pagehide', () => { if (dirty) save(); });
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && dirty) save(); });
+// Text is journaled at input time; unload is never the first attempt at persistence.
+window.addEventListener('beforeunload', event => {
+  if (inFlight.size || essayStore.pending.size) { event.preventDefault(); event.returnValue = ''; }
+});
+window.addEventListener('focus', () => { if (persisted) refreshDocument(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && persisted) refreshDocument(); });
+essayStore.subscribe(() => { if (persisted) refreshDocument(); });
 function announce(text) { $('#essay-status').textContent = text; }
 function showDialog(dialog) {
   dialogReturns.set(dialog, document.activeElement);
@@ -195,7 +279,10 @@ function renderFilter() {
   $('#trace-compare').hidden = !['t04', 's02'].includes(key);
   $('#trace-compare').textContent = 'Comparar los relatos de ' + (key === 's02' ? 'S-02' : 'T-04');
 }
-function setFilter(key) { state.filter = key; renderFilter(); save(); }
+async function setFilter(key) {
+  const result = await persist({ kind: 'filter', value: key });
+  if (!result) { state.filter = key; renderFilter(); }
+}
 $$('[data-filter]').forEach(button => { button.onclick = () => setFilter(button.dataset.filter); });
 $$('[data-tool]').forEach(button => { button.onclick = () => setFilter(button.dataset.tool); });
 function renderStory() {
@@ -217,19 +304,23 @@ function renderStory() {
 }
 function openStory(id) { sourceId = id; renderStory(); showDialog($('#story-dialog')); }
 $$('[data-open]').forEach(button => { button.onclick = () => openStory(button.dataset.open); });
-function addReferences(ids) {
-  const added = [];
+async function addReferences(ids) {
+  const references = [];
   for (const id of ids) {
     if (!available(id) || state.references.some(r => r.id === id)) continue;
     const source = currentSource(id);
-    state.references.push({ id, version: source.version, excerpt: source.text, consultedAt: today(), reviewedVersion: null }); added.push(id);
+    references.push({ id, version: source.version, excerpt: source.text, consultedAt: today(), reviewedVersion: null });
   }
-  if (added.length) { undo = null; renderReferences(); renderUndo(); save(); }
-  return added;
+  if (!references.length) return [];
+  const result = await persist({ kind: 'add', references, withdrawalEpoch: persisted?.withdrawalEpoch || 0 });
+  if (result?.applied) { undo = null; renderUndo(); return references.filter(r => result.document.references.some(x => x.id === r.id)).map(r => r.id); }
+  if (result?.reason) announce(result.reason);
+  return [];
 }
-$('#add-reference').onclick = () => {
-  const added = addReferences([sourceId]); renderStory();
-  const text = added.length ? 'Se añadió «' + stories[sourceId].title + '» a tu ensayo. Tus palabras no han cambiado.' : 'Esta referencia ya estaba en tu ensayo.';
+$('#add-reference').onclick = async () => {
+  const id = sourceId;
+  const added = await addReferences([id]); renderStory();
+  const text = added.length ? 'Se añadió «' + stories[id].title + '» a tu ensayo. Tus palabras no han cambiado.' : 'No se ha añadido una referencia nueva. Revisa el estado de la fuente y del guardado.';
   $('#story-status').textContent = text; announce(text); $('#story-essay').focus();
 };
 function renderComparison() {
@@ -258,8 +349,8 @@ function renderComparison() {
 function openComparison(tool = 't04') { compareTool = tool; renderComparison(); $('#compare-status').textContent = ''; showDialog($('#compare-dialog')); }
 $('#compare-open').onclick = () => openComparison();
 $('#trace-compare').onclick = () => openComparison(state.filter);
-$('#compare-add').onclick = () => {
-  const added = addReferences(['bench', 'garden']); renderComparison();
+$('#compare-add').onclick = async () => {
+  const added = await addReferences(['bench', 'garden']); renderComparison();
   const text = added.length === 2 ? 'Se añadieron los dos relatos a tu ensayo.' : added.length === 1 ? 'Se añadió «' + stories[added[0]].title + '». La otra referencia no ha cambiado.' : 'No hay referencias nuevas que añadir.';
   $('#compare-status').textContent = text; announce(text); $('#compare-essay').focus();
 };
@@ -278,16 +369,17 @@ function focusReference(id) {
   const target = $('[data-reference-id="' + id + '"] [data-action="review"]');
   if (target) target.focus({ preventScroll: true });
 }
-function mutateReference(id, kind) {
+async function mutateReference(id, kind) {
   const index = state.references.findIndex(r => r.id === id);
   if (index < 0) return;
   const reference = state.references[index], source = currentSource(id);
-  undo = { id, kind, before: { ...reference }, index };
-  if (kind === 'remove') state.references.splice(index, 1);
-  else if (available(id) && kind === 'link') Object.assign(reference, { version: source.version, excerpt: source.text, consultedAt: today(), reviewedVersion: null });
-  else if (available(id) && kind === 'keep') reference.reviewedVersion = source.version;
-  else { undo = null; return; }
-  purgeWithdrawn(); renderReferences(); renderUndo(); save();
+  if (kind !== 'remove' && !available(id)) return;
+  const result = await persist({ kind: 'reference', action: kind, referenceId: id,
+    base: persisted?.referenceHeads[id] || null, withdrawalEpoch: persisted?.withdrawalEpoch || 0,
+    reference: { id, version: source.version, excerpt: source.text, consultedAt: today(), reviewedVersion: null }, reviewedVersion: source.version });
+  if (!result?.applied) { if (result?.reason) announce(result.reason); return; }
+  undo = { ...result.undo, id, kind };
+  purgeWithdrawn(); renderUndo();
   announce(kind === 'remove' ? 'Referencia quitada. Tus notas se conservan; puedes deshacer esta acción.' : kind === 'link' ? 'Referencia vinculada a la versión ' + source.version + '. Tu escritura no ha cambiado.' : 'Relación revisada. Conservas la consulta y tu escritura; no se certifica que la fuente respalde tu interpretación.');
   if (kind === 'remove') $('#undo-reference').focus({ preventScroll: true }); else focusReference(id);
 }
@@ -296,13 +388,16 @@ function renderUndo() {
   if (!undo) return;
   $('#undo-description').textContent = undo.kind === 'remove' ? 'Quitaste «' + stories[undo.id].shortTitle + '».' : 'Cambiaste la relación de «' + stories[undo.id].shortTitle + '».';
 }
-$('#undo-reference').onclick = () => {
+$('#undo-reference').onclick = async () => {
   if (!undo) return;
-  const previous = undo, restored = { ...previous.before };
-  if (condition(restored.id) === 'withdrawn') restored.excerpt = '';
-  if (previous.kind === 'remove') state.references.splice(Math.min(previous.index, state.references.length), 0, restored);
-  else { const index = state.references.findIndex(r => r.id === previous.id); if (index !== -1) state.references[index] = restored; }
-  undo = null; renderReferences(); renderUndo(); save(); focusReference(restored.id);
+  const previous = undo;
+  const result = await persist({ ...previous, kind: 'undo' });
+  if (!result?.applied) {
+    if (result?.reason) announce(result.reason);
+    if (result) { undo = null; renderUndo(); }
+    return;
+  }
+  undo = null; renderUndo(); focusReference(previous.id);
   announce('Relación anterior recuperada. Se respeta el estado actual de la fuente y tus notas siguen intactas.');
 };
 function renderReferences() {
@@ -331,18 +426,15 @@ function renderReferences() {
     article.append(actions); container.append(article);
   }
 }
-$('#source-state').onchange = event => {
-  state.sourceState = event.target.value;
-  if (state.sourceState === 'original') state.sourceVersion = 1;
-  if (state.sourceState === 'changed') state.sourceVersion = 2;
-  purgeWithdrawn(); renderLandscape(); renderReferences(); renderUndo(); save();
-  if ($('#story-dialog').open) renderStory();
-  if ($('#compare-dialog').open) renderComparison();
+$('#source-state').onchange = async event => {
+  const result = await persist({ kind: 'source', value: event.target.value, base: persisted?.sourceHead || 'initial' });
+  if (!result?.applied) { if (result?.reason) announce(result.reason); return; }
   const text = 'Relato del banco: ' + conditionLabel('bench').toLowerCase() + '. Paisaje, comparación y referencias reflejan este estado. Tu escritura permanece.';
   $('#scenario-status').textContent = text; announce(text);
 };
-$('#download-essay').onclick = () => {
-  if (dirty) save();
+$('#download-essay').onclick = async () => {
+  await essayStore.tail.catch(() => {});
+  if (persisted) await refreshDocument();
   const lines = ['CLAROS · MI ENSAYO', 'Copia local de una muestra con relatos ficticios', 'Exportado: ' + today(), '', 'TU ESCRITURA', 'Intención: ' + (state.intention || 'Sin intención escrita'), '', state.notes || 'Sin notas', '', 'REFERENCIAS ELEGIDAS'];
   if (!state.references.length) lines.push('No has elegido referencias.');
   for (const reference of state.references) {
@@ -354,6 +446,68 @@ $('#download-essay').onclick = () => {
   download('claros-mi-ensayo.txt', lines.join('\n'));
   announce('Copia de texto preparada con tu escritura y el estado de tus referencias.');
 };
-const purged = purgeWithdrawn();
-renderLandscape(); renderReferences(); renderUndo();
-if (purged) save();
+function versionCard(revision, document, current = false) {
+  const card = node('article', undefined, 'writing-version');
+  const fieldLabel = revision.field === 'intention' ? 'Intención' : 'Notas';
+  const heading = fieldLabel + (current ? ' · versión del ensayo' : ' · ' + new Date(revision.createdAt).toLocaleString('es-ES'));
+  card.append(node('h4', heading), node('pre', revision.value || '(Texto vacío)', 'writing-version-text'));
+  const choose = action('Usar esta versión de ' + fieldLabel.toLowerCase(), async () => {
+    const field = revision.field;
+    $('#' + field).value = revision.value; state[field] = revision.value;
+    const result = await writeField(field, revision.value, { base: document.heads[field], restore: revision.id,
+      resolve: document.conflicts[field].map(r => r.id) });
+    if (result) {
+      announce(result.conflict ? 'Llegó otra edición mientras elegías. Todas las versiones siguen conservadas.' : 'Versión recuperada. La escritura anterior sigue disponible en el historial.');
+      $('#' + field).focus({ preventScroll: true });
+    }
+  }, 'text-button');
+  card.append(choose); return card;
+}
+async function updateRecovery() {
+  if (!persisted) return;
+  const doc = persisted, total = doc.conflicts.intention.length + doc.conflicts.notes.length;
+  $('#writing-conflict-status').textContent = total ? 'Hay escrituras diferentes de este ensayo. Se han conservado todas; revisa las versiones antes de elegir.' : '';
+  $('#writing-conflict-status').hidden = !total;
+  $('#recovery-summary').textContent = total ? 'Versiones de mi escritura · ' + total + ' por revisar' : 'Versiones de mi escritura';
+  const conflicts = $('#writing-conflicts'); conflicts.replaceChildren();
+  for (const field of ['intention', 'notes']) if (doc.conflicts[field].length) {
+    conflicts.append(versionCard({ id: doc.heads[field], field, value: doc[field], createdAt: doc.updatedAt }, doc, true));
+    for (const version of doc.conflicts[field]) conflicts.append(versionCard(version, doc));
+  }
+  if (!$('#writing-recovery').open) return;
+  const generation = ++recoveryGeneration;
+  try {
+    const versions = await essayStore.history();
+    if (generation !== recoveryGeneration) return;
+    const history = $('#writing-history'); history.replaceChildren();
+    for (const revision of versions.slice(0, recoveryLimit)) history.append(versionCard(revision, doc));
+    $('#history-count').textContent = versions.length + ' versiones conservadas en este navegador.';
+    $('#history-more').hidden = recoveryLimit >= versions.length;
+  } catch { $('#history-count').textContent = 'No se ha podido abrir el historial. Tu escritura visible sigue aquí.'; }
+}
+$('#writing-recovery').addEventListener('toggle', updateRecovery);
+$('#history-more').onclick = () => { recoveryLimit += 20; updateRecovery(); };
+$('#download-history').onclick = async () => {
+  try {
+    const revisions = await essayStore.history();
+    download('claros-versiones-escritura.json', JSON.stringify({ schema: 1, essayId: persisted?.essayId, exportedAt: new Date().toISOString(), revisions }, null, 2));
+    announce('Copia de todas las versiones de tu escritura preparada. No contiene extractos de fuentes.');
+  } catch { warnStorage('No se pudo leer el historial; aún puedes descargar tu escritura visible.'); }
+};
+renderLandscape(); renderReferences(); renderUndo(); saveStatus();
+for (const element of $$('#intention, #notes, #source-state, #add-reference, #compare-add')) element.disabled = true;
+(async () => {
+  try {
+    await essayStore.initialize();
+    const recovery = await essayStore.recover();
+    adoptDocument(await essayStore.read(), true);
+    if (recovery.issues.length) warnStorage('Algunas copias pendientes no se han podido recuperar. Se conservan sin cambios y puedes descargarlas; las demás operaciones se han comprobado por separado.');
+    await renderLegacyWarning();
+  } catch (error) { warnStorage('No se ha podido abrir el guardado local. Puedes escribir en esta página, pero descarga una copia si necesitas salir; no se ha reemplazado ningún guardado anterior.'); }
+  finally {
+    for (const element of $$('#intention, #notes, #source-state')) element.disabled = false;
+    if ($('#story-dialog').open) renderStory();
+    if ($('#compare-dialog').open) renderComparison();
+    document.documentElement.dataset.storageReady = 'true';
+  }
+})();

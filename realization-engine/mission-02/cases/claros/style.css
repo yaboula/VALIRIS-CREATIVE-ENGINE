@@ -80,3 +80,15 @@
 }
 
 .reference .source-state.is-current{color:var(--muted)}
+
+/* MAT-02: preserve the name, note and essay action when text needs more room. */
+.masthead{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content}
+.masthead-note{display:block;min-inline-size:0}
+.notebook-link{min-height:44px}
+.count{display:inline-grid;place-items:center;flex:none;padding-inline:4px}
+@media(max-width:42rem){
+ .masthead{grid-template-columns:minmax(0,1fr) max-content;gap:12px 20px;padding-block:20px}
+ .masthead .brand{grid-column:1/-1;justify-self:start}
+ .masthead-note{margin:0;max-inline-size:28ch}
+ .notebook-link{justify-self:end}
+}
