@@ -1,0 +1,6 @@
+{
+  "classification": "intermediate execution",
+  "application_scenarios_passed": 17,
+  "harness_issue": "Simultaneous-migration fixture ran on about:blank before navigation and attempted localStorage there; actual migrated identities/data were correct. Fixture will be scoped to http: origin.",
+  "final_candidate_evidence": false
+}
